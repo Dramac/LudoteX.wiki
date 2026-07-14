@@ -1,6 +1,6 @@
 # LudoteX — brique de prêt
 
-Bienvenue sur le wiki de l'application de **prêt de jeux de société** de
+Bienvenue sur le wiki de LudoteX, l'application de **prêt de jeux de société** de
 l'association. Ce wiki s'adresse à toute personne qui utilise, administre ou
 reprend un jour cette application — bénévole, membre du bureau, ou
 développeur — sans qu'il soit besoin de savoir programmer.
