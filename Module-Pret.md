@@ -1,0 +1,100 @@
+# Module Prêt
+
+C'est le cœur historique de l'application : le remplacement de la feuille
+papier utilisée pour noter les prêts de jeux pendant l'événement.
+
+## Le catalogue public
+
+Accessible à tout le monde, sans rien activer, sur `/catalogue`. On y trouve
+la liste de tous les jeux, avec pour chacun :
+
+- son nom, sa catégorie, le nombre de joueurs, la durée, l'âge conseillé ;
+- sa **disponibilité** : combien d'exemplaires sont disponibles sur le
+  total (ex. « 2/3 disponibles »).
+
+Un panneau de recherche permet de filtrer par nom, catégorie, âge ou nombre
+de joueurs, sans qu'aucune de ces recherches ne soit enregistrée nulle part.
+Le catalogue est consultable toute l'année, pas seulement pendant
+l'événement.
+
+## La fiche d'un exemplaire
+
+Chaque boîte physique a sa propre fiche, à l'adresse `/jeu/<identifiant>`.
+C'est cette adresse qui est encodée dans le QR code collé sur la boîte. La
+fiche est en lecture seule pour le public : elle montre les caractéristiques
+du jeu et sa disponibilité, sans aucun bouton d'action.
+
+## Le scanner (bénévoles)
+
+Sur `/scanner`, un bénévole ayant activé son accès peut utiliser l'appareil
+photo de son téléphone directement dans la page (pas besoin d'ouvrir une
+application séparée). Dès qu'un QR code est reconnu, la page s'ouvre
+automatiquement sur l'écran de prêt/retour du jeu correspondant. Un bouton
+« Scanner le jeu suivant » permet d'enchaîner les scans sans revenir en
+arrière.
+
+Si la caméra ne fonctionne pas sur un téléphone particulier, l'appareil
+photo natif du téléphone (qui sait aussi lire les QR codes) reste une
+solution de secours : il suffit d'ouvrir le lien obtenu.
+
+## L'écran de prêt / retour
+
+C'est l'écran central, ouvert après un scan (ou en tapant directement
+`/pret/<identifiant>`, réservé aux bénévoles). Il **pré-sélectionne
+toujours l'action la plus probable**, pour aller vite :
+
+### Le jeu est disponible
+Une seule action proposée : **Prêter**. L'application attribue
+automatiquement le plus petit numéro de pochette libre et l'affiche en
+grand à l'écran (« Pochette n°7 »). Le bénévole glisse la pièce d'identité
+de l'emprunteur dans la pochette portant ce numéro. Un seul geste suffit.
+
+### Le jeu est déjà sorti
+Deux actions sont proposées :
+
+- **Rendre** (action principale, mise en avant) — enregistre le retour et
+  libère le numéro de pochette affiché.
+- **Le re-prêter** (action secondaire) — pour le cas où un bénévole a
+  oublié de scanner un retour précédent : l'ancien prêt est automatiquement
+  clôturé (comme s'il venait d'être rendu), et un nouveau prêt démarre avec
+  un nouveau numéro de pochette.
+
+### Sortir un jeu pour un tournoi
+Sur un jeu disponible, un bouton secondaire « Sortir pour un tournoi »
+permet de prélever un jeu sans déposer de pièce d'identité ni attribuer de
+numéro de pochette — utile quand un jeu est utilisé sur une table de
+tournoi plutôt que prêté au public. Ce type de sortie n'apparaît **jamais**
+dans les statistiques de prêt (ce n'est pas un prêt au public), mais le jeu
+apparaît bien comme « sorti » ailleurs dans l'application, pour ne pas le
+proposer par erreur à quelqu'un d'autre.
+
+## Ne jamais bloquer
+
+Principe central de l'application : si la réalité physique ne correspond
+pas exactement à ce que dit l'écran (par exemple un jeu marqué disponible
+alors qu'il est en fait sur une table), l'application ne renvoie jamais une
+erreur bloquante. Elle affiche un message explicite et propose une action
+de rattrapage en un geste (comme « Le re-prêter »).
+
+## Les numéros de pochette
+
+- La numérotation commence à 1. À chaque nouveau prêt, le **plus petit
+  numéro libre** est attribué.
+- Un numéro libéré au retour est immédiatement **recyclé** pour le prêt
+  suivant.
+- **Aucune limite** : le stock de pochettes numérotées est extensible, un
+  prêt n'est jamais refusé faute de numéro disponible.
+- Le numéro doit toujours rester **physiquement attaché** à la pièce
+  d'identité déposée (pochette ou ticket numéroté), pour permettre une
+  restitution rapide au retour.
+
+## Ce qui n'est jamais stocké
+
+Aucun nom, aucune coordonnée, aucune information sur la personne qui
+emprunte n'est enregistrée. Voir [RGPD](Rgpd.md) pour le détail complet.
+
+## Pour les bénévoles au quotidien
+
+Voir le [Guide bénévole](Guide-Benevole.md) pour le mode d'emploi pas à pas
+du jour de l'événement, et la [FAQ](FAQ.md) pour les cas particuliers
+(jeu absent du catalogue, retour oublié, étiquette abîmée…).

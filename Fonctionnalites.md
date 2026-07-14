@@ -1,0 +1,75 @@
+# Fonctionnalités (visibilité des modules)
+
+En plus du système d'accès décrit dans [Accès et jeton](Acces-et-Token.md),
+l'application permet de régler, module par module, **qui peut voir et
+utiliser** chaque grande fonctionnalité : Tournois, Statistiques, Planning
+bénévole, Écran de salle, et À propos.
+
+C'est utile par exemple pour masquer le module Tournois en dehors des
+périodes d'événement, ou pour cacher le lien vers l'écran de salle du menu
+public tout en le laissant fonctionner sur le projecteur.
+
+Ce réglage se trouve dans `/admin` → « Fonctionnalités ».
+
+## Les quatre états possibles
+
+Chaque module peut être réglé indépendamment sur l'un de ces quatre états :
+
+### Visible par tous
+Le module apparaît dans les menus et son adresse fonctionne pour tout le
+monde. C'est le réglage par défaut.
+
+### Bénévoles uniquement
+Le module n'apparaît dans les menus, et ne fonctionne, que pour les
+appareils reconnus comme bénévoles (jeton activé) ou pour un administrateur
+connecté. Un visiteur qui tenterait de taper l'adresse directement se
+verrait refuser l'accès.
+
+*Exemple d'usage* : réserver le module Planning bénévole aux seuls
+bénévoles, puisque le grand public n'a rien à y faire.
+
+### Accessible, lien masqué
+L'adresse du module continue de fonctionner pour tout le monde (aucun accès
+n'est bloqué), mais **le lien n'apparaît dans aucun menu**. C'est l'état
+pensé pour l'écran de salle : on ouvre l'adresse directement sur
+l'ordinateur relié au projecteur, sans que ce lien n'encombre la navigation
+des visiteurs ordinaires, qui n'ont pas d'intérêt à cliquer dessus depuis
+leur téléphone.
+
+### Désactivé
+Le module est complètement coupé : son adresse affiche une page
+« module indisponible » plutôt que son contenu normal, et aucun lien
+n'apparaît nulle part.
+
+*Exemple d'usage* : désactiver entièrement le module Tournois plusieurs
+mois avant le prochain événement, le temps qu'il soit reconfiguré pour
+la nouvelle édition.
+
+## Comment régler l'état d'un module
+
+1. Se connecter à `/admin` avec le mot de passe administrateur.
+2. Ouvrir « Fonctionnalités ».
+3. Pour chaque module (Tournois, Statistiques, Planning bénévole, Écran de
+   salle, À propos), choisir l'un des quatre états dans la liste
+   déroulante.
+4. Enregistrer.
+
+Le changement est immédiat pour tous les visiteurs.
+
+## Modules concernés par ce réglage
+
+| Module | Réglable ? |
+|---|---|
+| Catalogue et prêt (`/catalogue`, `/pret`, `/scanner`) | Non — toujours actif, c'est le cœur de l'application |
+| [Tournois](Module-Tournois.md) | Oui |
+| [Statistiques](Module-Statistiques.md) | Oui |
+| [Planning bénévole](Module-Planning.md) | Oui |
+| [Écran de salle](Module-Ecran-Salle.md) | Oui |
+| À propos | Oui |
+
+## Voir aussi
+
+- [Accès et jeton](Acces-et-Token.md) — l'autre grand système de
+  permissions de l'application, à ne pas confondre avec celui-ci : le
+  jeton distingue *visiteur* et *bénévole* de façon globale, tandis que
+  cette page de réglages ajuste la visibilité *module par module*.

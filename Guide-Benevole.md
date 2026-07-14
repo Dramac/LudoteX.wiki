@@ -1,0 +1,90 @@
+# Guide bénévole
+
+Le mode d'emploi du jour J, pour toute personne qui vient prêter main forte
+pendant l'événement. Une version courte de ce guide est aussi disponible
+directement dans l'application, sur `/aide`.
+
+## 1. Activer son accès (une seule fois par édition)
+
+Avant de pouvoir scanner quoi que ce soit, il faut activer son téléphone :
+
+1. Ouvrir le **lien d'activation** transmis par l'association (envoyé par
+   WhatsApp, e-mail ou SMS avant l'événement).
+2. C'est tout — le téléphone s'en souvient. Une nouvelle page s'ouvre
+   automatiquement sur le scanner.
+
+Cet accès reste valable un certain temps (voir
+[Accès et jeton](Acces-et-Token.md)), généralement toute la durée de
+l'événement. Pas besoin de le refaire à chaque prêt.
+
+## 2. Scanner un jeu
+
+Depuis le menu (visible une fois l'accès activé), ouvrir **Scanner**.
+Autoriser l'accès à la caméra si le navigateur le demande (une seule fois
+par session). Viser le QR code collé sur la boîte du jeu : la page s'ouvre
+alors automatiquement sur l'écran de prêt/retour de ce jeu précis.
+
+Si la caméra ne fonctionne pas sur un téléphone particulier : utiliser
+l'appareil photo natif du téléphone pour scanner le même QR code, puis
+ouvrir le lien obtenu.
+
+## 3. Prêter un jeu
+
+Si le jeu scanné est **disponible**, un seul bouton apparaît : **Prêter**.
+En le pressant :
+
+- l'application attribue automatiquement le **plus petit numéro de
+  pochette libre** ;
+- ce numéro s'affiche en grand à l'écran.
+
+Glisser la pièce d'identité de la personne dans la pochette portant ce
+numéro, et lui indiquer ce numéro pour la restitution.
+
+## 4. Rendre un jeu
+
+Si le jeu scanné est **déjà sorti**, deux boutons apparaissent :
+
+- **Rendre** (le bouton principal) — enregistre le retour et rappelle le
+  numéro de pochette à restituer à la personne.
+- **Le re-prêter** — à utiliser seulement si un retour a été oublié par le
+  passé (voir ci-dessous).
+
+## 5. Un retour a été oublié — que faire ?
+
+Si le jeu revient au comptoir alors qu'il apparaît encore comme « sorti »
+en base (parce qu'un bénévole a oublié de scanner le retour précédent),
+pas d'inquiétude : le bouton **« Le re-prêter »** gère ce cas
+automatiquement. Il clôture l'ancien prêt (comme s'il venait d'être rendu),
+puis ouvre un nouveau prêt avec un nouveau numéro de pochette pour la
+personne qui emprunte maintenant.
+
+## 6. Sortir un jeu pour un tournoi
+
+Si un jeu est prélevé pour être utilisé sur une table de tournoi plutôt que
+prêté à quelqu'un, utiliser le bouton **« Sortir pour un tournoi »** sur
+l'écran du jeu disponible. Aucune pièce d'identité n'est nécessaire dans ce
+cas, et ce mouvement n'apparaît pas dans les statistiques de prêt.
+
+## 7. En cas de problème
+
+L'application est conçue pour ne **jamais bloquer** : si quelque chose ne
+correspond pas exactement (par exemple un jeu marqué disponible qui est en
+fait sur une table), un message s'affiche avec une action de rattrapage en
+un geste. Il n'y a jamais d'erreur brute à gérer seul.
+
+Pour les cas plus précis (jeu absent du catalogue, étiquette abîmée,
+souci de scan), voir la [FAQ](FAQ.md).
+
+## Autres modules utiles pendant l'événement
+
+- Consulter la [page Statistiques](Module-Statistiques.md) pour voir les
+  jeux actuellement sortis.
+- Consulter son [planning](Module-Planning.md) (« Mon planning ») pour
+  savoir sur quel poste et quel créneau on est attendu.
+- Consulter les [tournois](Module-Tournois.md) en cours ou à venir.
+
+## Voir aussi
+
+- [Accès et jeton](Acces-et-Token.md) pour comprendre la durée de validité
+  de l'accès activé.
+- [FAQ](FAQ.md) pour les questions les plus fréquentes.

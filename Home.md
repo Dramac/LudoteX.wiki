@@ -1,1 +1,83 @@
-Welcome to the pret-jeux wiki!
+# LudoteX — brique de prêt
+
+Bienvenue sur le wiki de l'application de **prêt de jeux de société** de
+l'association. Ce wiki s'adresse à toute personne qui utilise, administre ou
+reprend un jour cette application — bénévole, membre du bureau, ou
+développeur — sans qu'il soit besoin de savoir programmer.
+
+## À quoi sert cette application ?
+
+L'association organise chaque année un événement où environ 700 jeux de
+société sont prêtés au public. Auparavant, ces prêts étaient notés à la main
+sur une feuille papier unique, ce qui créait des bouchons aux heures
+d'affluence. L'application remplace cette feuille : chaque bénévole, avec son
+smartphone, scanne le QR code collé sur la boîte du jeu pour enregistrer un
+prêt ou un retour, en quelques secondes.
+
+Le principe de sécurité reste le même qu'avant : la pièce d'identité de la
+personne qui emprunte est glissée dans une **pochette numérotée**, et
+c'est ce numéro — pas son nom — qui relie le prêt à une personne.
+L'application ne stocke donc **aucune donnée personnelle**.
+
+Autour de ce cœur, trois modules complémentaires ont été ajoutés :
+un système de **tournois** (inscription en ligne, suivi des scores), un
+**planning des bénévoles** (qui fait quoi, sur quel créneau) et un
+**écran de salle** à projeter pendant l'événement.
+
+## À qui s'adresse ce wiki ?
+
+- **Le grand public** vient consulter le catalogue des jeux ou s'inscrire à
+  un tournoi, sans rien avoir à installer.
+- **Les bénévoles** activent un accès une fois par an (un simple lien) pour
+  scanner les jeux et enregistrer les prêts/retours.
+- **Le bureau / les administrateurs** gèrent le catalogue, le jeton d'accès,
+  les tournois, le planning et les réglages de l'application depuis un
+  espace protégé par mot de passe.
+- **La personne qui reprend le code** (développeuse, développeur, ou IA)
+  trouvera dans [Contribuer](Contribuer.md) et [Déploiement](Deploiement.md)
+  de quoi s'installer et poursuivre le travail.
+
+## Sommaire
+
+### Prise en main
+- [Guide bénévole](Guide-Benevole.md) — le mode d'emploi du jour J : activer
+  son accès, scanner un jeu, gérer un prêt ou un retour.
+- [Guide administrateur](Guide-Admin.md) — tableau de bord, import du
+  catalogue, étiquettes, jeton, date de l'événement, clôture.
+- [FAQ](FAQ.md) — les questions les plus fréquentes.
+
+### Les modules de l'application
+- [Module Prêt](Module-Pret.md) — catalogue, scan, prêt/retour, pochettes,
+  re-prêt.
+- [Module Tournois](Module-Tournois.md) — créer un tournoi, inscription
+  publique, les trois modes de scoring, saisie des résultats.
+- [Module Planning bénévole](Module-Planning.md) — collecte des
+  disponibilités, préremplissage automatique, publication.
+- [Module Écran de salle](Module-Ecran-Salle.md) — le tableau de bord à
+  projeter pendant l'événement.
+- [Module Statistiques](Module-Statistiques.md) — ce qu'on peut consulter et
+  exporter après (ou pendant) l'événement.
+
+### Accès et réglages
+- [Accès et jeton](Acces-et-Token.md) — la page à lire pour comprendre qui
+  peut voir quoi, et comment distribuer les accès.
+- [Fonctionnalités (visibilité des modules)](Fonctionnalites.md) — rendre un
+  module visible, réservé aux bénévoles, accessible en coulisse, ou
+  totalement désactivé.
+- [RGPD](Rgpd.md) — ce que l'application stocke, et surtout ce qu'elle ne
+  stocke pas.
+
+### Déploiement et code
+- [Déploiement](Deploiement.md) — installer l'application sur un serveur,
+  pas à pas.
+- [Contribuer](Contribuer.md) — stack technique, structure du dépôt, lancer
+  en local, lancer les tests, workflow git.
+
+## Le dépôt
+
+Le code source de la brique de prêt vit dans le dépôt
+[`Dramac/pret-jeux`](https://github.com/Dramac/pret-jeux), publié sous
+licence GNU GPLv3. Ce wiki en est la version lisible par un humain non
+développeur ; la documentation technique de référence reste dans le dossier
+`docs/` du dépôt (`docs/specification.md`,
+`docs/conception-tournois.md`, `docs/conception-planning.md`).

@@ -1,0 +1,127 @@
+# Accès et jeton
+
+Cette page explique **qui peut voir quoi**, et **qui peut agir**, dans
+l'application. C'est une lecture utile pour comprendre le système avant de
+distribuer un accès ou de le renouveler.
+
+## Pourquoi pas de comptes individuels ?
+
+La plupart des applications demandent à chaque personne de créer un
+compte avec un identifiant et un mot de passe personnel. Ce n'est pas le
+choix fait ici, volontairement.
+
+L'association fait confiance à ses bénévoles : la distinction utile n'est
+pas « qui es-tu, précisément », mais seulement **« es-tu un visiteur, ou un
+bénévole actif ce jour-là »**. Un système de comptes individuels
+apporterait de la complexité (créer un compte à chaque bénévole, gérer les
+mots de passe oubliés, les révoquer un par un…) sans bénéfice réel pour ce
+besoin. Le choix retenu est donc un **secret partagé** entre tous les
+bénévoles d'une même édition, distribué une fois par an et changé l'année
+suivante.
+
+## Les trois niveaux d'accès
+
+### 1. Visiteur (public)
+Personne n'a besoin de rien activer pour : consulter le catalogue des
+jeux, voir la fiche d'un exemplaire, consulter les statistiques, voir la
+liste des tournois et s'y inscrire, ou regarder l'écran de salle. C'est de
+la pure consultation, sans aucune action possible qui modifierait quoi que
+ce soit.
+
+### 2. Bénévole (jeton)
+Un bénévole qui a **activé son accès** (voir plus bas) peut, en plus de
+tout ce que voit un visiteur : scanner les jeux, enregistrer des prêts et
+des retours, gérer les tournois et le planning bénévole. C'est ce niveau
+d'accès qui est protégé par le **jeton**.
+
+### 3. Administrateur (mot de passe)
+Un cran au-dessus : la personne connectée sur `/admin` avec le **mot de
+passe administrateur** peut, en plus de tout ce que fait un bénévole,
+gérer le catalogue (créer des fiches, imprimer des étiquettes, importer/
+exporter les données), régler le jeton bénévole lui-même, choisir la date
+de l'événement, activer ou désactiver des modules entiers, et clôturer
+l'événement. Une personne connectée en administrateur a **automatiquement**
+accès aux écrans bénévole (prêt, scanner…) sans avoir besoin d'activer le
+jeton en plus.
+
+## La différence entre le jeton et le mot de passe
+
+Ce sont deux mécanismes différents, à ne pas confondre :
+
+| | **Jeton bénévole** | **Mot de passe administrateur** |
+|---|---|---|
+| Sert à | Autoriser les écrans de prêt, scan, gestion des tournois/planning | Ouvrir l'espace `/admin` |
+| Forme | Une longue chaîne aléatoire (~32 caractères), pas destinée à être mémorisée | Un mot de passe classique, choisi et mémorisable |
+| Comment on l'obtient | En ouvrant un **lien d'activation** une fois (le téléphone s'en souvient ensuite) | En le tapant à chaque connexion sur `/admin` |
+| Qui l'utilise | Tous les bénévoles de l'édition en cours | Une poignée de personnes du bureau |
+| Durée de vie | Limitée dans le temps (voir plus bas) | Pas de limite automatique, changeable à volonté |
+
+Le jeton n'est pas un mot de passe « humain » : il est trop long et trop
+aléatoire pour être deviné ou trouvé par tâtonnement, contrairement à un
+mot de passe court. En contrepartie, il n'a pas besoin d'être mémorisé :
+c'est un simple lien à ouvrir une fois.
+
+## Distribuer le lien d'activation
+
+Depuis `/admin` → « Accès bénévole » (voir aussi le
+[Guide administrateur](Guide-Admin.md)), un administrateur peut :
+
+- consulter le **lien d'activation** en vigueur (de la forme
+  `https://.../acces?jeton=...`) ;
+- le **partager** directement par WhatsApp, e-mail ou SMS (des boutons
+  pré-remplissent le message), ou le copier pour Discord ;
+- le diffuser sur le canal de communication habituel des bénévoles.
+
+Chaque bénévole n'a qu'à **ouvrir ce lien une fois**, depuis son téléphone :
+l'appareil s'en souvient ensuite (un petit fichier déposé dans le
+navigateur), et redirige automatiquement vers le scanner.
+
+## Durée de validité et expiration
+
+Un jeton est toujours associé à une **date de fin de validité**, réglable
+au moment de sa création ou de sa réinitialisation. **Sans date choisie, la
+durée par défaut est d'une semaine** — largement suffisant pour couvrir un
+week-end d'événement, sans laisser l'accès ouvert indéfiniment après coup.
+
+Il y a une nuance importante à connaître :
+
+- **Aucun jeton configuré** (cas rare, essentiellement en développement) →
+  accès **ouvert** à tout le monde, sans restriction. Un avertissement
+  s'affiche au démarrage de l'application dans ce cas.
+- **Un jeton configuré mais dont la date est dépassée** → accès **fermé**,
+  y compris pour les appareils qui l'avaient déjà activé. L'expiration
+  referme l'accès, elle ne l'ouvre jamais.
+
+## Rotation annuelle
+
+Chaque année, avant un nouvel événement, il faut **régénérer le jeton**
+depuis `/admin` → « Accès bénévole ». Cela crée un nouveau jeton aléatoire
+et **invalide immédiatement tous les anciens accès activés** — y compris
+ceux des téléphones qui avaient gardé le jeton de l'année précédente. C'est
+le mécanisme de sécurité principal : un ancien bénévole qui ne participe
+plus perd son accès automatiquement, sans qu'il faille le révoquer un par
+un.
+
+## Limitation de débit
+
+Pour se protéger contre une tentative de deviner le jeton ou le mot de
+passe par essais répétés, l'application limite le nombre de tentatives de
+connexion autorisées par minute et par adresse internet — une protection
+« ceinture et bretelles » en complément du jeton lui-même, qui est déjà
+suffisamment long pour ne pas être devinable.
+
+## En résumé
+
+- Pas de comptes individuels : seulement deux secrets partagés (jeton +
+  mot de passe), à la mesure de la confiance faite aux bénévoles.
+- Le jeton se **distribue par lien**, se **renouvelle chaque année**, et
+  **expire tout seul** au bout d'une semaine par défaut.
+- Le mot de passe administrateur reste entre les mains d'un nombre
+  restreint de personnes du bureau.
+
+## Voir aussi
+
+- [Guide administrateur](Guide-Admin.md) pour la marche à suivre concrète
+  (réinitialiser le jeton, changer le mot de passe).
+- [Fonctionnalités](Fonctionnalites.md) pour combiner ce système d'accès
+  avec la visibilité de chaque module.

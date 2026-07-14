@@ -1,0 +1,58 @@
+# Module Écran de salle
+
+Un tableau de bord conçu pour être **projeté sur un écran ou une TV**
+pendant l'événement, à l'adresse `/live`. Il donne un panorama en temps réel
+de ce qui se passe, sans qu'aucune action n'y soit possible : c'est un
+écran d'affichage, pas un outil de travail.
+
+## Ce qu'affiche l'écran
+
+- Le nombre de jeux **sortis** / **disponibles** / au total.
+- Le nombre de **tournois en cours**, avec leur nom et leur mode de jeu.
+- Les **tournois à venir** dans les deux prochaines heures, avec leur
+  horaire et le nombre de places restantes.
+- Un **flux des 10 derniers mouvements** (prêts et retours), avec le nom du
+  jeu, l'heure, et si c'était un prêt public ou une sortie pour un tournoi.
+
+La page se rafraîchit toute seule environ toutes les 10 secondes, sans
+jamais recharger entièrement l'écran (pas de clignotement gênant sur un
+projecteur).
+
+## Accès public, sans donnée personnelle
+
+Cette page est **accessible à tous**, sans jeton bénévole, mais elle est
+pensée pour un affichage en salle plutôt que pour une consultation
+individuelle. Par sécurité, **le numéro de pochette n'apparaît jamais** sur
+cet écran : ce numéro est directement lié à une pièce d'identité déposée au
+comptoir, et il n'a rien à faire sur un écran visible par tout le monde.
+
+## L'état « accessible, lien masqué »
+
+Comme les autres modules, l'écran de salle peut être réglé sur l'état
+**« Accessible, lien masqué »** depuis
+[la page Fonctionnalités](Fonctionnalites.md) de l'administration. Dans cet
+état, l'adresse `/live` continue de fonctionner normalement pour qui la
+connaît (l'ordinateur relié au projecteur, par exemple), mais **le lien
+n'apparaît pas** dans les menus visibles par le public. C'est l'état
+recommandé pour ce module en pratique : on ouvre l'écran de salle sur le
+projecteur via son adresse directe, sans polluer la navigation des
+visiteurs ordinaires avec un lien qui ne les concerne pas.
+
+## Personnaliser le titre affiché
+
+Le titre affiché en haut de l'écran de salle peut être modifié depuis
+`/admin` → « Écran de salle » (voir [Guide administrateur](Guide-Admin.md)).
+Par défaut, c'est le nom de l'association qui s'affiche.
+
+## Usage pratique le jour J
+
+1. Brancher l'ordinateur relié au projecteur ou à la TV.
+2. Ouvrir un navigateur en plein écran sur l'adresse `/live`.
+3. Laisser tourner : la page se met à jour toute seule pendant toute la
+   durée de l'événement, sans autre intervention.
+
+## Voir aussi
+
+- [Fonctionnalités](Fonctionnalites.md) pour le détail des quatre états de
+  visibilité possibles pour chaque module.
+- [RGPD](Rgpd.md) pour le principe de zéro donnée personnelle affichée.

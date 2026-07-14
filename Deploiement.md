@@ -1,0 +1,153 @@
+# Déploiement
+
+Ce guide explique comment installer l'application sur un serveur pour de
+vrai (« en production »), afin qu'elle soit accessible en permanence à une
+adresse du type `https://pret.mon-asso.fr`. Il reprend et détaille
+`docs/deploiement.md` dans le dépôt.
+
+> Cette opération est réalisée par la personne référente technique de
+> l'association, avec un accès administrateur (SSH) au serveur. Elle n'est
+> pas destinée aux bénévoles ordinaires.
+
+## Vue d'ensemble
+
+L'application tourne sur un **VPS** (serveur privé virtuel) loué chez un
+hébergeur, sous Linux (Debian ou Ubuntu). Le VPS fait tourner en permanence
+le programme Python de l'application, et un logiciel appelé **nginx** sert
+de portier devant lui : il reçoit les visites du public sur Internet, les
+chiffre en HTTPS, et les transmet à l'application.
+
+Le nom de domaine (ex. `pret.mon-asso.fr`) doit pointer vers l'adresse IP de
+ce VPS avant de commencer.
+
+## 0. Ce qu'il faut avant de commencer
+
+- Un **VPS** sous Debian 12 ou Ubuntu 22.04 (ou plus récent), avec un accès
+  administrateur (SSH).
+- Un **nom de domaine** avec un sous-domaine réservé (ex.
+  `pret.mon-asso.fr`), dont l'enregistrement DNS pointe vers l'adresse IP du
+  VPS. On peut vérifier que ce réglage a bien pris effet avec la commande
+  `dig +short pret.mon-asso.fr`, qui doit renvoyer l'IP du serveur.
+- Le choix d'hébergeur déjà validé par le bureau (voir le comparatif dans
+  `docs/etude-hebergement.md` du dépôt).
+
+## 1. Préparer le serveur
+
+On installe les logiciels de base (Python, git, nginx, l'outil de
+certificat HTTPS Let's Encrypt) et on crée un compte système dédié à
+l'application, sans droit de connexion, pour l'isoler du reste du serveur.
+On ouvre aussi le pare-feu uniquement sur les ports nécessaires (connexion
+à distance et web).
+
+## 2. Récupérer le code
+
+Le code de l'application est copié depuis le dépôt GitHub vers le dossier
+`/opt/pret-jeux` du serveur, avec les droits du compte système créé à
+l'étape précédente.
+
+## 3. Environnement Python
+
+On crée un environnement Python isolé (« virtualenv ») propre à
+l'application, dans lequel on installe toutes les bibliothèques dont elle a
+besoin (listées dans `requirements.txt`).
+
+## 4. Configuration (fichier `.env`)
+
+Un fichier `.env` (jamais partagé, jamais mis en ligne sur GitHub) contient
+les réglages propres à ce serveur :
+
+- **`PRET_TOKEN`** — le jeton d'accès bénévole (voir
+  [Accès et jeton](Acces-et-Token.md)). On en génère un nouveau et aléatoire
+  pour la mise en production.
+- **`ADMIN_PASSWORD`** — le mot de passe initial de l'espace d'administration
+  (changeable ensuite depuis l'application elle-même).
+- **`BASE_URL`** — l'adresse définitive du site, ex.
+  `https://pret.mon-asso.fr`. C'est cette adresse qui sera encodée dans
+  chaque QR code : elle doit être figée **avant** d'imprimer les étiquettes.
+- **`DATABASE_PATH`**, **`TOURNOI_DATABASE_PATH`**, **`PLANNING_DATABASE_PATH`**
+  — emplacements des trois bases de données (prêt, tournois, planning ;
+  volontairement séparées).
+- **`NOM_ASSOCIATION`** — le nom affiché dans le bandeau, le pied de page,
+  la page « À propos » et les exports.
+- **`RATE_LIMIT_PER_MINUTE`** — nombre maximal de tentatives de connexion
+  par minute et par adresse IP (protection contre les essais en rafale).
+- **`APP_ENV`** — `production` une fois en ligne.
+
+## 5. Initialiser la base de données et importer le catalogue
+
+On crée les fichiers de base de données vides, puis on y importe le
+catalogue des jeux à partir d'un fichier CSV (le même format que celui géré
+depuis l'espace administrateur, voir [Guide administrateur](Guide-Admin.md)).
+
+## 6. Service système (l'application qui tourne en permanence)
+
+L'application est démarrée comme un **service système** (via `systemd`),
+ce qui veut dire qu'elle se relance automatiquement si le serveur redémarre
+ou si elle plante. Le fichier de configuration prêt à l'emploi se trouve
+dans `deploy/pret-jeux.service` du dépôt.
+
+## 7. nginx (le portier web)
+
+nginx est configuré (fichier `deploy/nginx-pret-jeux.conf`) pour recevoir
+les visites sur le nom de domaine choisi et les transmettre à
+l'application.
+
+## 8. HTTPS (chiffrement de la connexion)
+
+Un certificat HTTPS gratuit est obtenu automatiquement via **Let's
+Encrypt** (certbot), qui se renouvelle tout seul par la suite. Le **HTTPS
+est indispensable** : sans lui, le scanner de QR code (qui utilise
+l'appareil photo du téléphone) refuse de fonctionner, pour des raisons de
+sécurité du navigateur.
+
+## 9. Vérifier que tout fonctionne
+
+Une fois les étapes précédentes terminées, on vérifie que :
+- la page d'accueil et le catalogue s'affichent ;
+- l'espace `/admin` accepte la connexion avec le mot de passe choisi ;
+- un lien d'activation bénévole fonctionne et permet de tester un scan
+  depuis un téléphone.
+
+## 10. Imprimer les QR codes définitifs
+
+**Cette étape ne doit être faite qu'une fois le domaine figé** : chaque QR
+code encode l'adresse complète du serveur (ex.
+`https://pret.mon-asso.fr/jeu/00472`), et cette adresse ne doit plus changer
+une fois les étiquettes collées sur les boîtes. Avant cette étape, on peut
+tester avec des QR provisoires (générés en local, voir
+[Contribuer](Contribuer.md)).
+
+Les étiquettes définitives sont générées en planche A4, prêtes à imprimer.
+
+## 11. Sauvegarde de la base de données
+
+Une sauvegarde automatique quotidienne (script `deploy/sauvegarde.sh`,
+lancé par une tâche planifiée) copie les bases de données. Pour plus de
+sécurité, une copie **hors du serveur** (vers un espace type Nextcloud ou
+Google Drive, via l'outil `rclone`) est recommandée — en cas de panne du
+VPS lui-même, on ne perd rien.
+
+## 12. Mettre à jour l'application
+
+Quand une nouvelle version du code est prête (après validation par Simon),
+la mise à jour sur le serveur consiste à récupérer le nouveau code, mettre
+à jour les bibliothèques Python si besoin, puis redémarrer le service.
+Le schéma des bases de données se met à jour tout seul au redémarrage
+(migrations automatiques) : aucune perte de données à prévoir.
+
+## 13. Exploitation courante
+
+- **Renouveler le jeton bénévole** chaque année : se fait entièrement depuis
+  `/admin` → « Accès bénévole » (voir [Guide administrateur](Guide-Admin.md)),
+  sans avoir besoin de toucher au serveur.
+- **Consulter les journaux** de l'application (utile en cas de souci) : via
+  la commande `journalctl` sur le serveur.
+- **Maintenance du serveur** : il est recommandé qu'une personne référente
+  technique s'occupe des mises à jour de sécurité du système
+  d'exploitation et surveille que les sauvegardes se déroulent bien.
+
+## Pour aller plus loin
+
+Le détail technique complet (commandes exactes) reste dans
+`docs/deploiement.md` du dépôt, à destination de la personne qui exécute le
+déploiement.

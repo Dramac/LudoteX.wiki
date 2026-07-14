@@ -1,0 +1,120 @@
+# Module Planning bénévole
+
+Ce module remplace le tableur Excel que le bureau préparait à la main pour
+organiser qui fait quoi, sur quel créneau, pendant l'événement. Il possède
+sa **propre base de données**, séparée à la fois de celle des prêts et de
+celle des tournois, mais partage le même jeton bénévole et le même mot de
+passe administrateur.
+
+> Contrairement au reste de l'application, ce module **stocke des données
+> personnelles** (noms, disponibilités, coordonnées). C'est une décision
+> assumée en connaissance de cause — voir [RGPD](Rgpd.md) pour le détail.
+
+## Les trois grandes étapes
+
+1. **Collecte des souhaits** — chaque bénévole indique ses disponibilités
+   et ses préférences via un formulaire en ligne.
+2. **Préremplissage automatique** — l'application propose un brouillon de
+   planning, en essayant de respecter les souhaits de chacun.
+3. **Ajustement et publication** — un administrateur retouche le brouillon
+   à la main, puis le publie pour que chaque bénévole puisse consulter
+   « son » planning.
+
+Le parti pris est celui d'une **ébauche honnête** : plutôt que de forcer des
+affectations bancales pour remplir toutes les cases, l'algorithme laisse
+volontairement des trous visibles là où personne ne convient, à charge pour
+l'administrateur de les combler à la main.
+
+## Le déroulé, étape par étape (côté bureau)
+
+1. **Ouvrir le questionnaire** : un administrateur crée l'édition de
+   l'événement dans `/planning/admin`, définit la trame (les postes à
+   pourvoir — accueil, ludothèque, bar… — et les créneaux horaires de
+   chaque jour), et obtient un lien de collecte unique à partager.
+2. **Partager le lien** aux bénévoles (par le canal de communication
+   habituel de l'association).
+3. **Fermer le questionnaire** quand le bureau juge que suffisamment de
+   réponses sont arrivées — un bouton dédié, pas de date limite automatique.
+4. **Générer le planning** — un autre bouton dédié, qui déclenche le
+   préremplissage automatique.
+5. **Ajuster** la grille obtenue à la main, puis **publier**.
+
+Il n'y a **pas de date limite automatique** : le bureau garde la main sur le
+rythme, via ces deux boutons explicites.
+
+## Le formulaire de souhaits (côté bénévole)
+
+Chaque bénévole indique :
+
+- son **nom (ou pseudo)** et un moyen de contact ;
+- un **plafond d'heures** à ne pas dépasser, s'il le souhaite ;
+- ses **disponibilités**, créneau par créneau ;
+- pour chaque poste, son **niveau de préférence** parmi quatre choix :
+  - **Préféré** — j'aimerais vraiment faire ce poste ;
+  - **OK** — ça me va ;
+  - **Si nécessaire** — seulement s'il n'y a personne d'autre ;
+  - **Surtout pas** — je préfère éviter ce poste.
+
+À la fin, un **code personnel** est affiché : il permet de revenir corriger
+sa réponse tant que la collecte reste ouverte (voir « Mon planning »
+ci-dessous pour l'autre usage de ce code).
+
+## Le préremplissage automatique
+
+L'algorithme respecte toujours des règles strictes (dites « dures ») :
+il ne propose jamais quelqu'un sur un créneau où il n'est pas disponible, ne
+propose jamais un poste marqué « surtout pas », ne dépasse jamais le
+plafond d'heures choisi, et ne place jamais la même personne sur deux
+postes en même temps.
+
+À préférence égale, deux critères plus fins départagent les candidats :
+l'**équité** (privilégier qui a le moins d'heures déjà affectées) et la
+**continuité** (privilégier qui est déjà sur le même poste au créneau
+précédent, pour éviter de faire tourner les bénévoles sans raison). La prise
+en compte automatique de l'expérience d'un bénévole sur un poste a été
+**volontairement abandonnée** : c'est un ajustement que le bureau fait à la
+main, au moment de la retouche.
+
+## Ajuster la grille
+
+Une fois le brouillon généré, l'écran de gestion permet de cliquer sur
+chaque case (créneau × poste) pour : remplacer la personne affectée, en
+ajouter une, en retirer une, ou **verrouiller** la case (le prochain
+préremplissage ne la touchera plus). Les propositions de remplacement sont
+classées par niveau de préférence déclaré pour ce poste, pour repérer d'un
+coup d'œil les meilleurs choix.
+
+Un code couleur indique l'état de chaque case : grisée (aucun besoin),
+trou (manque du monde), partiellement remplie, complète, ou en surcharge.
+
+L'horaire d'un créneau peut aussi être modifié directement depuis la
+grille.
+
+## Publication et « Mon planning »
+
+Une fois publié, le planning est consultable en lecture seule par les
+bénévoles activés (jeton). Chaque bénévole peut aussi retrouver directement
+**ses propres créneaux** via la page « Mon planning », en utilisant le code
+personnel reçu lors de sa réponse au formulaire.
+
+## Exports Excel et PDF
+
+Depuis l'écran d'administration, le planning peut être exporté :
+
+- en **Excel**, une feuille par jour, dans une mise en page proche du
+  tableur historique du bureau ;
+- en **PDF**, prêt à imprimer ou à afficher le jour de l'événement.
+
+## Fin d'événement
+
+Une fois l'événement passé, les données du planning (noms, disponibilités,
+affectations) peuvent être **purgées** depuis l'espace administrateur — geste
+recommandé pour respecter la finalité limitée de ces données personnelles
+(voir [RGPD](Rgpd.md)).
+
+## Voir aussi
+
+- [Fonctionnalités](Fonctionnalites.md) pour rendre ce module visible
+  uniquement pendant la période de préparation de l'événement.
+- [RGPD](Rgpd.md) pour la nuance importante entre ce module et le reste de
+  l'application côté données personnelles.

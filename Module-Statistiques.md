@@ -1,0 +1,69 @@
+# Module Statistiques
+
+La page `/stats` rassemble tous les chiffres tirés de l'historique des
+prêts, publique et consultable à tout moment (pas seulement après
+l'événement).
+
+## Ce qu'on y trouve
+
+- Le **nombre total de prêts** effectués et le nombre de **prêts en cours**.
+- Le nombre de **titres différents** ayant été prêtés.
+- La **durée moyenne** d'un prêt (calculée uniquement sur les prêts déjà
+  terminés).
+- Un **palmarès des jeux les plus prêtés**, et un **palmarès des jeux les
+  moins prêtés** — ce second palmarès inclut volontairement les jeux
+  **jamais empruntés** (à zéro), pour ne pas les rendre invisibles.
+  Deux façons de compter sont proposées : par titre (toutes les boîtes d'un
+  même jeu additionnées) ou par exemplaire (pour ne pas avantager
+  mécaniquement les jeux présents en plusieurs boîtes).
+- Un **histogramme des prêts par heure**, pour visualiser les pics
+  d'affluence.
+- Une **liste détaillée** de chaque prêt, avec sa durée.
+
+Les jeux sortis pour un **tournoi** (voir [Module Tournois](Module-Tournois.md))
+sont **exclus de toutes ces statistiques** : ce ne sont pas des prêts au
+public.
+
+## La vue « Jeux actuellement sortis »
+
+Une section dédiée (ancre `#sortis` sur la page stats, accessible aussi
+depuis le menu bénévole) montre, en deux blocs séparés, tout ce qui est
+sorti à l'instant présent :
+
+1. **Prêtés au public** — avec le nom du jeu, son code, son numéro de
+   pochette, et l'heure de sortie ;
+2. **En tournoi** — avec le nom du jeu, son code, et l'heure de sortie (pas
+   de numéro de pochette, puisqu'aucune pièce d'identité n'est en jeu).
+
+C'est l'écran à consulter en fin d'événement pour relancer les retours
+manquants avant de tout clôturer.
+
+## Filtrer par période
+
+Un filtre permet de restreindre l'affichage (et les exports) à une période
+précise, en heure locale — utile par exemple pour isoler les statistiques
+d'une seule journée d'un événement qui s'étend sur deux jours.
+
+## Exports Excel et PDF
+
+Depuis la page statistiques, deux exports sont disponibles, qui respectent
+le filtre de période en cours :
+
+- **Excel** (`.xlsx`) — l'ensemble complet des données.
+- **PDF** — avec des sections cochables (synthèse, palmarès des plus
+  prêtés, palmarès des moins prêtés, détail ligne par ligne — cette
+  dernière section étant décochée par défaut pour garder un document
+  compact).
+
+## Adresses alternatives
+
+Les adresses `/stat`, `/statistique` et `/statistiques` redirigent
+automatiquement vers `/stats`, filtres compris — pratique si on ne se
+souvient plus de l'orthographe exacte.
+
+## Voir aussi
+
+- [Guide administrateur](Guide-Admin.md) pour la clôture de fin
+  d'événement, qui referme tous les prêts en cours d'un coup.
+- [Fonctionnalités](Fonctionnalites.md) pour rendre cette page visible
+  uniquement aux bénévoles si besoin.
