@@ -24,6 +24,11 @@ Depuis « Base de données » :
   plusieurs fois sans dupliquer les jeux déjà en base.
 - **Exporter** le catalogue complet en CSV ou en Excel, dans un format
   ré-importable tel quel.
+- **Télécharger une sauvegarde complète** : un bouton génère un zip des
+  trois bases de données (prêt, tournois, planning) et le propose au
+  téléchargement direct dans le navigateur. Pratique pour garder une copie
+  de côté avant une manipulation importante — voir la section
+  « Supervision » plus bas pour une précision utile sur ce bouton.
 
 ## Créer une fiche de jeu
 
@@ -86,6 +91,63 @@ Statistiques, Planning, Écran de salle, À propos) l'un des quatre états de
 visibilité. Voir le détail complet sur la page
 [Fonctionnalités](Fonctionnalites.md).
 
+## Supervision : vérifier que tout va bien
+
+Depuis « Supervision » (`/admin/supervision`), une page **entièrement en
+lecture seule** : aucune action possible, uniquement des informations à
+regarder. Pensée pour vérifier en quelques secondes, notamment le jour de
+l'événement, que tout est en ordre. Recharger la page affiche les
+informations les plus récentes.
+
+Elle regroupe cinq blocs :
+
+- **Bases de données** — pour chacune des trois bases (prêt, tournois,
+  planning) : présente ou introuvable, sa taille, et la date de sa
+  dernière modification. Une base introuvable est un signal à ne pas
+  ignorer : prévenir la personne référente technique.
+- **Espace disque** — la place encore libre sur le serveur. Un pourcentage
+  qui baisse vite mérite d'être surveillé.
+- **Sauvegarde** — la date de la dernière sauvegarde retrouvée. Voir
+  ci-dessous : ce bloc affiche souvent un message orange, pour une raison
+  précise et sans gravité à comprendre.
+- **Jeton bénévole** — si un jeton est défini et s'il est encore valide ou
+  déjà expiré (voir [Accès et jeton](Acces-et-Token.md)).
+- **Version déployée** — le numéro de version du code actuellement en
+  ligne, utile en cas de contact avec la personne qui développe
+  l'application.
+
+### Pourquoi le bloc « Sauvegarde » dit souvent « Aucune sauvegarde trouvée »
+
+Ce message ne veut pas dire qu'aucune sauvegarde n'existe nulle part : il
+signifie seulement que ce bloc précis n'en a pas trouvé au seul endroit
+qu'il regarde, un dossier nommé `data/sauvegardes/` sur le serveur, à côté
+de la base de prêt.
+
+Deux mécanismes, et deux seulement, déposent un fichier dans ce dossier :
+
+1. la **sauvegarde automatique quotidienne** — un petit programme qui
+   copie les bases chaque nuit, réglé sur le serveur (voir
+   [Déploiement](Deploiement.md), section « Sauvegarde de la base de
+   données ») ;
+2. un **filet de sécurité automatique**, posé tout seul juste avant qu'une
+   restauration ne remplace les données existantes.
+
+**Télécharger une sauvegarde à la main ne compte pas pour ce bloc.** Le
+bouton « Télécharger une sauvegarde complète » (voir plus haut,
+« Importer / exporter le catalogue ») envoie le fichier zip directement
+dans le navigateur de la personne qui clique — il ne dépose **rien** sur
+le serveur. On peut très bien télécharger une sauvegarde chaque semaine à
+la main et voir quand même ce bloc rester orange : ce n'est pas une
+anomalie, c'est normal, il regarde simplement autre chose.
+
+**Pour que ce bloc devienne vert**, il faut que la sauvegarde automatique
+quotidienne tourne réellement sur le serveur. C'est un réglage technique,
+fait une fois (généralement proposé au moment de l'installation). Si ce
+bloc reste orange durablement, demander à la personne référente technique
+de vérifier ou de mettre en place ce réglage — la marche à suivre exacte
+est détaillée dans [Déploiement](Deploiement.md), section « Sauvegarde de
+la base de données ».
+
 ## Clôture de fin d'événement
 
 Une fois l'événement terminé, le bouton **« Clôturer tous les prêts en
@@ -110,4 +172,5 @@ directement depuis le tableau de bord admin.
 
 - [Accès et jeton](Acces-et-Token.md)
 - [Fonctionnalités](Fonctionnalites.md)
-- [Déploiement](Deploiement.md) pour la mise en production initiale.
+- [Déploiement](Deploiement.md) pour la mise en production initiale et le
+  réglage de la sauvegarde automatique.

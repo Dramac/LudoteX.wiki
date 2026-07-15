@@ -43,6 +43,18 @@ strictement identique à l'originale (même QR code, donc aucun risque de
 casser un lien déjà collé sur une boîte). Voir
 [Guide administrateur](Guide-Admin.md).
 
+## Pourquoi la supervision dit qu'il n'y a aucune sauvegarde ?
+
+Le bloc « Sauvegarde » de la page `/admin/supervision` (voir
+[Guide administrateur](Guide-Admin.md)) ne regarde qu'un seul dossier
+précis sur le serveur, `data/sauvegardes/` — pas les sauvegardes faites
+d'une autre façon. Télécharger un zip complet depuis « Données &
+sauvegarde » ne remplit **pas** ce dossier : ce fichier part directement
+dans le navigateur, sans être déposé sur le serveur. Seule la
+**sauvegarde automatique quotidienne**, réglée une fois sur le serveur
+(voir [Déploiement](Deploiement.md)), alimente ce dossier — c'est elle
+qu'il faut vérifier si ce bloc reste orange.
+
 ## Mon accès bénévole ne fonctionne plus
 
 Le jeton bénévole a une **durée de validité limitée** (une semaine par

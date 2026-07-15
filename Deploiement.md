@@ -42,7 +42,7 @@ On ouvre aussi le pare-feu uniquement sur les ports nécessaires (connexion
 ## 2. Récupérer le code
 
 Le code de l'application est copié depuis le dépôt GitHub vers le dossier
-`/opt/pret-jeux` du serveur, avec les droits du compte système créé à
+`/opt/ludotex` du serveur, avec les droits du compte système créé à
 l'étape précédente.
 
 ## 3. Environnement Python
@@ -84,11 +84,11 @@ depuis l'espace administrateur, voir [Guide administrateur](Guide-Admin.md)).
 L'application est démarrée comme un **service système** (via `systemd`),
 ce qui veut dire qu'elle se relance automatiquement si le serveur redémarre
 ou si elle plante. Le fichier de configuration prêt à l'emploi se trouve
-dans `deploy/pret-jeux.service` du dépôt.
+dans `deploy/ludotex.service` du dépôt.
 
 ## 7. nginx (le portier web)
 
-nginx est configuré (fichier `deploy/nginx-pret-jeux.conf`) pour recevoir
+nginx est configuré (fichier `deploy/nginx-ludotex.conf`) pour recevoir
 les visites sur le nom de domaine choisi et les transmettre à
 l'application.
 
@@ -122,10 +122,33 @@ Les étiquettes définitives sont générées en planche A4, prêtes à imprimer
 ## 11. Sauvegarde de la base de données
 
 Une sauvegarde automatique quotidienne (script `deploy/sauvegarde.sh`,
-lancé par une tâche planifiée) copie les bases de données. Pour plus de
-sécurité, une copie **hors du serveur** (vers un espace type Nextcloud ou
-Google Drive, via l'outil `rclone`) est recommandée — en cas de panne du
-VPS lui-même, on ne perd rien.
+lancé par une tâche planifiée) copie les bases de données dans le dossier
+`data/sauvegardes/`, à côté de la base de prêt. Pour plus de sécurité, une
+copie **hors du serveur** (vers un espace type Nextcloud ou Google Drive,
+via l'outil `rclone`) est recommandée — en cas de panne du VPS lui-même, on
+ne perd rien.
+
+Le script d'installation (`deploy/install.sh`) propose de mettre en place
+cette tâche automatiquement lors de l'installation initiale. Si elle a été
+sautée à ce moment-là, ou pour vérifier qu'elle est bien active :
+
+```bash
+# Vérifier : une ligne mentionnant sauvegarde.sh doit apparaître
+sudo crontab -u pretjeux -l
+
+# Si rien n'apparaît, l'ajouter (ouvre un éditeur de texte)
+sudo crontab -u pretjeux -e
+# puis ajouter la ligne (sauvegarde chaque nuit à 3h) :
+# 0 3 * * * /opt/ludotex/deploy/sauvegarde.sh >> /var/log/ludotex-sauvegarde.log 2>&1
+```
+
+> C'est précisément ce dossier `data/sauvegardes/` que consulte le bloc
+> « Sauvegarde » de la page [Supervision](Guide-Admin.md) (`/admin/supervision`).
+> **Le téléchargement manuel d'un zip complet** depuis « Données &
+> sauvegarde » dans l'espace admin est une opération différente : le
+> fichier part directement dans le navigateur de la personne qui clique,
+> sans jamais être déposé dans ce dossier. Voir
+> [Guide administrateur](Guide-Admin.md) pour le détail de cette nuance.
 
 ## 12. Mettre à jour l'application
 

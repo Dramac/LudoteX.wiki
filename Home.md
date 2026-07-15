@@ -76,7 +76,7 @@ un système de **tournois** (inscription en ligne, suivi des scores), un
 ## Le dépôt
 
 Le code source de la brique de prêt vit dans le dépôt
-[`Dramac/pret-jeux`](https://github.com/Dramac/pret-jeux), publié sous
+[`Dramac/LudoteX`](https://github.com/Dramac/LudoteX), publié sous
 licence GNU GPLv3. Ce wiki en est la version lisible par un humain non
 développeur ; la documentation technique de référence reste dans le dossier
 `docs/` du dépôt (`docs/specification.md`,
