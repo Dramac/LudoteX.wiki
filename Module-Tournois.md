@@ -50,9 +50,25 @@ conservée, il n'est pas possible de renvoyer le code en cas de perte, ni
 d'envoyer un rappel avant le début du tournoi. Voir [RGPD](Rgpd.md) pour le
 détail complet.
 
-## Les trois modes de scoring
+## Tournois par équipes
 
-Au lancement d'un tournoi, un bénévole choisit l'un des trois modes
+À la création, une case **Tournoi par équipes** permet d'indiquer un
+**nombre de membres par équipe**. Le formulaire d'inscription demande alors
+un **nom d'équipe** et la liste de ses membres — il faut les renseigner tous
+pour que l'inscription soit acceptée.
+
+Le principe à retenir : **une équipe compte comme un participant**. Les
+appariements, les classements et les quatre modes de scoring fonctionnent
+donc exactement de la même façon que pour un tournoi individuel. Un seul
+code de désinscription est remis, et il vaut pour toute l'équipe.
+
+Côté public, seul le **nom d'équipe** apparaît (matchs, classement) : la
+liste des membres n'est visible que des bénévoles, depuis l'écran de
+gestion.
+
+## Les quatre modes de scoring
+
+Au lancement d'un tournoi, un bénévole choisit l'un des quatre modes
 suivants.
 
 ### High score
@@ -70,6 +86,17 @@ Si le nombre de participants est impair, l'un d'eux reçoit un « bye »
 (victoire automatique) — en priorité celui qui n'en a pas encore eu. Le
 nombre de rondes est fixé au lancement.
 
+### Round robin (championnat)
+Chaque participant affronte **tous les autres une fois**. Adapté aux petits
+effectifs (4 à 8 participants environ) : le nombre de rencontres grimpe vite
+au-delà. Contrairement à la ronde suisse, **toutes les rondes sont générées
+dès le lancement** — il n'y a donc pas de « ronde suivante » à demander, et
+il faut au moins trois participants. Si leur nombre est impair, chacun a
+exactement un tour de repos. Le barème est celui de la ronde suisse
+(victoire 1 point, match nul 0,5), et la saisie se fait sur le même écran de
+rondes. La page publique affiche, en plus du classement, un **tableau des
+confrontations** croisant tous les participants.
+
 ### Élimination directe
 Un arbre classique : chaque perdant est éliminé, chaque vainqueur avance au
 tour suivant, jusqu'à la finale. Si le nombre de participants n'est pas une
@@ -78,8 +105,9 @@ réparti équitablement selon l'ordre d'inscription.
 
 ## Option « best of 3 » (BO3)
 
-Activable au lancement pour les modes ronde suisse et élimination directe
-(elle n'a pas de sens en high score). Chaque rencontre se joue alors en
+Activable au lancement pour les trois modes qui reposent sur des rencontres
+— ronde suisse, round robin et élimination directe (elle n'a pas de sens en
+high score, où l'on saisit des points). Chaque rencontre se joue alors en
 plusieurs manches, et la saisie se fait en nombre de manches gagnées de
 chaque côté plutôt qu'en simple « qui a gagné ». Le score en manches (par
 exemple « 2-1 ») apparaît sur la page de suivi public.
@@ -93,9 +121,10 @@ exemple « 2-1 ») apparaît sur la page de suivi public.
 - **Gérer les participants** : ajout ou retrait manuel, en plus des
   inscriptions faites par le public lui-même.
 - **Lancer le tournoi** : choix du mode de scoring (et de l'option BO3).
-- **Saisir les résultats**, avec un écran dédié à chaque mode : la grille
-  de scores pour le high score, les rondes pour la ronde suisse, l'arbre
-  pour l'élimination directe.
+- **Saisir les résultats**, sur l'écran correspondant au mode : la grille
+  de scores pour le high score, les rondes pour la ronde suisse **et le
+  round robin** (elles partagent le même écran), l'arbre pour l'élimination
+  directe.
 - **Supprimer un tournoi** : protégé par une **double confirmation**, pour
   éviter une suppression accidentelle.
 
@@ -109,7 +138,7 @@ exemple « 2-1 ») apparaît sur la page de suivi public.
   format standard (`.ics`), compatible avec la plupart des applications de
   calendrier, sans transmettre aucune donnée personnelle.
 - **Page d'aide dédiée** (`/tournoi/aide`) : explique le cycle de vie d'un
-  tournoi, l'inscription, et les trois modes, pour le public comme pour les
+  tournoi, l'inscription, et les quatre modes, pour le public comme pour les
   bénévoles.
 
 ## Voir aussi

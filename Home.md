@@ -50,7 +50,7 @@ un système de **tournois** (inscription en ligne, suivi des scores), un
 - [Module Prêt](Module-Pret.md) — catalogue, scan, prêt/retour, pochettes,
   re-prêt.
 - [Module Tournois](Module-Tournois.md) — créer un tournoi, inscription
-  publique, les trois modes de scoring, saisie des résultats.
+  publique, les quatre modes de scoring, saisie des résultats.
 - [Module Planning bénévole](Module-Planning.md) — collecte des
   disponibilités, préremplissage automatique, publication.
 - [Module Écran de salle](Module-Ecran-Salle.md) — le tableau de bord à
