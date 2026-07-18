@@ -26,7 +26,10 @@ alors automatiquement sur l'écran de prêt/retour de ce jeu précis.
 
 Si la caméra ne fonctionne pas sur un téléphone particulier : utiliser
 l'appareil photo natif du téléphone pour scanner le même QR code, puis
-ouvrir le lien obtenu.
+ouvrir le lien obtenu. Celui-ci mène à la **fiche publique** du jeu ; y
+presser le bouton **« 📷 Prêter / rendre ce jeu »** pour arriver sur l'écran
+de prêt/retour. Ce bouton n'apparaît que si l'accès bénévole est activé sur
+l'appareil.
 
 ## 3. Prêter un jeu
 

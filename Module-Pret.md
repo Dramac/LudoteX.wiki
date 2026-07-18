@@ -87,6 +87,12 @@ de rattrapage en un geste (comme « Le re-prêter »).
 - Le numéro doit toujours rester **physiquement attaché** à la pièce
   d'identité déposée (pochette ou ticket numéroté), pour permettre une
   restitution rapide au retour.
+- Une fois le prêt terminé, le numéro est **effacé de l'historique**. Il ne
+  sert qu'à retrouver une pièce d'identité pendant le prêt : la pochette
+  étant rendue puis réutilisée pour quelqu'un d'autre, le conserver
+  n'apprendrait plus rien et exposerait inutilement cette information dans
+  les exports et les sauvegardes. La ligne du prêt, elle, reste : les
+  statistiques ne changent pas.
 
 ## Ce qui n'est jamais stocké
 

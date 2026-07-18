@@ -35,6 +35,14 @@ sorti à l'instant présent :
 2. **En tournoi** — avec le nom du jeu, son code, et l'heure de sortie (pas
    de numéro de pochette, puisqu'aucune pièce d'identité n'est en jeu).
 
+> La page des statistiques est consultable par tout le monde, mais le
+> **numéro de pochette n'y apparaît que pour les bénévoles et les
+> administrateurs** : il indique où se trouve une pièce d'identité, et n'a
+> donc rien à faire sous les yeux d'un visiteur. La liste détaillée des
+> prêts, plus bas dans la page, ne l'affiche jamais — elle porte sur des
+> prêts déjà terminés, dont le numéro a été effacé (voir
+> [Module Prêt](Module-Pret.md)).
+
 C'est l'écran à consulter en fin d'événement pour relancer les retours
 manquants avant de tout clôturer.
 

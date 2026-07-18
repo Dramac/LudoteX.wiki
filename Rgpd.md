@@ -16,7 +16,10 @@ comptoir et n'est jamais photographiée ni recopiée.
 Concrètement, dans la base de données du module Prêt : aucune colonne
 « nom », « email » ou « téléphone » n'existe. Un prêt est représenté
 uniquement par l'identifiant de la boîte physique, un numéro de pochette,
-et deux horodatages (sortie et retour). Cette propriété place le module de
+et deux horodatages (sortie et retour). Le numéro de pochette lui-même n'est
+conservé que **pendant** le prêt : il est effacé au retour, ainsi qu'à la
+clôture de fin d'événement. Un export ou une sauvegarde réalisés après
+l'événement ne contiennent donc plus aucun numéro. Cette propriété place le module de
 prêt **hors du champ d'application du RGPD**, et c'est une caractéristique
 que toute évolution future du projet s'efforce de préserver.
 
@@ -65,7 +68,7 @@ Pour limiter les conséquences de cette rupture :
 
 | Module | Donnée personnelle stockée ? |
 |---|---|
-| [Prêt](Module-Pret.md) (catalogue, scan, prêt/retour) | **Aucune** — seul un numéro de pochette relie un prêt à une pièce d'identité, jamais enregistrée |
+| [Prêt](Module-Pret.md) (catalogue, scan, prêt/retour) | **Aucune** — seul un numéro de pochette relie un prêt à une pièce d'identité, jamais enregistrée ; ce numéro est effacé dès le prêt terminé |
 | [Tournois](Module-Tournois.md) | Un pseudo (au choix du participant) ; l'e-mail n'est jamais conservé |
 | [Planning bénévole](Module-Planning.md) | Oui — nom, contact, disponibilités, affectations, dans une base séparée et purgeable |
 | [Statistiques](Module-Statistiques.md) | Aucune — agrégats calculés sur l'historique anonyme des prêts |
