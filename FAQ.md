@@ -83,6 +83,16 @@ Depuis « Mon planning » (module Planning bénévole), avec le code personnel
 reçu après avoir répondu au questionnaire de disponibilités. Voir
 [Module Planning bénévole](Module-Planning.md).
 
+## Où trouver de l'aide sans quitter l'application ?
+
+Le lien **Aide** du menu, en haut de chaque page, ouvre `/aide` : un sommaire
+qui mène à l'explication qui vous concerne — prêter et rendre un jeu,
+s'inscrire à un tournoi, déclarer ses disponibilités, ranger les boîtes.
+
+Les administrateurs disposent en plus de `/admin/aide`, accessible par
+l'entrée **❓ Aide** du tableau de bord : avant, pendant, après l'événement,
+et les rattrapages en cas de problème.
+
 ## Voir aussi
 
 - [Guide bénévole](Guide-Benevole.md)

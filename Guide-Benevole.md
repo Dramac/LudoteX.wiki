@@ -1,8 +1,12 @@
 # Guide bénévole
 
 Le mode d'emploi du jour J, pour toute personne qui vient prêter main forte
-pendant l'événement. Une version courte de ce guide est aussi disponible
-directement dans l'application, sur `/aide`.
+pendant l'événement.
+
+Une version courte est aussi disponible **directement dans l'application**,
+sur `/aide` — accessible par le lien **Aide** du menu, en haut de chaque
+page. Cette page sert de sommaire : elle mène en un clic à l'aide du prêt,
+des tournois, du planning ou du rangement, selon ce que vous cherchez.
 
 ## 1. Activer son accès (une seule fois par édition)
 

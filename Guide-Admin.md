@@ -13,6 +13,23 @@ fois connecté, le tableau de bord regroupe tous les outils d'administration
 ainsi que les mêmes raccourcis que le menu bénévole (catalogue, scanner,
 statistiques…).
 
+## L'aide en ligne
+
+L'entrée **❓ Aide** du tableau de bord (groupe « Configuration ») ouvre un
+mode d'emploi intégré à l'application, à `/admin/aide`. Il reprend
+l'essentiel de ce guide, organisé autrement : par **moment de l'événement**
+plutôt que par écran — *Avant*, *Pendant*, *Après*, et *En cas de problème*.
+
+C'est la page à ouvrir quand on hésite devant un bouton, en particulier
+avant une action irréversible. Les écrans les plus délicats (données et
+sauvegarde, accès bénévole, fonctionnalités, planning) portent d'ailleurs
+chacun un petit bloc **« ❓ »** dépliable qui rappelle l'essentiel sur place
+et renvoie au paragraphe correspondant.
+
+Ce guide-ci reste plus détaillé ; l'aide en ligne a l'avantage d'être
+disponible sans quitter l'application, y compris depuis une tablette le jour
+de l'événement.
+
 ## Importer / exporter le catalogue
 
 Depuis « Base de données » :
