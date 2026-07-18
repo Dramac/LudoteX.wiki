@@ -87,7 +87,7 @@ exemple « 2-1 ») apparaît sur la page de suivi public.
 ## Écrans bénévole
 
 - **Créer / éditer un tournoi** : nom, jeu (texte libre), date et heure,
-  durée approximative, nombre de places, emplacement, indication d'âge
+  durée approximative, nombre de places, lieu, indication d'âge
   libre (ex. « 10+ », « tout public »), et si l'inscription en ligne est
   ouverte.
 - **Gérer les participants** : ajout ou retrait manuel, en plus des
