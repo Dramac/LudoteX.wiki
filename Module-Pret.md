@@ -13,9 +13,11 @@ la liste de tous les jeux, avec pour chacun :
   total (ex. « 2/3 disponibles »).
 
 Un panneau de recherche permet de filtrer par nom, catégorie, âge ou nombre
-de joueurs, sans qu'aucune de ces recherches ne soit enregistrée nulle part.
-Le catalogue est consultable toute l'année, pas seulement pendant
-l'événement.
+de joueurs, et une case **« Afficher uniquement les jeux disponibles »**
+permet de ne voir que ce qu'on peut emprunter tout de suite — pratique le
+jour de l'événement, quand une bonne partie des jeux est déjà sortie. Aucune
+de ces recherches n'est enregistrée nulle part. Le catalogue est consultable
+toute l'année, pas seulement pendant l'événement.
 
 ## La fiche d'un exemplaire
 
