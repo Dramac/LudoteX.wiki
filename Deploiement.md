@@ -22,8 +22,10 @@ ce VPS avant de commencer.
 
 ## 0. Ce qu'il faut avant de commencer
 
-- Un **VPS** sous Debian 12 ou Ubuntu 22.04 (ou plus récent), avec un accès
-  administrateur (SSH).
+- Un **VPS** sous **Ubuntu 24.04 LTS** ou **Debian 12**, avec un accès
+  administrateur (SSH). L'application exige Python 3.11 ou plus récent, que
+  ces deux systèmes fournissent nativement — contrairement à Ubuntu 22.04,
+  qui n'a que Python 3.10 et ferait échouer le script d'installation.
 - Un **nom de domaine** avec un sous-domaine réservé (ex.
   `pret.mon-asso.fr`), dont l'enregistrement DNS pointe vers l'adresse IP du
   VPS. On peut vérifier que ce réglage a bien pris effet avec la commande
@@ -122,11 +124,15 @@ Les étiquettes définitives sont générées en planche A4, prêtes à imprimer
 ## 11. Sauvegarde de la base de données
 
 Une sauvegarde automatique quotidienne (script `deploy/sauvegarde.sh`,
-lancé par une tâche planifiée) copie les bases de données dans le dossier
-`data/sauvegardes/`, à côté de la base de prêt. Pour plus de sécurité, une
-copie **hors du serveur** (vers un espace type Nextcloud ou Google Drive,
-via l'outil `rclone`) est recommandée — en cas de panne du VPS lui-même, on
-ne perd rien.
+lancé par une tâche planifiée) produit une **archive .zip unique
+regroupant les trois bases** (prêt, tournois, planning), déposée dans
+`data/sauvegardes/`, à côté de la base de prêt. Cette archive est **au même
+format que l'export manuel** proposé dans l'espace admin (« Données &
+sauvegarde ») : elle se restaure directement depuis ce même écran
+(« Restaurer une sauvegarde »), sans manipulation supplémentaire. Pour plus
+de sécurité, une copie **hors du serveur** (vers un espace type Nextcloud
+ou Google Drive, via l'outil `rclone`) reste recommandée — en cas de panne
+du VPS lui-même, on ne perd rien.
 
 Le script d'installation (`deploy/install.sh`) propose de mettre en place
 cette tâche automatiquement lors de l'installation initiale. Si elle a été
@@ -138,17 +144,18 @@ sudo crontab -u pretjeux -l
 
 # Si rien n'apparaît, l'ajouter (ouvre un éditeur de texte)
 sudo crontab -u pretjeux -e
-# puis ajouter la ligne (sauvegarde chaque nuit à 3h) :
-# 0 3 * * * /opt/ludotex/deploy/sauvegarde.sh >> /var/log/ludotex-sauvegarde.log 2>&1
+# puis ajouter la ligne (sauvegarde chaque nuit à 3h) : dossier
+# d'installation, puis dossier de destination des archives
+# 0 3 * * * /opt/ludotex/deploy/sauvegarde.sh /opt/ludotex /var/lib/ludotex/sauvegardes >> /var/log/ludotex-sauvegarde.log 2>&1
 ```
 
 > C'est précisément ce dossier `data/sauvegardes/` que consulte le bloc
 > « Sauvegarde » de la page [Supervision](Guide-Admin.md) (`/admin/supervision`).
-> **Le téléchargement manuel d'un zip complet** depuis « Données &
-> sauvegarde » dans l'espace admin est une opération différente : le
-> fichier part directement dans le navigateur de la personne qui clique,
-> sans jamais être déposé dans ce dossier. Voir
-> [Guide administrateur](Guide-Admin.md) pour le détail de cette nuance.
+> **Un zip téléchargé à la main** depuis « Données & sauvegarde » est
+> exactement au même format et tout aussi valable pour une restauration,
+> mais il part directement dans le navigateur de la personne qui clique au
+> lieu d'être déposé dans ce dossier — ce bloc de supervision ne le voit
+> donc pas. Voir [Guide administrateur](Guide-Admin.md) pour le détail.
 
 ## 12. Mettre à jour l'application
 
