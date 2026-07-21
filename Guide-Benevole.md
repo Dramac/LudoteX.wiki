@@ -18,7 +18,7 @@ Avant de pouvoir scanner quoi que ce soit, il faut activer son téléphone :
    automatiquement sur le scanner.
 
 Cet accès reste valable un certain temps (voir
-[Accès et jeton](Acces-et-Token.md)), généralement toute la durée de
+[Accès et jeton](Acces-et-Token)), généralement toute la durée de
 l'événement. Pas besoin de le refaire à chaque prêt.
 
 ## 2. Scanner un jeu
@@ -80,18 +80,18 @@ fait sur une table), un message s'affiche avec une action de rattrapage en
 un geste. Il n'y a jamais d'erreur brute à gérer seul.
 
 Pour les cas plus précis (jeu absent du catalogue, étiquette abîmée,
-souci de scan), voir la [FAQ](FAQ.md).
+souci de scan), voir la [FAQ](FAQ).
 
 ## Autres modules utiles pendant l'événement
 
-- Consulter la [page Statistiques](Module-Statistiques.md) pour voir les
+- Consulter la [page Statistiques](Module-Statistiques) pour voir les
   jeux actuellement sortis.
-- Consulter son [planning](Module-Planning.md) (« Mon planning ») pour
+- Consulter son [planning](Module-Planning) (« Mon planning ») pour
   savoir sur quel poste et quel créneau on est attendu.
-- Consulter les [tournois](Module-Tournois.md) en cours ou à venir.
+- Consulter les [tournois](Module-Tournois) en cours ou à venir.
 
 ## Voir aussi
 
-- [Accès et jeton](Acces-et-Token.md) pour comprendre la durée de validité
+- [Accès et jeton](Acces-et-Token) pour comprendre la durée de validité
   de l'accès activé.
-- [FAQ](FAQ.md) pour les questions les plus fréquentes.
+- [FAQ](FAQ) pour les questions les plus fréquentes.

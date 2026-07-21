@@ -1,6 +1,6 @@
 # Fonctionnalités (visibilité des modules)
 
-En plus du système d'accès décrit dans [Accès et jeton](Acces-et-Token.md),
+En plus du système d'accès décrit dans [Accès et jeton](Acces-et-Token),
 l'application permet de régler, module par module, **qui peut voir et
 utiliser** chaque grande fonctionnalité : Tournois, Statistiques, Planning
 bénévole, Écran de salle, et À propos.
@@ -61,15 +61,15 @@ Le changement est immédiat pour tous les visiteurs.
 | Module | Réglable ? |
 |---|---|
 | Catalogue et prêt (`/catalogue`, `/pret`, `/scanner`) | Non — toujours actif, c'est le cœur de l'application |
-| [Tournois](Module-Tournois.md) | Oui |
-| [Statistiques](Module-Statistiques.md) | Oui |
-| [Planning bénévole](Module-Planning.md) | Oui |
-| [Écran de salle](Module-Ecran-Salle.md) | Oui |
+| [Tournois](Module-Tournois) | Oui |
+| [Statistiques](Module-Statistiques) | Oui |
+| [Planning bénévole](Module-Planning) | Oui |
+| [Écran de salle](Module-Ecran-Salle) | Oui |
 | À propos | Oui |
 
 ## Voir aussi
 
-- [Accès et jeton](Acces-et-Token.md) — l'autre grand système de
+- [Accès et jeton](Acces-et-Token) — l'autre grand système de
   permissions de l'application, à ne pas confondre avec celui-ci : le
   jeton distingue *visiteur* et *bénévole* de façon globale, tandis que
   cette page de réglages ajuste la visibilité *module par module*.

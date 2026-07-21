@@ -59,7 +59,7 @@ Un fichier `.env` (jamais partagé, jamais mis en ligne sur GitHub) contient
 les réglages propres à ce serveur :
 
 - **`PRET_TOKEN`** — le jeton d'accès bénévole (voir
-  [Accès et jeton](Acces-et-Token.md)). On en génère un nouveau et aléatoire
+  [Accès et jeton](Acces-et-Token)). On en génère un nouveau et aléatoire
   pour la mise en production.
 - **`ADMIN_PASSWORD`** — le mot de passe initial de l'espace d'administration
   (changeable ensuite depuis l'application elle-même).
@@ -79,7 +79,7 @@ les réglages propres à ce serveur :
 
 On crée les fichiers de base de données vides, puis on y importe le
 catalogue des jeux à partir d'un fichier CSV (le même format que celui géré
-depuis l'espace administrateur, voir [Guide administrateur](Guide-Admin.md)).
+depuis l'espace administrateur, voir [Guide administrateur](Guide-Admin)).
 
 ## 6. Service système (l'application qui tourne en permanence)
 
@@ -117,7 +117,7 @@ code encode l'adresse complète du serveur (ex.
 `https://pret.mon-asso.fr/jeu/00472`), et cette adresse ne doit plus changer
 une fois les étiquettes collées sur les boîtes. Avant cette étape, on peut
 tester avec des QR provisoires (générés en local, voir
-[Contribuer](Contribuer.md)).
+[Contribuer](Contribuer)).
 
 Les étiquettes définitives sont générées en planche A4, prêtes à imprimer.
 
@@ -150,12 +150,12 @@ sudo crontab -u pretjeux -e
 ```
 
 > C'est précisément ce dossier `data/sauvegardes/` que consulte le bloc
-> « Sauvegarde » de la page [Supervision](Guide-Admin.md) (`/admin/supervision`).
+> « Sauvegarde » de la page [Supervision](Guide-Admin) (`/admin/supervision`).
 > **Un zip téléchargé à la main** depuis « Données & sauvegarde » est
 > exactement au même format et tout aussi valable pour une restauration,
 > mais il part directement dans le navigateur de la personne qui clique au
 > lieu d'être déposé dans ce dossier — ce bloc de supervision ne le voit
-> donc pas. Voir [Guide administrateur](Guide-Admin.md) pour le détail.
+> donc pas. Voir [Guide administrateur](Guide-Admin) pour le détail.
 
 ## 12. Mettre à jour l'application
 
@@ -168,7 +168,7 @@ Le schéma des bases de données se met à jour tout seul au redémarrage
 ## 13. Exploitation courante
 
 - **Renouveler le jeton bénévole** chaque année : se fait entièrement depuis
-  `/admin` → « Accès bénévole » (voir [Guide administrateur](Guide-Admin.md)),
+  `/admin` → « Accès bénévole » (voir [Guide administrateur](Guide-Admin)),
   sans avoir besoin de toucher au serveur.
 - **Consulter les journaux** de l'application (utile en cas de souci) : via
   la commande `journalctl` sur le serveur.

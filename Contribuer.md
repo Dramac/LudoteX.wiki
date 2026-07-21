@@ -19,7 +19,7 @@ technique de référence complète reste dans le dépôt, notamment
   téléphone pour un lancement en un tap, sans passer par un store
   d'applications.
 - **Déploiement cible** : VPS Debian/Ubuntu, HTTPS via Let's Encrypt (voir
-  [Déploiement](Deploiement.md)).
+  [Déploiement](Deploiement)).
 
 ## Conventions du projet
 
@@ -50,7 +50,7 @@ technique de référence complète reste dans le dépôt, notamment
 | `data/planning.db` | Événements, postes, créneaux, bénévoles, disponibilités, affectations — **seule base avec des données personnelles** |
 
 Aucune clé étrangère ne relie ces trois bases entre elles. Voir
-[RGPD](Rgpd.md) pour la raison de ce cloisonnement.
+[RGPD](Rgpd) pour la raison de ce cloisonnement.
 
 ## Structure du dépôt
 
@@ -98,7 +98,7 @@ uvicorn app.main:app --reload
 > tester le scan depuis un smartphone (pas seulement depuis l'ordinateur),
 > exposer `uvicorn` via un tunnel HTTPS (type Cloudflare Tunnel ou ngrok).
 > Le déploiement définitif sur VPS est détaillé dans
-> [Déploiement](Deploiement.md).
+> [Déploiement](Deploiement).
 
 ## Lancer les tests
 

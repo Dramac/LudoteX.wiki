@@ -6,7 +6,7 @@
 
 ## Le principe fondateur : zéro donnée personnelle dans le prêt
 
-Le cœur de l'application — le [module Prêt](Module-Pret.md) — a été conçu
+Le cœur de l'application — le [module Prêt](Module-Pret) — a été conçu
 dès le départ pour **ne stocker aucune donnée personnelle**. La personne qui
 emprunte un jeu dépose sa pièce d'identité dans une **pochette numérotée**
 au comptoir ; seul ce numéro est enregistré dans l'application, jamais un
@@ -25,7 +25,7 @@ que toute évolution future du projet s'efforce de préserver.
 
 ## Le module Tournois : un compromis minimal
 
-Le [module Tournois](Module-Tournois.md) demande, à l'inscription, un
+Le [module Tournois](Module-Tournois) demande, à l'inscription, un
 **pseudo** (pas nécessairement un vrai nom) et, en option, une adresse
 e-mail. Seuls le pseudo et un **code de désinscription** aléatoire sont
 **stockés**. L'adresse e-mail, si elle est renseignée, ne sert qu'à
@@ -68,16 +68,16 @@ Pour limiter les conséquences de cette rupture :
 
 | Module | Donnée personnelle stockée ? |
 |---|---|
-| [Prêt](Module-Pret.md) (catalogue, scan, prêt/retour) | **Aucune** — seul un numéro de pochette relie un prêt à une pièce d'identité, jamais enregistrée ; ce numéro est effacé dès le prêt terminé |
-| [Tournois](Module-Tournois.md) | Un pseudo (au choix du participant) ; l'e-mail n'est jamais conservé |
-| [Planning bénévole](Module-Planning.md) | Oui — nom, contact, disponibilités, affectations, dans une base séparée et purgeable |
-| [Statistiques](Module-Statistiques.md) | Aucune — agrégats calculés sur l'historique anonyme des prêts |
-| [Écran de salle](Module-Ecran-Salle.md) | Aucune — le numéro de pochette n'y est jamais affiché |
+| [Prêt](Module-Pret) (catalogue, scan, prêt/retour) | **Aucune** — seul un numéro de pochette relie un prêt à une pièce d'identité, jamais enregistrée ; ce numéro est effacé dès le prêt terminé |
+| [Tournois](Module-Tournois) | Un pseudo (au choix du participant) ; l'e-mail n'est jamais conservé |
+| [Planning bénévole](Module-Planning) | Oui — nom, contact, disponibilités, affectations, dans une base séparée et purgeable |
+| [Statistiques](Module-Statistiques) | Aucune — agrégats calculés sur l'historique anonyme des prêts |
+| [Écran de salle](Module-Ecran-Salle) | Aucune — le numéro de pochette n'y est jamais affiché |
 
 ## Ce que l'application ne fait jamais
 
 - Aucun compte utilisateur individuel côté prêt (voir
-  [Accès et jeton](Acces-et-Token.md) pour comprendre le système retenu à
+  [Accès et jeton](Acces-et-Token) pour comprendre le système retenu à
   la place).
 - Aucune donnée de navigation ou de recherche du catalogue n'est
   enregistrée.
@@ -86,7 +86,7 @@ Pour limiter les conséquences de cette rupture :
 
 ## Voir aussi
 
-- [Accès et jeton](Acces-et-Token.md) pour le système de sécurité côté
+- [Accès et jeton](Acces-et-Token) pour le système de sécurité côté
   bénévoles, qui ne repose pas non plus sur des données personnelles.
-- [Module Planning bénévole](Module-Planning.md) pour le détail du seul
+- [Module Planning bénévole](Module-Planning) pour le détail du seul
   module concerné par une véritable collecte de données personnelles.

@@ -64,7 +64,7 @@ c'est un simple lien à ouvrir une fois.
 ## Distribuer le lien d'activation
 
 Depuis `/admin` → « Accès bénévole » (voir aussi le
-[Guide administrateur](Guide-Admin.md)), un administrateur peut :
+[Guide administrateur](Guide-Admin)), un administrateur peut :
 
 - consulter le **lien d'activation** en vigueur (de la forme
   `https://.../acces?jeton=...`) ;
@@ -121,7 +121,7 @@ suffisamment long pour ne pas être devinable.
 
 ## Voir aussi
 
-- [Guide administrateur](Guide-Admin.md) pour la marche à suivre concrète
+- [Guide administrateur](Guide-Admin) pour la marche à suivre concrète
   (réinitialiser le jeton, changer le mot de passe).
-- [Fonctionnalités](Fonctionnalites.md) pour combiner ce système d'accès
+- [Fonctionnalités](Fonctionnalites) pour combiner ce système d'accès
   avec la visibilité de chaque module.

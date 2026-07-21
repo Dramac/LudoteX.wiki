@@ -99,10 +99,10 @@ de rattrapage en un geste (comme « Le re-prêter »).
 ## Ce qui n'est jamais stocké
 
 Aucun nom, aucune coordonnée, aucune information sur la personne qui
-emprunte n'est enregistrée. Voir [RGPD](Rgpd.md) pour le détail complet.
+emprunte n'est enregistrée. Voir [RGPD](Rgpd) pour le détail complet.
 
 ## Pour les bénévoles au quotidien
 
-Voir le [Guide bénévole](Guide-Benevole.md) pour le mode d'emploi pas à pas
-du jour de l'événement, et la [FAQ](FAQ.md) pour les cas particuliers
+Voir le [Guide bénévole](Guide-Benevole) pour le mode d'emploi pas à pas
+du jour de l'événement, et la [FAQ](FAQ) pour les cas particuliers
 (jeu absent du catalogue, retour oublié, étiquette abîmée…).

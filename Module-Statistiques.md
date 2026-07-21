@@ -20,7 +20,7 @@ l'événement).
   d'affluence.
 - Une **liste détaillée** de chaque prêt, avec sa durée.
 
-Les jeux sortis pour un **tournoi** (voir [Module Tournois](Module-Tournois.md))
+Les jeux sortis pour un **tournoi** (voir [Module Tournois](Module-Tournois))
 sont **exclus de toutes ces statistiques** : ce ne sont pas des prêts au
 public.
 
@@ -41,7 +41,7 @@ sorti à l'instant présent :
 > donc rien à faire sous les yeux d'un visiteur. La liste détaillée des
 > prêts, plus bas dans la page, ne l'affiche jamais — elle porte sur des
 > prêts déjà terminés, dont le numéro a été effacé (voir
-> [Module Prêt](Module-Pret.md)).
+> [Module Prêt](Module-Pret)).
 
 C'est l'écran à consulter en fin d'événement pour relancer les retours
 manquants avant de tout clôturer.
@@ -71,7 +71,7 @@ souvient plus de l'orthographe exacte.
 
 ## Voir aussi
 
-- [Guide administrateur](Guide-Admin.md) pour la clôture de fin
+- [Guide administrateur](Guide-Admin) pour la clôture de fin
   d'événement, qui referme tous les prêts en cours d'un coup.
-- [Fonctionnalités](Fonctionnalites.md) pour rendre cette page visible
+- [Fonctionnalités](Fonctionnalites) pour rendre cette page visible
   uniquement aux bénévoles si besoin.

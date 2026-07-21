@@ -47,7 +47,7 @@ désinscription avec ce code — aucun compte, aucun mot de passe à retenir.
 
 Conséquence assumée de ce choix minimal : comme l'adresse n'est pas
 conservée, il n'est pas possible de renvoyer le code en cas de perte, ni
-d'envoyer un rappel avant le début du tournoi. Voir [RGPD](Rgpd.md) pour le
+d'envoyer un rappel avant le début du tournoi. Voir [RGPD](Rgpd) pour le
 détail complet.
 
 ## Tournois par équipes
@@ -143,8 +143,8 @@ exemple « 2-1 ») apparaît sur la page de suivi public.
 
 ## Voir aussi
 
-- [Accès et jeton](Acces-et-Token.md) pour comprendre qui peut créer/gérer
+- [Accès et jeton](Acces-et-Token) pour comprendre qui peut créer/gérer
   un tournoi.
-- [Fonctionnalités](Fonctionnalites.md) pour rendre le module tournois
+- [Fonctionnalités](Fonctionnalites) pour rendre le module tournois
   visible uniquement aux bénévoles (par exemple hors période d'événement).
-- [RGPD](Rgpd.md) pour le détail des données liées à l'inscription.
+- [RGPD](Rgpd) pour le détail des données liées à l'inscription.

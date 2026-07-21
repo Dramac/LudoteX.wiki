@@ -1,9 +1,10 @@
-# LudoteX — brique de prêt
+# LudoteX
 
-Bienvenue sur le wiki de LudoteX, l'application de **prêt de jeux de société** de
-l'association. Ce wiki s'adresse à toute personne qui utilise, administre ou
-reprend un jour cette application — bénévole, membre du bureau, ou
-développeur — sans qu'il soit besoin de savoir programmer.
+Bienvenue sur le wiki de **LudoteX**, l'application de **prêt de jeux de
+société** de l'association « LudoteX ». Ce wiki s'adresse à
+toute personne qui utilise, administre ou reprend un jour cette
+application — bénévole, membre du bureau, ou développeur — sans qu'il soit
+besoin de savoir programmer.
 
 ## À quoi sert cette application ?
 
@@ -34,43 +35,43 @@ un système de **tournois** (inscription en ligne, suivi des scores), un
   les tournois, le planning et les réglages de l'application depuis un
   espace protégé par mot de passe.
 - **La personne qui reprend le code** (développeuse, développeur, ou IA)
-  trouvera dans [Contribuer](Contribuer.md) et [Déploiement](Deploiement.md)
+  trouvera dans [Contribuer](Contribuer) et [Déploiement](Deploiement)
   de quoi s'installer et poursuivre le travail.
 
 ## Sommaire
 
 ### Prise en main
-- [Guide bénévole](Guide-Benevole.md) — le mode d'emploi du jour J : activer
+- [Guide bénévole](Guide-Benevole) — le mode d'emploi du jour J : activer
   son accès, scanner un jeu, gérer un prêt ou un retour.
-- [Guide administrateur](Guide-Admin.md) — tableau de bord, import du
+- [Guide administrateur](Guide-Admin) — tableau de bord, import du
   catalogue, étiquettes, jeton, date de l'événement, clôture.
-- [FAQ](FAQ.md) — les questions les plus fréquentes.
+- [FAQ](FAQ) — les questions les plus fréquentes.
 
 ### Les modules de l'application
-- [Module Prêt](Module-Pret.md) — catalogue, scan, prêt/retour, pochettes,
+- [Module Prêt](Module-Pret) — catalogue, scan, prêt/retour, pochettes,
   re-prêt.
-- [Module Tournois](Module-Tournois.md) — créer un tournoi, inscription
+- [Module Tournois](Module-Tournois) — créer un tournoi, inscription
   publique, les quatre modes de scoring, saisie des résultats.
-- [Module Planning bénévole](Module-Planning.md) — collecte des
+- [Module Planning bénévole](Module-Planning) — collecte des
   disponibilités, préremplissage automatique, publication.
-- [Module Écran de salle](Module-Ecran-Salle.md) — le tableau de bord à
+- [Module Écran de salle](Module-Ecran-Salle) — le tableau de bord à
   projeter pendant l'événement.
-- [Module Statistiques](Module-Statistiques.md) — ce qu'on peut consulter et
+- [Module Statistiques](Module-Statistiques) — ce qu'on peut consulter et
   exporter après (ou pendant) l'événement.
 
 ### Accès et réglages
-- [Accès et jeton](Acces-et-Token.md) — la page à lire pour comprendre qui
+- [Accès et jeton](Acces-et-Token) — la page à lire pour comprendre qui
   peut voir quoi, et comment distribuer les accès.
-- [Fonctionnalités (visibilité des modules)](Fonctionnalites.md) — rendre un
+- [Fonctionnalités (visibilité des modules)](Fonctionnalites) — rendre un
   module visible, réservé aux bénévoles, accessible en coulisse, ou
   totalement désactivé.
-- [RGPD](Rgpd.md) — ce que l'application stocke, et surtout ce qu'elle ne
+- [RGPD](Rgpd) — ce que l'application stocke, et surtout ce qu'elle ne
   stocke pas.
 
 ### Déploiement et code
-- [Déploiement](Deploiement.md) — installer l'application sur un serveur,
+- [Déploiement](Deploiement) — installer l'application sur un serveur,
   pas à pas.
-- [Contribuer](Contribuer.md) — stack technique, structure du dépôt, lancer
+- [Contribuer](Contribuer) — stack technique, structure du dépôt, lancer
   en local, lancer les tests, workflow git.
 
 ## Le dépôt

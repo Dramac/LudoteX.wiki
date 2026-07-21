@@ -8,7 +8,7 @@ passe administrateur.
 
 > Contrairement au reste de l'application, ce module **stocke des données
 > personnelles** (noms, disponibilités, coordonnées). C'est une décision
-> assumée en connaissance de cause — voir [RGPD](Rgpd.md) pour le détail.
+> assumée en connaissance de cause — voir [RGPD](Rgpd) pour le détail.
 
 ## Les trois grandes étapes
 
@@ -110,11 +110,11 @@ Depuis l'écran d'administration, le planning peut être exporté :
 Une fois l'événement passé, les données du planning (noms, disponibilités,
 affectations) peuvent être **purgées** depuis l'espace administrateur — geste
 recommandé pour respecter la finalité limitée de ces données personnelles
-(voir [RGPD](Rgpd.md)).
+(voir [RGPD](Rgpd)).
 
 ## Voir aussi
 
-- [Fonctionnalités](Fonctionnalites.md) pour rendre ce module visible
+- [Fonctionnalités](Fonctionnalites) pour rendre ce module visible
   uniquement pendant la période de préparation de l'événement.
-- [RGPD](Rgpd.md) pour la nuance importante entre ce module et le reste de
+- [RGPD](Rgpd) pour la nuance importante entre ce module et le reste de
   l'application côté données personnelles.

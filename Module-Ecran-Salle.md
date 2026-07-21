@@ -30,7 +30,7 @@ comptoir, et il n'a rien à faire sur un écran visible par tout le monde.
 
 Comme les autres modules, l'écran de salle peut être réglé sur l'état
 **« Accessible, lien masqué »** depuis
-[la page Fonctionnalités](Fonctionnalites.md) de l'administration. Dans cet
+[la page Fonctionnalités](Fonctionnalites) de l'administration. Dans cet
 état, l'adresse `/live` continue de fonctionner normalement pour qui la
 connaît (l'ordinateur relié au projecteur, par exemple), mais **le lien
 n'apparaît pas** dans les menus visibles par le public. C'est l'état
@@ -41,7 +41,7 @@ visiteurs ordinaires avec un lien qui ne les concerne pas.
 ## Personnaliser le titre affiché
 
 Le titre affiché en haut de l'écran de salle peut être modifié depuis
-`/admin` → « Écran de salle » (voir [Guide administrateur](Guide-Admin.md)).
+`/admin` → « Écran de salle » (voir [Guide administrateur](Guide-Admin)).
 Par défaut, c'est le nom de l'association qui s'affiche.
 
 ## Usage pratique le jour J
@@ -53,6 +53,6 @@ Par défaut, c'est le nom de l'association qui s'affiche.
 
 ## Voir aussi
 
-- [Fonctionnalités](Fonctionnalites.md) pour le détail des quatre états de
+- [Fonctionnalités](Fonctionnalites) pour le détail des quatre états de
   visibilité possibles pour chaque module.
-- [RGPD](Rgpd.md) pour le principe de zéro donnée personnelle affichée.
+- [RGPD](Rgpd) pour le principe de zéro donnée personnelle affichée.

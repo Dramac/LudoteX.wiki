@@ -8,7 +8,7 @@ préparent et pilotent l'événement.
 
 Ouvrir `/admin` et entrer le mot de passe administrateur. Ce mot de passe
 est différent du jeton bénévole (voir
-[Accès et jeton](Acces-et-Token.md) pour la différence entre les deux). Une
+[Accès et jeton](Acces-et-Token) pour la différence entre les deux). Une
 fois connecté, le tableau de bord regroupe tous les outils d'administration
 ainsi que les mêmes raccourcis que le menu bénévole (catalogue, scanner,
 statistiques…).
@@ -67,7 +67,7 @@ attribué automatiquement.
 > Rappel important : l'adresse encodée dans chaque QR code dépend du nom de
 > domaine choisi (réglage `BASE_URL`). N'imprimer les étiquettes
 > **définitives** qu'une fois ce domaine figé — voir
-> [Déploiement](Deploiement.md).
+> [Déploiement](Deploiement).
 
 ## Le jeton bénévole
 
@@ -80,7 +80,7 @@ Depuis « Accès bénévole » (`/admin/jeton`) :
   immédiatement tous les accès précédemment activés) en choisissant une
   nouvelle date de fin, ou en laissant la durée par défaut d'une semaine.
 
-Voir [Accès et jeton](Acces-et-Token.md) pour tout comprendre de ce
+Voir [Accès et jeton](Acces-et-Token) pour tout comprendre de ce
 mécanisme avant de le manipuler.
 
 ## Le mot de passe administrateur
@@ -98,7 +98,7 @@ sur les deux jours de l'événement. La laisser vide masque cette frise.
 ## L'écran de salle
 
 Depuis « Écran de salle », personnaliser le titre affiché en haut du
-[tableau de bord `/live`](Module-Ecran-Salle.md) (par défaut, le nom de
+[tableau de bord `/live`](Module-Ecran-Salle) (par défaut, le nom de
 l'association).
 
 ## Fonctionnalités (visibilité des modules)
@@ -106,7 +106,7 @@ l'association).
 Depuis « Fonctionnalités », régler pour chaque module (Tournois,
 Statistiques, Planning, Écran de salle, À propos) l'un des quatre états de
 visibilité. Voir le détail complet sur la page
-[Fonctionnalités](Fonctionnalites.md).
+[Fonctionnalités](Fonctionnalites).
 
 ## Supervision : vérifier que tout va bien
 
@@ -128,7 +128,7 @@ Elle regroupe cinq blocs :
   ci-dessous : ce bloc affiche souvent un message orange, pour une raison
   précise et sans gravité à comprendre.
 - **Jeton bénévole** — si un jeton est défini et s'il est encore valide ou
-  déjà expiré (voir [Accès et jeton](Acces-et-Token.md)).
+  déjà expiré (voir [Accès et jeton](Acces-et-Token)).
 - **Version déployée** — le numéro de version du code actuellement en
   ligne, utile en cas de contact avec la personne qui développe
   l'application.
@@ -144,7 +144,7 @@ Deux mécanismes, et deux seulement, déposent un fichier dans ce dossier :
 
 1. la **sauvegarde automatique quotidienne** — un petit programme qui
    copie les bases chaque nuit, réglé sur le serveur (voir
-   [Déploiement](Deploiement.md), section « Sauvegarde de la base de
+   [Déploiement](Deploiement), section « Sauvegarde de la base de
    données ») ;
 2. un **filet de sécurité automatique**, posé tout seul juste avant qu'une
    restauration ne remplace les données existantes.
@@ -162,7 +162,7 @@ quotidienne tourne réellement sur le serveur. C'est un réglage technique,
 fait une fois (généralement proposé au moment de l'installation). Si ce
 bloc reste orange durablement, demander à la personne référente technique
 de vérifier ou de mettre en place ce réglage — la marche à suivre exacte
-est détaillée dans [Déploiement](Deploiement.md), section « Sauvegarde de
+est détaillée dans [Déploiement](Deploiement), section « Sauvegarde de
 la base de données ».
 
 ## Clôture de fin d'événement
@@ -174,20 +174,20 @@ de pochette. **L'historique n'est jamais supprimé** : les statistiques
 restent consultables, y compris rétrospectivement par période.
 
 > Conseil : exporter les statistiques (voir
-> [Module Statistiques](Module-Statistiques.md)) **avant** de clôturer, si
+> [Module Statistiques](Module-Statistiques)) **avant** de clôturer, si
 > un export figé de l'édition est souhaité.
 
 ## Modules Tournois et Planning
 
 La gestion quotidienne de ces deux modules (créer un tournoi, lancer un
 préremplissage de planning, etc.) est décrite dans leurs pages dédiées :
-[Module Tournois](Module-Tournois.md) et
-[Module Planning bénévole](Module-Planning.md). Les deux sont accessibles
+[Module Tournois](Module-Tournois) et
+[Module Planning bénévole](Module-Planning). Les deux sont accessibles
 directement depuis le tableau de bord admin.
 
 ## Voir aussi
 
-- [Accès et jeton](Acces-et-Token.md)
-- [Fonctionnalités](Fonctionnalites.md)
-- [Déploiement](Deploiement.md) pour la mise en production initiale et le
+- [Accès et jeton](Acces-et-Token)
+- [Fonctionnalités](Fonctionnalites)
+- [Déploiement](Deploiement) pour la mise en production initiale et le
   réglage de la sauvegarde automatique.
