@@ -1,0 +1,57 @@
+# Mode formation
+
+Une **seconde version de l'application**, en tout point semblable à la
+vraie, mais qui ne touche **jamais** aux vraies données (catalogue, prêts,
+tournois, planning). Elle sert à s'entraîner — apprendre à scanner un jeu,
+essayer le tableau de bord admin, tester un tournoi — sans aucun risque.
+
+## Comment la reconnaître
+
+Sur le site de formation, deux signes apparaissent sur **toutes** les
+pages, publiques comme bénévole ou admin :
+
+- un **bandeau orange** en haut : « 🎓 SITE DE FORMATION — aucun effet sur
+  LudoteX » ;
+- un **filigrane** discret « FORMATION » en diagonale sur le fond de la
+  page.
+
+Si vous ne voyez ni l'un ni l'autre, vous êtes sur le vrai site : vos
+actions comptent pour de bon.
+
+## Y accéder
+
+Le site de formation vit à une adresse différente du site principal
+(en général un sous-domaine dédié). Deux façons de la trouver :
+
+- depuis le tableau de bord admin **du vrai site**, un lien **🎓 Site de
+  formation** apparaît s'il a été configuré pour cette édition ;
+- sinon, demander l'adresse à la personne qui gère l'application — c'est
+  elle qui l'a mise en place.
+
+Le mot de passe administrateur et le lien d'activation bénévole peuvent y
+être différents de ceux du vrai site.
+
+## Ce que contient la formation
+
+À chaque réinitialisation, le site de formation se repeuple avec des
+données fictives réalistes : une soixantaine de jeux, des prêts déjà en
+cours et déjà terminés, plusieurs tournois à différents stades (brouillon,
+inscriptions ouvertes, en cours, terminé) et un planning bénévole
+prérempli. De quoi s'entraîner sur des écrans qui ressemblent vraiment à
+ceux du jour de l'événement.
+
+## Réinitialiser les données de formation
+
+Depuis le tableau de bord admin **du site de formation** (jamais visible
+sur le vrai site), le bouton **Réinitialiser les données de formation**
+vide et repeuple les trois bases d'un coup, avec confirmation avant de
+lancer. Pratique pour repartir d'un état propre entre deux sessions
+d'entraînement, ou avant de faire essayer l'application à un nouveau
+bénévole.
+
+## Voir aussi
+
+- [Guide administrateur](Guide-Admin) pour le tableau de bord dont le site
+  de formation est une copie fidèle.
+- [Guide bénévole](Guide-Benevole) pour s'entraîner au geste du scan avant
+  le jour J.

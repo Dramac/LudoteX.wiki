@@ -189,5 +189,7 @@ directement depuis le tableau de bord admin.
 
 - [Accès et jeton](Acces-et-Token)
 - [Fonctionnalités](Fonctionnalites)
+- [Mode formation](Mode-Formation) pour former de nouveaux bénévoles sans
+  risque avant l'événement.
 - [Déploiement](Deploiement) pour la mise en production initiale et le
   réglage de la sauvegarde automatique.

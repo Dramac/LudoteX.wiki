@@ -65,6 +65,8 @@ un système de **tournois** (inscription en ligne, suivi des scores), un
 - [Fonctionnalités (visibilité des modules)](Fonctionnalites) — rendre un
   module visible, réservé aux bénévoles, accessible en coulisse, ou
   totalement désactivé.
+- [Mode formation](Mode-Formation) — s'entraîner sur une copie de
+  l'application, sans toucher aux vraies données.
 - [RGPD](Rgpd) — ce que l'application stocke, et surtout ce qu'elle ne
   stocke pas.
 
