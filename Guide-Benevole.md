@@ -3,6 +3,32 @@
 Le mode d'emploi du jour J, pour toute personne qui vient prêter main forte
 pendant l'événement.
 
+Le geste qui se répète toute la journée, en un coup d'œil :
+
+```mermaid
+flowchart TD
+    A["Le bénévole scanne<br/>le QR de la boîte"] --> B{"Que dit<br/>l'écran ?"}
+
+    B -->|"Disponible"| C["Bouton unique :<br/>PRÊTER"]
+    B -->|"Déjà sorti"| D["Deux boutons"]
+
+    C --> C1["L'appli affiche en grand<br/>le n° de pochette"]
+    C1 --> C2["Glisser la pièce d'identité<br/>dans la pochette de ce numéro"]
+
+    C --> E["Ou : SORTIR POUR UN TOURNOI<br/>(pas de pièce d'identité,<br/>hors statistiques)"]
+
+    D -->|"La personne rapporte le jeu"| F["RENDRE"]
+    D -->|"Le jeu était déjà revenu<br/>sans être scanné"| G["LE RE-PRÊTER"]
+
+    F --> F1["Rendre la pièce d'identité<br/>de la pochette affichée"]
+    G --> G1["L'ancien prêt est clos<br/>et un nouveau démarre"]
+    G1 --> C1
+
+    C2 --> H["Scanner le jeu suivant"]
+    F1 --> H
+    E --> H
+```
+
 Une version courte est aussi disponible **directement dans l'application**,
 sur `/aide` — accessible par le lien **Aide** du menu, en haut de chaque
 page. Cette page sert de sommaire : elle mène en un clic à l'aide du prêt,
