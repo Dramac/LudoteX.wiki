@@ -45,6 +45,8 @@ un système de **tournois** (inscription en ligne, suivi des scores), un
   son accès, scanner un jeu, gérer un prêt ou un retour.
 - [Guide administrateur](Guide-Admin) — tableau de bord, import du
   catalogue, étiquettes, jeton, date de l'événement, clôture.
+- [Avant, pendant, après](Avant-pendant-apres) — dans quel ordre préparer,
+  animer et clore une édition, côté bureau.
 - [FAQ](FAQ) — les questions les plus fréquentes.
 
 ### Les modules de l'application
@@ -54,6 +56,8 @@ un système de **tournois** (inscription en ligne, suivi des scores), un
   publique, les quatre modes de scoring, saisie des résultats.
 - [Module Planning bénévole](Module-Planning) — collecte des
   disponibilités, préremplissage automatique, publication.
+- [Module Rangement](Module-Rangement) — où ranger chaque boîte, à
+  l'événement comme au local de l'association.
 - [Module Écran de salle](Module-Ecran-Salle) — le tableau de bord à
   projeter pendant l'événement.
 - [Module Statistiques](Module-Statistiques) — ce qu'on peut consulter et
