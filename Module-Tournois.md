@@ -9,6 +9,29 @@ distribuer, un seul mot de passe à retenir.
 
 ## Cycle de vie d'un tournoi
 
+```mermaid
+stateDiagram-v2
+    [*] --> Brouillon
+    Brouillon: Brouillon
+    Brouillon: Invisible du public, on prépare
+    Inscriptions: Inscriptions ouvertes
+    Inscriptions: Visible, les joueurs s'inscrivent
+    Lance: Lancé
+    Lance: Mode de scoring choisi, on saisit les résultats
+    Termine: Terminé
+    Termine: Classement figé, consultable
+
+    Brouillon --> Inscriptions: Ouvrir les inscriptions
+    Inscriptions --> Brouillon: Refermer
+    Inscriptions --> Lance: Lancer (choix du mode)
+    Lance --> Termine: Clore le tournoi
+    Inscriptions --> Termine: Clore sans lancer
+    Termine --> [*]
+```
+
+Le choix du mode de scoring se fait **au lancement**, pas à la création — et
+il ne se change plus après. C'est le seul point de non-retour du module.
+
 Un tournoi passe par quatre états, dans cet ordre :
 
 1. **Brouillon** — le tournoi est créé mais pas encore visible pour
