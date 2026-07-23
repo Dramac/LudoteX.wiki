@@ -46,7 +46,16 @@ l'administrateur de les combler à la main.
 1. **Ouvrir le questionnaire** : un administrateur crée l'édition de
    l'événement dans `/planning/admin`, définit la trame (les postes à
    pourvoir — accueil, ludothèque, bar… — et les créneaux horaires de
-   chaque jour), et obtient un lien de collecte unique à partager.
+   chaque jour), et obtient un lien de collecte unique à partager. Pour
+   gagner du temps d'une édition à l'autre, le formulaire de création propose
+   de **reprendre la structure d'une édition existante** (menu déroulant, la
+   plus récente présélectionnée) : postes, créneaux et besoins sont recopiés
+   dans la nouvelle édition. En indiquant la **date du 1er jour de la
+   nouvelle édition**, tous les créneaux sont recalés d'autant (jours et
+   heures conservés) — sans cette date, les créneaux sont recopiés tels
+   quels. Rien n'est figé : la trame reprise reste entièrement modifiable
+   avant de partager le lien de collecte. Les bénévoles et affectations de
+   l'ancienne édition ne sont jamais repris.
 2. **Partager le lien** aux bénévoles (par le canal de communication
    habituel de l'association).
 3. **Fermer le questionnaire** quand le bureau juge que suffisamment de
