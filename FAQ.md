@@ -7,7 +7,7 @@ importé. Un administrateur peut créer sa fiche à la volée depuis `/admin` �
 « Créer un jeu » (voir [Guide administrateur](Guide-Admin)), ce qui
 génère aussitôt un identifiant et permet d'imprimer son étiquette. Si
 plusieurs jeux manquent d'un coup, il est plus rapide de préparer un
-fichier CSV et de l'importer en une fois depuis « Base de données ».
+fichier CSV et de l'importer en une fois depuis « Données & sauvegarde ».
 
 ## Le QR code ne scanne pas
 

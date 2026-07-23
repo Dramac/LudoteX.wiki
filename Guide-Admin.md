@@ -32,7 +32,7 @@ de l'événement.
 
 ## Importer / exporter le catalogue
 
-Depuis « Base de données » :
+Depuis « Données & sauvegarde » :
 
 - **Importer un CSV** : téléverser un fichier CSV (le même format que celui
   utilisé pour la mise en place initiale) pour créer ou mettre à jour des
