@@ -98,6 +98,16 @@ de rattrapage en un geste (comme « Le re-prêter »).
 
 ## Les numéros de pochette
 
+Pourquoi le n°7 peut revenir alors qu'on en est au 84ᵉ prêt de la journée :
+
+```mermaid
+flowchart LR
+    L["Numéro libre"] -->|"Prêt : on prend<br/>le plus petit libre"| O["Numéro occupé<br/>une pièce d'identité<br/>est dedans"]
+    O -->|"Retour : la pièce<br/>est rendue"| L
+    O -->|"Re-prêt : oubli de scan"| L
+    L2["Aucune limite haute :<br/>si tous sont pris,<br/>on crée le suivant"] -.-> L
+```
+
 - La numérotation commence à 1. À chaque nouveau prêt, le **plus petit
   numéro libre** est attribué.
 - Un numéro libéré au retour est immédiatement **recyclé** pour le prêt
