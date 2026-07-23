@@ -4,6 +4,24 @@ Cette page explique **qui peut voir quoi**, et **qui peut agir**, dans
 l'application. C'est une lecture utile pour comprendre le système avant de
 distribuer un accès ou de le renouveler.
 
+Le schéma ci-dessous résume les trois niveaux et ce que chacun débloque.
+
+```mermaid
+flowchart LR
+    V["👤 Visiteur<br/>rien à activer"] --> VP["Catalogue<br/>Fiches de jeux<br/>Tournois : inscription<br/>Planning publié<br/>Statistiques"]
+
+    B["🙋 Bénévole<br/>a ouvert le lien d'activation"] --> VP
+    B --> BP["Scanner<br/>Prêter / Rendre<br/>Mode rangement<br/>Gérer les tournois<br/>N° de pochette visibles"]
+
+    A["🔑 Administrateur<br/>mot de passe"] --> VP
+    A --> BP
+    A --> AP["Catalogue : import / export<br/>Étiquettes QR<br/>Jeton bénévole<br/>Planning : validation<br/>Sauvegarde<br/>Réglages"]
+```
+
+Les deux accès sont **indépendants** : un administrateur connecté peut tout
+faire sans avoir activé le lien bénévole ; un bénévole n'obtient jamais
+l'administration en activant son lien.
+
 ## Pourquoi pas de comptes individuels ?
 
 La plupart des applications demandent à chaque personne de créer un
