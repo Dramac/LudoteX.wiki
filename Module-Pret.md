@@ -3,6 +3,24 @@
 C'est le cœur historique de l'application : le remplacement de la feuille
 papier utilisée pour noter les prêts de jeux pendant l'événement.
 
+Le même QR code ne mène pas toujours au même endroit — cela dépend du
+téléphone qui le scanne :
+
+```mermaid
+flowchart TD
+    Q["QR code collé<br/>sur la boîte"] --> U["Ouvre la fiche<br/>publique du jeu"]
+    U --> T{"Ce téléphone a-t-il<br/>activé l'accès bénévole ?"}
+    T -->|"Non"| P["Fiche en lecture seule :<br/>caractéristiques, disponibilité.<br/>Aucun bouton."]
+    T -->|"Oui, via le scanner"| E["Écran de prêt / retour<br/>avec les boutons d'action"]
+```
+
+C'est en passant par le **scanner de l'application** que le bénévole arrive
+directement sur l'écran d'action. L'appareil photo natif du téléphone, lui,
+ouvre toujours la fiche publique — d'où l'impression que « le QR ne marche
+pas » : sur un appareil où l'accès bénévole est déjà activé, un bouton
+**« 📷 Prêter / rendre ce jeu »** apparaît alors sur cette fiche pour
+continuer jusqu'à l'écran de prêt.
+
 ## Le catalogue public
 
 Accessible à tout le monde, sans rien activer, sur `/catalogue`. On y trouve
