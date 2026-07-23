@@ -12,6 +12,22 @@ passe administrateur.
 
 ## Les trois grandes étapes
 
+```mermaid
+flowchart TD
+    P["Le bureau prépare la trame<br/>postes et créneaux"] --> C["COLLECTE<br/>chaque bénévole déclare<br/>ses disponibilités et ses préférences"]
+    C --> F["Le bureau ferme<br/>le questionnaire"]
+    F --> G["BROUILLON<br/>génération automatique<br/>d'une première proposition"]
+    G --> A["Le bureau ajuste<br/>case par case<br/>et verrouille ce qui est sûr"]
+    A --> G
+    A --> PU["PUBLIÉ<br/>visible de tous<br/>chacun retrouve son planning<br/>avec son code"]
+```
+
+La génération automatique **laisse volontairement des trous**. Elle ne
+place jamais quelqu'un contre une contrainte déclarée — un trou rouge est
+une information, pas une panne. Le bureau peut relancer la génération
+autant de fois qu'il le souhaite : elle ne touche jamais aux cases déjà
+verrouillées.
+
 1. **Collecte des souhaits** — chaque bénévole indique ses disponibilités
    et ses préférences via un formulaire en ligne.
 2. **Préremplissage automatique** — l'application propose un brouillon de
