@@ -34,21 +34,21 @@ résultats précédents).
 
 ## Inscription publique et vie privée
 
-À l'inscription, un participant choisit un **pseudo** et peut, s'il le
-souhaite, indiquer une adresse e-mail. L'application enregistre uniquement
-le pseudo et un **code de désinscription** généré aléatoirement.
-**L'adresse e-mail n'est jamais stockée** : elle ne sert, au moment de
-l'inscription, qu'à recevoir ce code (si l'envoi d'e-mail est configuré).
+À l'inscription, un participant choisit un **pseudo** (ou, pour un tournoi
+par équipes, un nom d'équipe). **Aucune adresse e-mail n'est demandée** —
+l'application enregistre uniquement le pseudo et un **code de
+désinscription** généré aléatoirement.
 
-Le code de désinscription est de toute façon **affiché directement à
-l'écran** au moment de l'inscription, comme filet de sécurité si l'e-mail
-n'arrive pas. Pour se désinscrire, il suffit d'ouvrir le lien de
-désinscription avec ce code — aucun compte, aucun mot de passe à retenir.
+Ce code est **affiché directement à l'écran**, juste après l'inscription,
+avec un bouton **Copier le code** pour le mettre de côté en un tap. Pour se
+désinscrire, il suffit d'ouvrir le lien de désinscription et de saisir ce
+code — aucun compte, aucun mot de passe à retenir.
 
-Conséquence assumée de ce choix minimal : comme l'adresse n'est pas
-conservée, il n'est pas possible de renvoyer le code en cas de perte, ni
-d'envoyer un rappel avant le début du tournoi. Voir [RGPD](Rgpd) pour le
-détail complet.
+Conséquence assumée de ce choix minimal : le code n'étant montré qu'une
+seule fois, il n'est pas possible de le renvoyer en cas de perte, ni
+d'envoyer un rappel avant le début du tournoi. Un bénévole peut toujours
+retirer une inscription à la main depuis l'écran de gestion, ce qui permet
+à la personne de se réinscrire. Voir [RGPD](Rgpd) pour le détail complet.
 
 ## Tournois par équipes
 

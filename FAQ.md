@@ -63,19 +63,20 @@ d'une année sur l'autre, ou après la date de fin de validité annoncée,
 c'est normal : il faut réactiver l'accès avec le **nouveau lien** transmis
 par l'association. Voir [Accès et jeton](Acces-et-Token).
 
-## Puis-je m'inscrire à un tournoi sans donner mon e-mail ?
+## Dois-je donner mon e-mail pour m'inscrire à un tournoi ?
 
-Oui, l'e-mail est **toujours optionnel** à l'inscription à un tournoi. Un
-pseudo suffit. L'e-mail, s'il est renseigné, ne sert qu'à recevoir le code
-de désinscription au moment de l'inscription — il n'est jamais conservé en
-base. Voir [Module Tournois](Module-Tournois) et [RGPD](Rgpd).
+Non : **aucune adresse e-mail n'est demandée**, un pseudo (ou un nom
+d'équipe) suffit. Juste après l'inscription, un **code de désinscription**
+s'affiche à l'écran — un bouton **Copier le code** permet de le mettre de
+côté en un tap. C'est ce code, et lui seul, qui permet de se désinscrire
+ensuite. Voir [Module Tournois](Module-Tournois) et [RGPD](Rgpd).
 
 ## J'ai perdu mon code de désinscription à un tournoi
 
-Comme l'adresse e-mail n'est pas conservée, il n'est malheureusement pas
-possible de renvoyer le code automatiquement. Un bénévole peut retirer
-manuellement une inscription depuis l'écran de gestion du tournoi
-concerné.
+Le code n'est affiché qu'une seule fois, à l'inscription : il n'est
+malheureusement pas possible de le retrouver automatiquement après coup.
+Un bénévole peut retirer manuellement une inscription depuis l'écran de
+gestion du tournoi concerné, ce qui permet de se réinscrire.
 
 ## Comment savoir sur quel poste je suis prévu pendant l'événement ?
 

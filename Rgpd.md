@@ -26,19 +26,14 @@ que toute évolution future du projet s'efforce de préserver.
 ## Le module Tournois : un compromis minimal
 
 Le [module Tournois](Module-Tournois) demande, à l'inscription, un
-**pseudo** (pas nécessairement un vrai nom) et, en option, une adresse
-e-mail. Seuls le pseudo et un **code de désinscription** aléatoire sont
-**stockés**. L'adresse e-mail, si elle est renseignée, ne sert qu'à
-l'instant de l'inscription pour envoyer ce code, puis n'est **pas
-conservée**.
+**pseudo** (pas nécessairement un vrai nom) — **aucune adresse e-mail
+n'est demandée**. Seuls le pseudo et un **code de désinscription** aléatoire
+sont **stockés**, affiché une seule fois à l'écran au moment de
+l'inscription.
 
-Deux nuances à connaître :
-
-- si le prestataire d'envoi d'e-mails garde ses propres journaux
-  techniques, l'adresse y transite malgré tout un instant, en dehors de la
-  base de l'application ;
-- si un participant choisit d'écrire son vrai nom comme pseudo, cette
-  information redevient nominative de fait, par son propre choix.
+Une nuance à connaître : si un participant choisit d'écrire son vrai nom
+comme pseudo, cette information redevient nominative de fait, par son
+propre choix.
 
 ## Le module Planning bénévole : une rupture assumée
 
@@ -69,7 +64,7 @@ Pour limiter les conséquences de cette rupture :
 | Module | Donnée personnelle stockée ? |
 |---|---|
 | [Prêt](Module-Pret) (catalogue, scan, prêt/retour) | **Aucune** — seul un numéro de pochette relie un prêt à une pièce d'identité, jamais enregistrée ; ce numéro est effacé dès le prêt terminé |
-| [Tournois](Module-Tournois) | Un pseudo (au choix du participant) ; l'e-mail n'est jamais conservé |
+| [Tournois](Module-Tournois) | Un pseudo (au choix du participant) ; aucun e-mail n'est demandé |
 | [Planning bénévole](Module-Planning) | Oui — nom, contact, disponibilités, affectations, dans une base séparée et purgeable |
 | [Statistiques](Module-Statistiques) | Aucune — agrégats calculés sur l'historique anonyme des prêts |
 | [Écran de salle](Module-Ecran-Salle) | Aucune — le numéro de pochette n'y est jamais affiché |
