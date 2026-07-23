@@ -1,0 +1,141 @@
+# Glossaire
+
+Les quelques mots qui reviennent partout dans LudoteX, définis une bonne fois.
+Chaque entrée dit ce que le mot désigne, le mot à **ne pas** employer à sa
+place quand il y a un risque de confusion, et la page où le sujet est détaillé.
+
+Les mots sont classés par ordre alphabétique.
+
+---
+
+### Base de données
+
+L'endroit où l'application range tout ce qu'elle mémorise : le catalogue des
+jeux, les prêts en cours, les tournois, le planning. Vous n'y touchez jamais
+directement — vous passez toujours par les écrans. LudoteX en tient trois
+séparées : une pour les prêts, une pour les tournois, une pour le planning.
+
+*Dans le guide, on dit plutôt* : « les données de l'application ».
+
+Voir aussi : [RGPD](Rgpd), [Guide administrateur](Guide-Admin).
+
+### Cookie
+
+Une petite information que votre téléphone retient tout seul après avoir ouvert
+le lien d'activation, pour ne pas vous redemander l'accès à chaque jeu scanné.
+Chez les bénévoles, ce souvenir dure **3 jours**.
+
+*À dire simplement* : « le téléphone s'en souvient ».
+
+Voir aussi : [Accès et jeton](Acces-et-Token).
+
+### Emplacement
+
+Dans le module Rangement uniquement : la **place d'une boîte de jeu**, soit un
+texte libre saisi pendant l'événement (« Table 4 »), soit un nom choisi dans la
+liste des places fixes du local (« Étagère 2 »).
+
+*Ne pas confondre avec* la **pochette** (le casier à pièces d'identité) ni le
+**lieu** d'un tournoi : ce sont trois choses distinctes. Le mot « emplacement »
+est réservé au rangement.
+
+Voir aussi : [Module Rangement](Module-Rangement).
+
+### Exemplaire
+
+Une **boîte physique** précise, celle qui porte un QR code. Deux boîtes du même
+jeu sont deux exemplaires différents, chacun avec son propre code. C'est
+l'exemplaire qu'on prête, qu'on rend et qu'on range.
+
+*Ne pas confondre avec* le **titre** (le jeu en général).
+
+Voir aussi : [Module Prêt](Module-Pret).
+
+### Instance
+
+Une copie de l'application qui tourne pour de bon. Il peut y en avoir deux : la
+vraie (la production) et celle d'entraînement (le mode formation). Chacune a ses
+propres données, sans jamais mélanger l'une avec l'autre.
+
+Voir aussi : [Mode formation](Mode-Formation).
+
+### Jeton
+
+Le **lien d'activation** que le bureau envoie aux bénévoles une fois par an.
+L'ouvrir sur son téléphone déverrouille les écrans de prêt et de scan. Le mot
+technique est « jeton » ; à l'écran et dans ce guide, on parle de **lien
+d'activation**.
+
+*À dire plutôt* : « lien d'activation ».
+
+Voir aussi : [Accès et jeton](Acces-et-Token).
+
+### Lieu
+
+L'endroit **où se tient un tournoi** (la table, le stand). Le champ à l'écran
+s'appelle **Lieu / table**.
+
+*Ne pas confondre avec* l'**emplacement** d'une boîte ni la **pochette** : le
+mot « lieu » ne sert qu'aux tournois.
+
+Voir aussi : [Module Tournois](Module-Tournois).
+
+### Migration
+
+Une mise à niveau automatique des données quand l'application évolue et a besoin
+de mémoriser quelque chose de nouveau. Elle se fait toute seule au démarrage :
+vous n'avez rien à faire, et rien n'est perdu.
+
+Voir aussi : [Déploiement](Deploiement).
+
+### Mode formation
+
+Une **copie d'entraînement** de l'application, sur une adresse séparée, avec des
+données bidon. On peut y prêter, rendre, créer des tournois pour apprendre —
+sans aucun effet sur les vraies données. Un bandeau orange et un filigrane
+« FORMATION » traversent chaque page pour qu'on ne s'y trompe pas.
+
+Voir aussi : [Mode formation](Mode-Formation).
+
+### Pochette
+
+Le **casier numéroté** dans lequel on glisse la pièce d'identité de l'emprunteur
+pendant un prêt. C'est ce **numéro** — jamais un nom — qui relie une boîte à la
+personne qui l'a prise. Au retour, la pochette se libère et son numéro peut
+resservir : l'application attribue toujours le plus petit numéro libre, sans
+limite haute.
+
+*Ne pas confondre avec* l'**emplacement** de rangement ni le **lieu** d'un
+tournoi. Par sécurité, le numéro n'apparaît jamais sur un écran public.
+
+Voir aussi : [Module Prêt](Module-Pret), [RGPD](Rgpd).
+
+### Titre
+
+Le **jeu en général**, indépendamment du nombre de boîtes possédées (« Catan »
+comme titre, même si l'association en a trois boîtes). Les statistiques comptent
+par titre ; les prêts, eux, portent sur un exemplaire.
+
+*Ne pas confondre avec* l'**exemplaire** (une boîte précise).
+
+Voir aussi : [Module Prêt](Module-Pret), [Module Statistiques](Module-Statistiques).
+
+### Tournoi (ses états)
+
+Un tournoi passe par quatre états, dans cet ordre :
+
+- **Brouillon** — en préparation, invisible du public.
+- **Inscriptions ouvertes** — visible, les joueurs peuvent s'inscrire.
+- **En cours** — le tournoi est lancé, on saisit les résultats. Le mode de
+  scoring est choisi à ce moment et ne change plus.
+- **Terminé** — le classement est figé, consultable par tous.
+
+Voir aussi : [Module Tournois](Module-Tournois).
+
+---
+
+## Voir aussi
+
+- [Accès et jeton](Acces-et-Token) — qui voit quoi, et comment distribuer les accès.
+- [RGPD](Rgpd) — ce que l'application stocke, et surtout ce qu'elle ne stocke pas.
+- [Accueil du wiki](Home)
