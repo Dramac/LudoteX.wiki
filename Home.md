@@ -38,7 +38,29 @@ un système de **tournois** (inscription en ligne, suivi des scores), un
   trouvera dans [Contribuer](Contribuer) et [Déploiement](Deploiement)
   de quoi s'installer et poursuivre le travail.
 
-## Sommaire
+## Par où commencer ?
+
+Cherchez ce que vous voulez faire, pas le nom du module qui le fait :
+
+| Je veux… | Aller à |
+|---|---|
+| prêter ou rendre un jeu | [Guide bénévole](Guide-Benevole) |
+| scanner un jeu quand le QR ou la caméra résiste | [Module Prêt](Module-Pret) |
+| préparer, animer ou clore une édition dans l'ordre | [Avant, pendant, après](Avant-pendant-apres) |
+| régler un problème tout de suite | [FAQ](FAQ) |
+| comprendre un mot du produit | [Glossaire](Glossaire) |
+| activer l'accès des bénévoles ou changer le lien | [Accès et jeton](Acces-et-Token) |
+| importer le catalogue ou imprimer des étiquettes | [Guide administrateur](Guide-Admin) |
+| organiser un tournoi et suivre les scores | [Module Tournois](Module-Tournois) |
+| répartir les bénévoles sur les créneaux | [Module Planning bénévole](Module-Planning) |
+| savoir où ranger les boîtes | [Module Rangement](Module-Rangement) |
+| projeter un tableau de bord dans la salle | [Module Écran de salle](Module-Ecran-Salle) |
+| consulter et exporter les statistiques | [Module Statistiques](Module-Statistiques) |
+| m'entraîner sans toucher aux vraies données | [Mode formation](Mode-Formation) |
+| savoir ce qui est stocké (ou non) | [RGPD](Rgpd) |
+| installer ou reprendre l'application | [Déploiement](Deploiement) · [Contribuer](Contribuer) |
+
+## Sommaire par module
 
 ### Prise en main
 - [Guide bénévole](Guide-Benevole) — le mode d'emploi du jour J : activer
@@ -48,6 +70,7 @@ un système de **tournois** (inscription en ligne, suivi des scores), un
 - [Avant, pendant, après](Avant-pendant-apres) — dans quel ordre préparer,
   animer et clore une édition, côté bureau.
 - [FAQ](FAQ) — les questions les plus fréquentes.
+- [Glossaire](Glossaire) — les mots du produit, définis une bonne fois.
 
 ### Les modules de l'application
 - [Module Prêt](Module-Pret) — catalogue, scan, prêt/retour, pochettes,
