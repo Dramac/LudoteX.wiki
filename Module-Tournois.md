@@ -92,7 +92,23 @@ gestion.
 ## Les quatre modes de scoring
 
 Au lancement d'un tournoi, un bénévole choisit l'un des quatre modes
-suivants.
+suivants. Les seuils indiqués sont ceux réellement appliqués par
+l'application (en dessous, elle refuse le lancement) :
+
+```mermaid
+flowchart TD
+    S{"Les joueurs<br/>s'affrontent-ils<br/>deux à deux ?"}
+    S -->|"Non, chacun fait<br/>son score"| HS["HIGH SCORE<br/>1 participant minimum<br/>Ex. : record au flipper"]
+    S -->|"Oui"| E{"Faut-il<br/>un seul vainqueur,<br/>vite ?"}
+    E -->|"Oui, les perdants<br/>sont éliminés"| EL["ÉLIMINATION DIRECTE<br/>2 participants minimum<br/>Ex. : finale de fin de journée"]
+    E -->|"Non, tout le monde<br/>joue jusqu'au bout"| R{"Tout le monde<br/>peut-il affronter<br/>tout le monde ?"}
+    R -->|"Oui, peu de joueurs<br/>et du temps"| RR["ROUND ROBIN<br/>3 participants minimum<br/>Toutes les rondes<br/>générées d'un coup"]
+    R -->|"Non, trop de joueurs"| RS["RONDE SUISSE<br/>2 participants minimum<br/>Nombre de rondes à choisir"]
+```
+
+Les **tournois par équipes** ne sont pas un cinquième mode : une équipe
+compte comme un participant, les quatre modes ci-dessus s'appliquent à
+l'identique (voir plus haut).
 
 ### High score
 Le plus simple : chaque participant cumule un score, saisi par un bénévole
