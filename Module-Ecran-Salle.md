@@ -44,6 +44,21 @@ Le titre affiché en haut de l'écran de salle peut être modifié depuis
 `/admin` → « Écran de salle » (voir [Guide administrateur](Guide-Admin)).
 Par défaut, c'est le nom de l'association qui s'affiche.
 
+## Afficher une annonce
+
+Depuis le même écran d'administration (« Écran de salle »), un second champ
+permet d'afficher un **message ponctuel** en bandeau sur `/live` — par
+exemple « Tombola à 15 h, stand accueil. » — jusqu'à 200 caractères.
+
+Une **durée d'affichage en minutes** est optionnelle : passé ce délai, le
+bandeau disparaît tout seul, sans rien à faire. Des boutons **15 min**,
+**30 min**, **1 h** et **illimitée** préremplissent ce champ en un tap.
+Laisser le champ de durée vide affiche l'annonce sans limite de temps,
+jusqu'à l'effacer à la main avec le bouton **Effacer l'annonce**.
+
+L'écran de réglage affiche un aperçu de ce qui est actuellement visible en
+salle, pour vérifier d'un coup d'œil sans avoir à ouvrir `/live` à côté.
+
 ## Usage pratique le jour J
 
 1. Brancher l'ordinateur relié au projecteur ou à la TV.
