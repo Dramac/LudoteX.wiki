@@ -65,10 +65,15 @@ flowchart TD
    [Module Planning bénévole](Module-Planning).
 5. **Créer les tournois et ouvrir les inscriptions** — voir
    [Module Tournois](Module-Tournois).
-6. **Régler la date de l'événement** (`/admin/evenement`) : sans elle, la
-   frise des tournois de la page d'accueil ne s'affiche pas du tout — c'est
+6. **Saisir le programme hors tournois** (animations, ateliers, initiations,
+   temps forts, interventions de partenaires) depuis **Programme** →
+   **Gérer le programme**, en préparant les éléments en brouillon puis en les
+   publiant quand le déroulé est arrêté — voir
+   [Module Programme](Module-Programme).
+7. **Régler la date de l'événement** (`/admin/evenement`) : sans elle, la
+   frise du programme de la page d'accueil ne s'affiche pas du tout — c'est
    l'oubli le plus courant d'une édition à l'autre.
-7. **Générer le jeton bénévole et le diffuser** : depuis `/admin/jeton`,
+8. **Générer le jeton bénévole et le diffuser** : depuis `/admin/jeton`,
    vérifier que sa date de fin de validité couvre bien tout l'événement —
    voir [Accès et jeton](Acces-et-Token).
 

@@ -11,8 +11,16 @@ de ce qui se passe, sans qu'aucune action n'y soit possible : c'est un
 - Le nombre de **tournois en cours**, avec leur nom et leur mode de jeu.
 - Les **tournois à venir** dans les deux prochaines heures, avec leur
   horaire et le nombre de places restantes.
+- Les **animations à venir** dans les deux prochaines heures (voir
+  [Module Programme](Module-Programme)) : ateliers, initiations, temps
+  forts. Une animation **annulée** reste affichée pendant son créneau, barrée
+  et marquée « ANNULÉ » — des visiteurs l'attendent, mieux vaut l'annoncer
+  que la faire disparaître sans explication.
 - Un **flux des 10 derniers mouvements** (prêts et retours), avec le nom du
   jeu, l'heure, et si c'était un prêt public ou une sortie pour un tournoi.
+
+Les colonnes s'adaptent d'elles-mêmes : une colonne sans rien à montrer
+laisse sa place aux autres, plutôt que d'afficher un panneau vide.
 
 La page se rafraîchit toute seule environ toutes les 10 secondes, sans
 jamais recharger entièrement l'écran (pas de clignotement gênant sur un
@@ -43,6 +51,34 @@ visiteurs ordinaires avec un lien qui ne les concerne pas.
 Le titre affiché en haut de l'écran de salle peut être modifié depuis
 `/admin` → « Écran de salle » (voir [Guide administrateur](Guide-Admin)).
 Par défaut, c'est le nom de l'association qui s'affiche.
+
+## Choisir les panneaux affichés
+
+Toujours depuis `/admin` → « Écran de salle », quatre cases décident de ce
+que montre l'écran projeté :
+
+- **Barre de chiffres** (jeux sortis, disponibles, total) ;
+- **Panneau Tournois** (en cours et prochains) ;
+- **Panneau Animations** (programme du week-end) ;
+- **Panneau Derniers prêts & retours**.
+
+Décocher une case retire le panneau de l'écran ; les autres s'élargissent
+pour occuper la place. C'est utile pour un week-end sans tournoi, ou si vous
+préférez ne pas projeter en continu la liste des jeux empruntés.
+
+Deux points à connaître :
+
+- Ce réglage ne concerne **que l'écran de salle**. Pour retirer une
+  fonctionnalité de toute l'application, passez par `/admin` →
+  « Fonctionnalités » (voir [Fonctionnalités](Fonctionnalites)).
+- Si un module est désactivé dans « Fonctionnalités », son panneau ne
+  s'affiche pas en salle **même si la case est cochée**. L'écran de réglage
+  vous le signale.
+
+Vous pouvez décocher les quatre cases : l'écran se réduit alors au titre, à
+l'horloge et à l'annonce. C'est possible, et parfois voulu (un écran
+d'annonces à l'entrée), mais l'application vous prévient pour éviter que ce
+soit un oubli.
 
 ## Afficher une annonce
 

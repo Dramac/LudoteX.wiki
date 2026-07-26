@@ -180,8 +180,26 @@ exemple « 2-1 ») apparaît sur la page de suivi public.
   tournoi, l'inscription, et les quatre modes, pour le public comme pour les
   bénévoles.
 
+## Tournoi ou élément de programme ?
+
+Les deux se saisissent dans l'application et apparaissent côte à côte sur la
+page d'accueil et sur l'écran de salle. Le choix se fait sur une seule
+question : **y a-t-il des inscriptions et un classement ?**
+
+- **Oui** → c'est un **tournoi** : inscription publique, participants,
+  modes de scoring, résultats.
+- **Non** → c'est un **élément de programme** : une animation, un atelier,
+  une initiation, un temps fort, une intervention de partenaire. On annonce
+  un créneau, un lieu et un public visé, sans rien à gérer ensuite. Voir
+  [Module Programme](Module-Programme).
+
+En cas d'hésitation (une initiation où l'on peut réserver sa place, par
+exemple), le tournoi est le seul des deux à savoir gérer des inscriptions.
+
 ## Voir aussi
 
+- [Module Programme](Module-Programme) pour tout ce qui se passe **sans**
+  inscription ni score.
 - [Accès et jeton](Acces-et-Token) pour comprendre qui peut créer/gérer
   un tournoi.
 - [Fonctionnalités](Fonctionnalites) pour rendre le module tournois
