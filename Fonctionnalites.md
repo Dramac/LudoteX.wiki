@@ -2,8 +2,8 @@
 
 En plus du système d'accès décrit dans [Accès et jeton](Acces-et-Token),
 l'application permet de régler, module par module, **qui peut voir et
-utiliser** chaque grande fonctionnalité : Tournois, Statistiques, Planning
-bénévole, Écran de salle, et À propos.
+utiliser** chaque grande fonctionnalité : Tournois, Programme, Statistiques,
+Planning bénévole, Écran de salle, et À propos.
 
 C'est utile par exemple pour masquer le module Tournois en dehors des
 périodes d'événement, ou pour cacher le lien vers l'écran de salle du menu
@@ -49,8 +49,8 @@ la nouvelle édition.
 
 1. Se connecter à `/admin` avec le mot de passe administrateur.
 2. Ouvrir « Fonctionnalités ».
-3. Pour chaque module (Tournois, Statistiques, Planning bénévole, Écran de
-   salle, À propos), choisir l'un des quatre états dans la liste
+3. Pour chaque module (Tournois, Programme, Statistiques, Planning bénévole,
+   Écran de salle, À propos), choisir l'un des quatre états dans la liste
    déroulante.
 4. Enregistrer.
 
@@ -62,6 +62,7 @@ Le changement est immédiat pour tous les visiteurs.
 |---|---|
 | Catalogue et prêt (`/catalogue`, `/pret`, `/scanner`) | Non — toujours actif, c'est le cœur de l'application |
 | [Tournois](Module-Tournois) | Oui |
+| [Programme](Module-Programme) | Oui |
 | [Statistiques](Module-Statistiques) | Oui |
 | [Planning bénévole](Module-Planning) | Oui |
 | [Écran de salle](Module-Ecran-Salle) | Oui |

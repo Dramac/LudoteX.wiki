@@ -1,0 +1,107 @@
+# Module Programme
+
+Ce module recense tout ce qui se passe pendant l'événement **en dehors des
+tournois** : animations, ateliers, initiations, temps forts et interventions
+d'associations partenaires. Il répond à une question simple, celle d'un
+visiteur planté au milieu de la salle : **« qu'est-ce qui commence
+maintenant ? »** — sans qu'il ait à savoir si la réponse est un tournoi ou
+une animation.
+
+> La saisie d'un élément est **bénévole** (même lien d'activation que pour
+> les tournois) ; la liste des **types** (animation, atelier…) se règle en
+> administration, dans le groupe « Événement ».
+
+## Cycle de vie d'un élément
+
+```mermaid
+stateDiagram-v2
+    [*] --> Brouillon
+    Brouillon: Brouillon
+    Brouillon: En préparation, invisible du public
+    Publie: Publié
+    Publie: Visible sur /programme, l'accueil et l'écran de salle
+    Annule: Annulé
+    Annule: N'a finalement pas lieu
+
+    Brouillon --> Publie: Publier
+    Publie --> Brouillon: Repasser en brouillon
+    Publie --> Annule: Annuler
+    Annule --> Brouillon: Réinstaurer
+    Annule --> Publie: Réinstaurer
+```
+
+Contrairement aux tournois, un élément annulé n'est pas perdu : il peut être
+réinstauré (en brouillon ou publié directement) à tout moment.
+
+## Créer et gérer un élément
+
+Depuis le menu (visible une fois l'accès bénévole activé), ouvrir
+**Programme**, puis **Gérer le programme**. La liste de gestion regroupe
+tous les éléments, brouillons compris, avec leurs actions directement sur
+chaque ligne : **Modifier**, changer d'état, **Dupliquer**, **Supprimer**.
+
+Pour créer un élément, seul l'**intitulé** est obligatoire. Le **type**, la
+**description**, le **lieu**, le **public visé** et la **jauge** (indicative,
+sans réservation ni liste d'inscrits) sont facultatifs. Renseigner un
+**début** et une **fin** : la durée en est déduite automatiquement — pas
+besoin de la calculer soi-même.
+
+L'élément est toujours créé en **brouillon** : il faut le **publier**
+explicitement pour qu'il apparaisse au public.
+
+## Dupliquer un élément
+
+Une animation se rejoue souvent à un autre horaire. Le bouton **Dupliquer**
+crée une copie en brouillon, **sans date**, et ouvre directement son
+édition — il ne reste qu'à fixer le nouvel horaire.
+
+## Les types (administration)
+
+La liste des types (Animation, Atelier, Initiation, Temps fort, Intervention
+partenaire, par défaut) se gère depuis `/admin` → **Types de programme**,
+groupe « Événement ». Elle fonctionne comme la liste des emplacements de
+rangement : **renommer** se répercute automatiquement sur les éléments
+concernés, **archiver** retire un type des nouveaux formulaires sans toucher
+aux éléments déjà saisis, et la **suppression définitive** n'est proposée
+que si plus aucun élément n'y est rattaché.
+
+## Consulter le programme
+
+- **Page `/programme`** : la grille horaire du week-end (éléments publiés
+  uniquement), filtrable par **jour** et par **type**, avec des puces pour
+  retirer un filtre en un tap.
+- **Page d'accueil** : les prochaines animations et tournois qui commencent
+  dans l'heure apparaissent ensemble, sans distinction de nature.
+- **Écran de salle** : une colonne dédiée aux animations, en plus de celle
+  des tournois.
+- **Ajouter à mon agenda** : chaque élément du programme peut être ajouté à
+  l'agenda personnel au format standard (`.ics`), sans aucune donnée
+  personnelle transmise.
+
+## Si ça ne marche pas
+
+- **Un élément publié n'apparaît pas sur `/programme`** : vérifier qu'une
+  **date de l'événement** est bien réglée (`/admin` → « Date de
+  l'événement ») et que l'élément a bien un **début** renseigné — un
+  élément sans date n'apparaît sur aucune des surfaces publiques.
+- **Le type choisi n'apparaît plus dans le formulaire** : il a probablement
+  été archivé depuis l'administration ; les éléments qui l'utilisent déjà
+  le conservent, il suffit de le **réactiver** si besoin d'en recréer
+  d'autres.
+- **Je veux supprimer un type mais le bouton n'apparaît pas** : la
+  suppression définitive n'est proposée que si plus aucun élément n'y est
+  rattaché — archiver le type en attendant.
+- Pour toute autre question, la page **`/programme/aide`**, accessible
+  depuis la liste de gestion, reprend ce mode d'emploi directement dans
+  l'application.
+
+## Voir aussi
+
+- [Module Tournois](Module-Tournois) — le pendant « avec inscriptions et
+  scores » de ce module.
+- [Module Écran de salle](Module-Ecran-Salle) — où le programme s'affiche
+  aussi, en salle.
+- [Fonctionnalités](Fonctionnalites) — pour rendre ce module visible
+  uniquement aux bénévoles, ou le désactiver hors période d'événement.
+- [RGPD](Rgpd) — aucune donnée personnelle n'est associée à un élément de
+  programme.

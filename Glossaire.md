@@ -110,6 +110,15 @@ tournoi. Par sécurité, le numéro n'apparaît jamais sur un écran public.
 
 Voir aussi : [Module Prêt](Module-Pret), [RGPD](Rgpd).
 
+### Programme (élément de)
+
+Une animation, un atelier, une initiation, un temps fort ou une intervention
+d'association partenaire — bref, tout ce qui se passe pendant l'événement
+**hors tournoi**. Comme un tournoi, un élément de programme passe par les
+états brouillon/publié, mais peut en plus être **annulé** puis réinstauré.
+
+Voir aussi : [Module Programme](Module-Programme).
+
 ### Titre
 
 Le **jeu en général**, indépendamment du nombre de boîtes possédées (« Catan »

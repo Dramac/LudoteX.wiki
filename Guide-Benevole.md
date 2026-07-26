@@ -32,7 +32,8 @@ flowchart TD
 Une version courte est aussi disponible **directement dans l'application**,
 sur `/aide` — accessible par le lien **Aide** du menu, en haut de chaque
 page. Cette page sert de sommaire : elle mène en un clic à l'aide du prêt,
-des tournois, du planning ou du rangement, selon ce que vous cherchez.
+des tournois, du programme, du planning ou du rangement, selon ce que vous
+cherchez.
 
 ## 1. Activer son accès (une seule fois par édition)
 
@@ -115,6 +116,8 @@ souci de scan), voir la [FAQ](FAQ).
 - Consulter son [planning](Module-Planning) (« Mon planning ») pour
   savoir sur quel poste et quel créneau on est attendu.
 - Consulter les [tournois](Module-Tournois) en cours ou à venir.
+- Consulter le [programme](Module-Programme) : animations, ateliers et
+  temps forts hors tournoi.
 
 ## Voir aussi
 

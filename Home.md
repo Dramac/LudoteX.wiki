@@ -20,8 +20,9 @@ personne qui emprunte est glissée dans une **pochette numérotée**, et
 c'est ce numéro — pas son nom — qui relie le prêt à une personne.
 L'application ne stocke donc **aucune donnée personnelle**.
 
-Autour de ce cœur, trois modules complémentaires ont été ajoutés :
+Autour de ce cœur, plusieurs modules complémentaires ont été ajoutés :
 un système de **tournois** (inscription en ligne, suivi des scores), un
+**programme** pour les animations et ateliers hors tournoi, un
 **planning des bénévoles** (qui fait quoi, sur quel créneau) et un
 **écran de salle** à projeter pendant l'événement.
 
@@ -52,6 +53,7 @@ Cherchez ce que vous voulez faire, pas le nom du module qui le fait :
 | activer l'accès des bénévoles ou changer le lien | [Accès et jeton](Acces-et-Token) |
 | importer le catalogue ou imprimer des étiquettes | [Guide administrateur](Guide-Admin) |
 | organiser un tournoi et suivre les scores | [Module Tournois](Module-Tournois) |
+| saisir une animation, un atelier ou un temps fort | [Module Programme](Module-Programme) |
 | répartir les bénévoles sur les créneaux | [Module Planning bénévole](Module-Planning) |
 | savoir où ranger les boîtes | [Module Rangement](Module-Rangement) |
 | projeter un tableau de bord dans la salle | [Module Écran de salle](Module-Ecran-Salle) |
@@ -77,6 +79,8 @@ Cherchez ce que vous voulez faire, pas le nom du module qui le fait :
   re-prêt.
 - [Module Tournois](Module-Tournois) — créer un tournoi, inscription
   publique, les quatre modes de scoring, saisie des résultats.
+- [Module Programme](Module-Programme) — animations, ateliers, initiations
+  et temps forts hors tournoi, avec leur propre page publique.
 - [Module Planning bénévole](Module-Planning) — collecte des
   disponibilités, préremplissage automatique, publication.
 - [Module Rangement](Module-Rangement) — où ranger chaque boîte, à
