@@ -36,8 +36,11 @@ Le mot de passe administrateur et le lien d'activation bénévole peuvent y
 À chaque réinitialisation, le site de formation se repeuple avec des
 données fictives réalistes : une soixantaine de jeux, des prêts déjà en
 cours et déjà terminés, plusieurs tournois à différents stades (brouillon,
-inscriptions ouvertes, en cours, terminé) et un planning bénévole
-prérempli. De quoi s'entraîner sur des écrans qui ressemblent vraiment à
+inscriptions ouvertes, en cours, terminé), un programme du week-end
+(animations publiées, un brouillon, une animation annulée) et un planning
+bénévole prérempli. La date de l'événement est réglée sur **aujourd'hui**,
+pour que la frise de l'accueil et l'écran de salle affichent tout de suite
+quelque chose. De quoi s'entraîner sur des écrans qui ressemblent vraiment à
 ceux du jour de l'événement.
 
 ## Réinitialiser les données de formation
