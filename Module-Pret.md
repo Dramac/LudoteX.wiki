@@ -96,6 +96,33 @@ alors qu'il est en fait sur une table), l'application ne renvoie jamais une
 erreur bloquante. Elle affiche un message explicite et propose une action
 de rattrapage en un geste (comme « Le re-prêter »).
 
+## Si ça ne marche pas
+
+**« Cet exemplaire était déjà sorti (pochette n°… ). Rien n'a été
+modifié. »**
+Quelqu'un a déjà enregistré ce prêt, ou vous avez appuyé deux fois. Rien
+n'a été dupliqué. Si la boîte est devant vous et qu'elle repart avec une
+autre personne, utiliser **Le re-prêter** : l'ancien prêt est clos et un
+nouveau numéro est attribué.
+
+**« Cet exemplaire était déjà disponible. Rien à rendre. »**
+Le retour a déjà été enregistré, par vous ou par un autre bénévole. Il n'y
+a rien à faire.
+
+**« Un autre bénévole enregistrait une opération au même moment. Rien n'a
+été enregistré. »**
+Deux enregistrements sont arrivés dans la même fraction de seconde.
+L'application les traite volontairement l'un après l'autre, pour que deux
+pièces d'identité ne se retrouvent jamais dans la même pochette. Appuyer à
+nouveau sur le bouton : comme rien n'a été enregistré, il n'y a aucun
+risque de créer un doublon. Si ce message revient souvent, le signaler au
+bureau.
+
+**Deux bénévoles voient le même numéro de pochette.**
+Cela ne doit plus se produire. Si vous le constatez malgré tout : ne pas
+mettre les deux pièces d'identité dans la même pochette, en placer une
+dans une pochette libre, noter les deux numéros et prévenir le bureau.
+
 ## Les numéros de pochette
 
 Pourquoi le n°7 peut revenir alors qu'on en est au 84ᵉ prêt de la journée :
