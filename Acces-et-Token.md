@@ -131,6 +131,19 @@ C'est l'information la plus utile le jour de l'événement — elle dit combien
 de téléphones ont réellement ouvert le lien, ce qu'aucun autre écran ne
 savait indiquer jusqu'ici.
 
+### La colonne « Dernière activité »
+
+Chaque ligne indique quand cet appareil a servi pour la dernière fois. Cette
+date est lue dans le [journal d'activité](Journal-Activite), qui ne conserve
+que les lignes les plus récentes.
+
+Un **tiret** dans cette colonne veut donc dire **« rien de récent »**, et
+non « cet appareil n'a jamais servi ». Deux situations donnent le même
+tiret : un appareil qui a activé l'accès sans rien faire depuis, et un
+appareil actif il y a longtemps, dont les lignes sont sorties de la fenêtre
+conservée. L'application ne peut pas les distinguer, et préfère ne rien
+affirmer plutôt que d'affirmer à tort.
+
 ### Ce que cet identifiant dit — et ne dit pas
 
 Il dit **« c'est le même téléphone »**. Il ne dit jamais **« c'est le

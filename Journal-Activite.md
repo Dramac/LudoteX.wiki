@@ -1,10 +1,10 @@
 # Journal d'activité
 
 Un historique en lecture seule de **qui a fait quoi, et quand** dans
-l'application : connexions, changements de réglages, imports, prêts et
-retours, actions sur les tournois et le planning. C'est l'outil à ouvrir
-quand quelque chose paraît anormal et qu'on veut comprendre ce qui s'est
-passé, sans avoir à demander à chacun de se souvenir.
+l'application : connexions, changements de réglages, imports, sauvegardes
+restaurées. C'est l'outil à ouvrir quand quelque chose paraît anormal et
+qu'on veut comprendre ce qui s'est passé, sans avoir à demander à chacun de
+se souvenir.
 
 Il se trouve dans `/admin` → « Journal d'activité ».
 
@@ -20,7 +20,7 @@ Deux moments où ce journal est utile :
 - **Pendant les essais avant l'événement**, pour voir défiler l'activité au
   fil de l'eau et vérifier que tout se comporte comme prévu.
 
-## Ce que vous y trouverez
+## Comment se lit une ligne
 
 Chaque ligne porte :
 
@@ -28,14 +28,47 @@ Chaque ligne porte :
 - **qui** l'a faite — un visiteur, un bénévole, ou un administrateur ;
 - l'**appareil**, s'il est connu (le même identifiant à six caractères que
   celui décrit dans [Accès et jeton](Acces-et-Token)) ;
-- le **module** concerné (prêt, tournois, planning, administration…) ;
-- l'**action** elle-même, en clair (« retour », « tournoi créé »,
-  « connexion échouée »…) ;
-- l'**objet** sur lequel elle a porté, quand il y en a un (le nom du jeu, du
-  tournoi…) ;
-- si l'action a **réussi ou échoué** — un échec (« déjà sorti »,
-  « occupé »…) est signalé par une pastille orange, c'est justement le genre
-  de ligne qu'on vient chercher en cas de souci.
+- le **module** concerné (administration, catalogue, rangement, écran de
+  salle, planning…) ;
+- l'**action** elle-même, en clair (« connexion échouée », « annonce
+  posée », « import CSV »…) ;
+- l'**objet** sur lequel elle a porté, quand il y en a un (le nom du jeu,
+  le texte de l'annonce, le nom du fichier importé…) ;
+- si l'action a **réussi ou échoué** — un échec est signalé par une
+  pastille orange, c'est justement le genre de ligne qu'on vient chercher en
+  cas de souci.
+
+## Quelles actions sont enregistrées
+
+Aujourd'hui, le journal enregistre les gestes d'**administration et de
+configuration** — c'est-à-dire précisément ceux dont l'application ne
+gardait aucune trace jusqu'ici :
+
+| Ce qui est enregistré | Exemples de lignes |
+|---|---|
+| Connexions à l'administration, **réussies et ratées** | « connexion réussie », « connexion échouée » |
+| Accès bénévole | « jeton réinitialisé », avec sa nouvelle date de validité |
+| Mot de passe administrateur changé | réussite comme échec (ancien mot de passe faux) |
+| Catalogue | « import CSV » avec le nom du fichier, « jeu créé », « exemplaire ajouté » |
+| Sauvegarde | « sauvegarde restaurée », y compris quand l'archive est refusée |
+| Fin d'événement | « clôture des prêts », avec le nombre de prêts refermés |
+| Modules activés ou désactivés | « Tournois → Désactivé » |
+| Rangement | changement de contexte, de visibilité, affectation d'emplacement en lot |
+| Écran de salle | « annonce posée », « annonce effacée » |
+| Date de l'événement | la nouvelle date, ou « effacée » |
+| Planning | purge d'une édition (le nom de l'édition, jamais celui d'un bénévole) |
+| Mode formation | réinitialisation des données de démonstration |
+
+**Ce qui n'y figure pas encore** : les prêts et les retours, les actions sur
+les tournois et sur le programme, la saisie du planning. Ces gestes-là
+laissent déjà une trace ailleurs — les prêts dans les statistiques, les
+tournois et le planning dans leurs propres écrans — et rejoindront le
+journal plus tard. Il ne faut donc pas s'étonner de ne pas y voir défiler
+les prêts d'une journée d'événement.
+
+Les **consultations ne sont jamais enregistrées** : personne ne saura qui a
+regardé le catalogue, une fiche de jeu ou la page d'un tournoi. Un journal
+d'actions ne compte pas les visites.
 
 ## Ce qu'il ne contient jamais
 
@@ -67,12 +100,29 @@ bouton **« Télécharger le fichier brut »** récupère l'historique complet
 disponible, à ouvrir avec un tableur ou à transmettre à la personne
 référente technique.
 
+## « Dernière activité » dans la liste des appareils
+
+La liste des appareils, sur la page **Accès bénévole**, comporte une colonne
+**« Dernière activité »** : elle vient de ce journal, et non d'un suivi
+séparé.
+
+Un **tiret** dans cette colonne signifie « rien de récent », et non « cet
+appareil n'a jamais servi » : le journal ne garde que les lignes les plus
+récentes, et un appareil resté discret depuis un moment en sort simplement.
+Voir [Accès et jeton](Acces-et-Token).
+
 ## Si ça ne marche pas
 
 **« Aucune activité enregistrée pour l'instant »** — ce message n'est pas
 une erreur : soit l'application vient d'être installée ou relancée, soit
 aucune action n'a encore eu lieu depuis. Rien à faire, la première action
 enregistrée fera apparaître la première ligne.
+
+**Je ne vois aucun prêt alors que la journée a été chargée** — c'est
+normal : les prêts et les retours ne sont pas encore enregistrés dans ce
+journal (voir « Quelles actions sont enregistrées » plus haut). Pour eux,
+la référence reste [Module Statistiques](Module-Statistiques), qui garde
+tout l'historique et permet de filtrer par période.
 
 **Une ligne semble manquante ou incomplète** — ce journal est un
 complément, pas la source de vérité : les statistiques de prêt (voir

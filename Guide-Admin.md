@@ -168,11 +168,23 @@ la base de données ».
 ## Le journal d'activité
 
 Depuis « Journal d'activité » (`/admin/journal`), un historique en lecture
-seule de qui a fait quoi et quand : connexions, changements de réglages,
-imports, prêts et retours, actions sur les tournois et le planning.
-Filtrable par module, type de visiteur, action, appareil ou période, avec un
-bouton pour télécharger le fichier complet. Voir
-[Journal d'activité](Journal-Activite) pour le détail.
+seule de qui a fait quoi et quand : connexions à l'administration (réussies
+**et** ratées), réinitialisations de l'accès bénévole, imports de catalogue,
+sauvegardes restaurées, modules activés ou désactivés, annonces de l'écran
+de salle, clôture de fin d'événement. Filtrable par module, type de
+visiteur, action, appareil ou période, avec un bouton pour télécharger le
+fichier complet.
+
+Les prêts, les tournois et le planning n'y figurent pas encore — ils
+laissent déjà une trace dans leurs propres écrans. Voir
+[Journal d'activité](Journal-Activite) pour la liste exacte de ce qui est
+enregistré, et pour ce qui n'y sera jamais (aucun numéro de pochette, aucun
+pseudo, aucun code personnel).
+
+> Une connexion administrateur **ratée** apparaît en orange dans ce journal.
+> C'est le seul endroit où une tentative d'intrusion se voit : quelques
+> lignes de ce type à la suite, à une heure où personne du bureau ne
+> travaillait, méritent qu'on change le mot de passe administrateur.
 
 ## Clôture de fin d'événement
 
