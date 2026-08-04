@@ -88,6 +88,18 @@ Pour limiter les conséquences de cette rupture :
 - une courte note d'information accompagne le formulaire de collecte, pour
   que chaque bénévole sache ce qui est enregistré et pour quelle durée.
 
+## Le journal d'activité : l'action, jamais la personne
+
+Le [journal d'activité](Journal-Activite) enregistre, côté serveur, les
+gestes d'administration et les actions sur les prêts, les tournois, le
+programme et le planning — mais uniquement **ce qui a été fait**, jamais
+**qui l'a fait nominativement** ni **quel secret y était attaché**. Il ne
+contient jamais : le numéro de pochette, un pseudo de tournoi, un nom
+d'équipe, un nom de bénévole du planning, un code personnel (désinscription,
+modification), le jeton bénévole, le mot de passe administrateur, ni aucune
+adresse internet. Seul l'identifiant d'appareil (voir plus haut) permet de
+distinguer deux appareils entre eux, sans jamais les nommer.
+
 ## Résumé par module
 
 | Module | Donnée personnelle stockée ? |
@@ -98,6 +110,7 @@ Pour limiter les conséquences de cette rupture :
 | [Planning bénévole](Module-Planning) | Oui — nom, contact, disponibilités, affectations, dans une base séparée et purgeable |
 | [Statistiques](Module-Statistiques) | Aucune — agrégats calculés sur l'historique anonyme des prêts |
 | [Écran de salle](Module-Ecran-Salle) | Aucune — le numéro de pochette n'y est jamais affiché |
+| [Journal d'activité](Journal-Activite) | Aucune — l'action et son objet (nom de jeu, de tournoi…), jamais un pseudo, un nom de bénévole ou un secret |
 
 ## Ce que l'application ne fait jamais
 
@@ -115,3 +128,5 @@ Pour limiter les conséquences de cette rupture :
   bénévoles, qui ne repose pas non plus sur des données personnelles.
 - [Module Planning bénévole](Module-Planning) pour le détail du seul
   module concerné par une véritable collecte de données personnelles.
+- [Journal d'activité](Journal-Activite) pour le détail de ce qui y est
+  enregistré, module par module.

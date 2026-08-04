@@ -95,6 +95,13 @@ que si plus aucun élément n'y est rattaché.
   depuis la liste de gestion, reprend ce mode d'emploi directement dans
   l'application.
 
+## Suivi dans le journal d'activité
+
+Création, modification, suppression et changement d'état d'un élément, ainsi
+que la création/modification/suppression d'un type, laissent une ligne dans
+le [journal d'activité](Journal-Activite), avec l'intitulé de l'élément (ou
+le nom du type) concerné.
+
 ## Voir aussi
 
 - [Module Tournois](Module-Tournois) — le pendant « avec inscriptions et

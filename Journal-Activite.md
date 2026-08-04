@@ -40,9 +40,12 @@ Chaque ligne porte :
 
 ## Quelles actions sont enregistrées
 
-Aujourd'hui, le journal enregistre les gestes d'**administration et de
-configuration** — c'est-à-dire précisément ceux dont l'application ne
-gardait aucune trace jusqu'ici :
+Le journal enregistre les gestes d'**administration et de configuration**
+(ceux dont l'application ne gardait aucune trace avant ce journal), ceux des
+modules **tournois, programme et planning** (dont seul l'état final était
+gardé jusque-là, jamais l'historique des changements), et ceux du **prêt**
+(en plus des statistiques, qui gardent tout l'historique mais pas le nom du
+jeu ni les échecs) :
 
 | Ce qui est enregistré | Exemples de lignes |
 |---|---|
@@ -56,15 +59,11 @@ gardait aucune trace jusqu'ici :
 | Rangement | changement de contexte, de visibilité, affectation d'emplacement en lot |
 | Écran de salle | « annonce posée », « annonce effacée » |
 | Date de l'événement | la nouvelle date, ou « effacée » |
-| Planning | purge d'une édition (le nom de l'édition, jamais celui d'un bénévole) |
+| **Tournois** | création, modification, suppression, changement d'état, lancement (avec le mode choisi), saisie de résultats, ajout/retrait d'un participant, ouverture groupée des tournois du jour — **jamais un pseudo ni un nom d'équipe**, seulement le nom du tournoi |
+| **Programme du week-end** | création, modification, suppression, changement d'état d'un élément ; création/modification/suppression d'un type |
+| **Planning** | purge d'une édition (le nom de l'édition, jamais celui d'un bénévole), fermeture du questionnaire, publication, préremplissage, modification manuelle d'une case — **jamais un nom de bénévole**, seulement le poste et le créneau concernés |
+| **Prêts** | prêt, retour, re-prêt, sortie pour un tournoi — avec le **nom du jeu** (que la table des prêts ne garde pas), et surtout les **échecs** : « déjà sorti », « déjà disponible », un conflit d'accès simultané (« occupé ») — c'est un bénévole qui a vu un message inattendu, exactement ce qu'on cherche après coup |
 | Mode formation | réinitialisation des données de démonstration |
-
-**Ce qui n'y figure pas encore** : les prêts et les retours, les actions sur
-les tournois et sur le programme, la saisie du planning. Ces gestes-là
-laissent déjà une trace ailleurs — les prêts dans les statistiques, les
-tournois et le planning dans leurs propres écrans — et rejoindront le
-journal plus tard. Il ne faut donc pas s'étonner de ne pas y voir défiler
-les prêts d'une journée d'événement.
 
 Les **consultations ne sont jamais enregistrées** : personne ne saura qui a
 regardé le catalogue, une fiche de jeu ou la page d'un tournoi. Un journal
@@ -118,11 +117,11 @@ une erreur : soit l'application vient d'être installée ou relancée, soit
 aucune action n'a encore eu lieu depuis. Rien à faire, la première action
 enregistrée fera apparaître la première ligne.
 
-**Je ne vois aucun prêt alors que la journée a été chargée** — c'est
-normal : les prêts et les retours ne sont pas encore enregistrés dans ce
-journal (voir « Quelles actions sont enregistrées » plus haut). Pour eux,
-la référence reste [Module Statistiques](Module-Statistiques), qui garde
-tout l'historique et permet de filtrer par période.
+**Je ne vois aucun prêt alors que la journée a été chargée** — vérifiez le
+filtre de module (« pret ») et la période choisie ; le journal ne montre que
+les dernières lignes du fichier courant (voir « Filtrer et rechercher »
+plus haut). Pour l'historique complet des prêts, quelle que soit son
+ancienneté, la référence reste [Module Statistiques](Module-Statistiques).
 
 **Une ligne semble manquante ou incomplète** — ce journal est un
 complément, pas la source de vérité : les statistiques de prêt (voir

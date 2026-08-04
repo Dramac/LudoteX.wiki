@@ -196,6 +196,15 @@ question : **y a-t-il des inscriptions et un classement ?**
 En cas d'hésitation (une initiation où l'on peut réserver sa place, par
 exemple), le tournoi est le seul des deux à savoir gérer des inscriptions.
 
+## Suivi dans le journal d'activité
+
+Création, modification, suppression, changements d'état, lancement (avec le
+mode choisi), saisie de résultats, ajout et retrait manuel d'un participant,
+ouverture groupée des tournois du jour : chacun de ces gestes bénévole
+laisse une ligne dans le [journal d'activité](Journal-Activite), avec le nom
+du tournoi. **Jamais un pseudo ni un nom d'équipe** : cette information ne
+vit que dans le module tournois lui-même.
+
 ## Voir aussi
 
 - [Module Programme](Module-Programme) pour tout ce qui se passe **sans**
@@ -205,3 +214,5 @@ exemple), le tournoi est le seul des deux à savoir gérer des inscriptions.
 - [Fonctionnalités](Fonctionnalites) pour rendre le module tournois
   visible uniquement aux bénévoles (par exemple hors période d'événement).
 - [RGPD](Rgpd) pour le détail des données liées à l'inscription.
+- [Journal d'activité](Journal-Activite) pour l'historique des actions
+  bénévole sur les tournois.

@@ -137,9 +137,21 @@ affectations) peuvent être **purgées** depuis l'espace administrateur — gest
 recommandé pour respecter la finalité limitée de ces données personnelles
 (voir [RGPD](Rgpd)).
 
+## Suivi dans le journal d'activité
+
+La fermeture du questionnaire, la génération (préremplissage) du planning,
+sa publication et toute modification manuelle d'une case (ajout, retrait,
+remplacement, verrouillage) laissent une ligne dans le [journal
+d'activité](Journal-Activite). Ces lignes portent l'édition, le poste ou le
+créneau concernés — **jamais un nom de bénévole** : cette information reste
+propre à la base du planning, qui a sa propre purge RGPD (voir plus haut).
+La purge d'une édition, elle, y figure déjà avec le nom de l'édition.
+
 ## Voir aussi
 
 - [Fonctionnalités](Fonctionnalites) pour rendre ce module visible
   uniquement pendant la période de préparation de l'événement.
 - [RGPD](Rgpd) pour la nuance importante entre ce module et le reste de
   l'application côté données personnelles.
+- [Journal d'activité](Journal-Activite) pour l'historique des actions
+  d'administration sur le planning.

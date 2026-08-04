@@ -156,6 +156,17 @@ flowchart LR
 Aucun nom, aucune coordonnée, aucune information sur la personne qui
 emprunte n'est enregistrée. Voir [RGPD](Rgpd) pour le détail complet.
 
+## Suivi dans le journal d'activité
+
+Chaque prêt, retour, re-prêt et sortie pour un tournoi laisse une ligne dans
+le [journal d'activité](Journal-Activite), avec le **nom du jeu** (jamais le
+numéro de pochette). Les **échecs** aussi : « déjà sorti », « déjà
+disponible », ou un conflit d'accès simultané (« occupé », si deux
+bénévoles scannent la même boîte au même instant) — c'est justement le
+genre d'incident qu'on cherche à comprendre après coup. Ce journal
+complète les statistiques (qui gardent tout l'historique des prêts), il ne
+les remplace pas.
+
 ## Pour les bénévoles au quotidien
 
 Voir le [Guide bénévole](Guide-Benevole) pour le mode d'emploi pas à pas
