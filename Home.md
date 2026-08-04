@@ -52,6 +52,7 @@ Cherchez ce que vous voulez faire, pas le nom du module qui le fait :
 | comprendre un mot du produit | [Glossaire](Glossaire) |
 | activer l'accès des bénévoles ou changer le lien | [Accès et jeton](Acces-et-Token) |
 | importer le catalogue ou imprimer des étiquettes | [Guide administrateur](Guide-Admin) |
+| comprendre ce qui s'est passé (qui a fait quoi, quand) | [Journal d'activité](Journal-Activite) |
 | organiser un tournoi et suivre les scores | [Module Tournois](Module-Tournois) |
 | saisir une animation, un atelier ou un temps fort | [Module Programme](Module-Programme) |
 | répartir les bénévoles sur les créneaux | [Module Planning bénévole](Module-Planning) |
@@ -93,6 +94,8 @@ Cherchez ce que vous voulez faire, pas le nom du module qui le fait :
 ### Accès et réglages
 - [Accès et jeton](Acces-et-Token) — la page à lire pour comprendre qui
   peut voir quoi, et comment distribuer les accès.
+- [Journal d'activité](Journal-Activite) — l'historique de qui a fait quoi,
+  et quand, pour comprendre ce qui s'est passé en cas de doute.
 - [Fonctionnalités (visibilité des modules)](Fonctionnalites) — rendre un
   module visible, réservé aux bénévoles, accessible en coulisse, ou
   totalement désactivé.

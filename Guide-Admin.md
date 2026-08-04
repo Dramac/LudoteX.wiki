@@ -165,6 +165,15 @@ de vérifier ou de mettre en place ce réglage — la marche à suivre exacte
 est détaillée dans [Déploiement](Deploiement), section « Sauvegarde de
 la base de données ».
 
+## Le journal d'activité
+
+Depuis « Journal d'activité » (`/admin/journal`), un historique en lecture
+seule de qui a fait quoi et quand : connexions, changements de réglages,
+imports, prêts et retours, actions sur les tournois et le planning.
+Filtrable par module, type de visiteur, action, appareil ou période, avec un
+bouton pour télécharger le fichier complet. Voir
+[Journal d'activité](Journal-Activite) pour le détail.
+
 ## Clôture de fin d'événement
 
 Une fois l'événement terminé, le bouton **« Clôturer tous les prêts en
@@ -189,6 +198,7 @@ directement depuis le tableau de bord admin.
 
 - [Accès et jeton](Acces-et-Token)
 - [Fonctionnalités](Fonctionnalites)
+- [Journal d'activité](Journal-Activite)
 - [Mode formation](Mode-Formation) pour former de nouveaux bénévoles sans
   risque avant l'événement.
 - [Déploiement](Deploiement) pour la mise en production initiale et le

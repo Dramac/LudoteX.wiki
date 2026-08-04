@@ -68,9 +68,15 @@ Le changement est immédiat pour tous les visiteurs.
 | [Écran de salle](Module-Ecran-Salle) | Oui |
 | À propos | Oui |
 
+Le [journal d'activité](Journal-Activite) n'apparaît pas dans cette liste :
+ce n'est pas un module public que l'on montre ou cache, mais un outil
+d'administration toujours disponible depuis `/admin`.
+
 ## Voir aussi
 
 - [Accès et jeton](Acces-et-Token) — l'autre grand système de
   permissions de l'application, à ne pas confondre avec celui-ci : le
   jeton distingue *visiteur* et *bénévole* de façon globale, tandis que
   cette page de réglages ajuste la visibilité *module par module*.
+- [Journal d'activité](Journal-Activite) — pour savoir qui a changé quoi,
+  et quand.

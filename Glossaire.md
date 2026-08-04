@@ -70,6 +70,15 @@ d'activation**.
 
 Voir aussi : [Accès et jeton](Acces-et-Token).
 
+### Journal d'activité
+
+L'historique en lecture seule de qui a fait quoi, et quand : connexions,
+changements de réglages, prêts, retours, actions sur les tournois et le
+planning. Il ne montre que l'**action**, jamais le numéro de pochette, un
+pseudo, un code personnel ou un mot de passe.
+
+Voir aussi : [Journal d'activité](Journal-Activite).
+
 ### Lieu
 
 L'endroit **où se tient un tournoi** (la table, le stand). Le champ à l'écran
