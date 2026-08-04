@@ -55,6 +55,12 @@ Autoriser l'accès à la caméra si le navigateur le demande (une seule fois
 par session). Viser le QR code collé sur la boîte du jeu : la page s'ouvre
 alors automatiquement sur l'écran de prêt/retour de ce jeu précis.
 
+Tout en bas de cet écran figure l'**identifiant de votre appareil**, six
+caractères du genre `3F1A9C`. Il ne sert qu'en cas de dépannage : si
+quelqu'un du bureau vous le demande, lisez-le-lui. Il désigne le téléphone,
+pas vous — l'application ne sait pas à qui il appartient, et c'est vous
+seul qui faites le lien en le donnant.
+
 Si la caméra ne fonctionne pas sur un téléphone particulier : utiliser
 l'appareil photo natif du téléphone pour scanner le même QR code, puis
 ouvrir le lien obtenu. Celui-ci mène à la **fiche publique** du jeu ; y

@@ -23,6 +23,35 @@ l'événement ne contiennent donc plus aucun numéro. Cette propriété place le
 prêt **hors du champ d'application du RGPD**, et c'est une caractéristique
 que toute évolution future du projet s'efforce de préserver.
 
+## Les appareils bénévoles : un identifiant, pas une identité
+
+Quand un bénévole ouvre son lien d'activation, ou qu'un administrateur se
+connecte, l'application dépose sur l'appareil **six caractères tirés au
+hasard** (par exemple `3F1A9C`) et les conserve dans la base du prêt, avec
+la date d'activation et la date de fin de validité.
+
+Ce que cette liste permet : savoir **combien** de téléphones ont activé
+l'accès, et depuis quand. Ce qu'elle ne permet pas : savoir **qui** les
+tient. L'identifiant est tiré au hasard, n'est rattaché à aucun nom, aucun
+numéro de téléphone et aucune adresse internet, et ne peut être recoupé
+avec rien d'autre dans l'application. La phrase « zéro donnée personnelle »
+du module Prêt reste donc vraie.
+
+Trois précisions honnêtes :
+
+- **Aucun identifiant n'est déposé pour le public.** Une personne qui
+  consulte le catalogue ou s'inscrit à un tournoi ne reçoit rien. Seules les
+  personnes qui *écrivent* (bénévoles, administrateurs) en reçoivent un.
+- **Ce registre est conservé et sauvegardé**, contrairement au numéro de
+  pochette qui, lui, est effacé au retour. Les lignes de **plus d'un an**
+  sont supprimées automatiquement à la clôture de fin d'événement.
+- **Le libellé est le seul endroit où une donnée personnelle pourrait
+  entrer.** L'administration peut nommer un appareil pour s'y retrouver :
+  ce libellé doit désigner un **poste** (« comptoir 2 »), jamais une
+  personne. Y écrire un prénom ferait entrer volontairement un nom dans une
+  base qui n'en contient aucun — voir
+  [Accès et jeton](Acces-et-Token).
+
 ## Le module Tournois : un compromis minimal
 
 Le [module Tournois](Module-Tournois) demande, à l'inscription, un
@@ -64,6 +93,7 @@ Pour limiter les conséquences de cette rupture :
 | Module | Donnée personnelle stockée ? |
 |---|---|
 | [Prêt](Module-Pret) (catalogue, scan, prêt/retour) | **Aucune** — seul un numéro de pochette relie un prêt à une pièce d'identité, jamais enregistrée ; ce numéro est effacé dès le prêt terminé |
+| Appareils bénévoles ([Accès et jeton](Acces-et-Token)) | **Aucune** — six caractères tirés au hasard, rattachés à aucun nom ; purgés au bout d'un an |
 | [Tournois](Module-Tournois) | Un pseudo (au choix du participant) ; aucun e-mail n'est demandé |
 | [Planning bénévole](Module-Planning) | Oui — nom, contact, disponibilités, affectations, dans une base séparée et purgeable |
 | [Statistiques](Module-Statistiques) | Aucune — agrégats calculés sur l'historique anonyme des prêts |

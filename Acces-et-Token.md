@@ -120,6 +120,74 @@ le mécanisme de sécurité principal : un ancien bénévole qui ne participe
 plus perd son accès automatiquement, sans qu'il faille le révoquer un par
 un.
 
+## La liste des appareils
+
+Sur la même page `/admin` → « Accès bénévole », sous le lien d'activation,
+figure la liste des **appareils** qui s'en sont servis. Chacun y est
+désigné par six caractères tirés au hasard, du genre `3F1A9C`.
+
+En haut de la liste, un compteur : **« 12 appareils bénévoles actifs »**.
+C'est l'information la plus utile le jour de l'événement — elle dit combien
+de téléphones ont réellement ouvert le lien, ce qu'aucun autre écran ne
+savait indiquer jusqu'ici.
+
+### Ce que cet identifiant dit — et ne dit pas
+
+Il dit **« c'est le même téléphone »**. Il ne dit jamais **« c'est le
+téléphone de Marie »** : il est tiré au hasard au moment de l'activation et
+n'est rattaché à rien — ni à un nom, ni à un numéro, ni à une adresse
+internet. L'application est incapable de faire ce rapprochement, et c'est
+voulu (voir [RGPD](Rgpd)).
+
+Le seul moyen de savoir à qui appartient un appareil est de **le lui
+demander** : chaque bénévole peut lire son propre identifiant en bas de son
+écran **Scanner un jeu**. C'est une démarche volontaire, de personne à
+personne.
+
+### Nommer un appareil
+
+Le champ **Libellé** permet d'écrire à côté d'un identifiant ce qu'il
+désigne, pour s'y retrouver d'un coup d'œil : « comptoir 2 », « accueil »,
+« table tournois ».
+
+> ⚠️ Ce libellé désigne un **poste**, jamais une **personne**. Écrire
+> « téléphone de Marie » ferait entrer un nom dans une base qui n'en
+> contient aucun, et défairait en une frappe le raisonnement décrit dans la
+> page [RGPD](Rgpd). Les appareils sont partagés et l'application n'a pas
+> besoin de savoir qui les tient.
+
+### Appareils périmés
+
+Sous la liste, un volet repliable regroupe les appareils qui ne peuvent
+plus rien enregistrer, avec la raison :
+
+| Mention | Ce qui s'est passé |
+|---|---|
+| **Validité dépassée** | La date de fin de validité du jeton est passée pour cet appareil |
+| **Jeton renouvelé depuis** | Le jeton a été réinitialisé : cet appareil a été activé avec l'ancien |
+| **Session fermée** | Poste d'administration dont la session est terminée (déconnexion, ou redémarrage de l'application) |
+
+Rien à faire de votre côté : un appareil périmé redevient actif dès que la
+personne rouvre le lien d'activation.
+
+### Pourquoi on ne peut pas couper un seul appareil
+
+C'est la limite à connaître : **il n'existe aucun bouton pour retirer
+l'accès à un appareil en particulier**, et ce n'est pas un oubli.
+
+Tous les bénévoles partagent le même jeton. L'application vérifie
+simplement que le téléphone présente **le jeton en vigueur** — elle ne
+tient pas de liste d'autorisations individuelles, donc il n'y a rien à
+retirer à quelqu'un en particulier.
+
+Le seul geste possible est de **réinitialiser le jeton**, ce qui
+déconnecte **tous** les téléphones d'un coup : chacun devra rouvrir le
+nouveau lien. C'est brutal, mais c'est le seul levier réel — et c'est aussi
+exactement ce que fait la rotation annuelle.
+
+Si vous voulez seulement dépanner **une** personne, ne réinitialisez pas :
+renvoyez-lui le lien d'activation existant, il lui suffit de l'ouvrir.
+
 ## Limitation de débit
 
 Pour se protéger contre une tentative de deviner le jeton ou le mot de
@@ -134,6 +202,8 @@ suffisamment long pour ne pas être devinable.
   mot de passe), à la mesure de la confiance faite aux bénévoles.
 - Le jeton se **distribue par lien**, se **renouvelle chaque année**, et
   **expire tout seul** au bout d'une semaine par défaut.
+- La liste des appareils dit **combien** de téléphones sont actifs, jamais
+  **qui** les tient — et on ne peut pas en couper un seul.
 - Le mot de passe administrateur reste entre les mains d'un nombre
   restreint de personnes du bureau.
 
