@@ -131,6 +131,15 @@ C'est l'information la plus utile le jour de l'événement — elle dit combien
 de téléphones ont réellement ouvert le lien, ce qu'aucun autre écran ne
 savait indiquer jusqu'ici.
 
+### Un appareil peut être à la fois bénévole et administration
+
+Le téléphone d'un membre du bureau qui a d'abord ouvert le lien d'activation
+bénévole, puis s'est connecté en administration, apparaît avec **les deux
+badges** dans la colonne « Rôle » : `Bénévole` et `Administration`. C'est le
+même appareil, avec ses deux accès actifs en même temps — il compte alors
+dans le total des « appareils bénévoles actifs » ci-dessus, en plus d'être
+connecté au tableau de bord.
+
 ### La colonne « Dernière activité »
 
 Chaque ligne indique quand cet appareil a servi pour la dernière fois. Cette
