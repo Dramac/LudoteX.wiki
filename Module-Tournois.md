@@ -153,10 +153,16 @@ exemple « 2-1 ») apparaît sur la page de suivi public.
 
 ## Écrans bénévole
 
-- **Créer / éditer un tournoi** : nom, jeu (texte libre), date et heure,
-  durée approximative, nombre de places, lieu, indication d'âge
-  libre (ex. « 10+ », « tout public »), et si l'inscription en ligne est
-  ouverte.
+- **Créer / éditer un tournoi** : **Nom du jeu** (seul champ obligatoire),
+  **Titre spécifique du tournoi** (facultatif), date et heure, durée
+  approximative, nombre de places, lieu, indication d'âge libre (ex. « 10+ »,
+  « tout public »), et si l'inscription en ligne est ouverte.
+
+  Le titre affiché partout est le **nom du jeu**, sauf si un titre spécifique
+  est saisi — utile pour « Coupe des familles », « Grand défi du dimanche » ou
+  un tournoi qui mêle plusieurs jeux. Inutile d'écrire « Tournoi » ni le mode
+  de scoring dans ce titre : les écrans indiquent déjà qu'il s'agit d'un
+  tournoi, dans quel état il se trouve et comment il est compté.
 - **Gérer les participants** : ajout ou retrait manuel, en plus des
   inscriptions faites par le public lui-même.
 - **Lancer le tournoi** : choix du mode de scoring (et de l'option BO3).
