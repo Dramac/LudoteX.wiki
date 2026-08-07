@@ -147,6 +147,30 @@ créneau concernés — **jamais un nom de bénévole** : cette information rest
 propre à la base du planning, qui a sa propre purge RGPD (voir plus haut).
 La purge d'une édition, elle, y figure déjà avec le nom de l'édition.
 
+## Si ça ne marche pas
+
+**Un envoi n'a pas été accepté.** Le formulaire revient **avec la saisie
+intacte**, accompagné d'un message qui dit ce qui manque — le plus souvent le
+**nom (ou pseudo)**, seul champ obligatoire. Il suffit de compléter et de
+renvoyer : rien n'est à retaper.
+
+**« La collecte est fermée pour cet événement. »** Le bureau a fermé le
+questionnaire pendant que la page était ouverte. Les réponses déjà envoyées
+sont conservées ; celle-ci ne peut plus l'être. Le bouton **↩ Rouvrir la
+collecte**, sur l'écran d'administration de l'édition, permet de la rouvrir.
+
+**Un bénévole a perdu son code personnel.** Il n'existe aucun moyen de le lui
+renvoyer. Qu'il remplisse simplement le formulaire à nouveau : une nouvelle
+réponse est créée, avec un nouveau code. Attention, l'ancienne réponse reste
+en place et **l'application ne permet pas aujourd'hui de la supprimer** : la
+personne apparaît donc deux fois dans la liste des bénévoles. Ne lui affectez
+de créneaux que sur une seule des deux, et sachez que la purge de fin
+d'événement effacera les deux.
+
+**Le message « plusieurs personnes répondaient exactement en même temps ».**
+Très rare, et sans gravité : rien n'a été perdu, la saisie est encore à
+l'écran. Il suffit d'appuyer de nouveau sur **Envoyer mes souhaits**.
+
 ## Voir aussi
 
 - [Fonctionnalités](Fonctionnalites) pour rendre ce module visible
