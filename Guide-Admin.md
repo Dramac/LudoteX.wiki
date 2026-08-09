@@ -95,8 +95,8 @@ poser une fois, en début de préparation.
 
 Le **nom de l'événement** — « Festival du Jeu 2026 », « Week-end ludique de
 printemps » — est rappelé aux visiteurs sur la page d'accueil, le programme
-et les tournois, et il sert de titre à l'écran de salle tant qu'aucun titre
-propre n'y est saisi. 80 caractères au plus. **Laissé vide, il n'apparaît
+et les tournois, et il **titre l'écran de salle** projeté en salle.
+80 caractères au plus. **Laissé vide, il n'apparaît
 nulle part** : les pages restent exactement telles qu'elles étaient, sans
 mention d'un nom manquant.
 
@@ -113,10 +113,10 @@ en cours : écran de salle, types de programme, planning bénévole.
 
 ## L'écran de salle
 
-Depuis « Écran de salle », personnaliser le titre affiché en haut du
-[tableau de bord `/live`](Module-Ecran-Salle). Laissé vide, l'écran affiche
-le nom de l'événement s'il est renseigné, et à défaut le nom de
-l'association.
+Depuis « Écran de salle », régler l'**annonce** du moment et les **panneaux**
+affichés sur le [tableau de bord `/live`](Module-Ecran-Salle). Le titre, lui,
+ne se règle pas ici : c'est le nom de l'événement (la page le rappelle et
+renvoie vers « Gestion de l'événement »).
 
 ## Fonctionnalités (visibilité des modules)
 

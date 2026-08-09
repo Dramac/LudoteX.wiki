@@ -70,22 +70,18 @@ recommandé pour ce module en pratique : on ouvre l'écran de salle sur le
 projecteur via son adresse directe, sans polluer la navigation des
 visiteurs ordinaires avec un lien qui ne les concerne pas.
 
-## Personnaliser le titre affiché
+## Le titre affiché
 
-Le titre affiché en haut de l'écran de salle peut être modifié depuis
-`/admin` → « Écran de salle » (voir [Guide administrateur](Guide-Admin)).
+Le texte affiché en haut de l'écran de salle est le **nom de l'événement**,
+saisi dans `/admin` → **Gestion de l'événement** (voir
+[Guide administrateur](Guide-Admin)) — par exemple « Festival du Jeu 2026 ».
+Tant qu'aucun nom n'est renseigné, c'est le **nom de l'association** qui
+s'affiche.
 
-Laissé vide, ce titre n'est pas perdu pour autant : l'écran affiche alors, dans
-l'ordre,
-
-1. le **nom de l'événement** s'il est renseigné dans `/admin` → « Gestion de
-   l'événement » — par exemple « Festival du Jeu 2026 » ;
-2. à défaut, le **nom de l'association**.
-
-Autrement dit : renseigner une fois le nom de l'événement suffit à le voir
-s'afficher en salle, sans avoir à le retaper ici. Le titre saisi sur cette
-page l'emporte toujours — c'est le moyen d'écrire sur l'écran quelque chose
-que ni l'un ni l'autre ne dit.
+Il n'y a **rien à saisir sur la page « Écran de salle »** pour cela : elle se
+contente de rappeler le titre en vigueur, avec un lien pour aller le changer
+au bon endroit. Le nom de l'événement se règle une fois et sert partout — en
+salle, mais aussi sur la page d'accueil, le programme et les tournois.
 
 ## Choisir les panneaux affichés
 
