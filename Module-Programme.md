@@ -38,7 +38,9 @@ réinstauré (en brouillon ou publié directement) à tout moment.
 Depuis le menu (visible une fois l'accès bénévole activé), ouvrir
 **Programme**, puis **Gérer le programme**. La liste de gestion regroupe
 tous les éléments, brouillons compris, avec leurs actions directement sur
-chaque ligne : **Modifier**, changer d'état, **Dupliquer**, **Supprimer**.
+chaque ligne : **Modifier**, changer d'état, **Dupliquer**, **Supprimer**, et
+**Page publique** pour vérifier ce que voit le public (un brouillon y affiche
+volontairement une page « introuvable »).
 
 Pour créer un élément, seul l'**intitulé** est obligatoire. Le **type**, la
 **description**, le **lieu**, le **public visé** et la **jauge** (indicative,
@@ -69,14 +71,24 @@ que si plus aucun élément n'y est rattaché.
 
 - **Page `/programme`** : la grille horaire du week-end (éléments publiés
   uniquement), filtrable par **jour** et par **type**, avec des puces pour
-  retirer un filtre en un tap.
+  retirer un filtre en un tap. Chaque case de la grille est un lien vers la
+  page de l'élément.
 - **Page d'accueil** : les prochaines animations et tournois qui commencent
-  dans l'heure apparaissent ensemble, sans distinction de nature.
+  dans l'heure apparaissent ensemble, sans distinction de nature, et sont
+  cliquables au même titre.
 - **Écran de salle** : une colonne dédiée aux animations, en plus de celle
-  des tournois.
-- **Ajouter à mon agenda** : chaque élément du programme peut être ajouté à
-  l'agenda personnel au format standard (`.ics`), sans aucune donnée
-  personnelle transmise.
+  des tournois (lecture seule, rien n'y est cliquable — c'est un écran
+  projeté).
+- **Page d'un élément** (`/programme/<id>`) : intitulé, type, horaire, lieu,
+  public visé, jauge indicative et description, avec le bouton **« Ajouter à
+  mon agenda »**. Un élément **annulé** reste accessible avec un bandeau
+  « Annulé » — une personne qui a le lien ou l'a déjà mis à son agenda
+  apprend l'annulation au lieu de tomber sur une page introuvable. Un
+  **brouillon**, en revanche, n'y est jamais accessible (page « introuvable »,
+  comme un identifiant qui n'existe pas).
+- **Ajouter à mon agenda** : depuis la page de l'élément, ajout à l'agenda
+  personnel au format standard (`.ics`), sans aucune donnée personnelle
+  transmise.
 
 ## Si ça ne marche pas
 
