@@ -7,20 +7,44 @@ de ce qui se passe, sans qu'aucune action n'y soit possible : c'est un
 
 ## Ce qu'affiche l'écran
 
-- Le nombre de jeux **sortis** / **disponibles** / au total.
-- Le nombre de **tournois en cours**, avec leur nom et leur mode de jeu.
-- Les **tournois à venir** dans les deux prochaines heures, avec leur
-  horaire et le nombre de places restantes.
+L'écran est organisé en deux bandes, pensées pour un téléviseur 16/9 ou
+16/10 lu à distance :
+
+- **en haut**, le bandeau d'annonce et les chiffres à gauche, le flux des
+  prêts et retours à droite ;
+- **en bas**, qui occupe les deux tiers de la hauteur, les tournois à gauche
+  et les animations à droite.
+
+Dans le détail :
+
+- Le nombre de jeux **sortis** / **disponibles** / au total, et le nombre de
+  **tournois en cours**.
+- Les **tournois en cours**, avec leur nom, leur lieu et le nombre de
+  joueurs.
+- Les **tournois à venir** dans les deux prochaines heures : l'horaire en
+  gros à gauche, puis le nom, le lieu et les places — par exemple
+  « 4 places libres / 12 », ou **complet**, ou **inscriptions ouvertes**
+  pour un tournoi sans nombre de places fixé. Le prochain est mis en avant
+  et porte le délai (« dans 12 min »).
 - Les **animations à venir** dans les deux prochaines heures (voir
   [Module Programme](Module-Programme)) : ateliers, initiations, temps
-  forts. Une animation **annulée** reste affichée pendant son créneau, barrée
-  et marquée « ANNULÉ » — des visiteurs l'attendent, mieux vaut l'annoncer
-  que la faire disparaître sans explication.
-- Un **flux des 10 derniers mouvements** (prêts et retours), avec le nom du
-  jeu, l'heure, et si c'était un prêt public ou une sortie pour un tournoi.
+  forts, présentés de la même façon. Une animation **annulée** reste
+  affichée pendant son créneau, barrée et marquée « annulé » — des visiteurs
+  l'attendent, mieux vaut l'annoncer que la faire disparaître sans
+  explication.
+- Un **flux des derniers mouvements** (prêts et retours), avec le nom du
+  jeu, l'heure, et une pastille de couleur : orange pour une sortie, vert
+  pour un retour.
 
-Les colonnes s'adaptent d'elles-mêmes : une colonne sans rien à montrer
-laisse sa place aux autres, plutôt que d'afficher un panneau vide.
+Les panneaux s'adaptent d'eux-mêmes : un panneau sans rien à montrer laisse
+sa place aux autres, plutôt que d'afficher un cadre vide.
+
+Quand une liste est plus longue que la place disponible, elle se termine par
+**« et 3 autres… »** : l'écran ne fait jamais disparaître des éléments sans
+le dire. Si cette mention apparaît souvent sur les tournois ou les
+animations, c'est le signe qu'il y a beaucoup à annoncer — vous pouvez
+libérer de la place en décochant un panneau dont vous n'avez pas besoin
+(voir « Choisir les panneaux affichés » plus bas).
 
 La page se rafraîchit toute seule environ toutes les 10 secondes, sans
 jamais recharger entièrement l'écran (pas de clignotement gênant sur un
@@ -101,6 +125,30 @@ salle, pour vérifier d'un coup d'œil sans avoir à ouvrir `/live` à côté.
 2. Ouvrir un navigateur en plein écran sur l'adresse `/live`.
 3. Laisser tourner : la page se met à jour toute seule pendant toute la
    durée de l'événement, sans autre intervention.
+
+La page ne comporte **aucun bouton** : c'est voulu, personne ne clique sur
+un téléviseur et chaque élément d'interface prend de la place sur
+l'affichage. Pour revenir au reste de l'application, taper l'adresse du site
+dans la barre du navigateur.
+
+## Si ça ne marche pas
+
+- **L'écran semble figé.** Un point vert clignote à côté de l'heure tant que
+  les données arrivent. S'il devient rouge et que la mention « hors ligne »
+  apparaît, c'est que la page n'arrive plus à joindre le site : vérifier la
+  connexion de l'ordinateur relié à l'écran. L'heure, elle, continue de
+  tourner dans tous les cas.
+- **Le texte est trop petit ou trop grand.** La taille s'adapte à l'écran :
+  mettre le navigateur en **plein écran** (touche F11 sur un PC) donne le
+  résultat prévu. Dans une fenêtre réduite, tout est proportionnellement
+  plus petit.
+- **Les bords sont rognés.** Certains téléviseurs coupent quelques pour cent
+  de l'image. L'écran garde une marge pour cela ; si le problème persiste,
+  chercher un réglage d'image du téléviseur nommé « Ajusté à l'écran »,
+  « Just scan » ou « 1:1 ».
+- **Un panneau attendu n'apparaît pas.** Soit il est décoché dans `/admin` →
+  « Écran de salle », soit son module est désactivé dans « Fonctionnalités »
+  (le module l'emporte toujours), soit il n'a rien à afficher.
 
 ## Voir aussi
 
