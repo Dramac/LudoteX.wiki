@@ -148,7 +148,8 @@ Elle regroupe cinq blocs :
   déjà expiré (voir [Accès et jeton](Acces-et-Token)).
 - **Version déployée** — le numéro de version du code actuellement en
   ligne, utile en cas de contact avec la personne qui développe
-  l'application.
+  l'application. Ce même numéro est rappelé **en bas de chaque page** du
+  site, à côté de la licence : inutile de revenir ici pour le lire.
 
 ### Pourquoi le bloc « Sauvegarde » dit souvent « Aucune sauvegarde trouvée »
 
