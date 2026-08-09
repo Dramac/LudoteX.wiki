@@ -41,6 +41,24 @@ est réservé au rangement.
 
 Voir aussi : [Module Rangement](Module-Rangement).
 
+### Événement (son nom)
+
+Le **nom de l'édition en cours** — « Festival du Jeu 2026 » —, saisi une fois
+par le bureau depuis **Gestion de l'événement**. Il est rappelé aux visiteurs
+sur la page d'accueil, le programme et les tournois, et sert de titre à
+l'écran de salle tant qu'aucun titre propre n'y est saisi.
+
+*Ne pas confondre avec* le **nom de l'association**, qui figure dans le
+bandeau et le pied de page de tout le site : celui-là est fixé à
+l'installation et ne change pas d'une année sur l'autre, là où le nom de
+l'événement change à chaque édition.
+
+Tant qu'il n'est pas renseigné, il n'apparaît nulle part : aucune page
+n'affiche de mention d'un nom manquant.
+
+Voir aussi : [Guide administrateur](Guide-Admin),
+[Écran de salle](Module-Ecran-Salle).
+
 ### Exemplaire
 
 Une **boîte physique** précise, celle qui porte un QR code. Deux boîtes du même

@@ -88,18 +88,35 @@ mécanisme avant de le manipuler.
 Depuis « Mot de passe », il est possible de le changer à tout moment (en
 confirmant l'ancien).
 
-## La date de l'événement
+## Le nom et la date de l'événement
 
-Depuis « Événement » (`/admin/evenement`) : régler la date de début de
-l'événement au format `AAAA-MM-JJ`. Cette date sert notamment à faire
-apparaître, sur la page d'accueil publique, la frise des tournois prévus
-sur les deux jours de l'événement. La laisser vide masque cette frise.
+Depuis **Gestion de l'événement** (`/admin/evenement`), deux réglages à
+poser une fois, en début de préparation.
+
+Le **nom de l'événement** — « Festival du Jeu 2026 », « Week-end ludique de
+printemps » — est rappelé aux visiteurs sur la page d'accueil, le programme
+et les tournois, et il sert de titre à l'écran de salle tant qu'aucun titre
+propre n'y est saisi. 80 caractères au plus. **Laissé vide, il n'apparaît
+nulle part** : les pages restent exactement telles qu'elles étaient, sans
+mention d'un nom manquant.
+
+Ne pas le confondre avec le **nom de l'association**, qui figure dans le
+bandeau et le pied de page de tout le site : celui-là est fixé à
+l'installation et ne change pas d'une année sur l'autre.
+
+La **date de début** de l'événement se saisit au format `AAAA-MM-JJ`. Elle
+fait apparaître, sur la page d'accueil publique, la frise du programme des
+deux jours de l'événement. La laisser vide masque cette frise.
+
+Cette page renvoie aussi vers les autres réglages qui concernent l'édition
+en cours : écran de salle, types de programme, planning bénévole.
 
 ## L'écran de salle
 
 Depuis « Écran de salle », personnaliser le titre affiché en haut du
-[tableau de bord `/live`](Module-Ecran-Salle) (par défaut, le nom de
-l'association).
+[tableau de bord `/live`](Module-Ecran-Salle). Laissé vide, l'écran affiche
+le nom de l'événement s'il est renseigné, et à défaut le nom de
+l'association.
 
 ## Fonctionnalités (visibilité des modules)
 

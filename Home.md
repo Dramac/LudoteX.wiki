@@ -69,7 +69,7 @@ Cherchez ce que vous voulez faire, pas le nom du module qui le fait :
 - [Guide bénévole](Guide-Benevole) — le mode d'emploi du jour J : activer
   son accès, scanner un jeu, gérer un prêt ou un retour.
 - [Guide administrateur](Guide-Admin) — tableau de bord, import du
-  catalogue, étiquettes, jeton, date de l'événement, clôture.
+  catalogue, étiquettes, jeton, nom et date de l'événement, clôture.
 - [Avant, pendant, après](Avant-pendant-apres) — dans quel ordre préparer,
   animer et clore une édition, côté bureau.
 - [FAQ](FAQ) — les questions les plus fréquentes.

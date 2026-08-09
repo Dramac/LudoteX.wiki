@@ -13,7 +13,7 @@ flowchart TD
         A2 --> A3["Ranger les boîtes<br/>contexte LOCAL"]
         A3 --> A4["Ouvrir la collecte<br/>du planning"]
         A4 --> A5["Créer les tournois<br/>et ouvrir les inscriptions"]
-        A5 --> A6["Régler la date de l'événement"]
+        A5 --> A6["Régler le nom et la date de l'événement"]
         A6 --> A7["Générer le jeton bénévole<br/>et le diffuser"]
     end
     AV --> PE
@@ -70,9 +70,12 @@ flowchart TD
    **Gérer le programme**, en préparant les éléments en brouillon puis en les
    publiant quand le déroulé est arrêté — voir
    [Module Programme](Module-Programme).
-7. **Régler la date de l'événement** (`/admin/evenement`) : sans elle, la
-   frise du programme de la page d'accueil ne s'affiche pas du tout — c'est
-   l'oubli le plus courant d'une édition à l'autre.
+7. **Régler le nom et la date de l'événement** (`/admin` → **Gestion de
+   l'événement**) : sans la date, la frise du programme de la page d'accueil
+   ne s'affiche pas du tout — c'est l'oubli le plus courant d'une édition à
+   l'autre. Le nom (« Festival du Jeu 2026 ») est facultatif : renseigné, il
+   est rappelé aux visiteurs sur l'accueil, le programme et les tournois, et
+   sert de titre à l'écran de salle.
 8. **Générer le jeton bénévole et le diffuser** : depuis `/admin/jeton`,
    vérifier que sa date de fin de validité couvre bien tout l'événement —
    voir [Accès et jeton](Acces-et-Token).

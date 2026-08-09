@@ -81,7 +81,7 @@ que si plus aucun élément n'y est rattaché.
 ## Si ça ne marche pas
 
 - **Un élément publié n'apparaît pas sur `/programme`** : vérifier qu'une
-  **date de l'événement** est bien réglée (`/admin` → « Date de
+  **date de l'événement** est bien réglée (`/admin` → « Gestion de
   l'événement ») et que l'élément a bien un **début** renseigné — un
   élément sans date n'apparaît sur aucune des surfaces publiques.
 - **Le type choisi n'apparaît plus dans le formulaire** : il a probablement
