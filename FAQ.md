@@ -35,6 +35,16 @@ précédent n'a pas été enregistré ; utiliser alors le bouton
 un nouveau prêt avec un nouveau numéro de pochette. Voir
 [Module Prêt](Module-Pret) pour le détail de ce mécanisme.
 
+## Une personne rend un jeu et en reprend un autre tout de suite — faut-il lui rendre sa pièce d'identité ?
+
+Non, ce n'est plus nécessaire : sur l'écran du jeu qu'elle rapporte, sous
+**Rendre**, presser **« Rendre et prêter un nouveau jeu sans retour PI »**.
+Un écran caméra s'ouvre pour scanner le nouveau jeu, un écran de
+confirmation affiche les deux jeux avant tout enregistrement, puis le
+résultat rappelle en violet que la pièce d'identité reste en place — elle
+n'a jamais besoin de sortir de sa pochette. Voir
+[Module Prêt](Module-Pret) pour le déroulé complet.
+
 ## Comment réimprimer une étiquette ?
 
 Depuis `/admin` → rechercher le jeu concerné → sa fiche admin propose,

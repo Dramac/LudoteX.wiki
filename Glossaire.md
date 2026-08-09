@@ -129,8 +129,10 @@ Voir aussi : [Mode formation](Mode-Formation).
 Le **casier numéroté** dans lequel on glisse la pièce d'identité de l'emprunteur
 pendant un prêt. C'est ce **numéro** — jamais un nom — qui relie une boîte à la
 personne qui l'a prise. Au retour, la pochette se libère et son numéro peut
-resservir : l'application attribue toujours le plus petit numéro libre, sans
-limite haute.
+resservir : l'application attribue le plus petit numéro libre, sans limite
+haute. Seule exception : un **transfert** (la personne rend un jeu et en
+reprend un autre aussitôt) garde le même numéro, puisque la pièce
+d'identité ne quitte jamais sa pochette.
 
 *Ne pas confondre avec* l'**emplacement** de rangement ni le **lieu** d'un
 tournoi. Par sécurité, le numéro n'apparaît jamais sur un écran public.

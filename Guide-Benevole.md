@@ -10,7 +10,7 @@ flowchart TD
     A["Le bénévole scanne<br/>le QR de la boîte"] --> B{"Que dit<br/>l'écran ?"}
 
     B -->|"Disponible"| C["Bouton unique :<br/>PRÊTER"]
-    B -->|"Déjà sorti"| D["Deux boutons"]
+    B -->|"Déjà sorti"| D["Trois boutons"]
 
     C --> C1["L'appli affiche en grand<br/>le n° de pochette"]
     C1 --> C2["Glisser la pièce d'identité<br/>dans la pochette de ce numéro"]
@@ -18,14 +18,17 @@ flowchart TD
     C --> E["Ou : SORTIR POUR UN TOURNOI<br/>(pas de pièce d'identité,<br/>hors statistiques)"]
 
     D -->|"La personne rapporte le jeu"| F["RENDRE"]
+    D -->|"Elle repart aussitôt<br/>avec un autre jeu"| T["RENDRE ET PRÊTER<br/>SANS RETOUR PI"]
     D -->|"Le jeu était déjà revenu<br/>sans être scanné"| G["LE RE-PRÊTER"]
 
     F --> F1["Rendre la pièce d'identité<br/>de la pochette affichée"]
+    T --> T1["Scanner le nouveau jeu<br/>la pochette ne bouge pas"]
     G --> G1["L'ancien prêt est clos<br/>et un nouveau démarre"]
     G1 --> C1
 
     C2 --> H["Scanner le jeu suivant"]
     F1 --> H
+    T1 --> H
     E --> H
 ```
 
@@ -82,10 +85,19 @@ numéro, et lui indiquer ce numéro pour la restitution.
 
 ## 4. Rendre un jeu
 
-Si le jeu scanné est **déjà sorti**, deux boutons apparaissent :
+Si le jeu scanné est **déjà sorti**, trois boutons apparaissent :
 
 - **Rendre** (le bouton principal) — enregistre le retour et rappelle le
   numéro de pochette à restituer à la personne.
+- **Rendre et prêter un nouveau jeu sans retour PI** — à utiliser quand la
+  personne rapporte un jeu et repart aussitôt avec un autre. La pièce
+  d'identité reste dans sa pochette : scanner le nouveau jeu, vérifier les
+  deux jeux affichés à l'écran, puis presser **Confirmer**. Rien n'est
+  enregistré avant cette confirmation, ce qui laisse le temps de corriger
+  un scan de la mauvaise boîte (liens **Rescanner** ou **Annuler**). Le
+  résultat s'affiche en **violet** avec la consigne « ne touchez pas à la
+  pochette ». Voir [Module Prêt](Module-Pret) pour le détail des trois
+  écrans.
 - **Le re-prêter** — à utiliser seulement si un retour a été oublié par le
   passé (voir ci-dessous).
 

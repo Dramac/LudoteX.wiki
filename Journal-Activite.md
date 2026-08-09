@@ -62,7 +62,7 @@ jeu ni les échecs) :
 | **Tournois** | création, modification, suppression, changement d'état, lancement (avec le mode choisi), saisie de résultats, ajout/retrait d'un participant, ouverture groupée des tournois du jour — **jamais un pseudo ni un nom d'équipe**, seulement le nom du tournoi |
 | **Programme du week-end** | création, modification, suppression, changement d'état d'un élément ; création/modification/suppression d'un type |
 | **Planning** | purge d'une édition (le nom de l'édition, jamais celui d'un bénévole), fermeture du questionnaire, publication, préremplissage, modification manuelle d'une case — **jamais un nom de bénévole**, seulement le poste et le créneau concernés |
-| **Prêts** | prêt, retour, re-prêt, sortie pour un tournoi — avec le **nom du jeu** (que la table des prêts ne garde pas), et surtout les **échecs** : « déjà sorti », « déjà disponible », un conflit d'accès simultané (« occupé ») — c'est un bénévole qui a vu un message inattendu, exactement ce qu'on cherche après coup |
+| **Prêts** | prêt, retour, re-prêt, sortie pour un tournoi, transfert de pochette — avec le **nom du jeu** (que la table des prêts ne garde pas ; pour un transfert, les **deux** noms de jeux, « Catan → Dixit », mais **jamais le numéro de pochette**, comme partout ailleurs dans le journal), et surtout les **échecs** : « déjà sorti », « déjà disponible », un transfert refusé, un conflit d'accès simultané (« occupé ») — c'est un bénévole qui a vu un message inattendu, exactement ce qu'on cherche après coup |
 | Mode formation | réinitialisation des données de démonstration |
 
 Les **consultations ne sont jamais enregistrées** : personne ne saura qui a

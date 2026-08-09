@@ -70,14 +70,63 @@ grand à l'écran (« Pochette n°7 »). Le bénévole glisse la pièce d'identi
 de l'emprunteur dans la pochette portant ce numéro. Un seul geste suffit.
 
 ### Le jeu est déjà sorti
-Deux actions sont proposées :
+Trois actions sont proposées :
 
 - **Rendre** (action principale, mise en avant) — enregistre le retour et
   libère le numéro de pochette affiché.
+- **Rendre et prêter un nouveau jeu sans retour PI** (sous-titrée « la
+  pièce d'identité reste dans la pochette n°… ») — pour la personne qui
+  rapporte un jeu et repart aussitôt avec un autre. Voir la section
+  ci-dessous.
 - **Le re-prêter** (action secondaire) — pour le cas où un bénévole a
   oublié de scanner un retour précédent : l'ancien prêt est automatiquement
   clôturé (comme s'il venait d'être rendu), et un nouveau prêt démarre avec
   un nouveau numéro de pochette.
+
+### Rendre un jeu et en prêter un autre sans toucher à la pochette
+
+Jusqu'ici, une personne qui rapportait un jeu pour en reprendre un autre
+imposait un aller-retour : **Rendre** (la pièce d'identité ressort de sa
+pochette), puis **Prêter** (elle y retourne, souvent dans la même
+pochette). Le bouton **« Rendre et prêter un nouveau jeu sans retour PI »**
+évite ce double geste : la pochette ne bouge pas, seul le jeu qui lui est
+associé change.
+
+Le déroulé, en trois écrans :
+
+1. Sur l'écran du jeu sorti, sous **Rendre**, presser **« Rendre et prêter
+   un nouveau jeu sans retour PI »**.
+2. Un écran caméra s'ouvre : « Pochette n°… conservée — scannez le nouveau
+   jeu. » Une **saisie manuelle** est disponible en dessous si le QR ne
+   scanne pas, comme sur le scanner normal. Le lien **« Annuler — rien n'a
+   été écrit, le retour classique reste possible »** permet de revenir en
+   arrière à tout moment.
+3. Une fois la nouvelle boîte reconnue, un écran de confirmation affiche
+   les deux jeux (par exemple « Catan → Dixit ») et le numéro de pochette
+   conservé, avec un bouton **Confirmer**. **Rien n'est encore enregistré à
+   ce stade** : c'est le moment de rattraper un scan de la mauvaise boîte,
+   via les liens **Rescanner** ou **Annuler — rien n'a été écrit**.
+4. Après confirmation, l'écran de résultat affiche le numéro de pochette
+   en **violet** (ni le vert habituel du prêt, ni le bleu du retour), avec
+   la consigne **« La pièce d'identité reste en place — ne touchez pas à la
+   pochette. »**, suivie du rappel des deux jeux. L'emplacement de
+   rangement de la boîte **rendue** s'affiche ensuite, comme pour un retour
+   classique.
+
+Quelques points à connaître :
+
+- Ce bouton n'apparaît **que sur un prêt au public** ; il n'y a pas de
+  pièce d'identité à transférer sur une sortie de tournoi.
+- Scanner **la même boîte** qu'on vient de rendre est accepté : la
+  personne s'est ravisée, elle repart avec la même pochette.
+- Le numéro de pochette conservé peut ne **pas** être le plus petit numéro
+  libre à cet instant — c'est la seule exception à cette règle dans toute
+  l'application. La pièce d'identité n'a jamais quitté son casier, donc ce
+  casier n'a jamais été rendu disponible pour quelqu'un d'autre.
+- **Rien n'est écrit tant que Confirmer n'a pas été pressé.** Abandonner en
+  cours de route (fermer l'écran, appuyer sur Annuler) ne casse rien : le
+  jeu reste simplement noté sorti, et **Rendre** reste disponible en un
+  tap.
 
 ### Sortir un jeu pour un tournoi
 Sur un jeu disponible, un bouton secondaire « Sortir pour un tournoi »
@@ -116,7 +165,25 @@ L'application les traite volontairement l'un après l'autre, pour que deux
 pièces d'identité ne se retrouvent jamais dans la même pochette. Appuyer à
 nouveau sur le bouton : comme rien n'a été enregistré, il n'y a aucun
 risque de créer un doublon. Si ce message revient souvent, le signaler au
-bureau.
+bureau. Ce message peut aussi apparaître pendant un transfert de pochette.
+
+**Pendant un transfert de pochette :**
+
+- **« … est déjà sortie (pochette n°…). Scannez-en une autre. »** — la
+  boîte visée par le transfert vient d'être prêtée par quelqu'un d'autre,
+  entre le moment où elle a été scannée et la confirmation. Rien n'a été
+  enregistré : scanner une autre boîte.
+- **« Cette boîte a déjà été rendue par un autre bénévole entre-temps. Il
+  n'y a plus de pochette à transférer. »** — un autre bénévole a rendu le
+  jeu de départ avant que le transfert ne soit lancé. La pochette a déjà
+  été libérée normalement ; utiliser **Prêter** pour la suite.
+- **« Cette sortie est un prêt de tournoi : il n'y a pas de pièce
+  d'identité à transférer. »** — le bouton de transfert ne devrait pas
+  s'afficher dans ce cas ; si ce message apparaît malgré tout (lien ouvert
+  depuis un ancien onglet, par exemple), utiliser **Rendre**.
+- **« Aucune boîte ne porte le code « … ». Vérifiez et réessayez. »** — le
+  code tapé dans la saisie manuelle du transfert ne correspond à aucun
+  exemplaire du catalogue.
 
 **Deux bénévoles voient le même numéro de pochette.**
 Cela ne doit plus se produire. Si vous le constatez malgré tout : ne pas
@@ -150,6 +217,11 @@ flowchart LR
   n'apprendrait plus rien et exposerait inutilement cette information dans
   les exports et les sauvegardes. La ligne du prêt, elle, reste : les
   statistiques ne changent pas.
+- **Seule exception à la règle du plus petit numéro libre** : le transfert
+  de pochette (voir plus haut, « Rendre un jeu et en prêter un autre sans
+  toucher à la pochette ») conserve toujours le numéro déjà attribué, même
+  si un numéro plus petit est libre à cet instant — la pièce d'identité
+  n'ayant pas bougé, la pochette n'a jamais été rendue disponible.
 
 ## Ce qui n'est jamais stocké
 
@@ -158,12 +230,15 @@ emprunte n'est enregistrée. Voir [RGPD](Rgpd) pour le détail complet.
 
 ## Suivi dans le journal d'activité
 
-Chaque prêt, retour, re-prêt et sortie pour un tournoi laisse une ligne dans
-le [journal d'activité](Journal-Activite), avec le **nom du jeu** (jamais le
-numéro de pochette). Les **échecs** aussi : « déjà sorti », « déjà
-disponible », ou un conflit d'accès simultané (« occupé », si deux
-bénévoles scannent la même boîte au même instant) — c'est justement le
-genre d'incident qu'on cherche à comprendre après coup. Ce journal
+Chaque prêt, retour, re-prêt, sortie pour un tournoi et transfert de
+pochette laisse une ligne dans le [journal d'activité](Journal-Activite),
+avec le **nom du jeu** (jamais le numéro de pochette) — un transfert porte
+les **deux** noms de jeux (« Catan → Dixit »). Les **échecs** aussi :
+« déjà sorti », « déjà disponible », un transfert refusé (boîte déjà
+rendue, boîte déjà prêtée, sortie de tournoi), ou un conflit d'accès
+simultané (« occupé », si deux bénévoles scannent la même boîte au même
+instant) — c'est justement le genre d'incident qu'on cherche à comprendre
+après coup. Ce journal
 complète les statistiques (qui gardent tout l'historique des prêts), il ne
 les remplace pas.
 

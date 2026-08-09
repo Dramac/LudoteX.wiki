@@ -71,7 +71,10 @@ Pour sortir du mode et reprendre le scan normal (prêts/retours) : le bouton
 Quand un jeu est rendu, un second bloc **« 🗄️ Où ranger le jeu »** apparaît
 sous le numéro de pochette, avec l'emplacement du contexte actif — sans
 rien à faire de spécial. Si aucun emplacement n'est renseigné pour cette
-boîte, rien ne s'affiche (pas de mention « non renseigné »).
+boîte, rien ne s'affiche (pas de mention « non renseigné »). Ce même bloc
+apparaît aussi à l'issue d'un **transfert de pochette** (voir
+[Module Prêt](Module-Pret)) : il porte alors sur la boîte **rendue**, pas
+sur celle nouvellement prêtée.
 
 ## Équiper ou réaffecter plusieurs boîtes d'un coup
 
