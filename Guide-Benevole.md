@@ -117,7 +117,32 @@ prêté à quelqu'un, utiliser le bouton **« Sortir pour un tournoi »** sur
 l'écran du jeu disponible. Aucune pièce d'identité n'est nécessaire dans ce
 cas, et ce mouvement n'apparaît pas dans les statistiques de prêt.
 
-## 7. En cas de problème
+## 7. Signaler qu'une boîte a un problème
+
+Il manque un dé, la règle a disparu, la boîte est déchirée : le signaler
+prend trois secondes et évite que le problème soit découvert par le
+prochain visiteur, sur sa table.
+
+En bas de l'écran de prêt/retour d'une boîte, presser
+**« ⚠️ Signaler un problème »**. Ce lien est disponible **à tout moment**,
+même si la boîte n'est ni prêtée ni rendue à cet instant. Choisir une
+catégorie (pièce manquante, règle manquante, boîte abîmée…), ajouter
+éventuellement un **Détail (facultatif)**, puis presser **« Envoyer le
+signalement »**. La catégorie seule suffit si l'on est pressé.
+
+> ⚠️ **Décrivez la boîte, jamais une personne.** « Il manque un dé rouge » :
+> oui. « Cassé par le garçon en pull rouge de la table 3 » : non. C'est le
+> seul champ libre de l'application côté prêt, et le bureau le relira.
+
+À partir de là, chaque fois que cette boîte sera scannée, un bandeau orange
+**« ⚠️ Signalements en cours sur cette boîte »** apparaîtra en haut de son
+écran, avant toute action — de quoi prévenir la personne à qui on la tend.
+Le prêt reste possible : signaler n'interdit jamais de prêter.
+
+Le bureau retrouve tous ces signalements après l'événement pour décider ce
+qui est réparé, racheté ou retiré.
+
+## 8. En cas de problème
 
 L'application est conçue pour ne **jamais bloquer** : si quelque chose ne
 correspond pas exactement (par exemple un jeu marqué disponible qui est en

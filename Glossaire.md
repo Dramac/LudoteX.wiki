@@ -148,6 +148,21 @@ d'association partenaire — bref, tout ce qui se passe pendant l'événement
 
 Voir aussi : [Module Programme](Module-Programme).
 
+### Signalement
+
+Le constat qu'une boîte a un problème — pièce manquante, règle disparue,
+boîte abîmée — noté par un bénévole depuis l'écran de prêt/retour. Un
+signalement porte une **catégorie** (réglable par le bureau) et,
+facultativement, un détail écrit à la main.
+
+Il est **ouvert** tant que le bureau ne l'a pas marqué traité : tant qu'il
+l'est, la boîte affiche un bandeau d'alerte à chaque scan — sans jamais
+empêcher son prêt. L'ensemble des signalements forme le **carnet de
+maintenance**, consulté après l'événement pour décider ce qu'on répare,
+rachète ou retire.
+
+Voir aussi : [Module Prêt](Module-Pret), [Guide administrateur](Guide-Admin).
+
 ### Titre
 
 Le **jeu en général**, indépendamment du nombre de boîtes possédées (« Catan »

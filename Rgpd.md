@@ -23,6 +23,30 @@ l'événement ne contiennent donc plus aucun numéro. Cette propriété place le
 prêt **hors du champ d'application du RGPD**, et c'est une caractéristique
 que toute évolution future du projet s'efforce de préserver.
 
+### Le seul champ où une donnée personnelle peut entrer
+
+Il y en a un, et un seul dans tout le module Prêt : le **détail libre** d'un
+signalement d'état de boîte (« ⚠️ Signaler un problème », voir
+[Module Prêt](Module-Pret)). Rien n'empêche techniquement un bénévole d'y
+écrire « cassé par le garçon en pull rouge de la table 3 ».
+
+Trois protections, aucune facultative :
+
+1. La consigne **« Décrivez la boîte, jamais une personne. »** est affichée
+   **sous le champ lui-même**, à l'endroit exact où l'on tape — pas
+   seulement dans ce guide.
+2. Ce texte **n'entre jamais dans le [journal d'activité](Journal-Activite)**,
+   qui n'en garde que la catégorie choisie.
+3. Ce texte **n'est jamais public** : ni sur le catalogue, ni sur la fiche
+   d'un jeu, ni sur l'écran de salle. Il n'est lisible que des bénévoles
+   ayant activé leur accès et du bureau.
+
+La propriété « zéro donnée personnelle » du module Prêt est donc
+**maintenue** — ce n'est pas une rupture assumée comme celle du module
+Planning. Elle repose ici sur une consigne d'usage plutôt que sur une
+impossibilité technique : c'est le bureau qui, en relisant le carnet de
+maintenance, veille à ce qu'aucune phrase ne désigne quelqu'un.
+
 ## Les appareils bénévoles : un identifiant, pas une identité
 
 Quand un bénévole ouvre son lien d'activation, ou qu'un administrateur se
@@ -111,6 +135,7 @@ distinguer deux appareils entre eux, sans jamais les nommer.
 | [Statistiques](Module-Statistiques) | Aucune — agrégats calculés sur l'historique anonyme des prêts |
 | [Écran de salle](Module-Ecran-Salle) | Aucune — le numéro de pochette n'y est jamais affiché |
 | [Journal d'activité](Journal-Activite) | Aucune — l'action et son objet (nom de jeu, de tournoi…), jamais un pseudo, un nom de bénévole ou un secret |
+| Carnet de maintenance (signalements) | Aucune **si la consigne est suivie** — le détail libre décrit la boîte, jamais une personne ; c'est le seul champ de saisie libre du module Prêt (voir plus haut) |
 
 ## Ce que l'application ne fait jamais
 

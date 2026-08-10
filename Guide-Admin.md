@@ -69,6 +69,60 @@ attribué automatiquement.
 > **définitives** qu'une fois ce domaine figé — voir
 > [Déploiement](Deploiement).
 
+## Carnet de maintenance
+
+Ce que les bénévoles ont signalé sur les boîtes pendant l'événement — pièce
+manquante, règle disparue, boîte abîmée. C'est l'écran à ouvrir **après**
+l'événement, au calme, pour décider ce qu'on répare, ce qu'on rachète et ce
+qu'on retire.
+
+Depuis « Carnet de maintenance ». Le lien du tableau de bord porte entre
+parenthèses le nombre de signalements en attente, quand il y en a.
+
+Chaque ligne indique le **jeu**, la **boîte** concernée, la **catégorie**, le
+**détail** écrit par le bénévole, la **date**, et les **emplacements de
+rangement** de la boîte.
+
+- **Les deux emplacements sont affichés** — celui de l'événement et celui du
+  local —, et non le seul contexte actif. Une boîte signalée en salle se
+  traite souvent des semaines plus tard, quand le rangement est repassé en
+  « local » : n'afficher que le contexte courant montrerait précisément
+  l'emplacement qui ne sert plus. Un emplacement non renseigné n'affiche
+  rien du tout.
+- **« Marquer traité »** referme la ligne. La boîte cesse aussitôt d'afficher
+  son bandeau d'alerte au comptoir. Presser deux fois ne change rien.
+- Le panneau **« Filtrer »** croise l'état (à traiter, déjà traités, tous) et
+  la catégorie. Chaque filtre posé apparaît en pastille, qu'on retire d'un
+  tap.
+- Deux boutons d'**export** — Excel et PDF — emportent la liste **telle
+  qu'elle est filtrée à l'écran**, pour l'emmener au local ou la présenter au
+  bureau. Ces exports ne sortent que d'ici, jamais de la page publique des
+  statistiques.
+
+La **clôture de fin d'événement ne touche pas aux signalements** : c'est
+justement à ce moment-là que la liste sert.
+
+### Catégories de signalement
+
+Depuis « Catégories de signalement » : la liste proposée aux bénévoles au
+moment de signaler. Cinq entrées existent au départ (pièce manquante, règle
+manquante, boîte abîmée, matériel abîmé, autre) et se modifient librement :
+**Ajouter**, **Renommer**, **Archiver** / **Réactiver**, réordonner avec
+les flèches, **Supprimer**.
+
+- **Renommer** corrige aussi l'affichage de tous les signalements déjà
+  enregistrés : corriger une faute de frappe ne coupe pas l'historique en
+  deux.
+- **Archiver** est la voie normale pour retirer une entrée : elle cesse
+  d'être proposée au comptoir, mais les signalements qui la portent la
+  gardent.
+- **Supprimer** est refusé tant qu'un signalement s'y rattache — le message
+  le dit alors explicitement.
+- Garder cette liste **courte**. Elle se lit au comptoir, en pleine journée,
+  entre deux visiteurs : un bénévole qui doit parcourir quinze entrées
+  signalera moins. La consigne est rappelée sur l'écran, à l'endroit où l'on
+  ajoute une entrée.
+
 ## Le jeton bénévole
 
 Depuis « Accès bénévole » (`/admin/jeton`) :
@@ -193,11 +247,12 @@ de salle, clôture de fin d'événement. Filtrable par module, type de
 visiteur, action, appareil ou période, avec un bouton pour télécharger le
 fichier complet.
 
-Les prêts, les tournois et le planning n'y figurent pas encore — ils
-laissent déjà une trace dans leurs propres écrans. Voir
+Les prêts, les tournois, le programme, le planning et les signalements du
+carnet de maintenance y figurent également, avec le nom du jeu ou du tournoi
+concerné — ce que leurs propres écrans ne conservent pas toujours. Voir
 [Journal d'activité](Journal-Activite) pour la liste exacte de ce qui est
 enregistré, et pour ce qui n'y sera jamais (aucun numéro de pochette, aucun
-pseudo, aucun code personnel).
+pseudo, aucun code personnel, aucun détail libre de signalement).
 
 > Une connexion administrateur **ratée** apparaît en orange dans ce journal.
 > C'est le seul endroit où une tentative d'intrusion se voit : quelques

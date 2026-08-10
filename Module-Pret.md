@@ -137,6 +137,53 @@ dans les statistiques de prêt (ce n'est pas un prêt au public), mais le jeu
 apparaît bien comme « sorti » ailleurs dans l'application, pour ne pas le
 proposer par erreur à quelqu'un d'autre.
 
+## Signaler un problème sur une boîte
+
+Il manque un dé, le livret de règles a disparu, le couvercle est déchiré :
+ces constats se faisaient jusqu'ici à l'oral, au voisin de comptoir, et
+étaient perdus le soir même. Le **carnet de maintenance** leur donne un
+réceptacle.
+
+En pied de l'écran de prêt/retour, un lien **« ⚠️ Signaler un problème »**
+est disponible **en permanence**, quel que soit l'état de la boîte : sortie,
+rendue à l'instant, ou simplement disponible. Une boîte ouverte sur une
+table à laquelle il manque une pièce n'oblige donc pas à simuler un prêt
+pour être signalée.
+
+Le déroulé tient en deux écrans :
+
+1. Le lien **ouvre un écran** — il n'enregistre rien. On y choisit une
+   **catégorie** parmi celles proposées (pièce manquante, règle manquante,
+   boîte abîmée, matériel abîmé, autre — la liste est réglable par le
+   bureau), puis on peut ajouter un **Détail (facultatif)**. La catégorie
+   seule suffit : « pièce manquante » sur un jeu se comprend sans
+   commentaire.
+2. Le bouton **« Envoyer le signalement »** enregistre, et l'écran de la
+   boîte revient avec le message « Signalement envoyé. Merci ! ».
+
+> ⚠️ **« Décrivez la boîte, jamais une personne. »** Cette consigne est
+> rappelée sous le champ de détail, et ce n'est pas une formule de style :
+> c'est le seul endroit de toute l'application de prêt où l'on peut taper une
+> phrase libre. « Il manque un dé rouge » : oui. « Cassé par le garçon en
+> pull rouge de la table 3 » : non. Voir [RGPD](Rgpd).
+
+### Être prévenu au prêt suivant
+
+Dès qu'une boîte porte au moins un signalement non traité, un bandeau
+orange **« ⚠️ Signalements en cours sur cette boîte »** apparaît en tête de
+son écran de prêt/retour, avec pour chacun sa catégorie, son détail et sa
+date.
+
+Ce bandeau se voit **dès l'ouverture de l'écran, avant toute action** :
+c'est avant de tendre la boîte qu'il faut prévenir le visiteur, pas dans la
+confirmation qui suit. En revanche, **un signalement n'empêche jamais un
+prêt** : aucun bouton n'est masqué, aucune confirmation supplémentaire n'est
+demandée. Une boîte à qui il manque un dé se prête très bien — le bénévole
+prévient, et c'est tout.
+
+Le bandeau disparaît de lui-même quand le bureau a marqué le signalement
+traité (voir le [Guide administrateur](Guide-Admin)).
+
 ## Ne jamais bloquer
 
 Principe central de l'application : si la réalité physique ne correspond
@@ -184,6 +231,16 @@ bureau. Ce message peut aussi apparaître pendant un transfert de pochette.
 - **« Aucune boîte ne porte le code « … ». Vérifiez et réessayez. »** — le
   code tapé dans la saisie manuelle du transfert ne correspond à aucun
   exemplaire du catalogue.
+
+**En signalant un problème : « Choisissez une catégorie avant d'envoyer. »**
+Aucune catégorie n'a été cochée. Le formulaire revient **avec le détail déjà
+tapé** : rien n'est à ressaisir, il suffit de cocher une ligne et de
+renvoyer.
+
+**« Cette catégorie n'est plus disponible. Choisissez-en une autre. »**
+Le bureau a retiré cette catégorie de la liste entre le moment où l'écran
+s'est affiché et l'envoi. Là encore, le détail tapé est conservé : choisir
+une autre catégorie suffit.
 
 **Deux bénévoles voient le même numéro de pochette.**
 Cela ne doit plus se produire. Si vous le constatez malgré tout : ne pas
@@ -241,6 +298,11 @@ instant) — c'est justement le genre d'incident qu'on cherche à comprendre
 après coup. Ce journal
 complète les statistiques (qui gardent tout l'historique des prêts), il ne
 les remplace pas.
+
+Les **signalements** y laissent également une ligne — à leur création comme
+à leur clôture par le bureau —, avec le nom du jeu et la catégorie choisie.
+Le **détail libre n'y figure jamais** : il reste dans le carnet de
+maintenance, visible des seuls bénévoles et administrateurs.
 
 ## Pour les bénévoles au quotidien
 

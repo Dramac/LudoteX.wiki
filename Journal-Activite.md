@@ -63,6 +63,7 @@ jeu ni les échecs) :
 | **Programme du week-end** | création, modification, suppression, changement d'état d'un élément ; création/modification/suppression d'un type |
 | **Planning** | purge d'une édition (le nom de l'édition, jamais celui d'un bénévole), fermeture du questionnaire, publication, préremplissage, modification manuelle d'une case — **jamais un nom de bénévole**, seulement le poste et le créneau concernés |
 | **Prêts** | prêt, retour, re-prêt, sortie pour un tournoi, transfert de pochette — avec le **nom du jeu** (que la table des prêts ne garde pas ; pour un transfert, les **deux** noms de jeux, « Catan → Dixit », mais **jamais le numéro de pochette**, comme partout ailleurs dans le journal), et surtout les **échecs** : « déjà sorti », « déjà disponible », un transfert refusé, un conflit d'accès simultané (« occupé ») — c'est un bénévole qui a vu un message inattendu, exactement ce qu'on cherche après coup |
+| **Carnet de maintenance** | signalement créé et signalement marqué traité — avec le nom du jeu et la **catégorie** choisie, **jamais le détail libre** ; un envoi refusé (aucune catégorie cochée, ou catégorie retirée entre-temps) est enregistré lui aussi. Créer, renommer ou supprimer une catégorie laisse également une ligne ; l'archiver, la réactiver ou la déplacer dans la liste, non — ce sont des réglages d'affichage, pas des faits qu'on cherche après coup |
 | Mode formation | réinitialisation des données de démonstration |
 
 Les **consultations ne sont jamais enregistrées** : personne ne saura qui a
@@ -81,6 +82,9 @@ Il ne contient à aucun moment :
   du planning ;
 - les **codes personnels** (désinscription d'un tournoi, modification du
   planning) ;
+- le **détail libre d'un signalement** — la phrase tapée par un bénévole au
+  comptoir est le seul texte libre de l'application côté prêt, et elle reste
+  dans le carnet de maintenance ; le journal n'en garde que la catégorie ;
 - le **jeton bénévole** ni le **mot de passe administrateur** ;
 - aucune **adresse internet** (IP) — voir [Accès et jeton](Acces-et-Token)
   pour la raison de ce choix, la même que pour l'identifiant d'appareil.
