@@ -34,7 +34,7 @@ Le mot de passe administrateur et le lien d'activation bénévole peuvent y
 ## Ce que contient la formation
 
 À chaque réinitialisation, le site de formation se repeuple avec des
-données fictives réalistes : une soixantaine de jeux, des prêts déjà en
+données fictives réalistes : des jeux, des prêts déjà en
 cours et déjà terminés, plusieurs tournois à différents stades (brouillon,
 inscriptions ouvertes, en cours, terminé), un programme du week-end
 (animations publiées, un brouillon, une animation annulée) et un planning
@@ -42,6 +42,28 @@ bénévole prérempli. La date de l'événement est réglée sur **aujourd'hui**
 pour que la frise de l'accueil et l'écran de salle affichent tout de suite
 quelque chose. De quoi s'entraîner sur des écrans qui ressemblent vraiment à
 ceux du jour de l'événement.
+
+## Scanner de vraies boîtes pendant une formation
+
+Les QR collés sur les boîtes contiennent le numéro de la boîte. Pour qu'un
+scan aboutisse sur le site de formation, il faut donc que celui-ci
+connaisse les **mêmes boîtes** que le vrai site.
+
+- Si le catalogue y a été recopié (la personne qui gère l'application sait
+  le faire, c'est l'affaire de quelques minutes), les étiquettes déjà
+  collées fonctionnent : vous scannez une vraie boîte, l'écran
+  prêt/retour du site de formation s'ouvre avec le bon jeu, et rien de ce
+  que vous faites ne compte pour de bon.
+- Sinon, le site de formation ne contient qu'une soixantaine de jeux
+  inventés : scanner une vraie boîte affiche **« boîte inconnue »**. Ce
+  n'est pas une panne — demandez à ce que le catalogue soit recopié, ou
+  entraînez-vous sur les boîtes d'exemple listées dans le catalogue du
+  site de formation.
+
+> **Toujours passer par le bouton Scanner de l'application**, jamais par
+> l'appareil photo du téléphone : l'appareil photo ouvre l'adresse écrite
+> dans le QR, c'est-à-dire le **vrai site**, où vos essais compteraient
+> pour de bon.
 
 ## Réinitialiser les données de formation
 
