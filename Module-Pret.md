@@ -73,7 +73,10 @@ de l'emprunteur dans la pochette portant ce numéro. Un seul geste suffit.
 Trois actions sont proposées :
 
 - **Rendre** (action principale, mise en avant) — enregistre le retour et
-  libère le numéro de pochette affiché.
+  libère le numéro de pochette affiché. Si le jeu vient d'être prêté (moins
+  d'une minute), l'application y voit une **erreur de prêt** : le geste ne
+  change pas, mais ce prêt ne sera pas compté dans les statistiques. Voir
+  [Module Statistiques](Module-Statistiques).
 - **Rendre et prêter un nouveau jeu sans retour PI** (sous-titrée « la
   pièce d'identité reste dans la pochette n°… ») — pour la personne qui
   rapporte un jeu et repart aussitôt avec un autre. Voir la section

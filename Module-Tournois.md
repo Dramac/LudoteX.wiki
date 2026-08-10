@@ -55,6 +55,22 @@ Un tournoi peut être **dupliqué** pour reprogrammer le même jeu à un autre
 horaire (nouvelle session repartant en brouillon, sans les inscrits ni les
 résultats précédents).
 
+## Qui peut inscrire : les visiteurs, ou les bénévoles
+
+Par défaut, un visiteur s'inscrit lui-même en ligne depuis la page d'un
+tournoi. Le bureau peut réserver cette action aux bénévoles, depuis
+**Gestion de l'événement** (voir [Guide administrateur](Guide-Admin)) — utile
+quand on préfère tout enregistrer au comptoir, en vérifiant qui est là.
+
+Dans ce cas, la page d'un tournoi **reste publique et complète** : horaire,
+lieu, nombre de places, classement en cours et bouton **📅 Ajouter à mon
+agenda** sont toujours là. Seul le bouton **S'inscrire** cède la place à
+« Inscriptions auprès d'un bénévole, sur place. » Un bénévole connecté, lui,
+voit le formulaire comme d'habitude et inscrit les gens à leur place.
+
+La **désinscription par code** reste ouverte à tout le monde dans les deux
+cas : quelqu'un inscrit au comptoir peut se désister seul.
+
 ## Inscription publique et vie privée
 
 À l'inscription, un participant choisit un **pseudo** (ou, pour un tournoi

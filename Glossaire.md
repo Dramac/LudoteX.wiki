@@ -41,6 +41,18 @@ est réservé au rangement.
 
 Voir aussi : [Module Rangement](Module-Rangement).
 
+### Erreur de prêt
+
+Un jeu **rendu moins d'une minute après avoir été prêté** : mauvaise boîte
+scannée, ou visiteur qui se ravise au comptoir. L'application le reconnaît
+toute seule et ne le compte dans **aucune** statistique — il est simplement
+dénombré à part, sur la page des statistiques.
+
+*Ne pas confondre avec* un prêt très court mais réel (un jeu essayé sur
+place et rapporté au bout d'un quart d'heure), qui reste un prêt ordinaire.
+
+Voir aussi : [Module Statistiques](Module-Statistiques).
+
 ### Événement (son nom)
 
 Le **nom de l'édition en cours** — « Festival du Jeu 2026 » —, saisi une fois

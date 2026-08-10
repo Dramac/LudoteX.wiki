@@ -19,10 +19,34 @@ l'événement).
 - Un **histogramme des prêts par heure**, pour visualiser les pics
   d'affluence.
 - Une **liste détaillée** de chaque prêt, avec sa durée.
+- Le nombre d'**erreurs de prêt** (voir juste en dessous).
 
 Les jeux sortis pour un **tournoi** (voir [Module Tournois](Module-Tournois))
 sont **exclus de toutes ces statistiques** : ce ne sont pas des prêts au
 public.
+
+## Les erreurs de prêt
+
+Un jeu rendu **moins d'une minute** après avoir été prêté n'a pas vraiment
+été emprunté : le bénévole a scanné la mauvaise boîte, ou le visiteur s'est
+ravisé pendant qu'on lui prenait sa pièce d'identité. L'application le
+détecte toute seule et compte ces cas à part, sous le libellé **erreurs de
+prêt**.
+
+Ces prêts n'entrent alors dans **aucun** des autres chiffres : ni le total,
+ni le palmarès du jeu concerné, ni la durée moyenne — qu'un prêt de dix
+secondes tirerait vers le bas —, ni l'histogramme, ni la liste détaillée,
+ni les exports. Rien n'est effacé pour autant : le compteur reste là pour
+dire combien de fois c'est arrivé.
+
+Côté comptoir, le bénévole n'a **rien de particulier à faire** : il rend la
+pièce d'identité comme d'habitude, à la pochette indiquée. Une simple ligne
+sous le numéro le prévient que ce prêt ne sera pas compté.
+
+Le même raisonnement s'applique à **Rendre et prêter un nouveau jeu sans
+retour PI** : si la boîte rapportée venait juste d'être scannée, c'est
+qu'elle avait été scannée par erreur, et elle sort des statistiques. Le jeu
+qui repart, lui, est un prêt tout à fait ordinaire.
 
 ## La vue « Jeux actuellement sortis »
 

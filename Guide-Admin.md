@@ -142,9 +142,9 @@ mécanisme avant de le manipuler.
 Depuis « Mot de passe », il est possible de le changer à tout moment (en
 confirmant l'ancien).
 
-## Le nom et la date de l'événement
+## Le nom, la date et les inscriptions de l'événement
 
-Depuis **Gestion de l'événement** (`/admin/evenement`), deux réglages à
+Depuis **Gestion de l'événement** (`/admin/evenement`), trois réglages à
 poser une fois, en début de préparation.
 
 Le **nom de l'événement** — « Festival du Jeu 2026 », « Week-end ludique de
@@ -161,6 +161,24 @@ l'installation et ne change pas d'une année sur l'autre.
 La **date de début** de l'événement se saisit au format `AAAA-MM-JJ`. Elle
 fait apparaître, sur la page d'accueil publique, la frise du programme des
 deux jours de l'événement. La laisser vide masque cette frise.
+
+L'**inscription aux tournois** se règle sur cette même page, par deux
+boutons :
+
+- **Ouverte aux visiteurs** (réglage de départ) — n'importe qui s'inscrit
+  en ligne, depuis la page d'un tournoi.
+- **Réservée aux bénévoles** — l'inscription passe par le comptoir. La page
+  d'un tournoi reste **publique et complète** (horaire, lieu, nombre de
+  places, classement, bouton **📅 Ajouter à mon agenda**) : seul le bouton
+  **S'inscrire** disparaît, remplacé par « Inscriptions auprès d'un
+  bénévole, sur place. » Les bénévoles, eux, gardent le formulaire pour
+  inscrire les gens, et chaque inscrit peut toujours se désinscrire seul
+  avec son code.
+
+Ce réglage vaut pour **tous** les tournois à la fois. Il se combine avec la
+case **Inscription en ligne** de chaque tournoi, qui ferme les inscriptions
+d'un tournoi précis : la case dit *si* les inscriptions sont ouvertes, ce
+réglage-ci dit *qui* peut les prendre.
 
 Cette page renvoie aussi vers les autres réglages qui concernent l'édition
 en cours : écran de salle, types de programme, planning bénévole.

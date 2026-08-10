@@ -59,6 +59,7 @@ jeu ni les échecs) :
 | Rangement | changement de contexte, de visibilité, affectation d'emplacement en lot |
 | Écran de salle | « annonce posée », « annonce effacée » |
 | Date de l'événement | la nouvelle date, ou « effacée » |
+| Inscription aux tournois | « visiteurs » ou « benevoles », quand le réglage change |
 | **Tournois** | création, modification, suppression, changement d'état, lancement (avec le mode choisi), saisie de résultats, ajout/retrait d'un participant, ouverture groupée des tournois du jour — **jamais un pseudo ni un nom d'équipe**, seulement le nom du tournoi |
 | **Programme du week-end** | création, modification, suppression, changement d'état d'un élément ; création/modification/suppression d'un type |
 | **Planning** | purge d'une édition (le nom de l'édition, jamais celui d'un bénévole), fermeture du questionnaire, publication, préremplissage, modification manuelle d'une case — **jamais un nom de bénévole**, seulement le poste et le créneau concernés |
