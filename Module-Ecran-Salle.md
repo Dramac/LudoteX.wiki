@@ -124,7 +124,82 @@ Laisser le champ de durée vide affiche l'annonce sans limite de temps,
 jusqu'à l'effacer à la main avec le bouton **Effacer l'annonce**.
 
 L'écran de réglage affiche un aperçu de ce qui est actuellement visible en
-salle, pour vérifier d'un coup d'œil sans avoir à ouvrir `/live` à côté.
+salle, pour vérifier d'un coup d'œil sans avoir à ouvrir `/live` à côté. Si un
+rappel de tournoi occupe le bandeau à cet instant (voir plus bas), c'est lui
+qui apparaît dans l'aperçu, avec l'heure à laquelle votre annonce reprendra.
+
+## Rappeler de rapporter les jeux avant un tournoi
+
+Un tournoi ne peut pas commencer si les boîtes du jeu concerné sont encore
+entre les mains des visiteurs. L'écran de salle peut donc afficher, peu avant
+chaque tournoi, un rappel du type :
+
+> « Le tournoi de Catan commence dans 42 minutes — merci de rapporter tous les
+> exemplaires au stand de prêt. »
+
+Ce rappel **apparaît et disparaît tout seul** : personne n'a à le déclencher le
+jour J, ni à penser à l'enlever. Il s'efface à l'heure de début du tournoi.
+
+### Le régler
+
+Tout se passe sur le même écran d'administration, « Écran de salle », dans le
+bloc **Alerte avant un tournoi**, avec trois champs.
+
+**Message de l'alerte.** Le texte affiché en salle, 200 caractères maximum.
+Quatre mots entre accolades y sont remplacés automatiquement au moment de
+l'affichage :
+
+| Mot à écrire | Ce qui s'affiche à la place |
+|---|---|
+| `{jeu}` | le nom du jeu du tournoi |
+| `{minutes}` | le nombre de minutes restantes, recalculé en permanence |
+| `{heure}` | l'heure de début du tournoi |
+| `{lieu}` | le lieu du tournoi |
+
+Un texte tout prêt est proposé sous le champ : le bouton **Utiliser ce texte**
+le recopie en un clic. Rien n'est affiché en salle tant que vous n'avez pas
+enregistré vous-même un message — l'application n'en met jamais un à votre
+place.
+
+Tout autre mot entre accolades est **refusé à l'enregistrement** : il resterait
+affiché tel quel en salle, entre accolades, sans que personne ne comprenne
+pourquoi. En cas de faute de frappe, l'écran vous dit lequel pose problème,
+rappelle les quatre mots acceptés, et **conserve votre texte** — il n'y a qu'à
+corriger et enregistrer à nouveau.
+
+**Afficher au plus tôt / au plus tard.** Le rappel s'affiche *deux fois la
+durée du tournoi* avant son début : une heure avant un tournoi de 30 minutes,
+deux heures avant un tournoi d'une heure. Ces deux champs encadrent ce calcul —
+jamais moins que le premier, jamais plus que le second. Sans y toucher, le
+rappel s'affiche entre 15 et 90 minutes à l'avance.
+
+Un tournoi dont la **durée n'est pas renseignée** utilise la borne la plus
+courte : mieux vaut prévenir tard que pas du tout.
+
+### Pour l'éteindre
+
+**Videz le champ du message** et enregistrez. Il n'y a pas d'autre
+interrupteur : pas de message, pas d'alerte.
+
+### Quels tournois déclenchent une alerte
+
+Seuls les tournois **ouverts aux inscriptions**. Un tournoi encore en
+brouillon, déjà lancé ou terminé n'en déclenche pas — plus personne n'a de
+boîte à rapporter pour un tournoi qui a commencé.
+
+Un seul rappel est affiché à la fois, celui du tournoi **le plus proche** : un
+écran lu de loin porte une consigne, pas deux. Le suivant prend la place dès
+que le premier a commencé.
+
+### Elle prend la place de l'annonce
+
+Tant qu'un rappel de tournoi est affiché, il **occupe le bandeau à la place de
+l'annonce** : l'écran de salle ne montre qu'une bande à la fois, pour rester
+lisible de loin.
+
+Votre annonce n'est pas perdue et il n'y a rien à refaire : elle revient
+d'elle-même dès que le rappel s'efface. L'écran d'administration vous le dit,
+avec l'heure à laquelle elle reprendra.
 
 ## Usage pratique le jour J
 
@@ -156,6 +231,19 @@ dans la barre du navigateur.
 - **Un panneau attendu n'apparaît pas.** Soit il est décoché dans `/admin` →
   « Écran de salle », soit son module est désactivé dans « Fonctionnalités »
   (le module l'emporte toujours), soit il n'a rien à afficher.
+- **Mon annonce a disparu de l'écran.** Un rappel de tournoi l'occupe
+  probablement : l'écran de salle n'affiche qu'une bande à la fois. Ouvrir
+  `/admin` → « Écran de salle » : l'aperçu montre ce qui passe en ce moment et
+  l'heure à laquelle l'annonce reprendra. Il n'y a rien à faire.
+- **Le rappel de tournoi ne s'affiche pas.** Trois causes possibles : le champ
+  du message est vide (c'est l'interrupteur) ; le tournoi n'est pas ouvert aux
+  inscriptions ; ou il est encore trop tôt — le rappel n'apparaît qu'à
+  l'approche du début, selon la durée du tournoi et les deux bornes réglées.
+  Vérifier aussi que la **durée du tournoi** est renseignée, sinon le rappel
+  n'apparaît qu'au dernier moment.
+- **Le rappel affiche des accolades.** Un mot entre accolades a été enregistré
+  avant que la vérification n'existe, ou le nom du jeu du tournoi est vide. Les
+  seuls mots remplacés sont `{jeu}`, `{minutes}`, `{heure}` et `{lieu}`.
 
 ## Voir aussi
 

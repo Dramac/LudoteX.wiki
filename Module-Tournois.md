@@ -174,6 +174,12 @@ exemple « 2-1 ») apparaît sur la page de suivi public.
   approximative, nombre de places, lieu, indication d'âge libre (ex. « 10+ »,
   « tout public »), et si l'inscription en ligne est ouverte.
 
+  La **durée approximative** ne sert pas qu'à l'affichage : c'est elle qui
+  détermine à quel moment l'écran de salle demande aux visiteurs de rapporter
+  les boîtes du jeu (deux fois la durée avant le début — voir
+  [Module Écran de salle](Module-Ecran-Salle)). Un tournoi sans durée
+  renseignée déclenche ce rappel au dernier moment seulement.
+
   Le titre affiché partout est le **nom du jeu**, sauf si un titre spécifique
   est saisi — utile pour « Coupe des familles », « Grand défi du dimanche » ou
   un tournoi qui mêle plusieurs jeux. Inutile d'écrire « Tournoi » ni le mode

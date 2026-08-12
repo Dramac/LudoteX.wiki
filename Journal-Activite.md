@@ -57,7 +57,7 @@ jeu ni les échecs) :
 | Fin d'événement | « clôture des prêts », avec le nombre de prêts refermés |
 | Modules activés ou désactivés | « Tournois → Désactivé » |
 | Rangement | changement de contexte, de visibilité, affectation d'emplacement en lot |
-| Écran de salle | « annonce posée », « annonce effacée » |
+| Écran de salle | « annonce posée », « annonce effacée » ; « alerte posée », « alerte effacée » pour le rappel avant un tournoi — le message enregistré, et seulement quand il change (ajuster les délais d'affichage n'écrit rien). L'affichage du rappel en salle, lui, n'est jamais enregistré : il se calcule tout seul, ce n'est pas une action de quelqu'un |
 | Date de l'événement | la nouvelle date, ou « effacée » |
 | Inscription aux tournois | « visiteurs » ou « benevoles », quand le réglage change |
 | **Tournois** | création, modification, suppression, changement d'état, lancement (avec le mode choisi), saisie de résultats, ajout/retrait d'un participant, ouverture groupée des tournois du jour — **jamais un pseudo ni un nom d'équipe**, seulement le nom du tournoi |

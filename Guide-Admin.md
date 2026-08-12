@@ -190,6 +190,13 @@ affichés sur le [tableau de bord `/live`](Module-Ecran-Salle). Le titre, lui,
 ne se règle pas ici : c'est le nom de l'événement (la page le rappelle et
 renvoie vers « Gestion de l'événement »).
 
+La même page porte l'**alerte avant un tournoi** : un rappel affiché tout seul
+en salle peu avant chaque tournoi, pour demander qu'on rapporte les boîtes du
+jeu au stand de prêt. Il s'écrit une fois pour toutes avant l'événement et ne
+demande plus rien le jour J. Attention, il **prend la place de l'annonce**
+pendant qu'il est affiché — la page le dit, avec l'heure de reprise. Voir
+[Module Écran de salle](Module-Ecran-Salle).
+
 ## Fonctionnalités (visibilité des modules)
 
 Depuis « Fonctionnalités », régler pour chaque module (Tournois,

@@ -76,7 +76,12 @@ flowchart TD
    l'autre. Le nom (« Festival du Jeu 2026 ») est facultatif : renseigné, il
    est rappelé aux visiteurs sur l'accueil, le programme et les tournois, et
    sert de titre à l'écran de salle.
-8. **Générer le jeton bénévole et le diffuser** : depuis `/admin/jeton`,
+8. **Écrire le rappel « rapportez les jeux »** (`/admin` → **Écran de
+   salle**, bloc *Alerte avant un tournoi*) : une fois pour toutes, avec le
+   texte proposé si vous n'avez pas d'idée. Il s'affichera ensuite tout seul
+   en salle avant chaque tournoi, sans rien à faire le jour J — voir
+   [Module Écran de salle](Module-Ecran-Salle).
+9. **Générer le jeton bénévole et le diffuser** : depuis `/admin/jeton`,
    vérifier que sa date de fin de validité couvre bien tout l'événement —
    voir [Accès et jeton](Acces-et-Token).
 
@@ -89,7 +94,9 @@ flowchart TD
    rapide que de les ouvrir un par un le matin même.
 3. **Projeter l'écran de salle** (`/live`) : une fois ouvert, il se met à
    jour tout seul, aucune manipulation nécessaire. Une annonce ponctuelle
-   peut y être affichée depuis `/admin/ecran-salle`.
+   peut y être affichée depuis `/admin/ecran-salle` — elle laisse
+   temporairement la place aux rappels d'avant-tournoi, et revient d'elle-même
+   ensuite.
 4. **Prêter, rendre, scanner** — le geste du jour, voir
    [Guide bénévole](Guide-Benevole).
 5. **Vérifier la supervision en passant** (`/admin/supervision`, aussi
