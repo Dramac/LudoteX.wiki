@@ -142,10 +142,13 @@ mécanisme avant de le manipuler.
 Depuis « Mot de passe », il est possible de le changer à tout moment (en
 confirmant l'ancien).
 
-## Le nom de l'association
+## L'identité de l'association
 
-Depuis **Identité** (`/admin/identite`), un réglage à poser **une fois**, à
-l'installation : le nom de votre association.
+Depuis **Identité** (`/admin/identite`), quatre réglages à poser **une fois**,
+à l'installation : le nom de votre association, le texte qui la présente, votre
+adresse de contact, et l'adresse du code source de l'application.
+
+### Le nom de l'association
 
 Ce nom apparaît partout — dans le bandeau et le pied de page de toutes les
 pages, dans le titre des onglets du navigateur, sur la page « À propos », en
@@ -174,6 +177,62 @@ change à chaque édition, et il a donc son propre écran.
 - **Un nom trop long est raccourci à l'enregistrement.** Il est ramené à
   80 caractères, pour tenir sur une ligne dans le bandeau et dans l'onglet du
   navigateur.
+
+### La présentation de l'association
+
+Le texte qui répond à « qui êtes-vous ? » sur la page **À propos**, dans la
+section « L'association » : ce que fait votre association, ce qu'est
+l'événement, à qui il s'adresse. Une quinzaine de lignes au plus.
+
+Pour écrire **plusieurs paragraphes**, laissez une **ligne vide** entre eux.
+Le texte s'affiche tel qu'il est saisi : ni gras, ni couleurs, ni liens
+cliquables — c'est volontaire, et c'est ce qui garantit qu'un texte collé
+depuis un traitement de texte ne peut rien casser sur le site.
+
+**Laissé vide, rien ne s'affiche** : la section « L'association » disparaît de
+la page À propos, son titre compris. Une page sans cette section reste
+parfaitement lisible.
+
+### L'adresse de contact
+
+L'adresse e-mail à laquelle les visiteurs peuvent vous écrire, affichée dans la
+section « Contact » de la page **À propos**. Un clic dessus ouvre le logiciel
+de messagerie du visiteur.
+
+**Laissée vide, la section « Contact » n'apparaît pas** : mieux vaut pas
+d'adresse du tout qu'une adresse que personne ne relève.
+
+### L'adresse du code source
+
+Cette application est un **logiciel libre** : sa licence impose que les
+personnes qui l'utilisent puissent accéder à son code. C'est ce que fait le
+lien « code source » de la page **À propos**, et c'est cette adresse-là qu'il
+utilise.
+
+**Il n'y a aucune raison d'y toucher**, sauf si vous publiez votre propre
+version modifiée de l'application — auquel cas la licence vous demande
+justement d'indiquer où la trouver. Laissée vide, l'adresse d'origine est
+utilisée ; l'écran indique laquelle.
+
+### Si ça ne marche pas (les trois réglages ci-dessus)
+
+- **« Adresse de contact invalide ».** Le champ attend une adresse e-mail et
+  rien d'autre : quelque chose, une arobase, un nom de domaine avec un point
+  (`contact@mon-asso.fr`). Une adresse postale ou un numéro de téléphone y
+  seront refusés.
+- **« Adresse du dépôt invalide ».** L'adresse doit commencer par `https://`
+  (ou `http://`). `github.com/mon-asso/…` sans le début est refusé.
+- **Rien n'a été enregistré alors qu'un seul champ était en cause.** C'est
+  voulu : plutôt qu'enregistrer la moitié du formulaire en silence, l'écran
+  refuse tout et **vous rend votre saisie intacte**. Corrigez le champ signalé
+  en rouge et réenregistrez, sans avoir à retaper le reste.
+- **La section n'a pas disparu après avoir vidé le champ.** Vérifier que
+  l'enregistrement a bien été confirmé par le message vert, puis recharger la
+  page À propos en forçant l'actualisation.
+- **Le lien « journal des versions » a disparu de la page À propos.** Il
+  n'apparaît que lorsque l'adresse du code source pointe vers GitHub, seul cas
+  où l'application sait construire ce lien. Sur un autre hébergeur de code, le
+  lien vers le dépôt reste affiché : l'historique des versions s'y trouve.
 
 ## Le nom, la date et les inscriptions de l'événement
 
