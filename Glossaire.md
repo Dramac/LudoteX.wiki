@@ -61,8 +61,8 @@ sur la page d'accueil, le programme et les tournois, et il **titre l'écran de
 salle**.
 
 *Ne pas confondre avec* le **nom de l'association**, qui figure dans le
-bandeau et le pied de page de tout le site : celui-là est fixé à
-l'installation et ne change pas d'une année sur l'autre, là où le nom de
+bandeau et le pied de page de tout le site : celui-là se règle depuis
+**Identité** et ne change pas d'une année sur l'autre, là où le nom de
 l'événement change à chaque édition.
 
 Tant qu'il n'est pas renseigné, il n'apparaît nulle part : aucune page

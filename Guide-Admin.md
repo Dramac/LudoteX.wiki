@@ -142,6 +142,39 @@ mécanisme avant de le manipuler.
 Depuis « Mot de passe », il est possible de le changer à tout moment (en
 confirmant l'ancien).
 
+## Le nom de l'association
+
+Depuis **Identité** (`/admin/identite`), un réglage à poser **une fois**, à
+l'installation : le nom de votre association.
+
+Ce nom apparaît partout — dans le bandeau et le pied de page de toutes les
+pages, dans le titre des onglets du navigateur, sur la page « À propos », en
+tête des exports de statistiques et du carnet de maintenance, dans les
+fichiers d'agenda que les visiteurs téléchargent, et dans le message de
+partage de l'accès bénévole.
+
+80 caractères au plus. La modification est **immédiate** : elle s'applique
+dès la page suivante, sans rien redémarrer.
+
+**Laissé vide**, un nom par défaut s'affiche à la place — jamais un blanc.
+L'écran indique lequel.
+
+Ne pas le confondre avec le **nom de l'événement**, ci-dessous : celui-là
+change à chaque édition, et il a donc son propre écran.
+
+### Si ça ne marche pas
+
+- **Le nom n'a pas changé sur les pages publiques.** Vérifier d'abord que
+  l'enregistrement a bien été confirmé par le message vert **Nom
+  enregistré.** Si c'est le cas, il s'agit du cache du navigateur : recharger
+  la page en forçant l'actualisation.
+- **Le champ paraît vide alors qu'un nom s'affiche sur le site.** C'est
+  normal : le champ vide veut dire « je n'ai rien réglé ici », et c'est le
+  nom par défaut qui s'affiche. Saisir le nom voulu pour le remplacer.
+- **Un nom trop long est raccourci à l'enregistrement.** Il est ramené à
+  80 caractères, pour tenir sur une ligne dans le bandeau et dans l'onglet du
+  navigateur.
+
 ## Le nom, la date et les inscriptions de l'événement
 
 Depuis **Gestion de l'événement** (`/admin/evenement`), trois réglages à
@@ -155,8 +188,8 @@ nulle part** : les pages restent exactement telles qu'elles étaient, sans
 mention d'un nom manquant.
 
 Ne pas le confondre avec le **nom de l'association**, qui figure dans le
-bandeau et le pied de page de tout le site : celui-là est fixé à
-l'installation et ne change pas d'une année sur l'autre.
+bandeau et le pied de page de tout le site : celui-là se règle sur l'écran
+**Identité** (voir plus haut) et ne change pas d'une année sur l'autre.
 
 La **date de début** de l'événement se saisit au format `AAAA-MM-JJ`. Elle
 fait apparaître, sur la page d'accueil publique, la frise du programme des
