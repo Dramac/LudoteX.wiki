@@ -58,6 +58,7 @@ jeu ni les échecs) :
 | Modules activés ou désactivés | « Tournois → Désactivé » |
 | Rangement | changement de contexte, de visibilité, affectation d'emplacement en lot |
 | Écran de salle | « annonce posée », « annonce effacée » ; « alerte posée », « alerte effacée » pour le rappel avant un tournoi — le message enregistré, et seulement quand il change (ajuster les délais d'affichage n'écrit rien). L'affichage du rappel en salle, lui, n'est jamais enregistré : il se calcule tout seul, ce n'est pas une action de quelqu'un |
+| Identité de l'association | nom, présentation, adresse de contact, adresse du code source et logo, quand ils changent. Le **contenu** n'est pas enregistré pour la présentation, l'adresse de contact et le logo — seulement « renseigné », « effacé », « déposé » ou « retiré » : une adresse e-mail est une donnée personnelle, et le nom d'un fichier téléversé peut en contenir une |
 | Date de l'événement | la nouvelle date, ou « effacée » |
 | Inscription aux tournois | « visiteurs » ou « benevoles », quand le réglage change |
 | **Tournois** | création, modification, suppression, changement d'état, lancement (avec le mode choisi), saisie de résultats, ajout/retrait d'un participant, ouverture groupée des tournois du jour — **jamais un pseudo ni un nom d'équipe**, seulement le nom du tournoi |

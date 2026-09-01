@@ -47,6 +47,10 @@ Depuis « Données & sauvegarde » :
   de côté avant une manipulation importante — voir la section
   « Supervision » plus bas pour une précision utile sur ce bouton.
 
+> La sauvegarde contient les **données**, pas les images : après une
+> restauration, **le logo est à redéposer** depuis « Identité ». Voir
+> « L'identité de l'association » plus bas.
+
 ## Créer une fiche de jeu
 
 Depuis « Créer un jeu » : remplir le nom, le type (jeu ou extension), la
@@ -144,9 +148,9 @@ confirmant l'ancien).
 
 ## L'identité de l'association
 
-Depuis **Identité** (`/admin/identite`), quatre réglages à poser **une fois**,
+Depuis **Identité** (`/admin/identite`), cinq réglages à poser **une fois**,
 à l'installation : le nom de votre association, le texte qui la présente, votre
-adresse de contact, et l'adresse du code source de l'application.
+adresse de contact, l'adresse du code source de l'application, et votre logo.
 
 ### Le nom de l'association
 
@@ -213,6 +217,58 @@ utilise.
 version modifiée de l'application — auquel cas la licence vous demande
 justement d'indiquer où la trouver. Laissée vide, l'adresse d'origine est
 utilisée ; l'écran indique laquelle.
+
+### Le logo
+
+Le logo de votre association. **Un seul dépôt suffit** : la même image sert
+partout, et l'icône affichée dans l'onglet du navigateur est fabriquée
+automatiquement à partir d'elle.
+
+Où il apparaît une fois déposé :
+
+- en haut de la **page d'accueil** et du **catalogue** ;
+- dans l'**onglet du navigateur**, et sur l'icône posée sur l'écran d'accueil
+  d'un téléphone ;
+- sur les **étiquettes** collées sur les boîtes de jeux.
+
+**Formats acceptés** : PNG (le meilleur choix, il garde les fonds
+transparents), JPEG et WebP. **Les fichiers SVG ne sont pas acceptés** : ce
+format peut contenir des instructions exécutables, et un site public n'a pas à
+en afficher. Si votre graphiste ne vous a fourni qu'un SVG, demandez-lui un PNG
+— tous les logiciels de dessin savent en produire.
+
+**Taille** : 2 Mo au plus, et 2000 pixels de côté au plus. Une image bien plus
+petite convient parfaitement : elle s'affiche en petit format.
+
+**Tant que rien n'est déposé**, c'est le logo du logiciel (LudoteX) qui
+s'affiche sur les pages. Les **étiquettes**, elles, ne portent alors **aucun
+logo** : un cadre vide marqué « LOGO » est dessiné à la place. C'est voulu — le
+logo du logiciel n'a rien à faire, imprimé en sept cents exemplaires, sur les
+boîtes qui appartiennent à votre association. **Déposez votre logo avant
+d'imprimer les étiquettes.**
+
+Le bouton **« Revenir au logo LudoteX »** retire votre logo et réaffiche celui
+du logiciel. Vos autres réglages ne sont pas touchés, et vous pouvez redéposer
+votre logo à tout moment.
+
+**Après une restauration de sauvegarde, le logo est à redéposer.** La
+sauvegarde ne contient que les données (les jeux, les prêts, les tournois, le
+planning), pas les images. C'est l'affaire d'une minute, mais il faut y penser.
+
+### Si le logo ne s'affiche pas comme prévu
+
+- **Rien ne change après l'enregistrement.** Vérifier que le message vert
+  « Logo déposé. » est bien apparu. Si c'est le cas, forcer l'actualisation de
+  la page (le navigateur garde les images en mémoire quelques instants).
+- **Le fichier est refusé.** Le message dit précisément pourquoi : format,
+  poids ou dimensions. Rien n'a été enregistré, et le logo précédent est resté
+  en place.
+- **Le logo est déformé dans l'onglet.** L'icône d'onglet est carrée : une
+  image très allongée y est centrée, avec du vide de part et d'autre. Pour un
+  meilleur rendu, déposer une version à peu près carrée.
+- **Les étiquettes n'ont pas de logo alors qu'il s'affiche sur le site.** Les
+  étiquettes déjà imprimées ne changent pas. Réimprimer celles qui doivent
+  l'être depuis **Étiquettes**.
 
 ### Si ça ne marche pas (les trois réglages ci-dessus)
 

@@ -129,7 +129,10 @@ regroupant les trois bases** (prêt, tournois, planning), déposée dans
 `data/sauvegardes/`, à côté de la base de prêt. Cette archive est **au même
 format que l'export manuel** proposé dans l'espace admin (« Données &
 sauvegarde ») : elle se restaure directement depuis ce même écran
-(« Restaurer une sauvegarde »), sans manipulation supplémentaire. Pour plus
+(« Restaurer une sauvegarde »), sans manipulation supplémentaire. Elle
+contient les **trois bases**, et rien d'autre : le logo déposé depuis
+« Identité » n'y est pas, et reste donc à redéposer après une restauration.
+Pour plus
 de sécurité, une copie **hors du serveur** (vers un espace type Nextcloud
 ou Google Drive, via l'outil `rclone`) reste recommandée — en cas de panne
 du VPS lui-même, on ne perd rien.
