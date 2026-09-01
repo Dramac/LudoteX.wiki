@@ -73,6 +73,12 @@ attribué automatiquement.
 > **définitives** qu'une fois ce domaine figé — voir
 > [Déploiement](Deploiement).
 
+Les étiquettes portent le logo de votre association s'il est déposé (voir
+« L'identité de l'association » plus bas), sinon le meeple LudoteX en noir.
+Elles restent toujours en **noir et blanc**, y compris le logo : la couleur du
+site ne s'y applique pas. L'écran « Étiquettes » rappelle si aucun logo n'est
+déposé, avant que vous ne lanciez une impression.
+
 ## Carnet de maintenance
 
 Ce que les bénévoles ont signalé sur les boîtes pendant l'événement — pièce
@@ -242,11 +248,14 @@ en afficher. Si votre graphiste ne vous a fourni qu'un SVG, demandez-lui un PNG
 petite convient parfaitement : elle s'affiche en petit format.
 
 **Tant que rien n'est déposé**, c'est le logo du logiciel (LudoteX) qui
-s'affiche sur les pages. Les **étiquettes**, elles, ne portent alors **aucun
-logo** : un cadre vide marqué « LOGO » est dessiné à la place. C'est voulu — le
-logo du logiciel n'a rien à faire, imprimé en sept cents exemplaires, sur les
-boîtes qui appartiennent à votre association. **Déposez votre logo avant
-d'imprimer les étiquettes.**
+s'affiche partout — pages ET étiquettes comprises. Sur les étiquettes, c'est un
+**meeple noir** (silhouette du logo, une seule encre) plutôt que le logo en
+couleur des pages : le papier n'a pas besoin de couleur, et l'imprimer en noir
+et blanc économise l'encre sur un tirage de plusieurs centaines d'exemplaires.
+Un rappel s'affiche sur l'écran **Étiquettes** tant qu'aucun logo n'est déposé,
+avec un lien direct vers cet écran. **Déposez votre logo avant d'imprimer les
+étiquettes** : celles déjà imprimées avec le meeple ne changeront pas
+automatiquement.
 
 Le bouton **« Revenir au logo LudoteX »** retire votre logo et réaffiche celui
 du logiciel. Vos autres réglages ne sont pas touchés, et vous pouvez redéposer
@@ -279,6 +288,11 @@ pas.
 **Laissée vide, le site reprend sa couleur par défaut** (un gris anthracite
 chaud).
 
+Cette couleur habille aussi les tableaux des **exports PDF** — les
+statistiques et le carnet de maintenance, ainsi que le planning bénévole : ils
+adoptent eux aussi votre couleur, en-tête compris. Les **étiquettes**, elles,
+n'en tiennent jamais compte : voir plus haut, « Étiquettes QR ».
+
 Deux points à savoir avant de choisir :
 
 - **Certaines couleurs ne changent jamais**, parce qu'elles portent un sens et
@@ -301,9 +315,10 @@ Deux points à savoir avant de choisir :
 - **Le logo est déformé dans l'onglet.** L'icône d'onglet est carrée : une
   image très allongée y est centrée, avec du vide de part et d'autre. Pour un
   meilleur rendu, déposer une version à peu près carrée.
-- **Les étiquettes n'ont pas de logo alors qu'il s'affiche sur le site.** Les
-  étiquettes déjà imprimées ne changent pas. Réimprimer celles qui doivent
-  l'être depuis **Étiquettes**.
+- **Les étiquettes portent encore le meeple LudoteX alors que le logo
+  s'affiche sur le site.** Les étiquettes déjà imprimées ne changent jamais
+  automatiquement : réimprimer celles qui doivent l'être depuis
+  **Étiquettes**, une fois le logo déposé.
 
 ### Si ça ne marche pas (les quatre réglages ci-dessus)
 
