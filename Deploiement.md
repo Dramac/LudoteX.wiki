@@ -30,8 +30,7 @@ ce VPS avant de commencer.
   `pret.mon-asso.fr`), dont l'enregistrement DNS pointe vers l'adresse IP du
   VPS. On peut vérifier que ce réglage a bien pris effet avec la commande
   `dig +short pret.mon-asso.fr`, qui doit renvoyer l'IP du serveur.
-- Le choix d'hébergeur déjà validé par le bureau (voir le comparatif dans
-  `docs/etude-hebergement.md` du dépôt).
+- Le choix d'hébergeur, déjà validé par le bureau.
 
 ## 1. Préparer le serveur
 

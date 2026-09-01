@@ -144,5 +144,3 @@ environnement.
 - `guide-developpeur.md` (à la racine du dépôt) — un point d'entrée plus
   détaillé pour reprendre le code, avec le détail du flux d'une requête et
   des recettes pour étendre le projet.
-- `bonne-pratique.md` — conseils transverses de développement pour ce
-  projet.
