@@ -148,9 +148,10 @@ confirmant l'ancien).
 
 ## L'identité de l'association
 
-Depuis **Identité** (`/admin/identite`), cinq réglages à poser **une fois**,
+Depuis **Identité** (`/admin/identite`), six réglages à poser **une fois**,
 à l'installation : le nom de votre association, le texte qui la présente, votre
-adresse de contact, l'adresse du code source de l'application, et votre logo.
+adresse de contact, l'adresse du code source de l'application, votre logo et la
+couleur du site.
 
 ### Le nom de l'association
 
@@ -255,6 +256,40 @@ votre logo à tout moment.
 sauvegarde ne contient que les données (les jeux, les prêts, les tournois, le
 planning), pas les images. C'est l'affaire d'une minute, mais il faut y penser.
 
+### La couleur du site
+
+La couleur de votre association, celle du bandeau en haut de chaque page, des
+boutons et des aplats colorés. Elle s'écrit avec un **dièse suivi de six
+caractères** — par exemple `#2a2724` : c'est la forme donnée par tous les
+nuanciers, et celle qui vous permet de reprendre **exactement** la couleur de
+votre charte graphique. Le petit carré à gauche du champ ouvre le sélecteur de
+couleurs de votre ordinateur, si vous préférez choisir à l'œil.
+
+**Vous ne réglez qu'une seule couleur.** Les nuances qui en découlent — le
+survol des boutons, les fonds teintés — sont **calculées automatiquement** à
+partir d'elle, dans la même teinte.
+
+**La couleur du texte du bandeau l'est aussi**, et ce n'est pas un oubli :
+l'application choisit du blanc ou du noir, celui des deux qui se lit le mieux
+sur la couleur que vous avez choisie. C'est ce qui fait qu'**aucune couleur ne
+peut rendre le bandeau illisible** — y compris un jaune très clair ou un noir
+profond. Il n'y a donc pas de réglage pour cette couleur-là, et il n'en faut
+pas.
+
+**Laissée vide, le site reprend sa couleur par défaut** (un gris anthracite
+chaud).
+
+Deux points à savoir avant de choisir :
+
+- **Certaines couleurs ne changent jamais**, parce qu'elles portent un sens et
+  non une identité : le vert du prêt, le bleu du retour, l'orange des messages
+  d'attention, le rouge des erreurs. Votre couleur ne les remplace pas.
+- **Évitez un vert ou un bleu très proches de ceux-là.** Sur l'écran de prêt,
+  votre couleur sert aussi à dire « ne touchez pas à la pochette » : trop
+  proche du vert « déposez » ou du bleu « récupérez », la différence se voit
+  moins bien de loin. La phrase écrite à l'écran, elle, reste dans tous les
+  cas.
+
 ### Si le logo ne s'affiche pas comme prévu
 
 - **Rien ne change après l'enregistrement.** Vérifier que le message vert
@@ -270,7 +305,7 @@ planning), pas les images. C'est l'affaire d'une minute, mais il faut y penser.
   étiquettes déjà imprimées ne changent pas. Réimprimer celles qui doivent
   l'être depuis **Étiquettes**.
 
-### Si ça ne marche pas (les trois réglages ci-dessus)
+### Si ça ne marche pas (les quatre réglages ci-dessus)
 
 - **« Adresse de contact invalide ».** Le champ attend une adresse e-mail et
   rien d'autre : quelque chose, une arobase, un nom de domaine avec un point
@@ -278,6 +313,13 @@ planning), pas les images. C'est l'affaire d'une minute, mais il faut y penser.
   seront refusés.
 - **« Adresse du dépôt invalide ».** L'adresse doit commencer par `https://`
   (ou `http://`). `github.com/mon-asso/…` sans le début est refusé.
+- **« Couleur invalide ».** Le champ attend un dièse suivi de six caractères
+  (`#2a2724`), et rien d'autre : un nom de couleur (« bleu »), une forme courte
+  (`#abc`) ou un code sans dièse sont refusés. Passer par le petit carré de
+  sélection écrit la bonne forme toute seule.
+- **La couleur ne change pas après l'enregistrement.** Vérifier que le message
+  vert est bien apparu, puis forcer l'actualisation de la page — le navigateur
+  garde en mémoire quelques instants la feuille de style de la page précédente.
 - **Rien n'a été enregistré alors qu'un seul champ était en cause.** C'est
   voulu : plutôt qu'enregistrer la moitié du formulaire en silence, l'écran
   refuse tout et **vous rend votre saisie intacte**. Corrigez le champ signalé
