@@ -25,7 +25,7 @@ flowchart LR
 - Un seul **réglage de contexte**, commun à toute l'application : soit
   **Événement** (texte libre), soit **Local** (liste d'emplacements gérée en
   admin). Le mode Local sert hors festival, pour le rangement à l'année.
-- Le geste principal pour équiper ~700 boîtes est le **mode rangement au
+- Le geste principal pour équiper plusieurs centaines de boîtes est le **mode rangement au
   scanner** : on choisit un emplacement une fois, puis chaque scan range la
   boîte suivante.
 - Au retour d'un prêt, l'emplacement à ranger s'affiche automatiquement, en

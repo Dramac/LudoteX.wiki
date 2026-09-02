@@ -1,17 +1,17 @@
 # LudoteX
 
 Bienvenue sur le wiki de **LudoteX**, l'application de **prêt de jeux de
-société** de l'association « LudoteX ». Ce wiki s'adresse à
+société** pour l'événement annuel d'une association. Ce wiki s'adresse à
 toute personne qui utilise, administre ou reprend un jour cette
 application — bénévole, membre du bureau, ou développeur — sans qu'il soit
 besoin de savoir programmer.
 
 ## À quoi sert cette application ?
 
-L'association organise chaque année un événement où environ 700 jeux de
-société sont prêtés au public. Auparavant, ces prêts étaient notés à la main
-sur une feuille papier unique, ce qui créait des bouchons aux heures
-d'affluence. L'application remplace cette feuille : chaque bénévole, avec son
+Une association organise chaque année un événement où plusieurs centaines
+de jeux de société sont prêtés au public. Auparavant, ces prêts étaient notés
+à la main sur une feuille papier unique, ce qui créait des bouchons aux
+heures d'affluence. L'application remplace cette feuille : chaque bénévole, avec son
 smartphone, scanne le QR code collé sur la boîte du jeu pour enregistrer un
 prêt ou un retour, en quelques secondes.
 
