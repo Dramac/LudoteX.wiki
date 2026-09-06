@@ -178,6 +178,35 @@ Le schéma des bases de données se met à jour tout seul au redémarrage
   technique s'occupe des mises à jour de sécurité du système
   d'exploitation et surveille que les sauvegardes se déroulent bien.
 
+## 14. Mesurer les temps de réponse après une mise en situation
+
+Depuis la version qui suit ce guide, chaque ligne des journaux nginx porte
+deux durées : le temps total de la requête (`rt=`) et le temps qu'a mis
+l'application elle-même à répondre (`uct=`). Après un événement, cela permet
+de savoir si un ressenti de lenteur vient du serveur ou d'autre chose (wifi de
+la salle, téléphone).
+
+Sur le serveur, la commande suivante calcule, pour toutes les visites des
+écrans de prêt (`/pret/…`), le temps de réponse **médian** (la moitié des
+visites sont plus rapides) et le temps du **95ᵉ centile** (19 visites sur 20
+sont plus rapides que cette valeur — c'est lui qui révèle les cas les plus
+lents, qu'une moyenne masquerait). À copier-coller tel quel :
+
+```bash
+awk '/ \/pret\// { for (i=1; i<=NF; i++) if ($i ~ /^rt=/) { split($i, a, "="); print a[2] } }' /var/log/nginx/access.log \
+  | sort -n \
+  | awk '{ v[NR]=$1 } END {
+      if (NR == 0) { print "Aucune visite /pret/ trouvée dans ce journal."; exit }
+      med = (NR % 2) ? v[(NR+1)/2] : (v[NR/2] + v[NR/2+1]) / 2
+      p95 = v[(int(NR * 0.95) < 1) ? 1 : int(NR * 0.95)]
+      printf "Visites /pret/ analysées : %d\nTemps de réponse médian : %.3f s\nTemps de réponse du 95e centile : %.3f s\n", NR, med, p95
+    }'
+```
+
+> Cette commande ne lit que les visites déjà enregistrées avec les nouvelles
+> durées : un journal antérieur à cette version, ou déjà tourné (voir
+> `logrotate`), n'y figure pas.
+
 ## Pour aller plus loin
 
 Le détail technique complet (commandes exactes) reste dans
