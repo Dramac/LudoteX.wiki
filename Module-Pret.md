@@ -84,7 +84,10 @@ Trois actions sont proposées :
 - **Le re-prêter** (action secondaire) — pour le cas où un bénévole a
   oublié de scanner un retour précédent : l'ancien prêt est automatiquement
   clôturé (comme s'il venait d'être rendu), et un nouveau prêt démarre avec
-  un nouveau numéro de pochette.
+  un numéro de pochette qui est **souvent le même**. L'écran demande alors de
+  vérifier que cette pochette est bien vide avant d'y glisser la pièce
+  d'identité : si la personne précédente n'est jamais revenue, la sienne peut
+  encore s'y trouver.
 
 ### Rendre un jeu et en prêter un autre sans toucher à la pochette
 
@@ -115,6 +118,28 @@ Le déroulé, en trois écrans :
    pochette. »**, suivie du rappel des deux jeux. L'emplacement de
    rangement de la boîte **rendue** s'affiche ensuite, comme pour un retour
    classique.
+
+### Si le jeu à emporter est marqué « déjà sorti »
+
+C'est le cas d'un retour oublié : la boîte est devant vous, mais
+l'application la croit encore prêtée. Un avertissement le dit, avec le numéro
+de la pochette concernée, et propose le bouton **« Clôturer le prêt oublié et
+transférer »**.
+
+Avant de le presser, **vérifier que la pochette annoncée est bien vide** :
+elle va être rendue disponible pour le prochain emprunt. Si une pièce
+d'identité s'y trouve encore, c'est que la personne n'est pas repassée — la
+lui rendre, ou la confier au bureau, avant de continuer.
+
+Le bouton clôture le prêt oublié, puis effectue le transfert comme d'habitude.
+L'écran de résultat le rappelle : « Prêt oublié sur … clôturé : la pochette
+n°… est rendue disponible pour le prochain emprunt. »
+
+Ce bouton apparaît à deux moments : sur l'écran de confirmation (avant même
+d'essayer), et après le message de refus, au-dessus de la caméra — celle-ci
+reste active, il suffit donc de viser une autre boîte si l'on préfère.
+Le bouton **Confirmer** habituel reste proposé à côté : la boîte a pu être
+rendue entre-temps par quelqu'un d'autre.
 
 Quelques points à connaître :
 
@@ -219,10 +244,12 @@ bureau. Ce message peut aussi apparaître pendant un transfert de pochette.
 
 **Pendant un transfert de pochette :**
 
-- **« … est déjà sortie (pochette n°…). Scannez-en une autre. »** — la
-  boîte visée par le transfert vient d'être prêtée par quelqu'un d'autre,
-  entre le moment où elle a été scannée et la confirmation. Rien n'a été
-  enregistré : scanner une autre boîte.
+- **« … est déjà sortie, enregistrée sur la pochette n°… »** — la boîte
+  visée par le transfert est notée prêtée. Rien n'a été enregistré. Deux
+  suites possibles : viser une autre boîte (la caméra est restée active), ou,
+  si la boîte est devant vous parce que son retour n'a jamais été scanné,
+  presser **« Clôturer le prêt oublié et transférer »** — après avoir vérifié
+  que la pochette annoncée est bien vide.
 - **« Cette boîte a déjà été rendue par un autre bénévole entre-temps. Il
   n'y a plus de pochette à transférer. »** — un autre bénévole a rendu le
   jeu de départ avant que le transfert ne soit lancé. La pochette a déjà

@@ -99,7 +99,8 @@ Si le jeu scanné est **déjà sorti**, trois boutons apparaissent :
   pochette ». Voir [Module Prêt](Module-Pret) pour le détail des trois
   écrans.
 - **Le re-prêter** — à utiliser seulement si un retour a été oublié par le
-  passé (voir ci-dessous).
+  passé (voir ci-dessous). L'écran demande alors de vérifier que la pochette
+  annoncée est bien vide.
 
 ## 5. Un retour a été oublié — que faire ?
 
@@ -107,8 +108,20 @@ Si le jeu revient au comptoir alors qu'il apparaît encore comme « sorti »
 en base (parce qu'un bénévole a oublié de scanner le retour précédent),
 pas d'inquiétude : le bouton **« Le re-prêter »** gère ce cas
 automatiquement. Il clôture l'ancien prêt (comme s'il venait d'être rendu),
-puis ouvre un nouveau prêt avec un nouveau numéro de pochette pour la
-personne qui emprunte maintenant.
+puis ouvre un nouveau prêt pour la personne qui emprunte maintenant.
+
+Le numéro attribué est **souvent le même qu'avant** : l'application reprend
+toujours le plus petit numéro libre, et celui qui vient d'être libéré l'est
+la plupart du temps. L'écran demande donc de **vérifier que cette pochette
+est bien vide** avant d'y glisser la pièce d'identité. Si la personne
+précédente n'est jamais repassée, la sienne peut encore s'y trouver : la lui
+rendre, ou la confier au bureau.
+
+**Et si c'est le jeu à emporter qui est marqué « sorti » ?** Cela arrive
+pendant un transfert : la personne rapporte un jeu et veut en prendre un
+autre dont le retour n'a jamais été scanné. L'écran propose alors
+**« Clôturer le prêt oublié et transférer »**, avec le numéro de la pochette
+concernée — même consigne : vérifier qu'elle est vide avant de presser.
 
 ## 6. Sortir un jeu pour un tournoi
 
