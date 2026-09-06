@@ -161,11 +161,74 @@ sudo crontab -u pretjeux -e
 
 ## 12. Mettre à jour l'application
 
-Quand une nouvelle version du code est prête (après validation par Simon),
-la mise à jour sur le serveur consiste à récupérer le nouveau code, mettre
-à jour les bibliothèques Python si besoin, puis redémarrer le service.
-Le schéma des bases de données se met à jour tout seul au redémarrage
-(migrations automatiques) : aucune perte de données à prévoir.
+Quand une nouvelle version du code est prête (après validation par Simon), la
+mise à jour se fait sur le serveur. **Il y a deux cas**, à distinguer avant de
+commencer : le message qui accompagne chaque nouvelle version précise dans
+lequel des deux on se trouve.
+
+### Cas courant : la mise à jour ne touche pas à nginx
+
+C'est le cas de la grande majorité des mises à jour (nouvel écran, nouveau
+comportement, correctif). Un seul script s'occupe de tout — sauvegarde des
+trois bases, récupération du nouveau code, mise à jour des bibliothèques
+Python, migrations des bases (automatiques, sans perte de données),
+redémarrage du service, vérification que l'application répond :
+
+```bash
+cd /opt/ludotex
+sudo ./deploy/update.sh
+```
+
+### Cas rare : la mise à jour touche aussi la configuration de nginx
+
+Certaines mises à jour changent le fichier qui configure **nginx**, le
+« portier web » installé à l'étape 7. `sudo ./deploy/update.sh` ne s'en
+occupe **jamais** : il faut alors un geste manuel supplémentaire.
+
+> **Ne jamais recopier tel quel le fichier du dépôt sur le serveur.** Le
+> fichier installé sur le serveur n'est **pas identique** à celui du dépôt :
+> au moment de l'obtention du certificat HTTPS (étape 8), l'outil `certbot` a
+> **dupliqué** son contenu pour créer une seconde version qui écoute en
+> HTTPS, et y a ajouté la redirection automatique du HTTP vers le HTTPS.
+> Recopier le fichier du dépôt par-dessus effacerait cette partie et ferait
+> tomber le site en HTTPS.
+>
+> La bonne méthode consiste à **reporter à la main** les lignes nouvelles ou
+> modifiées, plutôt qu'à copier tout le fichier :
+>
+> ```bash
+> sudo nano /etc/nginx/sites-available/ludotex
+> ```
+>
+> Dans le fichier qui s'ouvre, deux blocs se suivent : celui qui écoute en
+> HTTP (`listen 80`) et celui, ajouté par certbot, qui écoute en HTTPS
+> (`listen 443`). Comparer avec le fichier du dépôt
+> (`/opt/ludotex/deploy/nginx-ludotex.conf`, ou son jumeau
+> `nginx-ludotex-formation.conf` pour le site de formation) et reporter les
+> lignes nouvelles ou modifiées :
+> - celles trouvées **tout en haut du fichier du dépôt, avant le premier
+>   bloc** ne se reportent qu'**une seule fois**, au même endroit ;
+> - toutes les autres, **à l'intérieur d'un bloc**, doivent être reportées
+>   dans les **DEUX blocs** (HTTP et HTTPS) — sans quoi la moitié des
+>   visiteurs (ceux qui arrivent en HTTPS, donc la quasi-totalité) ne
+>   verraient jamais le changement.
+>
+> Une fois les lignes reportées, **toujours vérifier avant de recharger** :
+>
+> ```bash
+> sudo nginx -t
+> sudo systemctl reload nginx
+> ```
+>
+> `sudo nginx -t` n'est pas une formalité : si une erreur de frappe s'est
+> glissée dans le report, le site continue de fonctionner normalement sur
+> l'ancienne configuration tant que `systemctl reload nginx` n'a pas réussi
+> — aucune coupure pendant qu'on corrige, à condition de ne jamais recharger
+> sans avoir vu ce test passer.
+
+Dans les deux cas, le schéma des bases de données se met à jour tout seul au
+redémarrage du service (migrations automatiques) : aucune perte de données à
+prévoir.
 
 ## 13. Exploitation courante
 
