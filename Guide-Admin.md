@@ -101,6 +101,9 @@ rangement** de la boîte.
   rien du tout.
 - **« Marquer traité »** referme la ligne. La boîte cesse aussitôt d'afficher
   son bandeau d'alerte au comptoir. Presser deux fois ne change rien.
+  Les bénévoles peuvent désormais refermer eux-mêmes un signalement, depuis la
+  fiche de la boîte concernée — ne vous étonnez donc pas de voir cette liste
+  diminuer d'elle-même pendant l'événement, sans être passée par cet écran.
 - Le panneau **« Filtrer »** croise l'état (à traiter, déjà traités, tous) et
   la catégorie. Chaque filtre posé apparaît en pastille, qu'on retire d'un
   tap.

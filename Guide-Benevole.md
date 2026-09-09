@@ -152,8 +152,17 @@ signalement »**. La catégorie seule suffit si l'on est pressé.
 écran, avant toute action — de quoi prévenir la personne à qui on la tend.
 Le prêt reste possible : signaler n'interdit jamais de prêter.
 
-Le bureau retrouve tous ces signalements après l'événement pour décider ce
-qui est réparé, racheté ou retiré.
+Une fois le problème réglé (dé retrouvé, boîte réparée…), vous pouvez
+refermer vous-même le signalement : sous sa ligne dans le bandeau, presser le
+bouton qui nomme la catégorie, par exemple **« Marquer « Boîte abîmée »
+comme traité »**. La boîte cesse aussitôt d'afficher ce signalement.
+
+> ⚠️ Ce geste est **définitif** : il n'existe pas de « Rouvrir ». Si le
+> problème n'était pas réglé ou revient, signalez-le de nouveau plutôt que
+> d'essayer d'annuler.
+
+Le bureau retrouve aussi tous ces signalements après l'événement pour décider
+ce qui est réparé, racheté ou retiré.
 
 ## 8. En cas de problème
 

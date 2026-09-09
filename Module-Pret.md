@@ -209,8 +209,21 @@ prêt** : aucun bouton n'est masqué, aucune confirmation supplémentaire n'est
 demandée. Une boîte à qui il manque un dé se prête très bien — le bénévole
 prévient, et c'est tout.
 
-Le bandeau disparaît de lui-même quand le bureau a marqué le signalement
-traité (voir le [Guide administrateur](Guide-Admin)).
+### Marquer un signalement traité
+
+Une fois le problème réglé, vous pouvez refermer vous-même le signalement,
+sans attendre le bureau : sous sa ligne dans le bandeau, un bouton nomme la
+catégorie concernée, par exemple **« Marquer « Boîte abîmée » comme traité »**.
+Un tap referme la ligne, et l'écran de la boîte le confirme (« Signalement
+refermé »).
+
+> ⚠️ **Ce geste est irréversible : il n'existe pas de « Rouvrir ».** En cas
+> d'erreur ou si le problème revient, on ouvre un nouveau signalement (le
+> lien reste disponible en permanence) plutôt que d'essayer d'annuler la
+> fermeture.
+
+Le bandeau disparaît de lui-même une fois le signalement traité — par vous ou
+par le bureau (voir le [Guide administrateur](Guide-Admin)).
 
 ## Ne jamais bloquer
 
