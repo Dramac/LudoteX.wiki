@@ -225,6 +225,14 @@ refermé »).
 Le bandeau disparaît de lui-même une fois le signalement traité — par vous ou
 par le bureau (voir le [Guide administrateur](Guide-Admin)).
 
+### Voir toutes les boîtes signalées
+
+Le bandeau ne parle que de la boîte que vous tenez. Pour la liste complète —
+ce qu'il y a à réparer, dans toute la ludothèque — ouvrir **Carnet** dans le
+menu. On y retrouve les mêmes signalements, filtrables par état et par
+catégorie, avec le même bouton **Marquer traité**. Voir le
+[guide bénévole](Guide-Benevole).
+
 ## Ne jamais bloquer
 
 Principe central de l'application : si la réalité physique ne correspond

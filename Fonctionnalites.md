@@ -3,7 +3,7 @@
 En plus du système d'accès décrit dans [Accès et jeton](Acces-et-Token),
 l'application permet de régler, module par module, **qui peut voir et
 utiliser** chaque grande fonctionnalité : Tournois, Programme, Statistiques,
-Planning bénévole, Écran de salle, et À propos.
+Planning bénévole, Écran de salle, À propos et Carnet de maintenance.
 
 C'est utile par exemple pour masquer le module Tournois en dehors des
 périodes d'événement, ou pour cacher le lien vers l'écran de salle du menu
@@ -18,6 +18,12 @@ Chaque module peut être réglé indépendamment sur l'un de ces quatre états :
 ### Visible par tous
 Le module apparaît dans les menus et son adresse fonctionne pour tout le
 monde. C'est le réglage par défaut.
+
+> **Une exception : le carnet de maintenance.** Cet état ne lui est pas
+> proposé — un tiret s'affiche à la place du bouton. La liste nomme des boîtes
+> abîmées et contient le texte libre saisi au comptoir : elle n'a pas à être
+> lisible par le public. Son réglage par défaut est donc
+> **Bénévoles uniquement**.
 
 ### Bénévoles uniquement
 Le module n'apparaît dans les menus, et ne fonctionne, que pour les
@@ -50,8 +56,8 @@ la nouvelle édition.
 1. Se connecter à `/admin` avec le mot de passe administrateur.
 2. Ouvrir « Fonctionnalités ».
 3. Pour chaque module (Tournois, Programme, Statistiques, Planning bénévole,
-   Écran de salle, À propos), choisir l'un des quatre états dans la liste
-   déroulante.
+   Écran de salle, À propos, Carnet de maintenance), cocher l'un des quatre
+   états.
 4. Enregistrer.
 
 Le changement est immédiat pour tous les visiteurs.
@@ -67,6 +73,7 @@ Le changement est immédiat pour tous les visiteurs.
 | [Planning bénévole](Module-Planning) | Oui |
 | [Écran de salle](Module-Ecran-Salle) | Oui |
 | À propos | Oui |
+| Carnet de maintenance (`/maintenance`) | Oui, sauf « Visible par tous » |
 
 Le [journal d'activité](Journal-Activite) n'apparaît pas dans cette liste :
 ce n'est pas un module public que l'on montre ou cache, mais un outil

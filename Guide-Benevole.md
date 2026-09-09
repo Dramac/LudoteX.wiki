@@ -164,7 +164,51 @@ comme traité »**. La boîte cesse aussitôt d'afficher ce signalement.
 Le bureau retrouve aussi tous ces signalements après l'événement pour décider
 ce qui est réparé, racheté ou retiré.
 
-## 8. En cas de problème
+## 8. Consulter le carnet de maintenance
+
+Le bandeau ne montre que la boîte que vous tenez. Pour voir **toutes** les
+boîtes signalées — ce qu'il y a à réparer, avant même d'aller les chercher —
+ouvrir **Carnet** dans le menu, en haut de chaque page.
+
+La page s'ouvre sur les signalements **à traiter**. Chacun indique le jeu, le
+code de la boîte, la catégorie, le détail éventuel, la date, et où retrouver
+la boîte (emplacement en salle et au local, quand ils sont renseignés). Sur un
+téléphone, chaque signalement se lit comme une fiche, du haut vers le bas.
+
+Deux filtres sont proposés sous **Filtrer** :
+
+- **État** : *à traiter*, *déjà traités*, ou *tous* ;
+- **Catégorie** : pièce manquante, boîte abîmée…
+
+Presser **Filtrer** pour appliquer, **Réinitialiser** pour tout revoir.
+
+Quand un problème est réglé, presser **Marquer traité** sous le signalement.
+Il disparaît alors de la liste des signalements à traiter, et la boîte cesse
+d'afficher son bandeau au comptoir. C'est le même geste que depuis la fiche
+de la boîte — et, comme lui, il est **définitif** : pas de « Rouvrir », on
+signale de nouveau si le problème revient.
+
+**Ce qu'on n'y trouve pas** : l'export Excel, la liste imprimable et le
+réglage des catégories. Ces trois-là sont réservés au bureau, dans
+l'administration — le carnet nomme des boîtes abîmées et contient du texte
+libre, en faire un fichier qui circule est une décision du bureau.
+
+### Si ça ne marche pas
+
+- **Pas d'entrée « Carnet » dans le menu** : soit votre téléphone n'est pas
+  activé (voir le §1), soit le bureau a masqué ou désactivé le module. Le
+  demander au bureau.
+- **« Module indisponible »** : le bureau a désactivé le carnet pour cette
+  édition. Les signalements continuent d'être enregistrés et le bandeau
+  s'affiche toujours sur la fiche des boîtes concernées.
+- **Un signalement que vous venez de traiter réapparaît** : quelqu'un a
+  probablement signalé le même problème une seconde fois. Marquer traité
+  chaque ligne.
+- **La liste est vide alors que vous savez qu'il y a des signalements** :
+  vérifier les **Filtres actifs** affichés au-dessus de la liste et presser
+  **Tout effacer**.
+
+## 9. En cas de problème
 
 L'application est conçue pour ne **jamais bloquer** : si quelque chose ne
 correspond pas exactement (par exemple un jeu marqué disponible qui est en

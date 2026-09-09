@@ -101,9 +101,10 @@ rangement** de la boîte.
   rien du tout.
 - **« Marquer traité »** referme la ligne. La boîte cesse aussitôt d'afficher
   son bandeau d'alerte au comptoir. Presser deux fois ne change rien.
-  Les bénévoles peuvent désormais refermer eux-mêmes un signalement, depuis la
-  fiche de la boîte concernée — ne vous étonnez donc pas de voir cette liste
-  diminuer d'elle-même pendant l'événement, sans être passée par cet écran.
+  Les bénévoles peuvent refermer eux-mêmes un signalement, depuis la fiche de
+  la boîte concernée comme depuis leur propre carnet — ne vous étonnez donc
+  pas de voir cette liste diminuer d'elle-même pendant l'événement, sans être
+  passée par cet écran.
 - Le panneau **« Filtrer »** croise l'état (à traiter, déjà traités, tous) et
   la catégorie. Chaque filtre posé apparaît en pastille, qu'on retire d'un
   tap.
@@ -114,6 +115,27 @@ rangement** de la boîte.
 
 La **clôture de fin d'événement ne touche pas aux signalements** : c'est
 justement à ce moment-là que la liste sert.
+
+### Les bénévoles consultent la même liste
+
+Depuis l'entrée **Carnet** de leur menu, les bénévoles voient la même liste et
+les mêmes filtres, et peuvent y marquer un signalement traité. Sur un
+téléphone, chaque signalement s'y lit comme une fiche empilée plutôt que comme
+une ligne de tableau.
+
+**Trois choses ne leur sont pas ouvertes** : les deux exports et le réglage
+des catégories. Le carnet nomme des boîtes abîmées et contient le texte libre
+saisi au comptoir : décider d'en faire un fichier qui circule reste au bureau.
+
+Ce carnet est un **module réglable** depuis « Fonctionnalités » — vous pouvez
+le réserver aux bénévoles (réglage par défaut), masquer son lien ou le
+désactiver entièrement. L'état **« Visible par tous » ne lui est pas proposé**,
+pour la raison ci-dessus : un tiret s'affiche à la place du bouton. Le désactiver
+n'empêche ni de signaler une boîte, ni le bandeau d'alerte au comptoir : cela
+retire seulement la liste d'ensemble.
+
+Voir [Fonctionnalités](Fonctionnalites) et le
+[guide bénévole](Guide-Benevole).
 
 ### Catégories de signalement
 

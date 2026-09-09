@@ -19,6 +19,16 @@ séparées : une pour les prêts, une pour les tournois, une pour le planning.
 
 Voir aussi : [RGPD](Rgpd), [Guide administrateur](Guide-Admin).
 
+### Carnet de maintenance
+
+L'ensemble des **signalements** ouverts sur les boîtes, réuni en une seule
+liste : ce qu'il y a à réparer, à racheter ou à retirer. Les bénévoles le
+consultent depuis l'entrée **Carnet** de leur menu (`/maintenance`) ; le
+bureau depuis l'administration, où lui seul dispose de l'export Excel, de la
+liste imprimable et du réglage des catégories.
+
+Voir aussi : [Guide bénévole](Guide-Benevole), [Guide administrateur](Guide-Admin).
+
 ### Cookie
 
 Une petite information que votre téléphone retient tout seul après avoir ouvert
@@ -167,13 +177,16 @@ boîte abîmée — noté par un bénévole depuis l'écran de prêt/retour. Un
 signalement porte une **catégorie** (réglable par le bureau) et,
 facultativement, un détail écrit à la main.
 
-Il est **ouvert** tant que le bureau ne l'a pas marqué traité : tant qu'il
-l'est, la boîte affiche un bandeau d'alerte à chaque scan — sans jamais
-empêcher son prêt. L'ensemble des signalements forme le **carnet de
-maintenance**, consulté après l'événement pour décider ce qu'on répare,
-rachète ou retire.
+Il est **ouvert** tant que personne ne l'a marqué traité — un bénévole depuis
+la fiche de la boîte ou depuis le carnet, le bureau depuis l'administration.
+Tant qu'il l'est, la boîte affiche un bandeau d'alerte à chaque scan, sans
+jamais empêcher son prêt. Marquer traité est **définitif** : il n'existe pas
+de « Rouvrir », on signale de nouveau si le problème revient.
 
-Voir aussi : [Module Prêt](Module-Pret), [Guide administrateur](Guide-Admin).
+L'ensemble des signalements forme le **carnet de maintenance**.
+
+Voir aussi : [Carnet de maintenance](#carnet-de-maintenance),
+[Module Prêt](Module-Pret), [Guide administrateur](Guide-Admin).
 
 ### Titre
 

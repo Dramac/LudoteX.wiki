@@ -57,7 +57,7 @@ Cherchez ce que vous voulez faire, pas le nom du module qui le fait :
 | saisir une animation, un atelier ou un temps fort | [Module Programme](Module-Programme) |
 | répartir les bénévoles sur les créneaux | [Module Planning bénévole](Module-Planning) |
 | signaler qu'une boîte est abîmée ou incomplète | [Module Prêt](Module-Pret) |
-| savoir ce qu'il y a à réparer ou à racheter | [Guide administrateur](Guide-Admin) |
+| savoir ce qu'il y a à réparer ou à racheter | [Guide bénévole](Guide-Benevole) (carnet de maintenance) · [Guide administrateur](Guide-Admin) |
 | savoir où ranger les boîtes | [Module Rangement](Module-Rangement) |
 | projeter un tableau de bord dans la salle | [Module Écran de salle](Module-Ecran-Salle) |
 | consulter et exporter les statistiques | [Module Statistiques](Module-Statistiques) |

@@ -41,6 +41,23 @@ Trois protections, aucune facultative :
    d'un jeu, ni sur l'écran de salle. Il n'est lisible que des bénévoles
    ayant activé leur accès et du bureau.
 
+#### Qui voit cette liste, exactement
+
+- **Les bénévoles ayant activé leur accès** : sur la fiche de la boîte
+  scannée, et — depuis l'ouverture du carnet de maintenance à l'équipe —
+  dans la liste d'ensemble (**Carnet**, dans leur menu). Ce ne sont pas de
+  nouveaux lecteurs : ce sont eux qui écrivent ces textes et les voient déjà
+  au comptoir. Ce qui change, c'est qu'ils les voient réunis.
+- **Le bureau**, dans l'administration.
+- **Personne d'autre.** L'adresse du carnet refuse tout visiteur sans accès
+  activé, quel que soit le réglage de visibilité du module — et l'état
+  « visible par tous » ne lui est d'ailleurs pas proposé.
+
+**Les exports** — le fichier Excel et la liste imprimable, seules formes sous
+lesquelles ces textes quittent l'application — **restent réservés au bureau**,
+derrière le mot de passe administrateur. C'est une décision : sortir un
+fichier, c'est le faire circuler, et cela ne se décide pas au comptoir.
+
 La propriété « zéro donnée personnelle » du module Prêt est donc
 **maintenue** — ce n'est pas une rupture assumée comme celle du module
 Planning. Elle repose ici sur une consigne d'usage plutôt que sur une
@@ -135,7 +152,7 @@ distinguer deux appareils entre eux, sans jamais les nommer.
 | [Statistiques](Module-Statistiques) | Aucune — agrégats calculés sur l'historique anonyme des prêts |
 | [Écran de salle](Module-Ecran-Salle) | Aucune — le numéro de pochette n'y est jamais affiché |
 | [Journal d'activité](Journal-Activite) | Aucune — l'action et son objet (nom de jeu, de tournoi…), jamais un pseudo, un nom de bénévole ou un secret |
-| Carnet de maintenance (signalements) | Aucune **si la consigne est suivie** — le détail libre décrit la boîte, jamais une personne ; c'est le seul champ de saisie libre du module Prêt (voir plus haut) |
+| Carnet de maintenance (signalements) | Aucune **si la consigne est suivie** — le détail libre décrit la boîte, jamais une personne ; c'est le seul champ de saisie libre du module Prêt (voir plus haut). Lisible des bénévoles et du bureau ; exports réservés au bureau |
 
 ## Ce que l'application ne fait jamais
 
