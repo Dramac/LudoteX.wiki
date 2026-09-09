@@ -270,6 +270,51 @@ awk '/ \/pret\// { for (i=1; i<=NF; i++) if ($i ~ /^rt=/) { split($i, a, "="); p
 > durées : un journal antérieur à cette version, ou déjà tourné (voir
 > `logrotate`), n'y figure pas.
 
+## 15. Mesurer la vitesse du scan sur un téléphone
+
+Les durées de la section précédente ne disent rien de ce qui se passe **dans
+le téléphone** : le temps d'allumage de la caméra, la mise au point, et le
+travail de décodage du QR code. C'est souvent là que se loge un ressenti de
+« ça cherche longtemps » alors que le serveur répond en quelques millisecondes.
+
+Pour le mesurer, ouvrir l'adresse du scanner en ajoutant `?debug=1` à la fin :
+
+```
+https://votre-domaine/scanner?debug=1
+```
+
+Une ligne de chiffres apparaît sous le message **Visez un QR code…** :
+
+| Ce qui est affiché | Ce que cela veut dire |
+| --- | --- |
+| `caméra 1280×720` | la définition d'image que le téléphone fournit réellement |
+| `analyse 640×360` | la définition réellement examinée pour y chercher un QR code |
+| `jsQR 18.4 ms` | le temps moyen d'un essai de lecture |
+| `1re image à 900 ms` | le délai entre l'ouverture de la page et le premier essai — c'est le temps d'allumage de la caméra et de mise au point |
+
+Un `jsQR` en dessous de 40 ms tient la cadence : le scan paraît instantané.
+Au-delà de 150 ms, le téléphone n'a plus que quelques essais par seconde et
+la caméra semble figée.
+
+Pour comparer plusieurs téléphones, scanner une dizaine d'étiquettes avec
+chacun et noter ces chiffres. Ils restent **sur le téléphone** : rien n'est
+envoyé au serveur, rien n'est enregistré.
+
+Sans `?debug=1`, aucune mesure n'est faite et rien ne s'affiche : les
+bénévoles ne voient jamais cette ligne.
+
+### Si ça ne marche pas
+
+- **Aucune ligne de chiffres n'apparaît** : vérifier que l'adresse se termine
+  bien par `?debug=1` (et non `?debug=0`, ni `&debug=1` s'il n'y a pas d'autre
+  paramètre). La ligne n'apparaît qu'une fois la caméra autorisée.
+- **La caméra ne démarre pas du tout** : l'adresse doit commencer par
+  `https://` — les navigateurs refusent la caméra sur une connexion non
+  chiffrée. Voir aussi *Le QR code ne scanne pas* dans la [FAQ](FAQ).
+- **Les chiffres ne bougent plus** : revenir sur la page et la recharger. La
+  mesure s'arrête dès qu'un QR code est reconnu, au moment où l'écran de prêt
+  s'ouvre.
+
 ## Pour aller plus loin
 
 Le détail technique complet (commandes exactes) reste dans
