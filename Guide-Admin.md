@@ -116,7 +116,9 @@ long s'imprimerait un peu plus petit, jamais tronqué.
   remettre dans l'état voulu et réimprimer.
 - **Le QR ne se lit toujours pas alors que le code est bien là.** Le code se
   tape à la main dans **Saisie manuelle**, sous la caméra du scanner : c'est
-  précisément à cela qu'il sert.
+  précisément à cela qu'il sert. Inutile d'insister auprès des bénévoles sur
+  les zéros du début — la saisie les tolère, comme elle tolère les
+  minuscules.
 
 ## Carnet de maintenance
 

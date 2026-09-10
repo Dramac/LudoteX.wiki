@@ -24,7 +24,9 @@ Quelques pistes, dans l'ordre :
    ouvrir le lien qu'il propose.
 4. Taper le **code de la boîte** dans la section **Saisie manuelle**, sous la
    caméra du scanner. Ce code est le grand nombre imprimé dans le cadre du bas
-   de l'étiquette : le recopier tel quel, zéros du début compris.
+   de l'étiquette. Les zéros du début et les majuscules n'ont pas
+   d'importance : `42` retrouve `042`. Si le code contient une lettre, presser
+   **Le code de ma boîte contient une lettre — afficher le clavier complet**.
 5. Si l'étiquette elle-même est abîmée ou illisible, un administrateur peut
    la réimprimer à l'identique depuis la fiche admin du jeu (voir
    [Guide administrateur](Guide-Admin)).

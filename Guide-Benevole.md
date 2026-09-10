@@ -68,8 +68,13 @@ Si le QR code ne se lit pas — étiquette rayée, mouillée, ou caméra
 capricieuse — descendre jusqu'à **Saisie manuelle**, sous la caméra. Taper le
 **code de la boîte** dans le champ du même nom, puis presser **Ouvrir la
 fiche de prêt**. Ce code est imprimé sur l'étiquette elle-même : c'est le
-**grand nombre** du cadre en bas, à gauche du petit code de rangement. Le
-recopier exactement, **zéros du début compris** : `00472` n'est pas `472`.
+**grand nombre** du cadre en bas, à gauche du petit code de rangement.
+
+Le champ ouvre un **clavier de chiffres**. Ne pas s'inquiéter des zéros du
+début ni des majuscules : taper `42` retrouve la boîte `042`. Si le code de la
+boîte contient une lettre, presser **Le code de ma boîte contient une lettre —
+afficher le clavier complet**, juste sous le champ : l'écran revient à
+l'identique avec les lettres, sans perdre ce qui était déjà tapé.
 
 Si la caméra ne fonctionne pas sur un téléphone particulier : utiliser
 l'appareil photo natif du téléphone pour scanner le même QR code, puis

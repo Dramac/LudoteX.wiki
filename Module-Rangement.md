@@ -61,7 +61,10 @@ déroulant des emplacements actifs en contexte Local. Une fois validé :
    d'ouvrir l'écran de prêt — confirmation affichée, caméra prête pour la
    suivante.
 3. La **saisie manuelle de secours** (si le QR est illisible) range aussi la
-   boîte au lieu d'enregistrer un prêt, tant que le mode est actif.
+   boîte au lieu d'enregistrer un prêt, tant que le mode est actif. Le bouton
+   y devient **Ranger cette boîte**. Elle tolère les mêmes écarts de frappe
+   qu'ailleurs — zéros du début, majuscules — et propose la même bascule vers
+   le clavier complet pour les codes à lettre.
 
 Pour sortir du mode et reprendre le scan normal (prêts/retours) : le bouton
 **Quitter** du bandeau, accessible depuis n'importe quelle page.
@@ -135,6 +138,10 @@ catalogue et peuvent être remplies dans le fichier avant réimport :
 - **Un scan en mode rangement ne fait rien de visible** : vérifier
   l'emplacement affiché dans le bandeau — s'il est vide ou incorrect,
   utiliser le lien **Changer** avant de reprendre le scan.
+- **Un code tapé en saisie manuelle n'est pas reconnu** : le champ garde ce
+  qui a été tapé. Vérifier qu'il s'agit du **grand nombre** du cadre du bas de
+  l'étiquette, et non du petit code de rangement à côté. Les zéros du début et
+  les majuscules, eux, n'ont pas d'importance.
 - **Un emplacement ne s'affiche pas au retour d'un prêt** : c'est normal si
   aucune valeur n'a encore été saisie pour cette boîte — direction la page
   **Ranger les jeux** ou la fiche admin pour la compléter.

@@ -62,8 +62,18 @@ recouverte de ruban adhésif — la section **Saisie manuelle**, sous la caméra
 attend le **code de la boîte**. Ce code est imprimé sur l'étiquette : c'est le
 **grand nombre** du cadre en bas, à gauche du petit code de rangement — deux
 fois plus haut que lui, c'est ce qui permet de ne pas les confondre. Le
-recopier **tel qu'il est écrit**, zéros de tête compris, puis presser
-**Ouvrir la fiche de prêt**.
+recopier, puis presser **Ouvrir la fiche de prêt**.
+
+Le champ ouvre un **clavier de chiffres**, celui qui convient à la très grande
+majorité des boîtes. Inutile de se battre avec les zéros du début ni avec les
+majuscules : taper `42` retrouve la boîte `042`, et `e18` retrouve `E018`. Le
+code affiché ensuite reste celui de l'étiquette.
+
+Pour les rares boîtes dont le code contient une lettre, presser **Le code de ma
+boîte contient une lettre — afficher le clavier complet**, sous le champ.
+L'écran revient à l'identique, lettres disponibles, sans rien perdre de ce qui
+était déjà tapé. **Revenir au pavé numérique pour saisir le code** fait le
+chemin inverse.
 
 ## L'écran de prêt / retour
 
@@ -271,6 +281,21 @@ nouveau sur le bouton : comme rien n'a été enregistré, il n'y a aucun
 risque de créer un doublon. Si ce message revient souvent, le signaler au
 bureau. Ce message peut aussi apparaître pendant un transfert de pochette.
 
+**En saisie manuelle : « Aucune boîte ne porte le code « … ». Vérifiez et
+réessayez. »**
+Le code tapé ne correspond à aucune boîte du catalogue, même en ignorant les
+zéros du début et les majuscules. Le champ garde ce qui a été tapé : il n'y a
+rien à ressaisir en entier. Vérifier sur l'étiquette qu'il s'agit bien du
+**grand nombre** du cadre du bas, et non du petit code de rangement à côté.
+Si le code contient une lettre et que le clavier n'en propose pas, presser
+**Le code de ma boîte contient une lettre — afficher le clavier complet**.
+
+**En saisie manuelle : « Plusieurs boîtes ressemblent à « … » : … »**
+Deux boîtes du catalogue ne se distinguent que par un zéro du début.
+L'application ne choisit jamais à votre place : recopier le code
+**exactement** tel qu'il est écrit sur l'étiquette. Les codes possibles sont
+affichés dans le message.
+
 **Pendant un transfert de pochette :**
 
 - **« … est déjà sortie, enregistrée sur la pochette n°… »** — la boîte
@@ -289,7 +314,13 @@ bureau. Ce message peut aussi apparaître pendant un transfert de pochette.
   depuis un ancien onglet, par exemple), utiliser **Rendre**.
 - **« Aucune boîte ne porte le code « … ». Vérifiez et réessayez. »** — le
   code tapé dans la saisie manuelle du transfert ne correspond à aucun
-  exemplaire du catalogue.
+  exemplaire du catalogue, même en ignorant les zéros du début et les
+  majuscules. Vérifier le code sur l'étiquette : c'est le **grand nombre** du
+  cadre du bas, pas le petit code de rangement à côté.
+- **« Plusieurs boîtes ressemblent à « … » : … »** — deux boîtes du catalogue
+  ne se distinguent que par un zéro du début. L'application ne choisit pas à
+  la place du bénévole : recopier le code **exactement** tel qu'il est écrit
+  sur l'étiquette, zéros compris.
 
 **En signalant un problème : « Choisissez une catégorie avant d'envoyer. »**
 Aucune catégorie n'a été cochée. Le formulaire revient **avec le détail déjà
