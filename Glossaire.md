@@ -31,8 +31,8 @@ Voir aussi : [Guide bénévole](Guide-Benevole), [Guide administrateur](Guide-Ad
 
 ### Code de la boîte
 
-Le **numéro écrit sur l'étiquette**, dans la colonne de droite, et encodé dans
-son QR code : `042`, `00472`, `E018`… C'est ce code qu'on tape dans la
+Le **numéro écrit sur l'étiquette**, en gros dans le cadre du bas, et encodé
+dans son QR code : `042`, `00472`, `E018`… C'est ce code qu'on tape dans la
 **saisie manuelle** du scanner quand le QR ne se lit pas. Il désigne une boîte
 et une seule — deux exemplaires du même jeu ont deux codes différents — et se
 recopie **tel qu'il est écrit**, zéros du début compris.

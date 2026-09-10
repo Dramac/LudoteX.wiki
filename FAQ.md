@@ -23,8 +23,8 @@ Quelques pistes, dans l'ordre :
    utilisé pour prendre des photos) pour scanner le même QR code, puis
    ouvrir le lien qu'il propose.
 4. Taper le **code de la boîte** dans la section **Saisie manuelle**, sous la
-   caméra du scanner. Ce code est imprimé sur l'étiquette, dans la colonne de
-   droite : le recopier tel quel, zéros du début compris.
+   caméra du scanner. Ce code est le grand nombre imprimé dans le cadre du bas
+   de l'étiquette : le recopier tel quel, zéros du début compris.
 5. Si l'étiquette elle-même est abîmée ou illisible, un administrateur peut
    la réimprimer à l'identique depuis la fiche admin du jeu (voir
    [Guide administrateur](Guide-Admin)).

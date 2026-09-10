@@ -67,8 +67,8 @@ seul qui faites le lien en le donnant.
 Si le QR code ne se lit pas — étiquette rayée, mouillée, ou caméra
 capricieuse — descendre jusqu'à **Saisie manuelle**, sous la caméra. Taper le
 **code de la boîte** dans le champ du même nom, puis presser **Ouvrir la
-fiche de prêt**. Ce code est imprimé sur l'étiquette elle-même, dans la
-colonne de droite, sous la mention « Si le QR ne se lit pas, tapez : ». Le
+fiche de prêt**. Ce code est imprimé sur l'étiquette elle-même : c'est le
+**grand nombre** du cadre en bas, à gauche du petit code de rangement. Le
 recopier exactement, **zéros du début compris** : `00472` n'est pas `472`.
 
 Si la caméra ne fonctionne pas sur un téléphone particulier : utiliser

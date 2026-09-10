@@ -81,11 +81,12 @@ déposé, avant que vous ne lanciez une impression.
 
 ### Le code de la boîte sur l'étiquette
 
-Chaque étiquette porte, dans une colonne à droite, le **code de la boîte** —
-le même que celui du QR code. C'est ce code qu'un bénévole tape dans la
-**saisie manuelle** du scanner quand le QR ne se lit pas : rayé, mouillé,
-recouvert de ruban adhésif, ou caméra capricieuse. Sans lui écrit sur la
-boîte, ce secours ne sert à rien.
+Chaque étiquette porte le **code de la boîte** — le même que celui du QR code —
+dans le cadre du bas, à gauche du code de classement, et imprimé deux fois plus
+haut que lui pour qu'on ne s'y trompe pas. C'est ce code qu'un bénévole tape
+dans la **saisie manuelle** du scanner quand le QR ne se lit pas : étiquette
+rayée, mouillée, recouverte de ruban adhésif, ou caméra capricieuse. Sans lui
+écrit sur la boîte, ce secours ne sert à rien.
 
 La case **Imprimer le code de la boîte sur l'étiquette**, en haut de l'écran
 « Étiquettes », permet de le retirer. Elle est **cochée par défaut**. La
@@ -97,8 +98,9 @@ choix.
 > voulu : une boîte réimprimée doit ressembler à ses voisines.
 
 Le code imprimé est celui du catalogue, **tel quel** — les zéros de tête sont
-conservés (`00472` ne devient jamais `472`). Un code plus long s'imprime en
-caractères un peu plus petits, jamais tronqué.
+conservés (`00472` ne devient jamais `472`). Tous les codes sortent à la même
+taille, qu'ils fassent trois ou cinq caractères ; un code exceptionnellement
+long s'imprimerait un peu plus petit, jamais tronqué.
 
 ### Si ça ne marche pas
 

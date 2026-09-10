@@ -59,8 +59,9 @@ solution de secours : il suffit d'ouvrir le lien obtenu.
 
 Quand c'est le **QR lui-même** qui ne se lit pas — étiquette rayée, mouillée,
 recouverte de ruban adhésif — la section **Saisie manuelle**, sous la caméra,
-attend le **code de la boîte**. Ce code est imprimé sur l'étiquette, dans la
-colonne de droite, sous la mention « Si le QR ne se lit pas, tapez : ». Le
+attend le **code de la boîte**. Ce code est imprimé sur l'étiquette : c'est le
+**grand nombre** du cadre en bas, à gauche du petit code de rangement — deux
+fois plus haut que lui, c'est ce qui permet de ne pas les confondre. Le
 recopier **tel qu'il est écrit**, zéros de tête compris, puis presser
 **Ouvrir la fiche de prêt**.
 
