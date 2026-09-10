@@ -183,48 +183,105 @@ sudo ./deploy/update.sh
 
 Certaines mises à jour changent le fichier qui configure **nginx**, le
 « portier web » installé à l'étape 7. `sudo ./deploy/update.sh` ne s'en
-occupe **jamais** : il faut alors un geste manuel supplémentaire.
+occupe **jamais** : il faut alors les quelques commandes ci-dessous, en plus.
 
-> **Ne jamais recopier tel quel le fichier du dépôt sur le serveur.** Le
-> fichier installé sur le serveur n'est **pas identique** à celui du dépôt :
-> au moment de l'obtention du certificat HTTPS (étape 8), l'outil `certbot` a
-> **dupliqué** son contenu pour créer une seconde version qui écoute en
-> HTTPS, et y a ajouté la redirection automatique du HTTP vers le HTTPS.
-> Recopier le fichier du dépôt par-dessus effacerait cette partie et ferait
-> tomber le site en HTTPS.
->
-> La bonne méthode consiste à **reporter à la main** les lignes nouvelles ou
-> modifiées, plutôt qu'à copier tout le fichier :
->
-> ```bash
-> sudo nano /etc/nginx/sites-available/ludotex
-> ```
->
-> Dans le fichier qui s'ouvre, deux blocs se suivent : celui qui écoute en
-> HTTP (`listen 80`) et celui, ajouté par certbot, qui écoute en HTTPS
-> (`listen 443`). Comparer avec le fichier du dépôt
-> (`/opt/ludotex/deploy/nginx-ludotex.conf`, ou son jumeau
-> `nginx-ludotex-formation.conf` pour le site de formation) et reporter les
-> lignes nouvelles ou modifiées :
-> - celles trouvées **tout en haut du fichier du dépôt, avant le premier
->   bloc** ne se reportent qu'**une seule fois**, au même endroit ;
-> - toutes les autres, **à l'intérieur d'un bloc**, doivent être reportées
->   dans les **DEUX blocs** (HTTP et HTTPS) — sans quoi la moitié des
->   visiteurs (ceux qui arrivent en HTTPS, donc la quasi-totalité) ne
->   verraient jamais le changement.
->
-> Une fois les lignes reportées, **toujours vérifier avant de recharger** :
->
-> ```bash
-> sudo nginx -t
-> sudo systemctl reload nginx
-> ```
->
-> `sudo nginx -t` n'est pas une formalité : si une erreur de frappe s'est
-> glissée dans le report, le site continue de fonctionner normalement sur
-> l'ancienne configuration tant que `systemctl reload nginx` n'a pas réussi
-> — aucune coupure pendant qu'on corrige, à condition de ne jamais recharger
-> sans avoir vu ce test passer.
+Le principe : on **réinstalle le fichier complet** livré avec la nouvelle
+version, puis on laisse l'outil `certbot` y remettre lui-même les lignes du
+certificat HTTPS. On ne recopie aucune ligne à la main.
+
+> **Une seule chose est vraiment interdite ici** : taper
+> `sudo systemctl reload nginx` **entre l'étape 2 et l'étape 4**. Le fichier
+> qui vient d'être installé ne contient pas encore les lignes du certificat —
+> les visiteurs en HTTPS tomberaient sur le mauvais site, avec un
+> avertissement de sécurité du navigateur. La commande `sudo nginx -t` de
+> l'étape 3, elle, ne fait que **relire** le fichier : elle ne change rien à
+> ce qui tourne, et on peut la lancer autant de fois qu'on veut.
+
+**Étape 1 — mettre l'ancien fichier de côté.** À faire avant tout le reste :
+c'est ce qui permet de revenir en arrière si quoi que ce soit se passe mal.
+
+```bash
+sudo mkdir -p /root/sauvegarde-nginx
+sudo cp -a /etc/nginx/sites-available/ludotex /root/sauvegarde-nginx/ludotex.$(date +%Y%m%d-%H%M%S)
+ls -l /root/sauvegarde-nginx/
+```
+
+*À voir :* un fichier daté du jour apparaît dans la liste. Ne pas continuer
+sans l'avoir vu.
+
+**Étape 2 — installer le nouveau fichier.** Remplacer `VOTRE-DOMAINE` par
+l'adresse réelle du site (celle qui figure dans la barre du navigateur, sans
+`https://`) :
+
+```bash
+sudo cp /opt/ludotex/deploy/nginx-ludotex.conf /etc/nginx/sites-available/ludotex
+sudo sed -i 's/pret\.example\.fr/VOTRE-DOMAINE/g' /etc/nginx/sites-available/ludotex
+sudo grep -n 'example.fr' /etc/nginx/sites-available/ludotex
+```
+
+*À voir :* la dernière commande n'affiche **rien du tout**. Si elle affiche
+une ligne, l'adresse n'a pas été remplacée : reprendre l'étape 2 sans aller
+plus loin, le site ne répondrait plus.
+
+**Étape 3 — vérifier, sans rien appliquer.**
+
+```bash
+sudo nginx -t
+```
+
+*À voir :* deux lignes se terminant par `syntax is ok` et
+`test is successful`. Tant qu'on ne les voit pas, le site continue de
+fonctionner normalement sur l'ancienne configuration : on a tout le temps de
+corriger.
+
+**Étape 4 — remettre le certificat HTTPS.** Même `VOTRE-DOMAINE` qu'à
+l'étape 2 :
+
+```bash
+sudo certbot --nginx -d VOTRE-DOMAINE --redirect
+```
+
+*À voir :* l'outil signale que le certificat existe déjà et propose un choix
+numéroté. **Répondre `1`** (réinstaller le certificat existant). Ne jamais
+répondre `2` : en fabriquer un nouveau ne sert à rien et le fournisseur limite
+le nombre de demandes.
+
+**Étape 5 — confirmer.**
+
+```bash
+sudo nginx -t && sudo systemctl reload nginx
+```
+
+Puis ouvrir le site dans un navigateur : il doit s'afficher normalement, avec
+le cadenas.
+
+> **Si le serveur porte aussi le site de formation**, refaire les cinq étapes
+> pour lui, en remplaçant partout `ludotex` par `ludotex-formation` et
+> l'adresse du site par celle de la formation. **Commencer par la formation** :
+> c'est exactement le même geste, sur un site dont l'arrêt ne gêne personne.
+
+#### Si ça ne marche pas
+
+- **`sudo nginx -t` affiche une erreur.** Rien n'est cassé : le site tourne
+  toujours sur l'ancienne configuration. Le message indique le numéro de
+  ligne en cause. En cas de doute, revenir en arrière (ci-dessous) et
+  demander de l'aide au référent technique.
+- **Le site ne répond plus, ou le navigateur affiche un avertissement de
+  sécurité.** Revenir à l'état d'avant avec le fichier mis de côté à
+  l'étape 1 :
+  ```bash
+  ls -l /root/sauvegarde-nginx/
+  sudo cp -a /root/sauvegarde-nginx/ludotex.LE-FICHIER-DATÉ /etc/nginx/sites-available/ludotex
+  sudo nginx -t && sudo systemctl reload nginx
+  ```
+- **Une page semble cassée après coup** (bouton sans effet, image absente) :
+  ouvrir la console du navigateur (touche F12, onglet « Console ») et
+  chercher une ligne commençant par « Refused to ». Elle signale une
+  protection trop stricte, à signaler au référent technique — et revenir en
+  arrière en attendant.
+- **`certbot` répond que le domaine est introuvable** : l'adresse tapée ne
+  correspond pas au certificat installé. La liste des adresses connues
+  s'obtient par `sudo certbot certificates`.
 
 Dans les deux cas, le schéma des bases de données se met à jour tout seul au
 redémarrage du service (migrations automatiques) : aucune perte de données à
