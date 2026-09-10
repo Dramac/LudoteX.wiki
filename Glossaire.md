@@ -29,6 +29,18 @@ liste imprimable et du réglage des catégories.
 
 Voir aussi : [Guide bénévole](Guide-Benevole), [Guide administrateur](Guide-Admin).
 
+### Code de la boîte
+
+Le **numéro écrit sur l'étiquette**, dans la colonne de droite, et encodé dans
+son QR code : `042`, `00472`, `E018`… C'est ce code qu'on tape dans la
+**saisie manuelle** du scanner quand le QR ne se lit pas. Il désigne une boîte
+et une seule — deux exemplaires du même jeu ont deux codes différents — et se
+recopie **tel qu'il est écrit**, zéros du début compris.
+
+*À dire simplement* : « le numéro de la boîte ».
+
+Voir aussi : [Guide bénévole](Guide-Benevole), [Module Prêt](Module-Pret).
+
 ### Cookie
 
 Une petite information que votre téléphone retient tout seul après avoir ouvert

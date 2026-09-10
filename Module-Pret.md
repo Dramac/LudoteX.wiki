@@ -57,6 +57,13 @@ Si la caméra ne fonctionne pas sur un téléphone particulier, l'appareil
 photo natif du téléphone (qui sait aussi lire les QR codes) reste une
 solution de secours : il suffit d'ouvrir le lien obtenu.
 
+Quand c'est le **QR lui-même** qui ne se lit pas — étiquette rayée, mouillée,
+recouverte de ruban adhésif — la section **Saisie manuelle**, sous la caméra,
+attend le **code de la boîte**. Ce code est imprimé sur l'étiquette, dans la
+colonne de droite, sous la mention « Si le QR ne se lit pas, tapez : ». Le
+recopier **tel qu'il est écrit**, zéros de tête compris, puis presser
+**Ouvrir la fiche de prêt**.
+
 ## L'écran de prêt / retour
 
 C'est l'écran central, ouvert après un scan (ou en tapant directement

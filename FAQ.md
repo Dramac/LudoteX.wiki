@@ -22,7 +22,10 @@ Quelques pistes, dans l'ordre :
    ce téléphone, utiliser l'**appareil photo natif** du téléphone (celui
    utilisé pour prendre des photos) pour scanner le même QR code, puis
    ouvrir le lien qu'il propose.
-4. Si l'étiquette elle-même est abîmée ou illisible, un administrateur peut
+4. Taper le **code de la boîte** dans la section **Saisie manuelle**, sous la
+   caméra du scanner. Ce code est imprimé sur l'étiquette, dans la colonne de
+   droite : le recopier tel quel, zéros du début compris.
+5. Si l'étiquette elle-même est abîmée ou illisible, un administrateur peut
    la réimprimer à l'identique depuis la fiche admin du jeu (voir
    [Guide administrateur](Guide-Admin)).
 

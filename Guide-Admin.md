@@ -79,6 +79,43 @@ Elles restent toujours en **noir et blanc**, y compris le logo : la couleur du
 site ne s'y applique pas. L'écran « Étiquettes » rappelle si aucun logo n'est
 déposé, avant que vous ne lanciez une impression.
 
+### Le code de la boîte sur l'étiquette
+
+Chaque étiquette porte, dans une colonne à droite, le **code de la boîte** —
+le même que celui du QR code. C'est ce code qu'un bénévole tape dans la
+**saisie manuelle** du scanner quand le QR ne se lit pas : rayé, mouillé,
+recouvert de ruban adhésif, ou caméra capricieuse. Sans lui écrit sur la
+boîte, ce secours ne sert à rien.
+
+La case **Imprimer le code de la boîte sur l'étiquette**, en haut de l'écran
+« Étiquettes », permet de le retirer. Elle est **cochée par défaut**. La
+décocher, puis presser **Enregistrer ce réglage** : un message confirme le
+choix.
+
+> Ce réglage vaut pour **toutes** les étiquettes produites ensuite, y compris
+> la réimpression d'une étiquette abîmée depuis la fiche d'un jeu. C'est
+> voulu : une boîte réimprimée doit ressembler à ses voisines.
+
+Le code imprimé est celui du catalogue, **tel quel** — les zéros de tête sont
+conservés (`00472` ne devient jamais `472`). Un code plus long s'imprime en
+caractères un peu plus petits, jamais tronqué.
+
+### Si ça ne marche pas
+
+- **Le code n'apparaît pas sur les étiquettes.** Vérifier que la case
+  **Imprimer le code de la boîte sur l'étiquette** est cochée, puis
+  réimprimer : les étiquettes déjà sorties de l'imprimante ne changent pas
+  toutes seules.
+- **La case revient décochée.** Le réglage n'a pas été enregistré : il faut
+  presser **Enregistrer ce réglage** après avoir coché la case. Le bouton
+  **Générer le PDF**, lui, ne l'enregistre pas.
+- **L'étiquette réimprimée depuis la fiche d'un jeu n'a pas le même aspect
+  que les autres.** Le réglage a changé entre les deux impressions : le
+  remettre dans l'état voulu et réimprimer.
+- **Le QR ne se lit toujours pas alors que le code est bien là.** Le code se
+  tape à la main dans **Saisie manuelle**, sous la caméra du scanner : c'est
+  précisément à cela qu'il sert.
+
 ## Carnet de maintenance
 
 Ce que les bénévoles ont signalé sur les boîtes pendant l'événement — pièce

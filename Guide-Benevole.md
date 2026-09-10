@@ -64,6 +64,13 @@ quelqu'un du bureau vous le demande, lisez-le-lui. Il désigne le téléphone,
 pas vous — l'application ne sait pas à qui il appartient, et c'est vous
 seul qui faites le lien en le donnant.
 
+Si le QR code ne se lit pas — étiquette rayée, mouillée, ou caméra
+capricieuse — descendre jusqu'à **Saisie manuelle**, sous la caméra. Taper le
+**code de la boîte** dans le champ du même nom, puis presser **Ouvrir la
+fiche de prêt**. Ce code est imprimé sur l'étiquette elle-même, dans la
+colonne de droite, sous la mention « Si le QR ne se lit pas, tapez : ». Le
+recopier exactement, **zéros du début compris** : `00472` n'est pas `472`.
+
 Si la caméra ne fonctionne pas sur un téléphone particulier : utiliser
 l'appareil photo natif du téléphone pour scanner le même QR code, puis
 ouvrir le lien obtenu. Celui-ci mène à la **fiche publique** du jeu ; y
