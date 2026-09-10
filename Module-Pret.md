@@ -75,6 +75,40 @@ L'écran revient à l'identique, lettres disponibles, sans rien perdre de ce qui
 était déjà tapé. **Revenir au pavé numérique pour saisir le code** fait le
 chemin inverse.
 
+### Vérifier la boîte avant d'agir
+
+Un code tapé au clavier peut tomber sur une **autre boîte qui existe** : une
+touche à côté, et `042` devient `043`. L'écran qui s'ouvre est alors
+parfaitement normal, avec un nom de jeu plausible — rien ne signale l'erreur.
+Un QR scanné, lui, ne se trompe jamais de code.
+
+C'est pourquoi l'écran de prêt ouvert **par une saisie au clavier** porte un
+bandeau bleu en tête :
+
+> ⌨️ **Code tapé au clavier** — vérifiez la boîte que vous avez en main :
+> **042** — **Dixit**.
+>
+> Ressaisir le code de la boîte
+
+Le code affiché est celui de l'**étiquette**, pas celui qui vient d'être tapé :
+c'est bien lui qu'il faut comparer avec la boîte en main. Après une frappe
+tolérante, les deux diffèrent — on tape `42`, la boîte porte `042`.
+
+Si ce n'est pas le bon jeu, presser **Ressaisir le code de la boîte** : le
+scanner se rouvre, prêt pour un nouveau code. Le champ n'est pas prérempli, et
+c'est voulu — le code précédent est justement celui qu'on veut changer.
+
+Ce bandeau **ne bloque rien** : aucun bouton n'est masqué, aucune confirmation
+supplémentaire n'est demandée. **Prêter** reste là où il a toujours été, et il
+n'y a rien à presser pour faire disparaître le bandeau — il s'efface de
+lui-même dès qu'une action est enregistrée. Il n'apparaît pas non plus après un
+scan de QR, ni en mode rangement, ni pendant un transfert de pochette, qui ont
+chacun leur propre confirmation.
+
+Quand une boîte porte à la fois ce bandeau et celui des signalements, le
+bandeau bleu passe **en premier** : savoir qu'on tient la bonne boîte vient
+avant la lecture de ses avertissements.
+
 ## L'écran de prêt / retour
 
 C'est l'écran central, ouvert après un scan (ou en tapant directement
@@ -280,6 +314,14 @@ pièces d'identité ne se retrouvent jamais dans la même pochette. Appuyer à
 nouveau sur le bouton : comme rien n'a été enregistré, il n'y a aucun
 risque de créer un doublon. Si ce message revient souvent, le signaler au
 bureau. Ce message peut aussi apparaître pendant un transfert de pochette.
+
+**La fiche qui s'ouvre après une saisie n'est pas le bon jeu**
+Le bandeau bleu en tête d'écran est là pour ça : presser **Ressaisir le code
+de la boîte** et retaper. Tant qu'aucune action n'a été pressée, rien n'a été
+enregistré — il n'y a rien à défaire. Si un prêt a déjà été enregistré sur la
+mauvaise boîte, presser **Rendre** sur cette fiche, puis prêter la bonne : un
+retour en moins d'une minute est compté comme une erreur de prêt, pas comme un
+vrai prêt.
 
 **En saisie manuelle : « Aucune boîte ne porte le code « … ». Vérifiez et
 réessayez. »**

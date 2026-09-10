@@ -27,6 +27,9 @@ Quelques pistes, dans l'ordre :
    de l'étiquette. Les zéros du début et les majuscules n'ont pas
    d'importance : `42` retrouve `042`. Si le code contient une lettre, presser
    **Le code de ma boîte contient une lettre — afficher le clavier complet**.
+   La fiche qui s'ouvre porte un bandeau bleu nommant la boîte et le jeu :
+   le lire avant d'agir, car une touche à côté mène à une autre boîte qui
+   existe. **Ressaisir le code de la boîte** ramène au scanner.
 5. Si l'étiquette elle-même est abîmée ou illisible, un administrateur peut
    la réimprimer à l'identique depuis la fiche admin du jeu (voir
    [Guide administrateur](Guide-Admin)).

@@ -76,6 +76,12 @@ boîte contient une lettre, presser **Le code de ma boîte contient une lettre �
 afficher le clavier complet**, juste sous le champ : l'écran revient à
 l'identique avec les lettres, sans perdre ce qui était déjà tapé.
 
+La fiche qui s'ouvre porte alors un bandeau bleu **« ⌨️ Code tapé au clavier »**
+qui nomme la boîte et le jeu : une touche à côté mène à une **autre boîte qui
+existe**, et rien d'autre ne le signalerait. Y jeter un œil avant de presser
+**Prêter**, et, si ce n'est pas le bon jeu, presser **Ressaisir le code de la
+boîte**. Rien n'est enregistré tant qu'aucune action n'a été pressée.
+
 Si la caméra ne fonctionne pas sur un téléphone particulier : utiliser
 l'appareil photo natif du téléphone pour scanner le même QR code, puis
 ouvrir le lien obtenu. Celui-ci mène à la **fiche publique** du jeu ; y
