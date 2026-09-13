@@ -64,7 +64,9 @@ les réglages propres à ce serveur :
   (changeable ensuite depuis l'application elle-même).
 - **`BASE_URL`** — l'adresse définitive du site, ex.
   `https://pret.mon-asso.fr`. C'est cette adresse qui sera encodée dans
-  chaque QR code : elle doit être figée **avant** d'imprimer les étiquettes.
+  chaque QR code : elle doit être figée **avant** d'imprimer les étiquettes,
+  et **conservée hors du serveur** (voir « Garder l'adresse du site hors du
+  serveur », section 11).
 - **`DATABASE_PATH`**, **`TOURNOI_DATABASE_PATH`**, **`PLANNING_DATABASE_PATH`**
   — emplacements des trois bases de données (prêt, tournois, planning ;
   volontairement séparées).
@@ -125,7 +127,8 @@ Les étiquettes définitives sont générées en planche A4, prêtes à imprimer
 Une sauvegarde automatique quotidienne (script `deploy/sauvegarde.sh`,
 lancé par une tâche planifiée) produit une **archive .zip unique
 regroupant les trois bases** (prêt, tournois, planning), déposée dans
-`data/sauvegardes/`, à côté de la base de prêt. Cette archive est **au même
+`data/sauvegardes/`, à côté de la base de prêt (sur une installation par
+défaut : `/var/lib/ludotex/sauvegardes/`). Cette archive est **au même
 format que l'export manuel** proposé dans l'espace admin (« Données &
 sauvegarde ») : elle se restaure directement depuis ce même écran
 (« Restaurer une sauvegarde »), sans manipulation supplémentaire. Elle
@@ -137,19 +140,80 @@ ou Google Drive, via l'outil `rclone`) reste recommandée — en cas de panne
 du VPS lui-même, on ne perd rien.
 
 Le script d'installation (`deploy/install.sh`) propose de mettre en place
-cette tâche automatiquement lors de l'installation initiale. Si elle a été
-sautée à ce moment-là, ou pour vérifier qu'elle est bien active :
+cette tâche automatiquement lors de l'installation initiale : un **minuteur**
+du système, qui lance la sauvegarde chaque nuit à 3h (heure du serveur), et
+rattrape au démarrage suivant une nuit où le serveur était éteint.
+
+### Vérifier que la sauvegarde de nuit tourne vraiment
+
+⚠️ **Ne pas se contenter de vérifier qu'une tâche est programmée.** Pendant
+sept semaines, une tâche de sauvegarde s'est affichée correctement sur le
+serveur tout en échouant chaque nuit, sans aucun message : pas une seule
+sauvegarde de nuit n'a été produite. Ce qui compte, c'est **le résultat** :
+une archive fabriquée cette nuit.
+
+Le matin, se connecter au serveur et copier ces deux commandes.
+
+**1. Le dernier passage :**
 
 ```bash
-# Vérifier : une ligne mentionnant sauvegarde.sh doit apparaître
-sudo crontab -u pretjeux -l
-
-# Si rien n'apparaît, l'ajouter (ouvre un éditeur de texte)
-sudo crontab -u pretjeux -e
-# puis ajouter la ligne (sauvegarde chaque nuit à 3h) : dossier
-# d'installation, puis dossier de destination des archives
-# 0 3 * * * /opt/ludotex/deploy/sauvegarde.sh /opt/ludotex /var/lib/ludotex/sauvegardes >> /var/log/ludotex-sauvegarde.log 2>&1
+systemctl status ludotex-sauvegarde.service --no-pager
 ```
+
+Si tout va bien, on lit une ligne `Active: inactive (dead) since …` avec la
+date du jour et une heure peu après **03:00**, et plus bas
+`status=0/SUCCESS`. « inactive » est normal : la sauvegarde ne dure que
+quelques secondes.
+
+**2. L'archive de la nuit :**
+
+```bash
+sudo ls -1 /var/lib/ludotex/sauvegardes/ | grep 'backup-[0-9]*-03'
+```
+
+Si tout va bien, au moins une ligne à la date du jour, par exemple
+`ludotex-backup-20260913-030001.zip` : `20260913` est la date, `030001`
+l'heure, 03:00:01.
+
+**C'est la seule vraie preuve.** Chaque mise à jour de l'application dépose
+elle aussi une archive dans ce dossier, **sous le même nom** : un dossier
+rempli d'archives ne prouve pas que la sauvegarde de nuit fonctionne. **Une
+archive dont l'heure commence par `03`, si.**
+
+#### Si ça ne marche pas
+
+- **`Active: failed`**, ou un `status=` autre que `0/SUCCESS` : la sauvegarde
+  a été lancée et a échoué. Transmettre à la personne référente technique ce
+  qu'affiche `sudo journalctl -u ludotex-sauvegarde --since yesterday --no-pager`.
+- **`Unit ludotex-sauvegarde.service could not be found.`** : le minuteur
+  n'est pas installé sur ce serveur (installation antérieure à son arrivée,
+  ou sauvegarde automatique refusée à l'installation). Les gestes pour
+  l'installer sont dans `docs/notes-de-deploiement.md` du dépôt.
+- **Aucune ligne à la date du jour** à la commande 2 : aucune sauvegarde n'a
+  été faite cette nuit ; reprendre la commande 1 pour savoir pourquoi.
+  Exception : si le serveur était éteint à 3h, la sauvegarde est faite à son
+  redémarrage, et l'archive porte l'heure du redémarrage.
+- **L'heure paraît décalée** : c'est l'heure du serveur, souvent réglée en
+  temps universel — 3h sur le serveur, c'est 5h du matin en France l'été, 4h
+  l'hiver.
+
+### Garder l'adresse du site hors du serveur
+
+Les archives contiennent les trois bases, mais **pas le fichier `.env`** — et
+c'est voulu, puisqu'il contient des secrets. Or c'est lui qui porte
+**`BASE_URL`**, l'adresse encodée dans chaque QR code déjà collé sur les
+boîtes. Si le serveur est perdu, il faudra la redonner **exactement**, sans
+une lettre de différence.
+
+Conserver donc `BASE_URL` — idéalement tout le contenu du `.env` — **en
+dehors du serveur**, dans le gestionnaire de mots de passe de l'association
+(jamais par courriel, jamais dans un dossier partagé) :
+
+```bash
+sudo cat /opt/ludotex/.env
+```
+
+À refaire à chaque modification de ce fichier.
 
 > C'est précisément ce dossier `data/sauvegardes/` que consulte le bloc
 > « Sauvegarde » de la page [Supervision](Guide-Admin) (`/admin/supervision`).

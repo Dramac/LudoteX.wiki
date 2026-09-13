@@ -56,7 +56,11 @@ flowchart TD
    [Guide administrateur](Guide-Admin).
 2. **Imprimer les étiquettes** des jeux nouvellement ajoutés, depuis
    `/admin/etiquettes`. ⚠️ Le QR contient l'adresse du site : n'imprimer la
-   série définitive qu'une fois cette adresse figée.
+   série définitive qu'une fois cette adresse figée. Et **noter cette adresse
+   exacte en dehors du site**, dans le gestionnaire de mots de passe de
+   l'association : les sauvegardes ne la contiennent pas, et si le serveur
+   était perdu, c'est elle qu'il faudrait redonner, sans une lettre de
+   différence, pour que les étiquettes déjà collées fonctionnent encore.
 3. **Ranger les boîtes en contexte Local** : basculer le rangement sur
    « Local » (`/admin/rangement`) et affecter les emplacements du local de
    l'association — voir [Module Rangement](Module-Rangement).
