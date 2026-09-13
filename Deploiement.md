@@ -130,8 +130,9 @@ regroupant les trois bases** (prêt, tournois, planning), déposée dans
 `data/sauvegardes/`, à côté de la base de prêt (sur une installation par
 défaut : `/var/lib/ludotex/sauvegardes/`). Cette archive est **au même
 format que l'export manuel** proposé dans l'espace admin (« Données &
-sauvegarde ») : elle se restaure directement depuis ce même écran
-(« Restaurer une sauvegarde »), sans manipulation supplémentaire. Elle
+sauvegarde ») : elle se télécharge depuis ce même écran (section « Archives
+du serveur ») et s'y restaure (« Sauvegarde complète — restaurer »), sans
+manipulation supplémentaire. Elle
 contient les **trois bases**, et rien d'autre : le logo déposé depuis
 « Identité » n'y est pas, et reste donc à redéposer après une restauration.
 Pour plus
@@ -175,10 +176,19 @@ Si tout va bien, au moins une ligne à la date du jour, par exemple
 `ludotex-backup-20260913-030001.zip` : `20260913` est la date, `030001`
 l'heure, 03:00:01.
 
-**C'est la seule vraie preuve.** Chaque mise à jour de l'application dépose
-elle aussi une archive dans ce dossier, **sous le même nom** : un dossier
-rempli d'archives ne prouve pas que la sauvegarde de nuit fonctionne. **Une
-archive dont l'heure commence par `03`, si.**
+**C'est la seule vraie preuve.** Le dossier reçoit aussi d'autres
+archives, qui portent leur propre nom : `avant-mise-a-jour-…` (avant chaque
+mise à jour) et `avant-restauration-…` (avant chaque restauration). Un
+dossier rempli d'archives ne prouve donc pas que la sauvegarde de nuit
+fonctionne. **Une archive `ludotex-backup-…` dont l'heure commence par `03`,
+si.** Les mises à jour faites avant l'arrivée de ces noms ont laissé la leur
+sous le nom `ludotex-backup-…`, à une autre heure : elles disparaissent
+d'elles-mêmes au fil des sauvegardes.
+
+Sans accès au serveur, le bloc « Sauvegarde » de la page
+[Supervision](Guide-Admin) (`/admin/supervision`) donne la même
+information : la date et l'âge de la dernière sauvegarde de routine, en
+« Attention » au-delà de 26 heures.
 
 #### Si ça ne marche pas
 
@@ -215,13 +225,14 @@ sudo cat /opt/ludotex/.env
 
 À refaire à chaque modification de ce fichier.
 
-> C'est précisément ce dossier `data/sauvegardes/` que consulte le bloc
-> « Sauvegarde » de la page [Supervision](Guide-Admin) (`/admin/supervision`).
-> **Un zip téléchargé à la main** depuis « Données & sauvegarde » est
-> exactement au même format et tout aussi valable pour une restauration,
-> mais il part directement dans le navigateur de la personne qui clique au
-> lieu d'être déposé dans ce dossier — ce bloc de supervision ne le voit
-> donc pas. Voir [Guide administrateur](Guide-Admin) pour le détail.
+> C'est ce dossier des sauvegardes que consulte le bloc « Sauvegarde » de la
+> page [Supervision](Guide-Admin) (`/admin/supervision`), et que liste la
+> section « Archives du serveur » de « Données & sauvegarde », d'où chaque
+> archive se télécharge. **Un zip téléchargé à la main** depuis « Données &
+> sauvegarde » est exactement au même format et tout aussi valable pour une
+> restauration, mais il part directement dans le navigateur de la personne
+> qui clique au lieu d'être déposé dans ce dossier — la supervision ne le
+> voit donc pas. Voir [Guide administrateur](Guide-Admin) pour le détail.
 
 ## 12. Mettre à jour l'application
 

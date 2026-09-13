@@ -61,17 +61,28 @@ strictement identique à l'originale (même QR code, donc aucun risque de
 casser un lien déjà collé sur une boîte). Voir
 [Guide administrateur](Guide-Admin).
 
-## Pourquoi la supervision dit qu'il n'y a aucune sauvegarde ?
+## Pourquoi la supervision signale-t-elle la sauvegarde ?
 
 Le bloc « Sauvegarde » de la page `/admin/supervision` (voir
-[Guide administrateur](Guide-Admin)) ne regarde qu'un seul dossier
-précis sur le serveur, `data/sauvegardes/` — pas les sauvegardes faites
-d'une autre façon. Télécharger un zip complet depuis « Données &
-sauvegarde » ne remplit **pas** ce dossier : ce fichier part directement
-dans le navigateur, sans être déposé sur le serveur. Seule la
-**sauvegarde automatique quotidienne**, réglée une fois sur le serveur
-(voir [Déploiement](Deploiement)), alimente ce dossier — c'est elle
-qu'il faut vérifier si ce bloc reste orange.
+[Guide administrateur](Guide-Admin)) ne regarde que la **sauvegarde de
+routine**, celle que le serveur fait seul chaque nuit. Il passe en
+« Attention » quand il n'en trouve aucune, ou quand la dernière a plus de
+26 heures.
+
+Deux choses ne comptent **pas** : un filet de sécurité (posé avant une mise
+à jour ou avant une restauration), qui sert à revenir en arrière, et un
+zip téléchargé depuis « Données & sauvegarde », qui part directement dans
+le navigateur sans être déposé sur le serveur. Si ce bloc reste en
+« Attention », c'est la sauvegarde automatique de chaque nuit qu'il faut
+faire vérifier (voir [Déploiement](Deploiement)).
+
+## Comment récupérer la sauvegarde faite avant une restauration ?
+
+Depuis « Données & sauvegarde », section « Archives du serveur » :
+**Télécharger** la ligne **Filet avant restauration** la plus récente, puis
+la restaurer depuis la même page. Ce filet est effacé du serveur au bout de
+30 jours. Voir [Guide administrateur](Guide-Admin), « Récupérer une archive
+du serveur ».
 
 ## Mon accès bénévole ne fonctionne plus
 

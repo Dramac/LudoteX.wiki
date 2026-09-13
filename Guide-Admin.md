@@ -41,15 +41,61 @@ Depuis « Données & sauvegarde » :
   plusieurs fois sans dupliquer les jeux déjà en base.
 - **Exporter** le catalogue complet en CSV ou en Excel, dans un format
   ré-importable tel quel.
-- **Télécharger une sauvegarde complète** : un bouton génère un zip des
-  trois bases de données (prêt, tournois, planning) et le propose au
+- **Télécharger la sauvegarde complète (.zip)** : un lien génère un zip
+  des trois bases de données (prêt, tournois, planning) et le propose au
   téléchargement direct dans le navigateur. Pratique pour garder une copie
   de côté avant une manipulation importante — voir la section
-  « Supervision » plus bas pour une précision utile sur ce bouton.
+  « Supervision » plus bas pour une précision utile sur ce lien.
+- **Archives du serveur** : en bas de la page, la liste des archives que le
+  serveur dépose lui-même, voir ci-dessous.
 
 > La sauvegarde contient les **données**, pas les images : après une
 > restauration, **le logo est à redéposer** depuis « Identité ». Voir
 > « L'identité de l'association » plus bas.
+
+### Récupérer une archive du serveur
+
+La section « Archives du serveur » liste, de la plus récente à la plus
+ancienne, chaque archive présente sur le serveur, avec sa date, sa taille et
+sa nature :
+
+- **Sauvegarde de routine** — la sauvegarde automatique de chaque nuit ;
+- **Filet avant mise à jour** — la copie faite juste avant chaque mise à
+  jour de l'application ;
+- **Filet avant restauration** — la copie de l'état d'avant, faite
+  automatiquement juste avant chaque restauration.
+
+Pour revenir à l'une d'elles :
+
+1. Cliquer sur **Télécharger** sur sa ligne : le fichier arrive dans le
+   navigateur.
+2. Dans « Sauvegarde complète — restaurer », choisir ce fichier, puis
+   cliquer sur **Restaurer**.
+
+La liste ne permet ni de supprimer ni de modifier une archive : le serveur
+garde les 30 sauvegardes de routine les plus récentes et efface les filets
+au bout de 30 jours.
+
+> Chaque archive contient les trois bases, **planning bénévole compris** :
+> les noms et contacts des bénévoles y figurent. Un fichier téléchargé se
+> garde en lieu sûr, comme la sauvegarde complète.
+
+#### Si ça ne marche pas
+
+- **« Aucune archive sur le serveur pour l'instant. »** : la sauvegarde
+  automatique de chaque nuit n'a encore rien produit. Le bloc « Sauvegarde »
+  de la supervision le signale aussi ; prévenir la personne référente
+  technique.
+- **« Cette archive n'est pas (ou plus) sur le serveur »** : elle a été
+  effacée entre-temps (filet de plus de 30 jours, ou sauvegarde de routine
+  remplacée par une plus récente). La page affiche la liste à jour : en
+  choisir une autre.
+- **« le dossier des sauvegardes n'a pas pu être lu »** : un problème de
+  réglage sur le serveur. Prévenir la personne référente technique ; la
+  sauvegarde complète du haut de la page reste disponible.
+- **La restauration refuse le fichier** : vérifier qu'il s'agit bien du
+  fichier `.zip` téléchargé, sans l'avoir ouvert ni modifié. Voir aussi
+  l'aide en ligne, « J'ai restauré la mauvaise sauvegarde ».
 
 ## Créer une fiche de jeu
 
@@ -481,57 +527,75 @@ Depuis « Supervision » (`/admin/supervision`), une page **entièrement en
 lecture seule** : aucune action possible, uniquement des informations à
 regarder. Pensée pour vérifier en quelques secondes, notamment le jour de
 l'événement, que tout est en ordre. Recharger la page affiche les
-informations les plus récentes.
+informations les plus récentes. La même supervision s'affiche à droite du
+tableau de bord sur un écran d'ordinateur.
 
-Elle regroupe cinq blocs :
+Chaque vérification commence par **Ok :** (en vert) ou par **Attention :**
+(en orange). Un « Attention » n'apparaît que lorsque quelque chose ne va
+réellement pas : il ne faut pas s'y habituer. Dans ce cas, prévenir la
+personne référente technique ; les prêts, eux, continuent de fonctionner.
+
+La page regroupe :
 
 - **Bases de données** — pour chacune des trois bases (prêt, tournois,
-  planning) : présente ou introuvable, sa taille, et la date de sa
-  dernière modification. Une base introuvable est un signal à ne pas
-  ignorer : prévenir la personne référente technique.
-- **Espace disque** — la place encore libre sur le serveur. Un pourcentage
-  qui baisse vite mérite d'être surveillé.
-- **Sauvegarde** — la date de la dernière sauvegarde retrouvée. Voir
-  ci-dessous : ce bloc affiche souvent un message orange, pour une raison
-  précise et sans gravité à comprendre.
+  planning) : son état, sa taille et la date de sa dernière modification.
+  L'état vaut **Ok** quand la base est présente et saine ; sinon
+  **Introuvable**, **Vide** (le fichier existe mais ne contient rien),
+  **Corrompue** (le fichier est abîmé) ou **Illisible pour l'instant** (la
+  base est occupée ou inaccessible : recharger la page).
+- **Espace disque** — la place encore libre sur le serveur. « Attention »
+  sous 10 % d'espace libre : au-delà, les sauvegardes et le journal
+  risquent de ne plus pouvoir s'écrire.
+- **Sauvegarde** — la date et l'âge de la dernière **sauvegarde de
+  routine**, celle que le serveur fait seul chaque nuit. Voir ci-dessous.
 - **Jeton bénévole** — si un jeton est défini et s'il est encore valide ou
   déjà expiré (voir [Accès et jeton](Acces-et-Token)).
+- **Écran de salle** — n'apparaît que lorsqu'une annonce est affichée en
+  salle, pour ne pas l'oublier.
+- **Journal d'activité** — la taille du journal et la date de sa dernière
+  écriture. « Attention » si un prêt ou un retour a été enregistré après
+  cette date : le journal a cessé d'être écrit. Un journal qui reste muet
+  des semaines hors événement, lui, est normal : il n'écrit que lorsqu'il se
+  passe quelque chose (« Aucune activité enregistrée pour l'instant. », sans
+  couleur).
 - **Version déployée** — le numéro de version du code actuellement en
   ligne, utile en cas de contact avec la personne qui développe
   l'application. Ce même numéro est rappelé **en bas de chaque page** du
   site, à côté de la licence : inutile de revenir ici pour le lire.
 
-### Pourquoi le bloc « Sauvegarde » dit souvent « Aucune sauvegarde trouvée »
+### Ce que prouve le bloc « Sauvegarde »
 
-Ce message ne veut pas dire qu'aucune sauvegarde n'existe nulle part : il
-signifie seulement que ce bloc précis n'en a pas trouvé au seul endroit
-qu'il regarde, un dossier nommé `data/sauvegardes/` sur le serveur, à côté
-de la base de prêt.
+Le serveur range trois sortes d'archives dans son dossier des sauvegardes :
+la **sauvegarde de routine** de chaque nuit, un **filet avant mise à jour**
+et un **filet avant restauration**. Seule la première prouve que la
+sauvegarde automatique fonctionne : le bloc ne tient donc compte que d'elle.
 
-Deux mécanismes, et deux seulement, déposent un fichier dans ce dossier :
+- **« Ok : dernière sauvegarde de routine le … »** : la sauvegarde de la
+  nuit a bien eu lieu.
+- **« Attention : la dernière sauvegarde de routine date du … »** : elle a
+  plus de 26 heures, donc au moins une nuit a été manquée.
+- **« Attention : aucune sauvegarde de routine … »** : la sauvegarde
+  automatique ne tourne pas, ou pas encore (juste après l'installation, la
+  première a lieu la nuit suivante).
+- **« Instance de formation : … »** : sur le site de formation, aucune
+  sauvegarde de nuit n'est faite, et c'est voulu — ses données sont
+  jetables.
 
-1. la **sauvegarde automatique quotidienne** — un petit programme qui
-   copie les bases chaque nuit, réglé sur le serveur (voir
-   [Déploiement](Deploiement), section « Sauvegarde de la base de
-   données ») ;
-2. un **filet de sécurité automatique**, posé tout seul juste avant qu'une
-   restauration ne remplace les données existantes.
+Le **dernier filet de sécurité**, s'il y en a un, est indiqué en dessous,
+sans couleur : il sert à revenir en arrière, pas à prouver que la
+sauvegarde de nuit tourne. Toutes ces archives se téléchargent depuis
+« Données & sauvegarde », section « Archives du serveur » (voir plus haut).
 
 **Télécharger une sauvegarde à la main ne compte pas pour ce bloc.** Le
-bouton « Télécharger une sauvegarde complète » (voir plus haut,
-« Importer / exporter le catalogue ») envoie le fichier zip directement
-dans le navigateur de la personne qui clique — il ne dépose **rien** sur
-le serveur. On peut très bien télécharger une sauvegarde chaque semaine à
-la main et voir quand même ce bloc rester orange : ce n'est pas une
-anomalie, c'est normal, il regarde simplement autre chose.
+lien « Télécharger la sauvegarde complète (.zip) » envoie le fichier
+directement dans le navigateur de la personne qui clique — il ne dépose
+**rien** sur le serveur. C'est une excellente habitude, mais elle ne
+remplace pas la sauvegarde de nuit.
 
-**Pour que ce bloc devienne vert**, il faut que la sauvegarde automatique
-quotidienne tourne réellement sur le serveur. C'est un réglage technique,
-fait une fois (généralement proposé au moment de l'installation). Si ce
-bloc reste orange durablement, demander à la personne référente technique
-de vérifier ou de mettre en place ce réglage — la marche à suivre exacte
-est détaillée dans [Déploiement](Deploiement), section « Sauvegarde de
-la base de données ».
+Si ce bloc reste en « Attention », demander à la personne référente
+technique de vérifier la sauvegarde automatique — la marche à suivre exacte
+est détaillée dans [Déploiement](Deploiement), section « Sauvegarde de la
+base de données ».
 
 ## Le journal d'activité
 
