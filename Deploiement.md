@@ -163,8 +163,10 @@ sudo crontab -u pretjeux -e
 
 Quand une nouvelle version du code est prête (après validation par Simon), la
 mise à jour se fait sur le serveur. **Il y a deux cas**, à distinguer avant de
-commencer : le message qui accompagne chaque nouvelle version précise dans
-lequel des deux on se trouve.
+commencer. Les gestes propres à chaque version — dont une mise à jour de
+nginx — sont écrits dans `docs/notes-de-deploiement.md` du dépôt : **le lire
+avant de commencer**, pour toutes les versions entre celle qui tourne (elle
+s'affiche sur la page « À propos » du site) et celle qu'on installe.
 
 ### Cas courant : la mise à jour ne touche pas à nginx
 
@@ -178,6 +180,39 @@ redémarrage du service, vérification que l'application répond :
 cd /opt/ludotex
 sudo ./deploy/update.sh
 ```
+
+*À voir à la fin :*
+
+- à l'étape **[6/7] Vérification**, une ligne par site, par exemple
+  `ludotex répond sur /sante (port 8000) : version 1.13.0`. Le numéro doit
+  être celui de la version qu'on vient d'installer ;
+- à l'étape **[7/7] Contrôle de report**, une ligne par point contrôlé
+  (configuration de nginx, fichiers du système, fichier `.env`, tâche de
+  sauvegarde, paquets, permissions), marquée **conforme** ou
+  **à examiner**, puis un bilan.
+
+Ce contrôle **ne change rien** sur le serveur et **n'empêche jamais** la mise à
+jour de se terminer. Il signale ce que le script ne sait pas mettre en place
+tout seul, pour qu'on ne l'oublie pas.
+
+#### Si ça ne marche pas
+
+- **Une ou plusieurs lignes « à examiner » à l'étape 7.** La mise à jour est
+  faite ; seuls ces points attendent une décision. Chercher le geste
+  correspondant dans `docs/notes-de-deploiement.md`, et pour nginx suivre le
+  cas rare ci-dessous. En cas de doute, transmettre le texte affiché au
+  référent technique : il ne contient aucune valeur du fichier `.env`, ni mot
+  de passe ni jeton.
+- **« répond en version … alors que le dépôt porte la … »** : le service tourne
+  encore sur l'ancien code. Lancer `sudo systemctl restart ludotex` (ou
+  `ludotex-formation`), puis relancer `sudo ./deploy/update.sh`.
+- **« ne répond pas sur /sante »** : consulter les dernières lignes du journal
+  avec `sudo journalctl -u ludotex -e`, et prévenir le référent technique.
+- **Pas d'étape 7, ni de numéro de version à l'étape 6** : c'est normal lors
+  de la mise à jour qui **apporte** ce contrôle — le script qui s'exécute est
+  encore l'ancien. Lancer le contrôle une fois à la main, comme l'indique
+  `docs/notes-de-deploiement.md` ; les mises à jour suivantes le feront
+  d'elles-mêmes.
 
 ### Cas rare : la mise à jour touche aussi la configuration de nginx
 
