@@ -15,8 +15,8 @@ technique de référence complète reste dans le dépôt, notamment
   de plusieurs bénévoles.
 - **Front** : pages rendues côté serveur avec **Jinja2** (peu de
   JavaScript, sauf pour le scanner caméra et la grille du planning).
-- **PWA** : l'application peut être ajoutée à l'écran d'accueil d'un
-  téléphone pour un lancement en un tap, sans passer par un store
+- **Écran d'accueil** : l'application peut être ajoutée à l'écran d'accueil
+  d'un téléphone pour un lancement en un tap, sans passer par un store
   d'applications.
 - **Déploiement cible** : VPS Debian/Ubuntu, HTTPS via Let's Encrypt (voir
   [Déploiement](Deploiement)).
