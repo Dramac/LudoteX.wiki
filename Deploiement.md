@@ -248,7 +248,7 @@ sudo ./deploy/update.sh
 *À voir à la fin :*
 
 - à l'étape **[6/7] Vérification**, une ligne par site, par exemple
-  `ludotex répond sur /sante (port 8000) : version 1.13.0`. Le numéro doit
+  `ludotex répond sur /sante (port 8000) : version X.Y.Z`. Le numéro doit
   être celui de la version qu'on vient d'installer ;
 - à l'étape **[7/7] Contrôle de report**, une ligne par point contrôlé
   (configuration de nginx, fichiers du système, fichier `.env`, tâche de
