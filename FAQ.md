@@ -86,11 +86,21 @@ du serveur ».
 
 ## Mon accès bénévole ne fonctionne plus
 
-Le jeton bénévole a une **durée de validité limitée** (une semaine par
-défaut) et il est **régénéré chaque année**. Si l'accès ne fonctionne plus
-d'une année sur l'autre, ou après la date de fin de validité annoncée,
-c'est normal : il faut réactiver l'accès avec le **nouveau lien** transmis
-par l'association. Voir [Accès et jeton](Acces-et-Token).
+Tout dépend du message affiché :
+
+- **« L'accès bénévole a expiré »** : la date de fin de validité est passée,
+  pour tous les téléphones à la fois. Votre lien n'est pas en cause et il
+  est inutile d'en chercher un autre : **prévenez le bureau**, qui peut
+  prolonger l'accès sans changer le lien. Vous reprenez ensuite sans rien
+  refaire.
+- **« Ce lien d'activation n'est pas valide »** : ce lien a été remplacé.
+  C'est le cas d'une année sur l'autre, le jeton étant **régénéré chaque
+  année**. Demandez le lien actuel au bureau.
+- **« Ouvrez le lien d'activation »**, alors que vous aviez activé votre
+  téléphone : il ne s'en souvient plus (données du navigateur effacées,
+  navigation privée, autre navigateur). Rouvrez le lien d'activation.
+
+Voir [Accès et jeton](Acces-et-Token).
 
 ## Dois-je donner mon e-mail pour m'inscrire à un tournoi ?
 

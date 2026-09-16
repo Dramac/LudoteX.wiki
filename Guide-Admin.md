@@ -252,9 +252,16 @@ Depuis « Accès bénévole » (`/admin/jeton`) :
 - consulter le lien d'activation en vigueur et sa **date de fin de
   validité** ;
 - le **partager** par WhatsApp, e-mail, SMS, ou le copier pour Discord ;
+- **prolonger** la date de fin de validité sans changer le lien, avec
+  **Prolonger sans changer le lien** : rien à rediffuser, les téléphones
+  déjà activés continuent, même si la date était déjà dépassée ;
 - **réinitialiser** le jeton (génère un nouveau lien et invalide
   immédiatement tous les accès précédemment activés) en choisissant une
   nouvelle date de fin, ou en laissant la durée par défaut d'une semaine.
+  C'est le geste pour **retirer** l'accès, pas pour repousser une date.
+
+Trois jours avant la date de fin de validité, un message « Attention » le
+rappelle en tête du tableau de bord.
 
 Voir [Accès et jeton](Acces-et-Token) pour tout comprendre de ce
 mécanisme avant de le manipuler.
@@ -548,8 +555,9 @@ La page regroupe :
   risquent de ne plus pouvoir s'écrire.
 - **Sauvegarde** — la date et l'âge de la dernière **sauvegarde de
   routine**, celle que le serveur fait seul chaque nuit. Voir ci-dessous.
-- **Jeton bénévole** — si un jeton est défini et s'il est encore valide ou
-  déjà expiré (voir [Accès et jeton](Acces-et-Token)).
+- **Jeton bénévole** — si un jeton est défini, et s'il est valide, s'il
+  **expire bientôt** (moins de trois jours) ou s'il est déjà expiré (voir
+  [Accès et jeton](Acces-et-Token)).
 - **Écran de salle** — n'apparaît que lorsqu'une annonce est affichée en
   salle, pour ne pas l'oublier.
 - **Journal d'activité** — la taille du journal et la date de sa dernière

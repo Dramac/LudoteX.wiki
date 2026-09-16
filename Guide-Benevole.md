@@ -51,6 +51,17 @@ Cet accès reste valable un certain temps (voir
 [Accès et jeton](Acces-et-Token)), généralement toute la durée de
 l'événement. Pas besoin de le refaire à chaque prêt.
 
+### Si ça ne marche pas
+
+- **« L'accès bénévole a expiré »** : ce n'est pas votre lien qui est en
+  cause, l'accès est fermé pour tout le monde. Prévenez le bureau : dès
+  qu'il l'a prolongé, vous reprenez sans rien refaire.
+- **« Ce lien d'activation n'est pas valide »** : le lien a été remplacé ou
+  mal copié. Demandez le lien actuel au bureau.
+- **« Ouvrez le lien d'activation »** alors que votre téléphone était
+  activé : il ne s'en souvient plus (navigation privée, données effacées,
+  autre navigateur). Rouvrez le lien d'activation.
+
 ## 2. Scanner un jeu
 
 Depuis le menu (visible une fois l'accès activé), ouvrir **Scanner**.

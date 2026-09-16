@@ -107,8 +107,44 @@ Il y a une nuance importante à connaître :
   accès **ouvert** à tout le monde, sans restriction. Un avertissement
   s'affiche au démarrage de l'application dans ce cas.
 - **Un jeton configuré mais dont la date est dépassée** → accès **fermé**,
-  y compris pour les appareils qui l'avaient déjà activé. L'expiration
-  referme l'accès, elle ne l'ouvre jamais.
+  pour tous les téléphones à la fois, y compris ceux qui l'avaient déjà
+  activé. L'expiration referme l'accès, elle ne l'ouvre jamais.
+
+### Être prévenu avant la date
+
+**Trois jours avant** la date de fin de validité, un message « Attention »
+apparaît en tête du tableau de bord de l'administration, dans la
+supervision et sur « Accès bénévole ». Il reste affiché jusqu'à ce que la
+date soit repoussée.
+
+### Prolonger sans changer le lien
+
+Pour repousser la date de fin de validité, depuis `/admin` → « Accès
+bénévole » :
+
+1. Dans **Prolonger sans changer le lien**, remplir **Nouvelle date de fin
+   de validité**.
+2. Appuyer sur **Prolonger sans changer le lien**.
+
+Le lien d'activation **ne change pas** : rien à rediffuser. Les téléphones
+déjà activés **continuent sans rien refaire** — y compris quand la date
+était déjà dépassée : dès la prolongation, ils retrouvent leur accès.
+
+Une date déjà passée est refusée, avec un message ; rien n'est alors
+modifié.
+
+> **Ne pas confondre avec « Réinitialiser le jeton ».** La réinitialisation
+> fabrique un lien entièrement nouveau et coupe **tous** les téléphones, qui
+> doivent chacun ouvrir le nouveau lien. C'est le geste pour **retirer**
+> l'accès (lien qui a fuité, rotation annuelle), pas pour réparer une date
+> dépassée.
+
+```mermaid
+flowchart TD
+    Q{"Que voulez-vous faire ?"}
+    Q -->|"Repousser la date,<br/>garder les mêmes bénévoles"| P["Prolonger sans changer le lien<br/>même lien, personne n'a rien à refaire"]
+    Q -->|"Retirer l'accès<br/>(lien qui a fuité, nouvelle année)"| R["Réinitialiser le jeton<br/>nouveau lien à rediffuser à tous"]
+```
 
 ## Rotation annuelle
 
@@ -189,8 +225,15 @@ plus rien enregistrer, avec la raison :
 | **Jeton renouvelé depuis** | Le jeton a été réinitialisé : cet appareil a été activé avec l'ancien |
 | **Session fermée** | Poste d'administration dont la session est terminée (déconnexion, ou redémarrage de l'application) |
 
-Rien à faire de votre côté : un appareil périmé redevient actif dès que la
-personne rouvre le lien d'activation.
+Ce qui le fait redevenir actif dépend de la mention :
+
+- **Validité dépassée** : prolonger le jeton (voir « Prolonger sans changer
+  le lien » plus haut). L'appareil reprend sans que la personne ait rien à
+  refaire. Rouvrir le lien, en revanche, **ne sert à rien** tant que la date
+  n'est pas repoussée.
+- **Jeton renouvelé depuis** : la personne ouvre le lien d'activation
+  **actuel**, celui affiché sur « Accès bénévole ».
+- **Session fermée** : se reconnecter à l'administration.
 
 ### Pourquoi on ne peut pas couper un seul appareil
 
@@ -223,15 +266,41 @@ suffisamment long pour ne pas être devinable.
 - Pas de comptes individuels : seulement deux secrets partagés (jeton +
   mot de passe), à la mesure de la confiance faite aux bénévoles.
 - Le jeton se **distribue par lien**, se **renouvelle chaque année**, et
-  **expire tout seul** au bout d'une semaine par défaut.
+  **expire tout seul** au bout d'une semaine par défaut — l'administration
+  prévient trois jours avant, et la date se **prolonge sans changer le
+  lien**.
 - La liste des appareils dit **combien** de téléphones sont actifs, jamais
   **qui** les tient — et on ne peut pas en couper un seul.
 - Le mot de passe administrateur reste entre les mains d'un nombre
   restreint de personnes du bureau.
 
+## Si ça ne marche pas
+
+- **Une bénévole voit « L'accès bénévole a expiré »** (en ouvrant son lien
+  ou en scannant) : son lien n'est pas en cause, la date de fin de validité
+  est passée pour tout le monde. Depuis « Accès bénévole », utiliser
+  **Prolonger sans changer le lien**. Les téléphones déjà activés reprennent
+  seuls ; les autres ouvrent le même lien qu'avant. Ne pas réinitialiser :
+  il faudrait rediffuser un nouveau lien à toute l'équipe.
+- **Tout fonctionne sur le téléphone du bureau, mais pas sur ceux des
+  bénévoles** : un administrateur connecté passe toujours, même quand
+  l'accès bénévole a expiré. Regarder la date sur « Accès bénévole » ou dans
+  la supervision, pas le comportement de son propre téléphone.
+- **Un seul téléphone ne peut plus scanner, les autres oui** : ce téléphone
+  a perdu son accès (données du navigateur effacées, navigation privée,
+  autre navigateur). La personne rouvre simplement le lien d'activation
+  actuel. Ne pas réinitialiser pour une seule personne.
+- **Une bénévole voit « Ce lien d'activation n'est pas valide »** : elle
+  ouvre un ancien lien, qui a été remplacé par une réinitialisation (ou un
+  lien mal copié). Lui renvoyer le lien affiché sur « Accès bénévole ».
+- **« Prolonger sans changer le lien » refuse la date** : la date choisie
+  est déjà passée, ou le champ est vide. Choisir une date à venir.
+- **« Aucun jeton n'est actif : il n'y a rien à prolonger »** : il n'existe
+  pas encore de lien. Utiliser **Réinitialiser le jeton** pour en créer un.
+
 ## Voir aussi
 
 - [Guide administrateur](Guide-Admin) pour la marche à suivre concrète
-  (réinitialiser le jeton, changer le mot de passe).
+  (prolonger ou réinitialiser le jeton, changer le mot de passe).
 - [Fonctionnalités](Fonctionnalites) pour combiner ce système d'accès
   avec la visibilité de chaque module.
