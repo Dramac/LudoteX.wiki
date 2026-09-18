@@ -65,15 +65,15 @@ casser un lien déjà collé sur une boîte). Voir
 
 Le bloc « Sauvegarde » de la page `/admin/supervision` (voir
 [Guide administrateur](Guide-Admin)) ne regarde que la **sauvegarde de
-routine**, celle que le serveur fait seul chaque nuit. Il passe en
-« Attention » quand il n'en trouve aucune, ou quand la dernière a plus de
-26 heures.
+routine**, celle que le serveur fait seul deux fois par jour, à 3h et à
+15h (heure du serveur). Il passe en « Attention » quand il n'en trouve
+aucune, ou quand la dernière a plus de 14 heures : un passage a été manqué.
 
 Deux choses ne comptent **pas** : un filet de sécurité (posé avant une mise
 à jour ou avant une restauration), qui sert à revenir en arrière, et un
 zip téléchargé depuis « Données & sauvegarde », qui part directement dans
 le navigateur sans être déposé sur le serveur. Si ce bloc reste en
-« Attention », c'est la sauvegarde automatique de chaque nuit qu'il faut
+« Attention », c'est la sauvegarde automatique qu'il faut
 faire vérifier (voir [Déploiement](Deploiement)).
 
 ## Comment récupérer la sauvegarde faite avant une restauration ?

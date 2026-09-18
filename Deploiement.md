@@ -126,8 +126,8 @@ Les étiquettes définitives sont générées en planche A4, prêtes à imprimer
 
 ## 11. Sauvegarde de la base de données
 
-Une sauvegarde automatique quotidienne (script `deploy/sauvegarde.sh`,
-lancé par une tâche planifiée) produit une **archive .zip unique
+Une sauvegarde automatique, deux fois par jour (script
+`deploy/sauvegarde.sh`, lancé par une tâche planifiée), produit une **archive .zip unique
 regroupant les trois bases** (prêt, tournois, planning), déposée dans
 `data/sauvegardes/`, à côté de la base de prêt (sur une installation par
 défaut : `/var/lib/ludotex/sauvegardes/`). Cette archive est **au même
@@ -144,18 +144,22 @@ du VPS lui-même, on ne perd rien.
 
 Le script d'installation (`deploy/install.sh`) propose de mettre en place
 cette tâche automatiquement lors de l'installation initiale : un **minuteur**
-du système, qui lance la sauvegarde chaque nuit à 3h (heure du serveur), et
-rattrape au démarrage suivant une nuit où le serveur était éteint.
+du système, qui lance la sauvegarde **à 3h et à 15h** (heure du serveur),
+tous les jours, et rattrape au démarrage suivant un passage manqué parce que
+le serveur était éteint. Deux passages plutôt qu'un : pendant un événement de
+deux jours, une seule sauvegarde par nuit pouvait laisser une journée entière
+de prêts sans copie. Le serveur garde les 60 dernières, soit un mois.
 
-### Vérifier que la sauvegarde de nuit tourne vraiment
+### Vérifier que la sauvegarde automatique tourne vraiment
 
 ⚠️ **Ne pas se contenter de vérifier qu'une tâche est programmée.** Pendant
 sept semaines, une tâche de sauvegarde s'est affichée correctement sur le
 serveur tout en échouant chaque nuit, sans aucun message : pas une seule
 sauvegarde de nuit n'a été produite. Ce qui compte, c'est **le résultat** :
-une archive fabriquée cette nuit.
+une archive récente.
 
-Le matin, se connecter au serveur et copier ces deux commandes.
+Le matin (et, pendant un événement, en fin d'après-midi), se connecter au
+serveur et copier ces deux commandes.
 
 **1. Le dernier passage :**
 
@@ -163,34 +167,36 @@ Le matin, se connecter au serveur et copier ces deux commandes.
 systemctl status ludotex-sauvegarde.service --no-pager
 ```
 
-Si tout va bien, on lit une ligne `Active: inactive (dead) since …` avec la
-date du jour et une heure peu après **03:00**, et plus bas
+Si tout va bien, on lit une ligne `Active: inactive (dead) since …` avec
+l'heure du dernier passage prévu, peu après **03:00** ou **15:00**, et plus bas
 `status=0/SUCCESS`. « inactive » est normal : la sauvegarde ne dure que
 quelques secondes.
 
-**2. L'archive de la nuit :**
+**2. Une sauvegarde de moins de 14 heures :**
 
 ```bash
-sudo ls -1 /var/lib/ludotex/sauvegardes/ | grep 'backup-[0-9]*-03'
+sudo find /var/lib/ludotex/sauvegardes -name 'ludotex-backup-*.zip' -mmin -840
 ```
 
-Si tout va bien, au moins une ligne à la date du jour, par exemple
-`ludotex-backup-20260913-030001.zip` : `20260913` est la date, `030001`
-l'heure, 03:00:01.
+Si tout va bien, au moins une ligne, par exemple
+`…/ludotex-backup-20260913-150001.zip` : `20260913` est la date, `150001`
+l'heure, 15:00:01. La commande ne garde que les archives de moins de 840
+minutes, soit 14 heures : deux passages sont espacés de 12 heures, plus deux
+heures de marge.
 
 **C'est la seule vraie preuve.** Le dossier reçoit aussi d'autres
 archives, qui portent leur propre nom : `avant-mise-a-jour-…` (avant chaque
 mise à jour) et `avant-restauration-…` (avant chaque restauration). Un
-dossier rempli d'archives ne prouve donc pas que la sauvegarde de nuit
-fonctionne. **Une archive `ludotex-backup-…` dont l'heure commence par `03`,
-si.** Les mises à jour faites avant l'arrivée de ces noms ont laissé la leur
-sous le nom `ludotex-backup-…`, à une autre heure : elles disparaissent
-d'elles-mêmes au fil des sauvegardes.
+dossier rempli d'archives ne prouve donc pas que la sauvegarde automatique
+fonctionne. **Une archive `ludotex-backup-…` de moins de 14 heures, si.** Les
+mises à jour faites avant l'arrivée de ces noms ont laissé la leur sous le
+nom `ludotex-backup-…` : elles disparaissent d'elles-mêmes au fil des
+sauvegardes.
 
 Sans accès au serveur, le bloc « Sauvegarde » de la page
 [Supervision](Guide-Admin) (`/admin/supervision`) donne la même
 information : la date et l'âge de la dernière sauvegarde de routine, en
-« Attention » au-delà de 26 heures.
+« Attention » au-delà de 14 heures.
 
 #### Si ça ne marche pas
 
@@ -201,13 +207,13 @@ information : la date et l'âge de la dernière sauvegarde de routine, en
   n'est pas installé sur ce serveur (installation antérieure à son arrivée,
   ou sauvegarde automatique refusée à l'installation). Les gestes pour
   l'installer sont dans `docs/notes-de-deploiement.md` du dépôt.
-- **Aucune ligne à la date du jour** à la commande 2 : aucune sauvegarde n'a
-  été faite cette nuit ; reprendre la commande 1 pour savoir pourquoi.
-  Exception : si le serveur était éteint à 3h, la sauvegarde est faite à son
-  redémarrage, et l'archive porte l'heure du redémarrage.
+- **Aucune ligne** à la commande 2 : au moins un passage n'a rien produit ;
+  reprendre la commande 1 pour savoir pourquoi. Si le serveur était éteint à
+  l'heure prévue, la sauvegarde est faite à son redémarrage, et l'archive
+  porte l'heure du redémarrage : elle compte quand même.
 - **L'heure paraît décalée** : c'est l'heure du serveur, souvent réglée en
-  temps universel — 3h sur le serveur, c'est 5h du matin en France l'été, 4h
-  l'hiver.
+  temps universel — 3h et 15h sur le serveur, c'est 5h et 17h en France
+  l'été, 4h et 16h l'hiver.
 
 ### Garder l'adresse du site hors du serveur
 

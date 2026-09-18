@@ -30,8 +30,19 @@ Le site de formation vit à une adresse différente du site principal
 
 Le mot de passe administrateur y est, au départ, celui du vrai site. S'il
 est changé sur l'un des deux sites, il ne change pas sur l'autre. La
-réinitialisation des données de formation ne le modifie pas. Le lien
-d'activation bénévole peut y être différent de celui du vrai site.
+réinitialisation des données de formation ne le modifie pas.
+
+Aucune activation n'y est demandée : sur le site de formation, les écrans
+bénévole (**Scanner**, prêt et retour) s'ouvrent directement, sans lien
+d'activation. Le lien d'activation du vrai site n'y sert à rien : ouvert là,
+il affiche « Aucun jeton n'est requis sur cette installation ».
+
+#### Si ça ne marche pas
+
+- **Le Scanner du site de formation affiche « Accès réservé aux bénévoles »** : il a
+  reçu un jeton, par exemple parce que quelqu'un a cliqué sur
+  **Réinitialiser le jeton** dans son administration. Prévenir la personne
+  qui gère le serveur : elle sait rouvrir le site.
 
 ## Ce que contient la formation
 

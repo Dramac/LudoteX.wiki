@@ -59,7 +59,8 @@ La section « Archives du serveur » liste, de la plus récente à la plus
 ancienne, chaque archive présente sur le serveur, avec sa date, sa taille et
 sa nature :
 
-- **Sauvegarde de routine** — la sauvegarde automatique de chaque nuit ;
+- **Sauvegarde de routine** — la sauvegarde automatique, faite deux fois par
+  jour (à 3h et à 15h, heure du serveur) ;
 - **Filet avant mise à jour** — la copie faite juste avant chaque mise à
   jour de l'application ;
 - **Filet avant restauration** — la copie de l'état d'avant, faite
@@ -73,8 +74,8 @@ Pour revenir à l'une d'elles :
    cliquer sur **Restaurer**.
 
 La liste ne permet ni de supprimer ni de modifier une archive : le serveur
-garde les 30 sauvegardes de routine les plus récentes et efface les filets
-au bout de 30 jours.
+garde les 60 sauvegardes de routine les plus récentes (un mois) et efface
+les filets au bout de 30 jours.
 
 > Chaque archive contient les trois bases, **planning bénévole compris** :
 > les noms et contacts des bénévoles y figurent. Un fichier téléchargé se
@@ -83,7 +84,7 @@ au bout de 30 jours.
 #### Si ça ne marche pas
 
 - **« Aucune archive sur le serveur pour l'instant. »** : la sauvegarde
-  automatique de chaque nuit n'a encore rien produit. Le bloc « Sauvegarde »
+  automatique n'a encore rien produit. Le bloc « Sauvegarde »
   de la supervision le signale aussi ; prévenir la personne référente
   technique.
 - **« Cette archive n'est pas (ou plus) sur le serveur »** : elle a été
@@ -570,7 +571,7 @@ La page regroupe :
   sous 10 % d'espace libre : au-delà, les sauvegardes et le journal
   risquent de ne plus pouvoir s'écrire.
 - **Sauvegarde** — la date et l'âge de la dernière **sauvegarde de
-  routine**, celle que le serveur fait seul chaque nuit. Voir ci-dessous.
+  routine**, celle que le serveur fait seul à 3h et à 15h. Voir ci-dessous.
 - **Jeton bénévole** — si un jeton est défini, et s'il est valide, s'il
   **expire bientôt** (moins de trois jours) ou s'il est déjà expiré (voir
   [Accès et jeton](Acces-et-Token)).
@@ -590,19 +591,19 @@ La page regroupe :
 ### Ce que prouve le bloc « Sauvegarde »
 
 Le serveur range trois sortes d'archives dans son dossier des sauvegardes :
-la **sauvegarde de routine** de chaque nuit, un **filet avant mise à jour**
+la **sauvegarde de routine** (à 3h et à 15h), un **filet avant mise à jour**
 et un **filet avant restauration**. Seule la première prouve que la
 sauvegarde automatique fonctionne : le bloc ne tient donc compte que d'elle.
 
-- **« Ok : dernière sauvegarde de routine le … »** : la sauvegarde de la
-  nuit a bien eu lieu.
+- **« Ok : dernière sauvegarde de routine le … »** : le dernier passage
+  a bien eu lieu.
 - **« Attention : la dernière sauvegarde de routine date du … »** : elle a
-  plus de 26 heures, donc au moins une nuit a été manquée.
+  plus de 14 heures, donc au moins un passage a été manqué.
 - **« Attention : aucune sauvegarde de routine … »** : la sauvegarde
   automatique ne tourne pas, ou pas encore (juste après l'installation, la
-  première a lieu la nuit suivante).
+  première a lieu au prochain passage, à 3h ou à 15h).
 - **« Instance de formation : … »** : sur le site de formation, aucune
-  sauvegarde de nuit n'est faite, et c'est voulu — ses données sont
+  sauvegarde automatique n'est faite, et c'est voulu — ses données sont
   jetables.
 
 Le **dernier filet de sécurité**, s'il y en a un, est indiqué en dessous,
