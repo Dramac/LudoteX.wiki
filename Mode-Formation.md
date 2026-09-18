@@ -28,8 +28,10 @@ Le site de formation vit à une adresse différente du site principal
 - sinon, demander l'adresse à la personne qui gère l'application — c'est
   elle qui l'a mise en place.
 
-Le mot de passe administrateur et le lien d'activation bénévole peuvent y
-être différents de ceux du vrai site.
+Le mot de passe administrateur y est, au départ, celui du vrai site. S'il
+est changé sur l'un des deux sites, il ne change pas sur l'autre. La
+réinitialisation des données de formation ne le modifie pas. Le lien
+d'activation bénévole peut y être différent de celui du vrai site.
 
 ## Ce que contient la formation
 

@@ -134,6 +134,15 @@ mauvaise sauvegarde restaurée…) est réuni sur `/admin/aide`, section
 « En cas de problème », dans l'application. La [FAQ](FAQ) couvre les cas
 côté bénévole et visiteur.
 
+Un cas mérite d'être connu **avant** l'événement, parce que l'application ne
+peut pas le rattraper seule : le **mot de passe administrateur oublié**.
+Aucune récupération par e-mail n'existe. La personne qui s'occupe du serveur
+le remplace par une commande dédiée (voir [Déploiement](Deploiement),
+« Mot de passe administrateur oublié »), en quelques minutes et sans
+redémarrer le site. Sans administration, plus moyen de **prolonger l'accès
+bénévole** : vérifiez que quelqu'un du bureau se connecte bien, quelques
+jours avant l'événement.
+
 ## Voir aussi
 
 - `/admin/aide`, dans l'application, reprend ces mêmes étapes avec le détail

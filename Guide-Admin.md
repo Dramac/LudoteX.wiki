@@ -269,7 +269,23 @@ mécanisme avant de le manipuler.
 ## Le mot de passe administrateur
 
 Depuis « Mot de passe », il est possible de le changer à tout moment (en
-confirmant l'ancien).
+confirmant l'ancien). Le nouveau doit compter **au moins 8 caractères**.
+
+### Si ça ne marche pas
+
+- **« Le mot de passe actuel est incorrect »** : l'ancien mot de passe saisi
+  n'est pas le bon. Rien n'a été modifié.
+- **« Le nouveau mot de passe est trop court »** : 8 caractères au moins.
+  Rien n'a été modifié.
+- **« La confirmation ne correspond pas »** : les deux saisies du nouveau
+  mot de passe diffèrent. Rien n'a été modifié.
+- **« Trop de tentatives »** à la connexion : attendre le délai affiché,
+  **sans réessayer entre-temps** (chaque essai le repousse). Ce blocage ne
+  touche que la connexion à l'administration, jamais les bénévoles.
+- **Mot de passe oublié** : aucune récupération depuis l'application. La
+  personne qui s'occupe du serveur le remplace (voir
+  [Déploiement](Deploiement), « Mot de passe administrateur oublié »), sans
+  redémarrer le site.
 
 ## L'identité de l'association
 

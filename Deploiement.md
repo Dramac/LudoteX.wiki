@@ -60,8 +60,10 @@ les réglages propres à ce serveur :
 - **`PRET_TOKEN`** — le jeton d'accès bénévole (voir
   [Accès et jeton](Acces-et-Token)). On en génère un nouveau et aléatoire
   pour la mise en production.
-- **`ADMIN_PASSWORD`** — le mot de passe initial de l'espace d'administration
-  (changeable ensuite depuis l'application elle-même).
+- Le **mot de passe administrateur n'y figure pas** : le script
+  d'installation le demande (8 caractères au moins) et l'enregistre, sous
+  forme chiffrée, directement dans la base. Il n'est écrit en clair nulle
+  part. Il se change ensuite depuis l'application elle-même.
 - **`BASE_URL`** — l'adresse définitive du site, ex.
   `https://pret.mon-asso.fr`. C'est cette adresse qui sera encodée dans
   chaque QR code : elle doit être figée **avant** d'imprimer les étiquettes,
@@ -404,6 +406,40 @@ prévoir.
   sans avoir besoin de toucher au serveur.
 - **Consulter les journaux** de l'application (utile en cas de souci) : via
   la commande `journalctl` sur le serveur.
+- **Mot de passe administrateur oublié** : voir ci-dessous.
+
+### Mot de passe administrateur oublié
+
+L'application n'envoie rien par e-mail (elle ne conserve aucune adresse). Le
+remplacer demande un accès au serveur. **Faire d'abord une sauvegarde** (voir
+section 11), puis :
+
+```bash
+cd /opt/ludotex
+sudo -u pretjeux .venv/bin/python scripts/reinitialiser_mot_de_passe.py
+```
+
+Pour le **site de formation**, ajouter à la fin de la même commande :
+`--env /etc/ludotex-formation.env`.
+
+La commande affiche d'abord la base qu'elle va modifier (`Base visée : …`) :
+vérifier qu'il s'agit bien de la bonne, puis répondre `o`. Elle demande
+ensuite le nouveau mot de passe deux fois ; rien ne s'affiche pendant la
+frappe, c'est normal. Elle répond `Mot de passe admin remplacé.` : le nouveau
+mot de passe fonctionne aussitôt, **sans redémarrer** le site, et l'ancien ne
+fonctionne plus.
+
+#### Si ça ne marche pas
+
+- **`Cette base n'existe pas`** : la commande n'a rien créé ni modifié. Elle
+  a été lancée depuis un autre dossier que `/opt/ludotex`, ou avec un mauvais
+  fichier après `--env`. Recommencer en recopiant les deux lignes ci-dessus.
+- **`Mot de passe trop court`** : 8 caractères au moins. Rien n'a été
+  modifié ; relancer la commande.
+- **`Les deux saisies ne correspondent pas`** : rien n'a été modifié ;
+  relancer la commande.
+- Modifier le fichier `.env` ou relancer le script d'installation **ne
+  change pas** un mot de passe existant : c'est cette commande qu'il faut.
 - **Maintenance du serveur** : il est recommandé qu'une personne référente
   technique s'occupe des mises à jour de sécurité du système
   d'exploitation et surveille que les sauvegardes se déroulent bien.

@@ -261,6 +261,19 @@ connexion autorisées par minute et par adresse internet — une protection
 « ceinture et bretelles » en complément du jeton lui-même, qui est déjà
 suffisamment long pour ne pas être devinable.
 
+Les deux portes ont chacune **leur propre compteur** :
+
+- l'**activation bénévole** reste généreuse, pour que la vague du matin
+  passe sans encombre, même quand tous les téléphones de la salle sortent
+  par la même connexion internet ;
+- la **connexion à l'administration** est plus stricte (10 essais par
+  minute). Les activations des bénévoles ne l'épuisent jamais : le bureau
+  peut toujours se connecter. Au-delà, l'écran indique combien de secondes
+  attendre.
+
+Ce compteur repart à zéro quand le serveur redémarre : c'est un frein, pas
+un verrou.
+
 ## En résumé
 
 - Pas de comptes individuels : seulement deux secrets partagés (jeton +
