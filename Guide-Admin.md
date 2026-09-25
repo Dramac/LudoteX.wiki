@@ -101,6 +101,18 @@ les filets au bout de 30 jours.
 - **La restauration refuse le fichier** : vérifier qu'il s'agit bien du
   fichier `.zip` téléchargé, sans l'avoir ouvert ni modifié. Voir aussi
   l'aide en ligne, « J'ai restauré la mauvaise sauvegarde ».
+- **« Fichier trop volumineux : 15 Mo au maximum »** (restauration) ou
+  **« … 8 Mo au maximum »** (import du catalogue) : une sauvegarde ou un
+  catalogue pèsent bien moins que cela, c'est presque toujours un autre
+  fichier choisi par erreur. Rien n'a été modifié : choisir le bon fichier et
+  recommencer. Si c'est bien le bon, prévenir la personne référente
+  technique.
+- **« une fois décompressées, ses bases dépasseraient 200 Mo »** : ce fichier
+  n'est pas une sauvegarde de l'application. Rien n'a été modifié ; choisir
+  une archive de la liste ci-dessus.
+- **« il ne ressemble pas à un catalogue »** (import) : le fichier compte
+  plus de 20 000 lignes, bien plus qu'un catalogue de jeux. Rien n'a été
+  importé : vérifier qu'il s'agit du bon export, puis recommencer.
 
 ## Créer une fiche de jeu
 
