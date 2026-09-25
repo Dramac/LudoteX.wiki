@@ -173,8 +173,8 @@ catégorie (pièce manquante, règle manquante, boîte abîmée…), ajouter
 signalement »**. La catégorie seule suffit si l'on est pressé.
 
 > ⚠️ **Décrivez la boîte, jamais une personne.** « Il manque un dé rouge » :
-> oui. « Cassé par le garçon en pull rouge de la table 3 » : non. C'est le
-> seul champ libre de l'application côté prêt, et le bureau le relira.
+> oui. « Cassé par le garçon en pull rouge de la table 3 » : non. Ce texte
+> reste lisible de toute l'équipe, et le bureau le relira.
 
 À partir de là, chaque fois que cette boîte sera scannée, un bandeau orange
 **« ⚠️ Signalements en cours sur cette boîte »** apparaîtra en haut de son

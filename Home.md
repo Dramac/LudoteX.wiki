@@ -18,7 +18,10 @@ prêt ou un retour, en quelques secondes.
 Le principe de sécurité reste le même qu'avant : la pièce d'identité de la
 personne qui emprunte est glissée dans une **pochette numérotée**, et
 c'est ce numéro — pas son nom — qui relie le prêt à une personne.
-L'application ne stocke donc **aucune donnée personnelle**.
+Le prêt ne prévoit donc **aucune donnée personnelle** : ni nom, ni
+téléphone, ni e-mail. Les exceptions — le planning des bénévoles, les
+pseudos de tournoi, et quelques champs libres où l'on pourrait taper un nom —
+sont détaillées dans la page [RGPD](Rgpd).
 
 Autour de ce cœur, plusieurs modules complémentaires ont été ajoutés :
 un système de **tournois** (inscription en ligne, suivi des scores), un

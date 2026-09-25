@@ -1,68 +1,96 @@
 # RGPD — vie privée et données personnelles
 
-> Les points ci-dessous donnent un cadre général pour comprendre les choix
-> faits dans l'application. Ils ne remplacent pas un avis juridique
-> qualifié en cas de doute sur une obligation précise.
+> Cette page **décrit** ce que l'application garde, qui peut le lire, combien
+> de temps, et ce qui l'efface. Elle ne dit pas quelles obligations en
+> découlent pour votre association (registre, information des personnes,
+> durées de conservation) : cela relève de **votre** appréciation, et d'un
+> avis juridique qualifié en cas de doute.
 
-## Le principe fondateur : zéro donnée personnelle dans le prêt
+## Le principe : aucune donnée personnelle dans le modèle de données du prêt
 
-Le cœur de l'application — le [module Prêt](Module-Pret) — a été conçu
-dès le départ pour **ne stocker aucune donnée personnelle**. La personne qui
+Le cœur de l'application — le [module Prêt](Module-Pret) — a été conçu dès
+le départ pour **ne prévoir aucune donnée personnelle**. La personne qui
 emprunte un jeu dépose sa pièce d'identité dans une **pochette numérotée**
-au comptoir ; seul ce numéro est enregistré dans l'application, jamais un
-nom, une adresse ou un contact. La pièce d'identité reste physiquement au
-comptoir et n'est jamais photographiée ni recopiée.
+au comptoir ; seul ce numéro est enregistré, jamais un nom, une adresse ou
+un contact. La pièce d'identité reste physiquement au comptoir et n'est
+jamais photographiée ni recopiée.
 
-Concrètement, dans la base de données du module Prêt : aucune colonne
-« nom », « email » ou « téléphone » n'existe. Un prêt est représenté
-uniquement par l'identifiant de la boîte physique, un numéro de pochette,
-et deux horodatages (sortie et retour). Le numéro de pochette lui-même n'est
-conservé que **pendant** le prêt : il est effacé au retour, ainsi qu'à la
-clôture de fin d'événement. Un export ou une sauvegarde réalisés après
-l'événement ne contiennent donc plus aucun numéro. Cette propriété place le module de
-prêt **hors du champ d'application du RGPD**, et c'est une caractéristique
-que toute évolution future du projet s'efforce de préserver.
+Dans la base du prêt, aucune colonne « nom », « e-mail » ou « téléphone »
+n'existe. Un prêt, c'est l'identifiant de la boîte, un numéro de pochette et
+deux heures (sortie et retour).
 
-### Le seul champ où une donnée personnelle peut entrer
+**Le numéro de pochette ne vit que le temps du prêt** : il est effacé au
+retour, et à la clôture de fin d'événement pour les prêts encore ouverts.
+Deux nuances à connaître :
 
-Il y en a un, et un seul dans tout le module Prêt : le **détail libre** d'un
-signalement d'état de boîte (« ⚠️ Signaler un problème », voir
-[Module Prêt](Module-Pret)). Rien n'empêche techniquement un bénévole d'y
-écrire « cassé par le garçon en pull rouge de la table 3 ».
+- une sauvegarde faite **pendant** l'événement contient les numéros des
+  prêts en cours à ce moment-là. Celles du serveur disparaissent d'elles-mêmes
+  en une trentaine de jours (voir [Les sauvegardes](#les-sauvegardes--tout-pendant-un-mois)) ;
+- une sauvegarde faite **après** la clôture n'en contient plus aucun.
 
-Trois protections, aucune facultative :
+Cette propriété tient au **modèle de données**, pas à la bonne volonté de
+chacun. Mais un modèle de données ne peut pas empêcher quelqu'un de taper un
+nom dans un champ de texte libre. D'où la liste qui suit.
+
+## Les portes d'entrée : où l'on peut taper un nom
+
+Voici, champ par champ, les endroits où une personne tape un texte de son
+choix qui peut désigner quelqu'un. Cette liste est **la seule référence** :
+les autres pages du guide y renvoient.
+
+| Champ | Qui écrit | Qui lit | Combien de temps | Ce qui l'efface |
+|---|---|---|---|---|
+| **Détail d'un signalement** (carnet de maintenance) | les bénévoles ayant activé leur accès | les bénévoles ayant activé leur accès, le bureau ; exports réservés au bureau | **sans limite** | rien, aujourd'hui : un signalement ne se supprime pas |
+| **Libellé d'un appareil** (Accès et jeton) | le bureau | le bureau | tant que l'appareil figure au registre | le bureau, en vidant le champ ; la clôture de fin d'événement, pour un appareil inactif depuis plus d'un an |
+| **Annonce de l'écran de salle** | le bureau | **tout le monde** (écran de salle) | 30 minutes par défaut, **12 heures au plus** | la fin de sa durée, le bouton **Effacer l'annonce**, la clôture, la réinitialisation du site de formation |
+| **Pseudo ou nom d'équipe, et pseudos des membres** (tournois) | le public ou un bénévole, à l'inscription | **tout le monde** pour le pseudo ou le nom d'équipe, une fois le tournoi lancé ; les bénévoles pour les membres | jusqu'à la suppression du tournoi | la personne, avec son code de désinscription ; la suppression du tournoi |
+| **Nom, contact, note** (questionnaire du planning) | chaque bénévole, pour lui-même | le bureau ; **tout le monde** pour le nom, une fois le planning publié | jusqu'à la purge | la purge de l'édition par le bureau |
+
+Chaque ligne est détaillée plus bas. Pour toutes, **les sauvegardes
+gardent une copie** le temps de leur propre durée de vie.
+
+### Ce qui n'est pas une porte
+
+D'autres champs acceptent du texte libre, mais pour une autre raison :
+
+- **Les textes que le bureau publie** : présentation et adresse de contact
+  de l'association, nom de l'événement, fiches des jeux (auteur, éditeur,
+  descriptif), programme (intitulé, description, lieu, public visé),
+  tournois (titre, emplacement), message du rappel avant un tournoi. Ils
+  sont faits pour être lus du public ; y écrire un nom — celui d'un
+  animateur, une adresse de contact personnelle — est une **publication**
+  que le bureau décide en connaissance de cause. L'adresse de contact n'entre
+  pas dans le journal d'activité.
+- **Les noms d'objets** : emplacements de rangement, catégories de
+  signalement, types d'élément de programme, postes et créneaux du planning.
+  Ils désignent une étagère, une panne, un atelier, un poste.
+
+## Le carnet de maintenance : décrire la boîte
+
+Rien n'empêche un bénévole d'écrire, dans le **Détail (facultatif)** d'un
+signalement, « cassé par le garçon en pull rouge de la table 3 ». Trois
+protections, aucune facultative :
 
 1. La consigne **« Décrivez la boîte, jamais une personne. »** est affichée
-   **sous le champ lui-même**, à l'endroit exact où l'on tape — pas
-   seulement dans ce guide.
+   **sous le champ lui-même**, à l'endroit exact où l'on tape.
 2. Ce texte **n'entre jamais dans le [journal d'activité](Journal-Activite)**,
    qui n'en garde que la catégorie choisie.
 3. Ce texte **n'est jamais public** : ni sur le catalogue, ni sur la fiche
-   d'un jeu, ni sur l'écran de salle. Il n'est lisible que des bénévoles
-   ayant activé leur accès et du bureau.
+   d'un jeu, ni sur l'écran de salle.
 
-#### Qui voit cette liste, exactement
+**Qui le lit.** Les bénévoles ayant activé leur accès, sur la fiche de la
+boîte et dans la liste d'ensemble (**Carnet**, dans leur menu) ; le bureau,
+dans l'administration ; personne d'autre — l'adresse du carnet refuse tout
+visiteur sans accès activé, et l'état « visible par tous » ne lui est pas
+proposé. **Les exports** (Excel et liste imprimable) restent réservés au
+bureau : sortir un fichier, c'est le faire circuler.
 
-- **Les bénévoles ayant activé leur accès** : sur la fiche de la boîte
-  scannée, et — depuis l'ouverture du carnet de maintenance à l'équipe —
-  dans la liste d'ensemble (**Carnet**, dans leur menu). Ce ne sont pas de
-  nouveaux lecteurs : ce sont eux qui écrivent ces textes et les voient déjà
-  au comptoir. Ce qui change, c'est qu'ils les voient réunis.
-- **Le bureau**, dans l'administration.
-- **Personne d'autre.** L'adresse du carnet refuse tout visiteur sans accès
-  activé, quel que soit le réglage de visibilité du module — et l'état
-  « visible par tous » ne lui est d'ailleurs pas proposé.
-
-**Les exports** — le fichier Excel et la liste imprimable, seules formes sous
-lesquelles ces textes quittent l'application — **restent réservés au bureau**,
-derrière le mot de passe administrateur. C'est une décision : sortir un
-fichier, c'est le faire circuler, et cela ne se décide pas au comptoir.
-
-La propriété « zéro donnée personnelle » du module Prêt est donc
-**maintenue** — ce n'est pas une rupture assumée comme celle du module
-Planning. Elle repose ici sur une consigne d'usage plutôt que sur une
-impossibilité technique : c'est le bureau qui, en relisant le carnet de
-maintenance, veille à ce qu'aucune phrase ne désigne quelqu'un.
+**Combien de temps.** Un signalement n'a **aucune durée de conservation** :
+marquer traité le retire de la liste des signalements ouverts, pas de la
+base, et la clôture de fin d'événement n'y touche pas. C'est voulu — un
+carnet de maintenance sans mémoire ne sert à rien — mais cela veut dire
+qu'une phrase qui désigne quelqu'un reste lisible **tant que personne ne
+s'en aperçoit**. C'est au bureau, en relisant le carnet, d'y veiller.
 
 ## Les appareils bénévoles : un identifiant, pas une identité
 
@@ -71,104 +99,185 @@ connecte, l'application dépose sur l'appareil **six caractères tirés au
 hasard** (par exemple `3F1A9C`) et les conserve dans la base du prêt, avec
 la date d'activation et la date de fin de validité.
 
-Ce que cette liste permet : savoir **combien** de téléphones ont activé
-l'accès, et depuis quand. Ce qu'elle ne permet pas : savoir **qui** les
-tient. L'identifiant est tiré au hasard, n'est rattaché à aucun nom, aucun
-numéro de téléphone et aucune adresse internet, et ne peut être recoupé
-avec rien d'autre dans l'application. La phrase « zéro donnée personnelle »
-du module Prêt reste donc vraie.
+Ce registre permet de savoir **combien** de téléphones ont activé l'accès,
+et depuis quand ; il ne permet pas de savoir **qui** les tient.
+L'identifiant n'est rattaché à aucun nom, aucun numéro de téléphone, aucune
+adresse internet.
 
-Trois précisions honnêtes :
-
-- **Aucun identifiant n'est déposé pour le public.** Une personne qui
-  consulte le catalogue ou s'inscrit à un tournoi ne reçoit rien. Seules les
-  personnes qui *écrivent* (bénévoles, administrateurs) en reçoivent un.
-- **Ce registre est conservé et sauvegardé**, contrairement au numéro de
-  pochette qui, lui, est effacé au retour. Les lignes de **plus d'un an**
-  sont supprimées automatiquement à la clôture de fin d'événement.
-- **Le libellé est le seul endroit où une donnée personnelle pourrait
-  entrer.** L'administration peut nommer un appareil pour s'y retrouver :
-  ce libellé doit désigner un **poste** (« comptoir 2 »), jamais une
-  personne. Y écrire un prénom ferait entrer volontairement un nom dans une
-  base qui n'en contient aucun — voir
+- **Aucun identifiant n'est déposé pour le public.** Consulter le catalogue
+  ou s'inscrire à un tournoi ne dépose rien.
+- **Ce registre est conservé et sauvegardé.** Les lignes de **plus d'un an**
+  sont supprimées à la clôture de fin d'événement.
+- **Le libellé est une porte.** L'administration peut nommer un appareil
+  pour s'y retrouver : ce libellé doit désigner un **poste** (« comptoir
+  2 »), jamais une personne. La consigne est sous le champ — voir
   [Accès et jeton](Acces-et-Token).
 
-## Le module Tournois : un compromis minimal
+## L'écran de salle : une annonce qui ne dure pas
 
-Le [module Tournois](Module-Tournois) demande, à l'inscription, un
-**pseudo** (pas nécessairement un vrai nom) — **aucune adresse e-mail
-n'est demandée**. Seuls le pseudo et un **code de désinscription** aléatoire
-sont **stockés**, affiché une seule fois à l'écran au moment de
-l'inscription.
+Le bureau peut afficher une annonce libre sur l'écran de salle, qui est
+**public**. L'application demande de décrire une situation, jamais une
+personne, mais **elle ne peut pas empêcher qu'on y tape un nom**. Pour que
+rien ne dure :
 
-Une nuance à connaître : si un participant choisit d'écrire son vrai nom
-comme pseudo, cette information redevient nominative de fait, par son
-propre choix.
+- une annonce s'affiche **12 heures au plus**, 30 minutes si l'on ne change
+  rien ;
+- son texte est **effacé** une fois sa durée écoulée — au plus tard lors du
+  passage suivant de la sauvegarde automatique du serveur, soit dans les
+  12 heures ; sur le site de formation, qui n'a pas de sauvegarde
+  automatique, au prochain redémarrage, enregistrement de la page ou
+  réinitialisation ;
+- il est aussi effacé à la **clôture de fin d'événement** et à la
+  **réinitialisation du site de formation** ;
+- il n'est **jamais** écrit dans le journal d'activité, ni dans aucune
+  sauvegarde.
 
-## Le module Planning bénévole : une rupture assumée
+Pendant sa durée d'affichage, l'annonce est servie à quiconque ouvre l'écran
+de salle : c'est sa raison d'être. Détail dans
+[Écran de salle](Module-Ecran-Salle).
 
-C'est le seul module de l'application qui **stocke réellement des données
-personnelles** : nom (ou pseudo) du bénévole, un moyen de contact,
-ses disponibilités et préférences déclarées, et ses affectations. C'est une
-**rupture délibérée** avec le principe de zéro donnée personnelle qui
-gouverne le reste de l'application — mais elle reste nécessaire : on ne
-peut pas organiser une équipe de bénévoles sans savoir qui est qui et
-comment les recontacter, un besoin que le bureau couvrait déjà auparavant
-avec un tableur Excel classique.
+Le reste de l'écran de salle (jeux sortis, tournois, programme) n'affiche
+aucun numéro de pochette.
 
-Pour limiter les conséquences de cette rupture :
+## Le module Tournois : un pseudo
 
-- ces données vivent dans une **base de données séparée**, cloisonnée de
-  celle des prêts et de celle des tournois — aucune jointure, aucun export
-  croisé entre les trois ;
-- la finalité est **unique et limitée** : organiser l'affectation des
-  bénévoles pour une édition de l'événement ;
-- une **purge complète** des données (noms, disponibilités, affectations)
-  est disponible depuis l'espace administrateur, à utiliser une fois
-  l'événement passé ;
-- une courte note d'information accompagne le formulaire de collecte, pour
-  que chaque bénévole sache ce qui est enregistré et pour quelle durée.
+À l'inscription, le [module Tournois](Module-Tournois) demande un
+**pseudo** — pas nécessairement un vrai nom — et, pour un tournoi par
+équipes, un nom d'équipe et les pseudos de ses membres. **Aucune adresse
+e-mail n'est demandée.** Un **code de désinscription** tiré au hasard est
+affiché une seule fois, à l'écran.
+
+- Le pseudo, ou le nom d'équipe, est **public** : une fois le tournoi lancé,
+  il s'affiche sur la page du tournoi (rencontres, classement). Avant, la
+  page n'affiche que le nombre d'inscrits. Les pseudos des membres d'une
+  équipe ne sont lisibles que des bénévoles, sur l'écran de gestion.
+- Ils restent **jusqu'à la suppression du tournoi** ; la clôture de fin
+  d'événement n'y touche pas. Une personne peut retirer son inscription
+  avec son code.
+- Si quelqu'un choisit son vrai nom comme pseudo, l'information redevient
+  nominative de fait, par son propre choix.
+
+## Le module Planning bénévole : des données personnelles, assumées
+
+C'est le module qui **stocke réellement des données personnelles** : nom (ou
+pseudo) du bénévole, un moyen de contact facultatif, une note libre, ses
+disponibilités et préférences, et ses affectations. C'est une **rupture
+délibérée** avec le principe du prêt : on ne peut pas organiser une équipe
+sans savoir qui est qui et comment se recontacter — un besoin que le bureau
+couvrait déjà avec un tableur.
+
+Ce que l'application fait pour en limiter la portée :
+
+- ces données vivent dans une **base séparée**, sans lien avec celle des
+  prêts ni celle des tournois — aucune jointure, aucun export croisé ;
+- la finalité est **unique** : organiser les bénévoles d'une édition ;
+- une note sous le questionnaire dit à chaque bénévole à quoi servent ses
+  réponses, qui les efface et combien de temps les sauvegardes les gardent.
+
+Ce qu'il faut savoir :
+
+- **Une fois le planning publié, les noms des bénévoles affectés sont
+  visibles de quiconque ouvre la page du planning** — tout le monde, sauf si
+  le module est réglé sur « bénévoles » dans **Visibilité des
+  fonctionnalités**.
+- **L'effacement est un geste du bureau**, pas un automatisme : le bouton
+  **Purger cet événement**, sur l'écran de gestion de l'édition, efface
+  l'édition et tout ce qui s'y rattache. Tant qu'il n'est pas pressé, les
+  données restent.
+- **Il n'existe pas de bouton pour retirer un seul bénévole** : si quelqu'un
+  demande à être effacé avant la fin, seule la purge de l'édition entière le
+  fait.
+- **La purge ne touche pas les sauvegardes déjà faites** : voir la section
+  suivante.
+
+## Les sauvegardes : tout, pendant un mois
+
+Une sauvegarde — automatique ou téléchargée — contient **les trois bases**,
+planning compris : les noms et contacts des bénévoles y figurent, et, si elle
+est faite pendant l'événement, les numéros de pochette des prêts en cours.
+
+- **Les sauvegardes du serveur** sont faites deux fois par jour, et avant
+  chaque mise à jour ou restauration. Chacune disparaît d'elle-même en **une
+  trentaine de jours**. Une donnée effacée de l'application (purge du
+  planning, numéro de pochette rendu) reste donc lisible dans les
+  sauvegardes faites avant son effacement, pendant ce temps-là — puis plus
+  nulle part sur le serveur. Les sauvegardes faites **après** l'effacement
+  ne la contiennent plus. C'est la sauvegarde automatique elle-même qui fait
+  ce ménage : sur un serveur où elle ne tourne pas (le site de formation,
+  par exemple), les sauvegardes déjà faites ne s'effacent pas d'elles-mêmes.
+- **Une sauvegarde téléchargée** (bouton **Télécharger la sauvegarde
+  complète (.zip)**, ou une archive du serveur) n'est touchée par **aucune
+  rotation** : elle garde tout, aussi longtemps que vous la gardez. Rangez-la
+  comme un document confidentiel, et supprimez-la quand elle ne sert plus.
+  Si vous en avez mis une à l'abri avant de purger le planning, refaites-en
+  une après la purge et supprimez l'ancienne.
+- **Chaque téléchargement est inscrit au journal d'activité**, avec l'heure
+  et la sauvegarde concernée : c'est la seule trace possible d'un fichier
+  sorti du serveur.
+- L'annonce de l'écran de salle n'entre dans aucune sauvegarde.
 
 ## Le journal d'activité : l'action, jamais la personne
 
 Le [journal d'activité](Journal-Activite) enregistre, côté serveur, les
 gestes d'administration et les actions sur les prêts, les tournois, le
-programme et le planning — mais uniquement **ce qui a été fait**, jamais
-**qui l'a fait nominativement** ni **quel secret y était attaché**. Il ne
-contient jamais : le numéro de pochette, un pseudo de tournoi, un nom
-d'équipe, un nom de bénévole du planning, un code personnel (désinscription,
-modification), le jeton bénévole, le mot de passe administrateur, ni aucune
-adresse internet. Seul l'identifiant d'appareil (voir plus haut) permet de
-distinguer deux appareils entre eux, sans jamais les nommer.
+programme et le planning — **ce qui a été fait**, jamais **qui l'a fait
+nominativement** ni **quel secret y était attaché**. Il ne contient jamais :
+le numéro de pochette, un pseudo de tournoi, un nom d'équipe, un nom de
+bénévole du planning, le texte d'un signalement ou d'une annonce, un code
+personnel, le jeton bénévole, le mot de passe administrateur, ni aucune
+adresse internet. Seul l'identifiant d'appareil distingue deux appareils,
+sans les nommer.
+
+Une précision : pour un import du catalogue ou une restauration, le journal
+garde **le nom du fichier** tel qu'il s'appelait sur l'ordinateur du bureau.
+Évitez d'y mettre un nom de personne.
+
+## Le serveur web : un journal technique d'une quinzaine de jours
+
+L'application n'enregistre ni les pages consultées ni les recherches du
+catalogue. **Le serveur web qui la sert, lui, tient son propre journal
+technique** : pour chaque visite, l'adresse IP du visiteur, l'heure et
+l'adresse demandée — **recherche du catalogue comprise**, puisque le mot
+cherché fait partie de l'adresse. Le lien d'activation bénévole et les
+adresses du questionnaire du planning y sont inscrits sans leur partie
+secrète ; un lien de désinscription à un tournoi qui porte son code, lui, y
+figure en entier.
+
+Avec la configuration par défaut du serveur, ce journal change de fichier
+chaque jour et garde **quatorze jours d'archives**, en plus du jour en cours :
+une quinzaine de jours de visites, un peu plus sur un site peu fréquenté (un
+jour sans aucune visite ne compte pas). Il n'est lisible que de la personne
+qui administre le serveur.
+
+## Ce que l'application ne fait jamais
+
+- Aucun compte utilisateur individuel côté prêt (voir
+  [Accès et jeton](Acces-et-Token) pour le système retenu à la place).
+- Aucun croisement de données entre les trois bases (prêt, tournois,
+  planning), qui restent physiquement séparées.
+- Aucune mesure d'audience, aucun traceur publicitaire, aucun appel à un
+  service extérieur depuis les pages.
 
 ## Résumé par module
 
 | Module | Donnée personnelle stockée ? |
 |---|---|
-| [Prêt](Module-Pret) (catalogue, scan, prêt/retour) | **Aucune** — seul un numéro de pochette relie un prêt à une pièce d'identité, jamais enregistrée ; ce numéro est effacé dès le prêt terminé |
-| Appareils bénévoles ([Accès et jeton](Acces-et-Token)) | **Aucune** — six caractères tirés au hasard, rattachés à aucun nom ; purgés au bout d'un an |
-| [Tournois](Module-Tournois) | Un pseudo (au choix du participant) ; aucun e-mail n'est demandé |
-| [Planning bénévole](Module-Planning) | Oui — nom, contact, disponibilités, affectations, dans une base séparée et purgeable |
-| [Statistiques](Module-Statistiques) | Aucune — agrégats calculés sur l'historique anonyme des prêts |
-| [Écran de salle](Module-Ecran-Salle) | Aucune — le numéro de pochette n'y est jamais affiché |
+| [Prêt](Module-Pret) (catalogue, scan, prêt/retour) | **Aucune dans le modèle de données** — un numéro de pochette, effacé au retour |
+| Carnet de maintenance | Aucune **si la consigne est suivie** — le détail libre est une porte, lisible des bénévoles et du bureau, conservé sans limite |
+| Appareils bénévoles ([Accès et jeton](Acces-et-Token)) | Aucune — six caractères tirés au hasard ; le libellé est une porte ; purgés au bout d'un an |
+| [Écran de salle](Module-Ecran-Salle) | Aucune **si la consigne est suivie** — l'annonce est une porte, publique, 12 heures au plus, jamais archivée |
+| [Tournois](Module-Tournois) | Un pseudo, public, au choix du participant ; aucun e-mail |
+| [Planning bénévole](Module-Planning) | **Oui** — nom, contact, disponibilités, affectations, dans une base séparée, jusqu'à la purge |
+| [Statistiques](Module-Statistiques) | Aucune — agrégats calculés sur l'historique des prêts |
 | [Journal d'activité](Journal-Activite) | Aucune — l'action et son objet (nom de jeu, de tournoi…), jamais un pseudo, un nom de bénévole ou un secret |
-| Carnet de maintenance (signalements) | Aucune **si la consigne est suivie** — le détail libre décrit la boîte, jamais une personne ; c'est le seul champ de saisie libre du module Prêt (voir plus haut). Lisible des bénévoles et du bureau ; exports réservés au bureau |
-
-## Ce que l'application ne fait jamais
-
-- Aucun compte utilisateur individuel côté prêt (voir
-  [Accès et jeton](Acces-et-Token) pour comprendre le système retenu à
-  la place).
-- Aucune donnée de navigation ou de recherche du catalogue n'est
-  enregistrée.
-- Aucun croisement de données entre les trois bases (prêt, tournois,
-  planning), qui restent physiquement séparées.
+| Sauvegardes | Tout ce qui précède, planning compris ; une trentaine de jours sur le serveur, sans limite pour une copie téléchargée |
+| Serveur web | Adresse IP et adresse demandée, une quinzaine de jours |
 
 ## Voir aussi
 
 - [Accès et jeton](Acces-et-Token) pour le système de sécurité côté
   bénévoles, qui ne repose pas non plus sur des données personnelles.
-- [Module Planning bénévole](Module-Planning) pour le détail du seul
-  module concerné par une véritable collecte de données personnelles.
+- [Module Planning bénévole](Module-Planning) pour le détail du module qui
+  collecte des données personnelles.
 - [Journal d'activité](Journal-Activite) pour le détail de ce qui y est
   enregistré, module par module.

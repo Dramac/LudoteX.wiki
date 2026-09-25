@@ -33,8 +33,10 @@ la liste de tous les jeux, avec pour chacun :
 Un panneau de recherche permet de filtrer par nom, catégorie, âge ou nombre
 de joueurs, et une case **« Afficher uniquement les jeux disponibles »**
 permet de ne voir que ce qu'on peut emprunter tout de suite — pratique le
-jour de l'événement, quand une bonne partie des jeux est déjà sortie. Aucune
-de ces recherches n'est enregistrée nulle part. Le catalogue est consultable
+jour de l'événement, quand une bonne partie des jeux est déjà sortie.
+L'application n'enregistre aucune de ces recherches ; le serveur web, lui,
+les garde une quinzaine de jours dans son journal technique (voir
+[RGPD](Rgpd)). Le catalogue est consultable
 toute l'année, pas seulement pendant l'événement.
 
 ## La fiche d'un exemplaire
@@ -243,9 +245,9 @@ Le déroulé tient en deux écrans :
 
 > ⚠️ **« Décrivez la boîte, jamais une personne. »** Cette consigne est
 > rappelée sous le champ de détail, et ce n'est pas une formule de style :
-> c'est le seul endroit de toute l'application de prêt où l'on peut taper une
-> phrase libre. « Il manque un dé rouge » : oui. « Cassé par le garçon en
-> pull rouge de la table 3 » : non. Voir [RGPD](Rgpd).
+> ce texte reste lisible de tous les bénévoles, sans limite de durée.
+> « Il manque un dé rouge » : oui. « Cassé par le garçon en pull rouge de la
+> table 3 » : non. Voir [RGPD](Rgpd).
 
 ### Être prévenu au prêt suivant
 

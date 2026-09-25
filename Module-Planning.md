@@ -134,8 +134,12 @@ Depuis l'écran d'administration, le planning peut être exporté :
 
 Une fois l'événement passé, les données du planning (noms, disponibilités,
 affectations) peuvent être **purgées** depuis l'espace administrateur — geste
-recommandé pour respecter la finalité limitée de ces données personnelles
-(voir [RGPD](Rgpd)).
+recommandé pour respecter la finalité limitée de ces données personnelles.
+C'est un geste du bureau, pas un automatisme : tant que **Purger cet
+événement** n'est pas pressé, les données restent. La purge ne touche pas
+les sauvegardes déjà faites : celles du serveur disparaissent d'elles-mêmes
+en une trentaine de jours, une sauvegarde téléchargée reste à supprimer
+vous-même (voir [RGPD](Rgpd)).
 
 ## Suivi dans le journal d'activité
 

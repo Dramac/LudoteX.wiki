@@ -289,4 +289,5 @@ dans la barre du navigateur.
 
 - [Fonctionnalités](Fonctionnalites) pour le détail des quatre états de
   visibilité possibles pour chaque module.
-- [RGPD](Rgpd) pour le principe de zéro donnée personnelle affichée.
+- [RGPD](Rgpd) pour ce que l'écran de salle affiche au public, et ce que
+  devient le texte d'une annonce.

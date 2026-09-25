@@ -127,6 +127,9 @@ flowchart TD
    affectations de cette édition. Sans effet sur le catalogue, les prêts ou
    les tournois. À faire une fois qu'on a tiré du planning tout ce dont on a
    besoin — voir [RGPD](Rgpd).
+   La sauvegarde mise à l'abri à l'étape 3 contient encore le planning :
+   une fois la purge faite, refaire une sauvegarde, la mettre à l'abri à sa
+   place et supprimer l'ancienne.
 
 ## Si ça ne marche pas
 

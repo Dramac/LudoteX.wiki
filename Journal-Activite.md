@@ -53,7 +53,7 @@ jeu ni les échecs) :
 | Accès bénévole | « jeton réinitialisé », avec sa nouvelle date de validité |
 | Mot de passe administrateur changé | réussite comme échec (ancien mot de passe faux, nouveau trop court, confirmation différente) |
 | Catalogue | « import CSV » avec le nom du fichier, « jeu créé », « exemplaire ajouté » |
-| Sauvegarde | « sauvegarde restaurée », y compris quand l'archive est refusée |
+| Sauvegarde | « sauvegarde restaurée », y compris quand l'archive est refusée ; « sauvegarde téléchargée », avec sa nature (**Sauvegarde complète**, **Sauvegarde de routine**, filet…) et, pour une archive du serveur, son nom — jamais son contenu |
 | Fin d'événement | « clôture des prêts », avec le nombre de prêts refermés |
 | Modules activés ou désactivés | « Tournois → Désactivé » |
 | Rangement | changement de contexte, de visibilité, affectation d'emplacement en lot |

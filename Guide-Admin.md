@@ -45,7 +45,11 @@ Depuis « Données & sauvegarde » :
   des trois bases de données (prêt, tournois, planning) et le propose au
   téléchargement direct dans le navigateur. Pratique pour garder une copie
   de côté avant une manipulation importante — voir la section
-  « Supervision » plus bas pour une précision utile sur ce lien.
+  « Supervision » plus bas pour une précision utile sur ce lien. Le fichier
+  contient les noms et contacts des bénévoles du planning : rangez-le comme
+  un document confidentiel (voir [RGPD](Rgpd)). Chaque téléchargement, de
+  cette sauvegarde comme d'une archive du serveur, est inscrit au
+  [journal d'activité](Journal-Activite).
 - **Archives du serveur** : en bas de la page, la liste des archives que le
   serveur dépose lui-même, voir ci-dessous.
 

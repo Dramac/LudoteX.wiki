@@ -45,8 +45,8 @@ technique de référence complète reste dans le dépôt, notamment
 
 | Base | Rôle |
 |---|---|
-| `data/pret-jeux.db` | Catalogue, exemplaires, prêts, pochettes, paramètres — **zéro donnée personnelle** |
-| `data/tournoi.db` | Tournois, inscriptions (pseudo + code), rencontres |
+| `data/pret-jeux.db` | Catalogue, exemplaires, prêts, pochettes, paramètres — **aucune donnée personnelle dans le modèle de données** ; les champs libres qui pourraient malgré tout en recevoir une sont listés dans [RGPD](Rgpd) |
+| `data/tournoi.db` | Tournois, inscriptions (pseudo + code), rencontres — un pseudo peut être un vrai nom |
 | `data/planning.db` | Événements, postes, créneaux, bénévoles, disponibilités, affectations — **seule base avec des données personnelles** |
 
 Aucune clé étrangère ne relie ces trois bases entre elles. Voir
