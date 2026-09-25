@@ -117,11 +117,41 @@ Depuis le même écran d'administration (« Écran de salle »), un second champ
 permet d'afficher un **message ponctuel** en bandeau sur `/live` — par
 exemple « Tombola à 15 h, stand accueil. » — jusqu'à 200 caractères.
 
-Une **durée d'affichage en minutes** est optionnelle : passé ce délai, le
-bandeau disparaît tout seul, sans rien à faire. Des boutons **15 min**,
-**30 min**, **1 h** et **illimitée** préremplissent ce champ en un tap.
-Laisser le champ de durée vide affiche l'annonce sans limite de temps,
-jusqu'à l'effacer à la main avec le bouton **Effacer l'annonce**.
+### Une situation, jamais une personne
+
+L'écran de salle est **public** : n'importe qui peut le lire, dans la salle
+comme sur internet. Une annonce décrit donc une situation, **jamais une
+personne** — pas de nom ni de prénom. Pour un enfant qui a perdu ses parents,
+écrire par exemple « Un enfant attend ses parents à l'accueil » : cela suffit
+pour que les parents viennent, sans afficher son nom. La consigne est rappelée
+sous le champ.
+
+### Une durée toujours limitée
+
+Toute annonce a une **durée d'affichage en minutes**, obligatoire : le champ
+est prérempli avec **30 minutes**, et une annonce reste affichée **12 heures
+au plus**. Des boutons **15 min**, **30 min**, **1 h**, **4 h** et **12 h**
+remplissent ce champ en un tap. Passé ce délai, le bandeau disparaît tout
+seul, sans rien à faire.
+
+Une durée vide, à zéro ou mal tapée ne bloque jamais l'annonce : elle est
+affichée pour 30 minutes, et le message de confirmation le dit. Une durée
+de plus de 12 heures est ramenée à 12 heures, et le message le dit aussi.
+
+Pour retirer une annonce avant la fin de sa durée, utiliser le bouton
+**Effacer l'annonce**.
+
+### Une annonce terminée est effacée
+
+Quand sa durée est écoulée, l'annonce n'est pas seulement retirée de
+l'écran : **son texte est effacé**. L'écran de réglage ne la repropose donc
+pas ; il indique simplement à quelle heure la précédente a expiré. Pour la
+reposer, il faut la retaper.
+
+La **clôture de fin d'événement** efface aussi l'annonce en cours, et elle
+n'est jamais recopiée dans les sauvegardes. Le journal d'activité note
+qu'une annonce a été posée et pour combien de temps, **jamais ce qu'elle
+disait**.
 
 L'écran de réglage affiche un aperçu de ce qui est actuellement visible en
 salle, pour vérifier d'un coup d'œil sans avoir à ouvrir `/live` à côté. Si un
@@ -198,8 +228,9 @@ l'annonce** : l'écran de salle ne montre qu'une bande à la fois, pour rester
 lisible de loin.
 
 Votre annonce n'est pas perdue et il n'y a rien à refaire : elle revient
-d'elle-même dès que le rappel s'efface. L'écran d'administration vous le dit,
-avec l'heure à laquelle elle reprendra.
+d'elle-même dès que le rappel s'efface, si sa durée d'affichage n'est pas
+écoulée entre-temps. L'écran d'administration vous le dit, avec l'heure à
+laquelle elle reprendra.
 
 ## Usage pratique le jour J
 
@@ -231,10 +262,19 @@ dans la barre du navigateur.
 - **Un panneau attendu n'apparaît pas.** Soit il est décoché dans `/admin` →
   « Écran de salle », soit son module est désactivé dans « Fonctionnalités »
   (le module l'emporte toujours), soit il n'a rien à afficher.
-- **Mon annonce a disparu de l'écran.** Un rappel de tournoi l'occupe
-  probablement : l'écran de salle n'affiche qu'une bande à la fois. Ouvrir
-  `/admin` → « Écran de salle » : l'aperçu montre ce qui passe en ce moment et
-  l'heure à laquelle l'annonce reprendra. Il n'y a rien à faire.
+- **Mon annonce a disparu de l'écran.** Deux causes possibles. Soit un
+  rappel de tournoi l'occupe : l'écran de salle n'affiche qu'une bande à la
+  fois. Ouvrir `/admin` → « Écran de salle » : l'aperçu montre ce qui passe
+  en ce moment et l'heure à laquelle l'annonce reprendra, il n'y a rien à
+  faire. Soit sa durée d'affichage est écoulée : la page indique alors
+  « L'annonce précédente a expiré », et il faut la retaper avec une durée
+  plus longue.
+- **Mon annonce ne reste pas affichée toute la journée.** Une annonce dure
+  12 heures au plus, et 30 minutes si la durée n'est pas changée. Choisir
+  **4 h** ou **12 h** avant d'enregistrer.
+- **L'application a raccourci ma durée.** Au-delà de 12 heures, la durée est
+  ramenée au maximum, et le message de confirmation le signale. Pour une
+  information valable plusieurs jours, reposer l'annonce chaque matin.
 - **Le rappel de tournoi ne s'affiche pas.** Trois causes possibles : le champ
   du message est vide (c'est l'interrupteur) ; le tournoi n'est pas ouvert aux
   inscriptions ; ou il est encore trop tôt — le rappel n'apparaît qu'à

@@ -531,6 +531,13 @@ affichés sur le [tableau de bord `/live`](Module-Ecran-Salle). Le titre, lui,
 ne se règle pas ici : c'est le nom de l'événement (la page le rappelle et
 renvoie vers « Gestion de l'événement »).
 
+L'écran de salle est public : une annonce **décrit une situation, jamais une
+personne** (« Un enfant attend ses parents à l'accueil », sans son nom). Elle
+a toujours une **durée d'affichage** — 30 minutes proposées, 12 heures au
+plus — au bout de laquelle elle disparaît et son texte est **effacé** : pour
+la reposer, il faut la retaper. Le journal d'activité ne garde jamais son
+texte.
+
 La même page porte l'**alerte avant un tournoi** : un rappel affiché tout seul
 en salle peu avant chaque tournoi, pour demander qu'on rapporte les boîtes du
 jeu au stand de prêt. Il s'écrit une fois pour toutes avant l'événement et ne
@@ -648,9 +655,11 @@ pseudo, aucun code personnel, aucun détail libre de signalement).
 
 Une fois l'événement terminé, le bouton **« Clôturer tous les prêts en
 cours »** (section « Fin d'événement » du tableau de bord) referme d'un
-coup tous les prêts et sorties encore ouverts, et libère tous les numéros
-de pochette. **L'historique n'est jamais supprimé** : les statistiques
-restent consultables, y compris rétrospectivement par période.
+coup tous les prêts et sorties encore ouverts, libère tous les numéros
+de pochette et **efface l'annonce de l'écran de salle**. **L'historique
+n'est jamais supprimé** : les statistiques restent consultables, y compris
+rétrospectivement par période. Les panneaux choisis pour l'écran de salle
+restent tels quels.
 
 > Conseil : exporter les statistiques (voir
 > [Module Statistiques](Module-Statistiques)) **avant** de clôturer, si
