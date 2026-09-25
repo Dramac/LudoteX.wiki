@@ -52,6 +52,7 @@ Cherchez ce que vous voulez faire, pas le nom du module qui le fait :
 | scanner un jeu quand le QR ou la caméra résiste | [Module Prêt](Module-Pret) |
 | préparer, animer ou clore une édition dans l'ordre | [Avant, pendant, après](Avant-pendant-apres) |
 | régler un problème tout de suite | [FAQ](FAQ) |
+| continuer quand le wifi ou le site lâche | [Si le site ne répond plus](Si-le-site-ne-repond-plus) |
 | comprendre un mot du produit | [Glossaire](Glossaire) |
 | activer l'accès des bénévoles ou changer le lien | [Accès et jeton](Acces-et-Token) |
 | importer le catalogue ou imprimer des étiquettes | [Guide administrateur](Guide-Admin) |
@@ -78,6 +79,8 @@ Cherchez ce que vous voulez faire, pas le nom du module qui le fait :
 - [Avant, pendant, après](Avant-pendant-apres) — dans quel ordre préparer,
   animer et clore une édition, côté bureau.
 - [FAQ](FAQ) — les questions les plus fréquentes.
+- [Si le site ne répond plus](Si-le-site-ne-repond-plus) — continuer sur
+  papier pendant une coupure, puis tout rattraper.
 - [Glossaire](Glossaire) — les mots du produit, définis une bonne fois.
 
 ### Les modules de l'application

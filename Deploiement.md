@@ -95,7 +95,14 @@ dans `deploy/ludotex.service` du dépôt.
 
 nginx est configuré (fichier `deploy/nginx-ludotex.conf`) pour recevoir
 les visites sur le nom de domaine choisi et les transmettre à
-l'application.
+l'application. Deux autres rôles lui reviennent :
+
+- **fermer la porte à tout le reste** : un visiteur qui s'adresse au serveur
+  sans demander le nom du site (le plus souvent un robot qui balaie les
+  adresses) ne reçoit aucune réponse (fichier `deploy/nginx-attrape-tout.conf`) ;
+- **prendre le relais quand l'application est arrêtée** : au lieu d'une page
+  d'erreur technique, il affiche une page qui dit aux bénévoles de continuer
+  sur papier — voir [Si le site ne répond plus](Si-le-site-ne-repond-plus).
 
 ## 8. HTTPS (chiffrement de la connexion)
 
@@ -335,11 +342,14 @@ l'adresse réelle du site (celle qui figure dans la barre du navigateur, sans
 sudo cp /opt/ludotex/deploy/nginx-ludotex.conf /etc/nginx/sites-available/ludotex
 sudo sed -i 's/pret\.example\.fr/VOTRE-DOMAINE/g' /etc/nginx/sites-available/ludotex
 sudo grep -n 'example.fr' /etc/nginx/sites-available/ludotex
+sudo grep -n 'server_name' /etc/nginx/sites-available/ludotex
 ```
 
-*À voir :* la dernière commande n'affiche **rien du tout**. Si elle affiche
-une ligne, l'adresse n'a pas été remplacée : reprendre l'étape 2 sans aller
-plus loin, le site ne répondrait plus.
+*À voir :* l'avant-dernière commande n'affiche **rien du tout** ; la
+dernière affiche **une seule ligne**, où l'on lit l'adresse du site
+**exactement**, sans rien devant ni derrière. Sinon, l'adresse n'a pas été
+bien remplacée : reprendre l'étape 2 sans aller plus loin, le site ne
+répondrait plus.
 
 **Étape 3 — vérifier, sans rien appliquer.**
 
@@ -373,10 +383,73 @@ sudo nginx -t && sudo systemctl reload nginx
 Puis ouvrir le site dans un navigateur : il doit s'afficher normalement, avec
 le cadenas.
 
-> **Si le serveur porte aussi le site de formation**, refaire les cinq étapes
-> pour lui, en remplaçant partout `ludotex` par `ludotex-formation` et
-> l'adresse du site par celle de la formation. **Commencer par la formation** :
-> c'est exactement le même geste, sur un site dont l'arrêt ne gêne personne.
+#### Le même geste pour le site de formation
+
+Si le serveur porte aussi le site de formation, faire les cinq étapes pour
+lui **avant** la production : c'est le même geste, sur un site dont l'arrêt
+ne gêne personne. Les commandes ne sont **pas** celles de la production, avec
+un mot changé : les voici en entier. Remplacer `ADRESSE-FORMATION` par
+l'adresse du site de formation, en entier, sans `https://`.
+
+> **Ne pas adapter les commandes de la production à la main.** Le fichier de
+> la formation contient déjà le mot `formation` : la commande de la
+> production y fabriquerait une adresse en double
+> (`formation.formation.…`), et le contrôle `example.fr` ne le verrait pas.
+> Et le dossier `/opt/ludotex` est **le même** pour les deux sites.
+
+**Étape 1 — mettre l'ancien fichier de côté.**
+
+```bash
+sudo mkdir -p /root/sauvegarde-nginx
+sudo cp -a /etc/nginx/sites-available/ludotex-formation /root/sauvegarde-nginx/ludotex-formation.$(date +%Y%m%d-%H%M%S)
+ls -l /root/sauvegarde-nginx/
+```
+
+**Étape 2 — installer le nouveau fichier.**
+
+```bash
+sudo cp /opt/ludotex/deploy/nginx-ludotex-formation.conf /etc/nginx/sites-available/ludotex-formation
+sudo sed -i 's/formation\.pret\.example\.fr/ADRESSE-FORMATION/g' /etc/nginx/sites-available/ludotex-formation
+sudo grep -n 'example.fr' /etc/nginx/sites-available/ludotex-formation
+sudo grep -n 'server_name' /etc/nginx/sites-available/ludotex-formation
+```
+
+*À voir :* rien pour la première recherche ; une seule ligne pour la
+seconde, avec l'adresse de la formation **exactement**.
+
+**Étape 3 — vérifier, sans rien appliquer.**
+
+```bash
+sudo nginx -t
+```
+
+**Étape 4 — remettre le certificat HTTPS** (répondre `1`) :
+
+```bash
+sudo certbot --nginx -d ADRESSE-FORMATION --redirect
+```
+
+**Étape 5 — confirmer.**
+
+```bash
+sudo nginx -t && sudo systemctl reload nginx
+```
+
+#### Le fichier « attrape-tout »
+
+Un troisième fichier, `deploy/nginx-attrape-tout.conf`, ferme toute visite
+qui ne vise ni le site ni la formation (robots qui balaient les adresses du
+serveur). Il n'a ni adresse à remplacer, ni certificat : sa mise à jour tient
+en trois commandes, sans risque pour les deux sites.
+
+```bash
+sudo cp -a /etc/nginx/sites-available/attrape-tout /root/sauvegarde-nginx/attrape-tout.$(date +%Y%m%d-%H%M%S)
+sudo cp /opt/ludotex/deploy/nginx-attrape-tout.conf /etc/nginx/sites-available/attrape-tout
+sudo nginx -t && sudo systemctl reload nginx
+```
+
+Sa **toute première** installation est un geste à part, décrit dans
+`docs/notes-de-deploiement.md` du dépôt, à la version qui l'apporte.
 
 #### Si ça ne marche pas
 
@@ -392,6 +465,13 @@ le cadenas.
   sudo cp -a /root/sauvegarde-nginx/ludotex.LE-FICHIER-DATÉ /etc/nginx/sites-available/ludotex
   sudo nginx -t && sudo systemctl reload nginx
   ```
+  Pour le site de formation, même chose avec `ludotex-formation` aux deux
+  endroits de la deuxième ligne.
+- **`sudo grep -n 'server_name'` affiche `formation.formation.…`, ou une
+  adresse qui n'est pas la bonne.** Le mauvais motif a été employé à
+  l'étape 2. Rien n'est cassé tant qu'on n'a pas rechargé : reprendre
+  l'étape 2 **depuis la copie** (`sudo cp …`), avec la commande exacte du
+  site concerné.
 - **Une page semble cassée après coup** (bouton sans effet, image absente) :
   ouvrir la console du navigateur (touche F12, onglet « Console ») et
   chercher une ligne commençant par « Refused to ». Elle signale une
@@ -458,14 +538,18 @@ l'application elle-même à répondre (`uct=`). Après un événement, cela perm
 de savoir si un ressenti de lenteur vient du serveur ou d'autre chose (wifi de
 la salle, téléphone).
 
+Chaque site a son propre journal : `/var/log/nginx/ludotex-access.log` pour
+le site de prêt, `/var/log/nginx/ludotex-formation-access.log` pour le site de
+formation. Les mesures de l'un ne se mêlent donc pas à celles de l'autre.
+
 Sur le serveur, la commande suivante calcule, pour toutes les visites des
-écrans de prêt (`/pret/…`), le temps de réponse **médian** (la moitié des
+écrans de prêt (`/pret/…`) du site de prêt, le temps de réponse **médian** (la moitié des
 visites sont plus rapides) et le temps du **95ᵉ centile** (19 visites sur 20
 sont plus rapides que cette valeur — c'est lui qui révèle les cas les plus
 lents, qu'une moyenne masquerait). À copier-coller tel quel :
 
 ```bash
-awk '/ \/pret\// { for (i=1; i<=NF; i++) if ($i ~ /^rt=/) { split($i, a, "="); print a[2] } }' /var/log/nginx/access.log \
+awk '/ \/pret\// { for (i=1; i<=NF; i++) if ($i ~ /^rt=/) { split($i, a, "="); print a[2] } }' /var/log/nginx/ludotex-access.log \
   | sort -n \
   | awk '{ v[NR]=$1 } END {
       if (NR == 0) { print "Aucune visite /pret/ trouvée dans ce journal."; exit }
@@ -475,9 +559,12 @@ awk '/ \/pret\// { for (i=1; i<=NF; i++) if ($i ~ /^rt=/) { split($i, a, "="); p
     }'
 ```
 
-> Cette commande ne lit que les visites déjà enregistrées avec les nouvelles
-> durées : un journal antérieur à cette version, ou déjà tourné (voir
-> `logrotate`), n'y figure pas.
+> Cette commande ne lit que le journal **du jour** : les jours précédents sont
+> dans les fichiers tournés (`ludotex-access.log.1`, puis `….2.gz`, etc., 14
+> jours au plus). Pour le site de formation, remplacer le nom du fichier par
+> `ludotex-formation-access.log`. Les visites d'avant la séparation des deux
+> sites sont dans l'ancien `/var/log/nginx/access.log` et ses archives,
+> production et formation mêlées : leur chiffre ne distingue pas les deux.
 
 ## 15. Mesurer la vitesse du scan sur un téléphone
 

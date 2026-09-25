@@ -123,6 +123,15 @@ Depuis « Mon planning » (module Planning bénévole), avec le code personnel
 reçu après avoir répondu au questionnaire de disponibilités. Voir
 [Module Planning bénévole](Module-Planning).
 
+## Le wifi a coupé (ou le site ne répond plus) en plein prêt
+
+Ne pas appuyer encore et encore. Continuer sur la feuille de secours : pour
+chaque geste, le code de la boîte, « prêt » ou « retour », et le numéro de la
+pochette. Quand le site revient, une personne recopie la feuille dans
+l'application, dans l'ordre, avant tout nouveau prêt. Le détail, dont ce qu'il
+faut faire quand le numéro affiché diffère de celui de la feuille :
+[Si le site ne répond plus](Si-le-site-ne-repond-plus).
+
 ## Où trouver de l'aide sans quitter l'application ?
 
 Le lien **Aide** du menu, en haut de chaque page, ouvre `/aide` : un sommaire

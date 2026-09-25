@@ -247,6 +247,11 @@ un geste. Il n'y a jamais d'erreur brute à gérer seul.
 Pour les cas plus précis (jeu absent du catalogue, étiquette abîmée,
 souci de scan), voir la [FAQ](FAQ).
 
+**Si le site ne répond plus du tout** — wifi de la salle coupé, ou page « Le
+site de prêt ne répond pas pour le moment » — continuer sur la feuille de
+secours, puis la rattraper quand le site revient : voir
+[Si le site ne répond plus](Si-le-site-ne-repond-plus).
+
 ## Autres modules utiles pendant l'événement
 
 - Consulter la [page Statistiques](Module-Statistiques) pour voir les
