@@ -26,12 +26,12 @@ stateDiagram-v2
     Brouillon --> Publie: Publier
     Publie --> Brouillon: Repasser en brouillon
     Publie --> Annule: Annuler
-    Annule --> Brouillon: Réinstaurer
-    Annule --> Publie: Réinstaurer
+    Annule --> Brouillon: Repasser en brouillon
+    Annule --> Publie: Publier
 ```
 
-Contrairement aux tournois, un élément annulé n'est pas perdu : il peut être
-réinstauré (en brouillon ou publié directement) à tout moment.
+Contrairement aux tournois, un élément annulé n'est pas perdu : sur sa ligne,
+**Repasser en brouillon** ou **Publier** le remet en jeu à tout moment.
 
 ## Créer et gérer un élément
 

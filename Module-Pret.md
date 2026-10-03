@@ -168,7 +168,8 @@ Le déroulé, en trois écrans :
    ce stade** : c'est le moment de rattraper un scan de la mauvaise boîte,
    via les liens **Rescanner** ou **Annuler — rien n'a été écrit**.
 4. Après confirmation, l'écran de résultat affiche le numéro de pochette
-   en **violet** (ni le vert habituel du prêt, ni le bleu du retour), avec
+   dans la **couleur du site** (celle que l'association a choisie ; ni le vert
+   habituel du prêt, ni le bleu du retour), avec
    la consigne **« La pièce d'identité reste en place — ne touchez pas à la
    pochette. »**, suivie du rappel des deux jeux. L'emplacement de
    rangement de la boîte **rendue** s'affiche ensuite, comme pour un retour

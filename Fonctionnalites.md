@@ -55,7 +55,7 @@ la nouvelle édition.
 
 1. Se connecter à `/admin` avec le mot de passe administrateur.
 2. Ouvrir « Fonctionnalités ».
-3. Pour chaque module (Tournois, Programme, Statistiques, Planning bénévole,
+3. Pour chaque module (Tournois, Programme, Statistiques, Planning bénévoles,
    Écran de salle, À propos, Carnet de maintenance), cocher l'un des quatre
    états.
 4. Enregistrer.
@@ -78,6 +78,22 @@ Le changement est immédiat pour tous les visiteurs.
 Le [journal d'activité](Journal-Activite) n'apparaît pas dans cette liste :
 ce n'est pas un module public que l'on montre ou cache, mais un outil
 d'administration toujours disponible depuis `/admin`.
+
+## Si ça ne marche pas
+
+- **Le bouton Enregistrer est grisé** : il ne se dégrise qu'une fois qu'un
+  réglage a été modifié. Changer un état, et il redevient utilisable.
+- **Un visiteur ne voit plus une rubrique** : relire son état dans la liste.
+  « Bénévoles uniquement » la cache aux visiteurs, « Accessible, lien
+  masqué » retire seulement son lien des menus, « Désactivé » la coupe
+  entièrement. Repasser sur « Visible par tous », **Enregistrer** : rien
+  n'a été perdu entre-temps.
+- **« Visible par tous » n'est pas proposé pour le carnet de maintenance** :
+  c'est voulu, ce carnet reste réservé aux bénévoles (son réglage normal est
+  « Bénévoles uniquement »).
+- **Une rubrique reste visible alors qu'elle est réglée « Bénévoles
+  uniquement »** : la personne qui regarde a peut-être activé l'accès
+  bénévole sur son téléphone — c'est alors normal qu'elle la voie.
 
 ## Voir aussi
 

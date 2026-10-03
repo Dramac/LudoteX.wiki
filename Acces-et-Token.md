@@ -69,7 +69,7 @@ Ce sont deux mécanismes différents, à ne pas confondre :
 | | **Jeton bénévole** | **Mot de passe administrateur** |
 |---|---|---|
 | Sert à | Autoriser les écrans de prêt, scan, gestion des tournois/planning | Ouvrir l'espace `/admin` |
-| Forme | Une longue chaîne aléatoire (~32 caractères), pas destinée à être mémorisée | Un mot de passe classique, choisi et mémorisable |
+| Forme | Une longue chaîne aléatoire (43 caractères), pas destinée à être mémorisée | Un mot de passe classique, choisi et mémorisable |
 | Comment on l'obtient | En ouvrant un **lien d'activation** une fois (le téléphone s'en souvient ensuite) | En le tapant à chaque connexion sur `/admin` |
 | Qui l'utilise | Tous les bénévoles de l'édition en cours | Une poignée de personnes du bureau |
 | Durée de vie | Limitée dans le temps (voir plus bas) | Pas de limite automatique, changeable à volonté |

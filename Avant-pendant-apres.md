@@ -51,8 +51,12 @@ flowchart TD
 
 ## Avant l'événement (semaines qui précèdent)
 
-1. **Mettre à jour le catalogue** : importer le fichier CSV ou Excel des
-   jeux depuis `/admin/donnees` (« Données & sauvegarde »). Voir
+1. **Mettre à jour le catalogue** : importer le fichier CSV des jeux depuis
+   `/admin/donnees` (« Données & sauvegarde »). L'import n'accepte que le
+   CSV : un classeur Excel s'enregistre d'abord au format CSV. ⚠️ Pour un
+   jeu déjà connu, une colonne **laissée vide dans le fichier vide aussi la
+   fiche** (sauf les colonnes de rangement, qui sont préservées). Réimportez
+   un fichier complet plutôt qu'un fichier partiel. Voir
    [Guide administrateur](Guide-Admin).
 2. **Imprimer les étiquettes** des jeux nouvellement ajoutés, depuis
    `/admin/etiquettes`. ⚠️ Le QR contient l'adresse du site : n'imprimer la
@@ -91,6 +95,15 @@ flowchart TD
 10. **Imprimer les feuilles de secours** : une par poste de prêt, rangée avec
     les pochettes, pour continuer sur papier si le wifi ou le site lâche — et
     décider qui les rattrapera. Voir [Si le site ne répond plus](Si-le-site-ne-repond-plus).
+11. **Faire suspendre les mises à jour automatiques du serveur, la veille** :
+    le serveur installe **tout seul** les correctifs de sécurité du système,
+    et il **redémarre l'application et son portier web** quand l'un d'eux le
+    demande — une coupure de quelques secondes, sans prévenir, qui peut
+    tomber en pleine affluence. La personne qui s'occupe du serveur met ces
+    mises à jour en pause la veille et les remet en route après
+    l'événement (voir [Déploiement](Deploiement), « Mises à jour
+    automatiques du système »). Ce geste est voulu : ne pas le « nettoyer »
+    plus tard.
 
 ## Pendant l'événement (le jour J)
 
@@ -111,6 +124,14 @@ flowchart TD
    affichée à droite du tableau de bord sur ordinateur) : les trois bases
    sont-elles là, reste-t-il de la place sur le disque, à quand remonte la
    dernière sauvegarde, l'accès bénévole est-il encore valable.
+6. **Ouvrir `/sante` de temps en temps depuis un téléphone** (l'adresse du
+   site suivie de `/sante`, par exemple toutes les heures et chaque matin).
+   **Aucune alerte automatique n'existe** : si le site tombe, personne n'est
+   prévenu, et le bureau l'apprendrait par un bénévole au comptoir, parfois
+   après une longue attente. La page affiche une ligne courte, avec « ok »
+   et le numéro de version : c'est que le site répond. Une page d'erreur ou
+   rien du tout : prévenir la personne qui s'occupe du serveur et passer aux
+   feuilles de secours (voir [Si le site ne répond plus](Si-le-site-ne-repond-plus)).
 
 ## Après l'événement (les jours suivants)
 
@@ -133,6 +154,10 @@ flowchart TD
    La sauvegarde mise à l'abri à l'étape 3 contient encore le planning :
    une fois la purge faite, refaire une sauvegarde, la mettre à l'abri à sa
    place et supprimer l'ancienne.
+5. **Faire remettre en route les mises à jour automatiques du serveur**,
+   suspendues la veille de l'événement (voir [Déploiement](Deploiement)).
+   Tant qu'elles restent en pause, le serveur ne reçoit plus aucun
+   correctif de sécurité.
 
 ## Si ça ne marche pas
 

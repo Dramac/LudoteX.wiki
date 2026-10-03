@@ -113,6 +113,27 @@ Les adresses `/stat`, `/statistique` et `/statistiques` redirigent
 automatiquement vers `/stats`, filtres compris — pratique si on ne se
 souvient plus de l'orthographe exacte.
 
+## Si ça ne marche pas
+
+- **« Aucun prêt sur la période » alors que la journée a été chargée** : le
+  filtre de période est resté actif (la période choisie figure en haut de la
+  page, ligne « Période »). Utiliser le lien **Réinitialiser**, à côté du
+  bouton **Appliquer**, pour revenir à « toutes périodes ». Les heures se saisissent
+  en heure locale (France).
+- **Un chiffre paraît trop bas** : les erreurs de prêt (jeu rendu en moins
+  d'une minute) sont comptées à part et sortent de tous les autres chiffres,
+  et les retours non scannés ne comptent pas dans la durée moyenne — voir
+  les deux sections ci-dessus.
+- **Le PDF n'a pas le détail ligne par ligne** : la section **Détail des
+  prêts** est décochée par défaut. Cocher les sections voulues avant de
+  presser **Télécharger le PDF**. L'export Excel, lui, contient tout.
+- **Le numéro de pochette n'apparaît pas** : c'est voulu pour un visiteur.
+  Il n'apparaît que pour une personne dont l'accès bénévole est activé ou
+  qui est connectée à l'administration — voir [Accès et jeton](Acces-et-Token).
+- **La page n'existe pas dans le menu** : le bureau peut avoir réglé les
+  statistiques en « Bénévoles uniquement » ou en « Accessible, lien
+  masqué » — voir [Fonctionnalités](Fonctionnalites).
+
 ## Voir aussi
 
 - [Guide administrateur](Guide-Admin) pour la clôture de fin

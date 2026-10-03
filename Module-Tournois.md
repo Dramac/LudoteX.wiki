@@ -185,7 +185,8 @@ exemple « 2-1 ») apparaît sur la page de suivi public.
   un tournoi qui mêle plusieurs jeux. Inutile d'écrire « Tournoi » ni le mode
   de scoring dans ce titre : les écrans indiquent déjà qu'il s'agit d'un
   tournoi, dans quel état il se trouve et comment il est compté.
-- **Gérer les participants** : ajout ou retrait manuel, en plus des
+- **Participants** (ou **Équipes**, pour un tournoi par équipes) : ajout
+  ou retrait manuel, en plus des
   inscriptions faites par le public lui-même.
 - **Lancer le tournoi** : choix du mode de scoring (et de l'option BO3).
 - **Saisir les résultats**, sur l'écran correspondant au mode : la grille
@@ -232,6 +233,30 @@ ouverture groupée des tournois du jour : chacun de ces gestes bénévole
 laisse une ligne dans le [journal d'activité](Journal-Activite), avec le nom
 du tournoi. **Jamais un pseudo ni un nom d'équipe** : cette information ne
 vit que dans le module tournois lui-même.
+
+## Si ça ne marche pas
+
+- **Presser Lancer ne change rien** : la page de gestion se recharge telle
+  quelle, **sans message** — c'est le cas d'un lancement refusé. Les motifs
+  possibles : un **round robin** demande au moins **3** participants, une
+  **ronde suisse** et une **élimination directe** au moins **2** (le high
+  score accepte un seul participant) ; une ronde suisse veut aussi un
+  nombre de rondes d'au moins 1. Ajouter les participants qui manquent
+  (section **Participants**, ou **Équipes**), puis relancer — ou choisir un
+  autre mode.
+- **Le formulaire de lancement est absent** : sans aucun participant, la page
+  écrit seulement « Ajoutez au moins un participant pour pouvoir lancer. » ;
+  et le bloc **Lancer le tournoi** n'existe que tant que le tournoi est en
+  **inscriptions** — un tournoi en brouillon doit d'abord passer par
+  **Ouvrir les inscriptions**.
+- **Le mauvais mode a été choisi** : le mode se choisit au lancement, **une
+  seule fois**, et aucun bouton ne le change ensuite. Le tournoi lancé reste
+  tel quel ; pour repartir proprement, le **dupliquer** (voir plus haut) puis
+  lancer la copie avec le bon mode.
+- **Un tournoi n'apparaît pas sur le site public** : il est en brouillon ou
+  les inscriptions ne sont pas ouvertes — vérifier l'état dans **État du
+  tournoi** — ou le module Tournois est réglé sur « Bénévoles uniquement »
+  (voir [Fonctionnalités](Fonctionnalites)).
 
 ## Voir aussi
 

@@ -251,7 +251,7 @@ sudo cat /opt/ludotex/.env
 
 ## 12. Mettre à jour l'application
 
-Quand une nouvelle version du code est prête (après validation par Simon), la
+Quand une nouvelle version du code est prête (une fois validée par la personne qui développe l'application), la
 mise à jour se fait sur le serveur. **Il y a deux cas**, à distinguer avant de
 commencer. Les gestes propres à chaque version — dont une mise à jour de
 nginx — sont écrits dans `docs/notes-de-deploiement.md` du dépôt : **le lire
@@ -493,6 +493,8 @@ prévoir.
 - **Consulter les journaux** de l'application (utile en cas de souci) : via
   la commande `journalctl` sur le serveur.
 - **Mot de passe administrateur oublié** : voir ci-dessous.
+- **Mises à jour automatiques du système** et **surveillance** : voir
+  « Mises à jour automatiques du système » plus bas, avant le § 14.
 
 ### Mot de passe administrateur oublié
 
@@ -529,6 +531,66 @@ fonctionne plus.
 - **Maintenance du serveur** : il est recommandé qu'une personne référente
   technique s'occupe des mises à jour de sécurité du système
   d'exploitation et surveille que les sauvegardes se déroulent bien.
+
+### Mises à jour automatiques du système
+
+**Le serveur se met à jour tout seul.** Sur Debian et Ubuntu, les correctifs
+de sécurité du système s'installent chaque jour sans que personne n'intervienne
+(les paquets `unattended-upgrades` et `needrestart`). Quand un correctif
+touche un composant utilisé par l'application, **le serveur redémarre
+lui-même les services concernés** : l'application et le site de formation,
+et aussi nginx, qui est arrêté puis relancé. Constaté en production : plus de
+quarante démarrages de l'application depuis juillet, dont tous ne sont pas des
+mises à jour faites à la main — le 12 septembre à 6 h 58, par exemple, c'est
+le système qui a tout redémarré, sans que personne y ait touché.
+
+Hors événement, c'est le bon réglage : un VPS que personne n'administre au
+quotidien doit recevoir ses correctifs de sécurité. **Pendant l'événement**,
+c'est une coupure de quelques secondes qui peut tomber au pire moment — et,
+conséquence moins visible, **un code mis sur le serveur sans passer par la
+mise à jour décrite au § 12 serait mis en service par ce redémarrage**, sans
+que personne l'ait voulu.
+
+**La veille de l'événement**, suspendre les deux minuteries qui déclenchent ces
+mises à jour :
+
+```bash
+sudo systemctl stop  apt-daily-upgrade.timer apt-daily.timer
+systemctl is-active apt-daily-upgrade.timer apt-daily.timer   # doit répondre deux fois « inactive »
+```
+
+**Après l'événement**, les rétablir :
+
+```bash
+sudo systemctl start apt-daily-upgrade.timer apt-daily.timer
+systemctl is-active apt-daily-upgrade.timer apt-daily.timer   # doit répondre deux fois « active »
+```
+
+**Pourquoi ce geste est écrit ici** : pour que personne ne le prenne pour un
+réglage oublié et ne le « nettoie » plus tard. Il ne change rien de permanent
+au serveur : il retarde seulement les correctifs de quelques jours. Si le
+serveur redémarre entre-temps (panne, intervention de l'hébergeur), les
+minuteries repartent d'elles-mêmes — relancer la première commande de
+vérification le matin de l'événement.
+
+### Surveillance : il n'y a aucune alerte
+
+**Si l'application tombe, personne n'est prévenu** : le dépôt ne contient
+aucun mécanisme d'alerte (ni courriel, ni SMS, ni sonde). Le bureau l'apprend
+par un bénévole qui constate que le scan ne marche plus.
+
+Le geste minimal, pendant l'événement : **ouvrir l'adresse du site suivie de
+`/sante` depuis un téléphone**, de temps en temps et chaque matin. Elle doit
+afficher `{"statut":"ok","version":"…"}`. La commande `systemctl show ludotex
+-p Restart -p RestartUSec` confirme que systemd relance l'application après
+un arrêt, trois secondes plus tard, sans limite de tentatives.
+
+**Piste, à décider par le bureau** : une *sonde externe gratuite*, qui
+interroge `/sante` à intervalles réguliers depuis Internet et prévient par
+courriel quand la réponse manque. Elle n'envoie aucune donnée à qui que ce
+soit (`/sante` ne publie que « ok » et le numéro de version, déjà public), mais
+c'est un service extérieur de plus à créer et à garder : ce n'est donc pas
+installé, et c'est une décision à prendre.
 
 ## 14. Mesurer les temps de réponse après une mise en situation
 

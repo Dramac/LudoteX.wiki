@@ -58,7 +58,8 @@ l'événement. Pas besoin de le refaire à chaque prêt.
   qu'il l'a prolongé, vous reprenez sans rien refaire.
 - **« Ce lien d'activation n'est pas valide »** : le lien a été remplacé ou
   mal copié. Demandez le lien actuel au bureau.
-- **« Ouvrez le lien d'activation »** alors que votre téléphone était
+- **« Cet écran (prêt / retour, scanner) est réservé aux bénévoles »**, avec
+  l'invitation à ouvrir le lien d'activation, alors que votre téléphone était
   activé : il ne s'en souvient plus (navigation privée, données effacées,
   autre navigateur). Rouvrez le lien d'activation.
 
@@ -124,7 +125,8 @@ Si le jeu scanné est **déjà sorti**, trois boutons apparaissent :
   deux jeux affichés à l'écran, puis presser **Confirmer**. Rien n'est
   enregistré avant cette confirmation, ce qui laisse le temps de corriger
   un scan de la mauvaise boîte (liens **Rescanner** ou **Annuler**). Le
-  résultat s'affiche en **violet** avec la consigne « ne touchez pas à la
+  résultat affiche le numéro dans la **couleur du site** (ni le vert du
+  prêt, ni le bleu du retour), avec la consigne « ne touchez pas à la
   pochette ». Voir [Module Prêt](Module-Pret) pour le détail des trois
   écrans.
 - **Le re-prêter** — à utiliser seulement si un retour a été oublié par le

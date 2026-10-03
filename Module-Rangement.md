@@ -56,7 +56,9 @@ déroulant des emplacements actifs en contexte Local. Une fois validé :
 
 1. Un **bandeau bleu** apparaît en haut de **toutes** les pages, tant que le
    mode reste actif : « 🗄️ Mode rangement — *emplacement choisi* », avec un
-   lien pour **changer** d'emplacement et un bouton **Quitter**.
+   bouton **Quitter**. Pour **changer** d'emplacement sans quitter le mode,
+   ouvrir **Scanner** : le cadre « Rangement en cours vers … » porte un
+   repli **Changer d'emplacement**.
 2. Chaque scan range la boîte suivante à l'emplacement choisi, au lieu
    d'ouvrir l'écran de prêt — confirmation affichée, caméra prête pour la
    suivante.
@@ -137,7 +139,8 @@ catalogue et peuvent être remplies dans le fichier avant réimport :
   appuyer sur **Quitter** dans le bandeau, depuis n'importe quelle page.
 - **Un scan en mode rangement ne fait rien de visible** : vérifier
   l'emplacement affiché dans le bandeau — s'il est vide ou incorrect,
-  utiliser le lien **Changer** avant de reprendre le scan.
+  ouvrir **Scanner** et utiliser **Changer d'emplacement** avant de
+  reprendre le scan.
 - **Un code tapé en saisie manuelle n'est pas reconnu** : le champ garde ce
   qui a été tapé. Vérifier qu'il s'agit du **grand nombre** du cadre du bas de
   l'étiquette, et non du petit code de rangement à côté. Les zéros du début et

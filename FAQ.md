@@ -53,7 +53,8 @@ Non, ce n'est plus nécessaire : sur l'écran du jeu qu'elle rapporte, sous
 **Rendre**, presser **« Rendre et prêter un nouveau jeu sans retour PI »**.
 Un écran caméra s'ouvre pour scanner le nouveau jeu, un écran de
 confirmation affiche les deux jeux avant tout enregistrement, puis le
-résultat rappelle en violet que la pièce d'identité reste en place — elle
+résultat rappelle, avec un numéro qui n'est ni vert ni bleu, que la pièce
+d'identité reste en place — elle
 n'a jamais besoin de sortir de sa pochette. Voir
 [Module Prêt](Module-Pret) pour le déroulé complet.
 
@@ -100,7 +101,8 @@ Tout dépend du message affiché :
 - **« Ce lien d'activation n'est pas valide »** : ce lien a été remplacé.
   C'est le cas d'une année sur l'autre, le jeton étant **régénéré chaque
   année**. Demandez le lien actuel au bureau.
-- **« Ouvrez le lien d'activation »**, alors que vous aviez activé votre
+- **« Cet écran (prêt / retour, scanner) est réservé aux bénévoles »**, avec
+  l'invitation à ouvrir le lien d'activation, alors que vous aviez activé votre
   téléphone : il ne s'en souvient plus (données du navigateur effacées,
   navigation privée, autre navigateur). Rouvrez le lien d'activation.
 

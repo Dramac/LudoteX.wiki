@@ -48,7 +48,10 @@ Voir aussi : [Guide bénévole](Guide-Benevole), [Module Prêt](Module-Pret).
 
 Une petite information que votre téléphone retient tout seul après avoir ouvert
 le lien d'activation, pour ne pas vous redemander l'accès à chaque jeu scanné.
-Chez les bénévoles, ce souvenir dure **3 jours**.
+Chez les bénévoles, ce souvenir dure **plus d'un an** et se renouvelle à
+chaque fois que le téléphone sert : un appareil utilisé ne l'oublie pas. Le
+bureau peut de toute façon fermer l'accès à tout moment (voir
+[Accès et jeton](Acces-et-Token)).
 
 *À dire simplement* : « le téléphone s'en souvient ».
 

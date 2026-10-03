@@ -34,13 +34,19 @@ de l'événement.
 
 Depuis « Données & sauvegarde » :
 
-- **Importer un CSV** : téléverser un fichier CSV (le même format que celui
-  utilisé pour la mise en place initiale) pour créer ou mettre à jour des
-  fiches de jeux en une fois. L'import est tolérant : il accepte les
-  colonnes qu'il reconnaît et ignore les autres, et peut être relancé
-  plusieurs fois sans dupliquer les jeux déjà en base.
-- **Exporter** le catalogue complet en CSV ou en Excel, dans un format
-  ré-importable tel quel.
+- **Catalogue — importer (CSV)** : choisir un fichier CSV (le même format
+  que celui utilisé pour la mise en place initiale), puis presser
+  **Importer**, pour créer ou mettre à jour des fiches de jeux en une fois.
+  Seul le CSV est accepté : un classeur Excel s'enregistre d'abord au format
+  CSV. L'import est tolérant : il accepte les colonnes qu'il reconnaît et
+  ignore les autres, et peut être relancé plusieurs fois sans dupliquer les
+  jeux déjà en base. ⚠️ Pour un jeu déjà connu, une colonne **laissée vide
+  dans le fichier vide aussi la fiche** (sauf les colonnes de rangement,
+  qui sont préservées). Réimportez un fichier complet plutôt qu'un fichier
+  partiel.
+- **Catalogue — exporter** : **Télécharger en CSV** (ré-importable tel
+  quel) ou **Télécharger en Excel** (fait pour être lu : pour le
+  réimporter, l'enregistrer d'abord au format CSV).
 - **Télécharger la sauvegarde complète (.zip)** : un lien génère un zip
   des trois bases de données (prêt, tournois, planning) et le propose au
   téléchargement direct dans le navigateur. Pratique pour garder une copie
