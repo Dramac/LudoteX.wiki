@@ -9,7 +9,7 @@ l'événement).
 - Le **nombre total de prêts** effectués et le nombre de **prêts en cours**.
 - Le nombre de **titres différents** ayant été prêtés.
 - La **durée moyenne** d'un prêt (calculée uniquement sur les prêts déjà
-  terminés).
+  terminés, sans les retours non scannés).
 - Un **palmarès des jeux les plus prêtés**, et un **palmarès des jeux les
   moins prêtés** — ce second palmarès inclut volontairement les jeux
   **jamais empruntés** (à zéro), pour ne pas les rendre invisibles.
@@ -19,6 +19,7 @@ l'événement).
 - Un **histogramme des prêts par heure**, pour visualiser les pics
   d'affluence.
 - Une **liste détaillée** de chaque prêt, avec sa durée.
+- Le nombre de **retours non scannés** (voir plus bas).
 - Le nombre d'**erreurs de prêt** (voir juste en dessous).
 
 Les jeux sortis pour un **tournoi** (voir [Module Tournois](Module-Tournois))
@@ -47,6 +48,25 @@ Le même raisonnement s'applique à **Rendre et prêter un nouveau jeu sans
 retour PI** : si la boîte rapportée venait juste d'être scannée, c'est
 qu'elle avait été scannée par erreur, et elle sort des statistiques. Le jeu
 qui repart, lui, est un prêt tout à fait ordinaire.
+
+## Les retours non scannés
+
+Quand un retour n'a pas été scanné, le prêt reste ouvert jusqu'à ce que
+quelqu'un s'en aperçoive : un bénévole presse **Le re-prêter**, ou
+**« Pochette vide, je continue »** pendant un transfert. L'application ne
+sait pas quand le jeu est réellement revenu — peut-être une heure plus tôt,
+peut-être la veille.
+
+Ces prêts sont de **vrais prêts** : ils comptent dans le total, le palmarès,
+le nombre de titres prêtés et l'histogramme. Mais leur durée est inconnue :
+ils sont **exclus de la durée moyenne**, qu'ils fausseraient. La page les
+compte à part, sous le libellé **retours non scannés**, et la liste
+détaillée les affiche avec **non scanné** dans la colonne « Retour » et
+**inconnue** dans la colonne « Durée ». Les exports Excel et PDF disent la
+même chose.
+
+Les prêts enregistrés avant l'apparition de ce compteur ne sont pas
+reclassés : rien ne permet, après coup, de les distinguer d'un prêt long.
 
 ## La vue « Jeux actuellement sortis »
 

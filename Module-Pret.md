@@ -141,7 +141,8 @@ Trois actions sont proposées :
   un numéro de pochette qui est **souvent le même**. L'écran demande alors de
   vérifier que cette pochette est bien vide avant d'y glisser la pièce
   d'identité : si la personne précédente n'est jamais revenue, la sienne peut
-  encore s'y trouver.
+  encore s'y trouver. Dans ce cas, presser **« Pochette pas vide — prévenir le
+  bureau »** (voir plus bas, « Une pochette annoncée vide ne l'est pas »).
 
 ### Rendre un jeu et en prêter un autre sans toucher à la pochette
 
@@ -177,23 +178,60 @@ Le déroulé, en trois écrans :
 
 C'est le cas d'un retour oublié : la boîte est devant vous, mais
 l'application la croit encore prêtée. Un avertissement le dit, avec le numéro
-de la pochette concernée, et propose le bouton **« Clôturer le prêt oublié et
-transférer »**.
+de la pochette concernée, et demande de **vérifier que cette pochette est bien
+vide** : elle va être rendue disponible pour le prochain emprunt. Deux boutons
+suivent, selon ce que vous trouvez :
 
-Avant de le presser, **vérifier que la pochette annoncée est bien vide** :
-elle va être rendue disponible pour le prochain emprunt. Si une pièce
-d'identité s'y trouve encore, c'est que la personne n'est pas repassée — la
-lui rendre, ou la confier au bureau, avant de continuer.
+- **« Pochette vide, je continue »** — le prêt oublié est clôturé, puis le
+  transfert se fait comme d'habitude. L'écran de résultat le rappelle :
+  « Prêt oublié sur … clôturé : la pochette n°… est rendue disponible pour le
+  prochain emprunt. »
+- **« Pochette pas vide — prévenir le bureau »** — une pièce d'identité est
+  encore là : la personne n'est pas repassée. **Rien n'est transféré.** Le
+  bureau est prévenu, et l'écran vous dit de **laisser la pièce d'identité
+  dans sa pochette, sans y toucher** : elle reste enregistrée sur cette boîte,
+  et presser **Rendre** sur la boîte indiquera la pochette à qui viendra la
+  chercher. La caméra reste active : proposez un autre jeu au visiteur.
 
-Le bouton clôture le prêt oublié, puis effectue le transfert comme d'habitude.
-L'écran de résultat le rappelle : « Prêt oublié sur … clôturé : la pochette
-n°… est rendue disponible pour le prochain emprunt. »
+```mermaid
+flowchart TD
+    A["Le jeu à emporter est marqué « déjà sorti »"] --> B{"La pochette annoncée est-elle vide ?"}
+    B -- "Oui" --> C["Pochette vide, je continue"]
+    C --> D["Le prêt oublié est clôturé, le transfert est fait"]
+    B -- "Non, une pièce d'identité s'y trouve" --> E["Pochette pas vide — prévenir le bureau"]
+    E --> F["Rien n'est transféré : la pièce reste dans sa pochette"]
+    F --> G["Le visiteur choisit un autre jeu"]
+```
 
-Ce bouton apparaît à deux moments : sur l'écran de confirmation (avant même
-d'essayer), et après le message de refus, au-dessus de la caméra — celle-ci
-reste active, il suffit donc de viser une autre boîte si l'on préfère.
-Le bouton **Confirmer** habituel reste proposé à côté : la boîte a pu être
-rendue entre-temps par quelqu'un d'autre.
+Ces boutons apparaissent à deux moments : sur l'écran de confirmation (avant
+même d'essayer), et après le message de refus, au-dessus de la caméra —
+celle-ci reste active, il suffit donc de viser une autre boîte si l'on
+préfère. Le bouton **Confirmer** habituel reste proposé à côté : la boîte a pu
+être rendue entre-temps par quelqu'un d'autre. Sur une sortie de tournoi
+oubliée, il n'y a pas de pochette à vérifier : un seul bouton est proposé,
+**« Clôturer la sortie oubliée et transférer »**.
+
+### Une pochette annoncée vide ne l'est pas
+
+Deux écrans demandent de vérifier qu'une pochette est vide : le transfert
+ci-dessus, et le résultat de **Le re-prêter**. Les deux portent le même
+bouton, **« Pochette pas vide — prévenir le bureau »**. Il ne demande rien à
+écrire : l'application envoie elle-même au bureau un signalement sur la boîte,
+qui s'affiche sur sa fiche et dans le carnet de maintenance. Il ne nomme
+personne et ne porte aucun numéro de pochette.
+
+Ce qu'on fait de la pièce d'identité n'est pas pareil aux deux endroits :
+
+- **pendant un transfert**, rien n'a été enregistré : la pièce **reste dans
+  sa pochette**, toujours rattachée à la boîte ;
+- **après un re-prêt**, l'ancien prêt est déjà clôturé : la pièce n'est plus
+  rattachée à rien. **La sortir de la pochette et la remettre au bureau**,
+  puis y glisser celle du nouveau visiteur si l'écran l'indique.
+
+**Côté bureau** : un signalement « Pochette pas vide » sur une boîte encore
+sortie se règle en scannant la boîte et en pressant **Rendre** — l'écran
+indique la pochette où récupérer la pièce d'identité. Le marquer traité
+ensuite, depuis la fiche ou le carnet.
 
 Quelques points à connaître :
 
@@ -346,8 +384,13 @@ affichés dans le message.
   visée par le transfert est notée prêtée. Rien n'a été enregistré. Deux
   suites possibles : viser une autre boîte (la caméra est restée active), ou,
   si la boîte est devant vous parce que son retour n'a jamais été scanné,
-  presser **« Clôturer le prêt oublié et transférer »** — après avoir vérifié
-  que la pochette annoncée est bien vide.
+  vérifier la pochette annoncée, puis presser **« Pochette vide, je
+  continue »** ou **« Pochette pas vide — prévenir le bureau »**.
+- **« Le bureau est prévenu. Rien n'a été transféré. »** — c'est la suite
+  normale de **« Pochette pas vide — prévenir le bureau »**. Laisser la pièce
+  d'identité où elle est et viser un autre jeu. Si le bureau a vidé la
+  pochette entre-temps, rescanner la boîte : **« Pochette vide, je
+  continue »** est de nouveau proposé.
 - **« Cette boîte a déjà été rendue par un autre bénévole entre-temps. Il
   n'y a plus de pochette à transférer. »** — un autre bénévole a rendu le
   jeu de départ avant que le transfert ne soit lancé. La pochette a déjà

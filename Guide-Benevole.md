@@ -143,14 +143,23 @@ Le numéro attribué est **souvent le même qu'avant** : l'application reprend
 toujours le plus petit numéro libre, et celui qui vient d'être libéré l'est
 la plupart du temps. L'écran demande donc de **vérifier que cette pochette
 est bien vide** avant d'y glisser la pièce d'identité. Si la personne
-précédente n'est jamais repassée, la sienne peut encore s'y trouver : la lui
-rendre, ou la confier au bureau.
+précédente n'est jamais repassée, la sienne peut encore s'y trouver : presser
+**« Pochette pas vide — prévenir le bureau »**, sortir cette pièce
+d'identité de la pochette et la remettre au bureau.
 
 **Et si c'est le jeu à emporter qui est marqué « sorti » ?** Cela arrive
 pendant un transfert : la personne rapporte un jeu et veut en prendre un
-autre dont le retour n'a jamais été scanné. L'écran propose alors
-**« Clôturer le prêt oublié et transférer »**, avec le numéro de la pochette
-concernée — même consigne : vérifier qu'elle est vide avant de presser.
+autre dont le retour n'a jamais été scanné. L'écran demande de vérifier la
+pochette concernée, puis propose deux boutons :
+
+- **« Pochette vide, je continue »** — le transfert se fait ;
+- **« Pochette pas vide — prévenir le bureau »** — rien n'est transféré, le
+  bureau est prévenu. Cette fois, **laisser la pièce d'identité dans sa
+  pochette** : elle reste rattachée à la boîte. Proposer un autre jeu à la
+  personne.
+
+Détail des deux cas : [Module Prêt](Module-Pret), « Une pochette annoncée
+vide ne l'est pas ».
 
 ## 6. Sortir un jeu pour un tournoi
 

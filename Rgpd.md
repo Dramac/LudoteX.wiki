@@ -78,6 +78,11 @@ protections, aucune facultative :
 3. Ce texte **n'est jamais public** : ni sur le catalogue, ni sur la fiche
    d'un jeu, ni sur l'écran de salle.
 
+Le signalement **« Pochette pas vide »**, que l'application envoie quand un
+bénévole trouve une pièce d'identité dans une pochette annoncée vide, n'ouvre
+pas de nouvelle porte : son texte est écrit d'avance, il ne nomme personne et
+ne porte pas le numéro de la pochette. Le bénévole n'a rien à taper.
+
 **Qui le lit.** Les bénévoles ayant activé leur accès, sur la fiche de la
 boîte et dans la liste d'ensemble (**Carnet**, dans leur menu) ; le bureau,
 dans l'administration ; personne d'autre — l'adresse du carnet refuse tout

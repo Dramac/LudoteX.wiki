@@ -197,6 +197,15 @@ Chaque ligne indique le **jeu**, la **boîte** concernée, la **catégorie**, le
 **détail** écrit par le bénévole, la **date**, et les **emplacements de
 rangement** de la boîte.
 
+Un signalement **sans catégorie**, dont le détail commence par « Pochette pas
+vide », n'a pas été écrit par un bénévole : c'est l'application qui l'envoie
+quand un bénévole presse **« Pochette pas vide — prévenir le bureau »** (voir
+[Module Prêt](Module-Pret), « Une pochette annoncée vide ne l'est pas »). Une
+pièce d'identité attend quelque part : dans sa pochette si la boîte est encore
+sortie — scanner la boîte et presser **Rendre** indique laquelle —, ou au
+bureau. Il ne dépend d'aucune catégorie : supprimer ou archiver les vôtres ne
+l'empêche pas d'arriver.
+
 - **Les deux emplacements sont affichés** — celui de l'événement et celui du
   local —, et non le seul contexte actif. Une boîte signalée en salle se
   traite souvent des semaines plus tard, quand le rangement est repassé en

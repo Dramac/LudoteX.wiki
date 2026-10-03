@@ -40,8 +40,12 @@ Pas de panique : quand le jeu revient réellement au comptoir, scanner la
 boîte comme d'habitude. L'écran affichera « déjà sorti » puisque le retour
 précédent n'a pas été enregistré ; utiliser alors le bouton
 **« Le re-prêter »**, qui clôture automatiquement l'ancien prêt et démarre
-un nouveau prêt avec un nouveau numéro de pochette. Voir
-[Module Prêt](Module-Pret) pour le détail de ce mécanisme.
+un nouveau prêt avec un nouveau numéro de pochette. Si la pochette qu'on vous
+demande de vérifier contient encore une pièce d'identité, presser
+**« Pochette pas vide — prévenir le bureau »**. Voir
+[Module Prêt](Module-Pret) pour le détail de ce mécanisme. Dans les
+statistiques, ce prêt compte, mais pas sa durée : voir
+[Module Statistiques](Module-Statistiques).
 
 ## Une personne rend un jeu et en reprend un autre tout de suite — faut-il lui rendre sa pièce d'identité ?
 
