@@ -437,6 +437,16 @@ peut rendre le bandeau illisible** — y compris un jaune très clair ou un noir
 profond. Il n'y a donc pas de réglage pour cette couleur-là, et il n'en faut
 pas.
 
+**Une couleur très claire est foncée là où elle sert de texte.** Votre
+couleur s'écrit aussi en lettres sur fond clair : les chiffres des
+statistiques, les filtres du catalogue, et surtout le **numéro de pochette
+d'un transfert**, que les bénévoles lisent d'un coup d'œil. Un jaune pâle n'y
+serait pas lisible. Dans ce cas, et seulement dans ce cas, le site emploie à
+sa place une version plus foncée de la même teinte (un jaune devient un
+olive). Le bandeau et les boutons, eux, gardent exactement votre couleur.
+L'écran **Identité** vous le signale sous le champ, avec le code de la couleur
+employée : rien n'est refusé, votre réglage est enregistré.
+
 **Laissée vide, le site reprend sa couleur par défaut** (un gris anthracite
 chaud).
 
