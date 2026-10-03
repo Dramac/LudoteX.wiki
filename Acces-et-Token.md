@@ -101,6 +101,10 @@ au moment de sa création ou de sa réinitialisation. **Sans date choisie, la
 durée par défaut est d'une semaine** — largement suffisant pour couvrir un
 week-end d'événement, sans laisser l'accès ouvert indéfiniment après coup.
 
+Une date **déjà passée** ou **illisible** est refusée à la réinitialisation,
+avec un message : l'ancien lien reste alors valable, rien n'a changé. Seul un
+champ **laissé vide** donne la semaine par défaut.
+
 Il y a une nuance importante à connaître :
 
 - **Aucun jeton configuré** (cas rare, essentiellement en développement) →
@@ -308,6 +312,10 @@ un verrou.
   lien mal copié). Lui renvoyer le lien affiché sur « Accès bénévole ».
 - **« Prolonger sans changer le lien » refuse la date** : la date choisie
   est déjà passée, ou le champ est vide. Choisir une date à venir.
+- **« Réinitialiser le jeton » refuse la date** (« déjà passée » ou
+  « illisible ») : le jeton n'a pas changé, l'ancien lien marche toujours.
+  Choisir une date à venir dans le calendrier, ou vider le champ pour une
+  semaine.
 - **« Aucun jeton n'est actif : il n'y a rien à prolonger »** : il n'existe
   pas encore de lien. Utiliser **Réinitialiser le jeton** pour en créer un.
 
