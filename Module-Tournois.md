@@ -236,14 +236,25 @@ vit que dans le module tournois lui-même.
 
 ## Si ça ne marche pas
 
-- **Presser Lancer ne change rien** : la page de gestion se recharge telle
-  quelle, **sans message** — c'est le cas d'un lancement refusé. Les motifs
-  possibles : un **round robin** demande au moins **3** participants, une
-  **ronde suisse** et une **élimination directe** au moins **2** (le high
-  score accepte un seul participant) ; une ronde suisse veut aussi un
-  nombre de rondes d'au moins 1. Ajouter les participants qui manquent
-  (section **Participants**, ou **Équipes**), puis relancer — ou choisir un
-  autre mode.
+- **Presser Lancer ne lance pas le tournoi** : la page de gestion se recharge
+  avec un **message orange** en haut qui dit pourquoi, par exemple « Une ronde
+  suisse demande au moins 2 participants : ajoutez-en, ou choisissez un autre
+  mode. » Les messages possibles :
+  - « Un round robin demande au moins 3 participants : ajoutez-en, ou
+    choisissez un autre mode. »
+  - « Une élimination directe demande au moins 2 participants : ajoutez-en, ou
+    choisissez un autre mode. »
+  - « Une ronde suisse demande un nombre de rondes d'au moins 1 : renseignez-le,
+    puis pressez Lancer. »
+  - « Aucun participant : ajoutez-en au moins un avant de lancer le tournoi. »
+  - « Choisissez un mode de scoring dans la liste, puis pressez Lancer. »
+  - « Ce tournoi ne peut pas être lancé dans son état actuel : il l'est
+    peut-être déjà, ou ses inscriptions ne sont pas ouvertes. Vérifiez son état
+    en haut de la page. »
+
+  Pour les participants qui manquent, les ajouter (section **Participants**, ou
+  **Équipes**), puis relancer — ou choisir un autre mode (le high score accepte
+  un seul participant).
 - **Le formulaire de lancement est absent** : sans aucun participant, la page
   écrit seulement « Ajoutez au moins un participant pour pouvoir lancer. » ;
   et le bloc **Lancer le tournoi** n'existe que tant que le tournoi est en
