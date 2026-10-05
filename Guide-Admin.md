@@ -113,6 +113,11 @@ les filets au bout de 30 jours.
   fichier choisi par erreur. Rien n'a été modifié : choisir le bon fichier et
   recommencer. Si c'est bien le bon, prévenir la personne référente
   technique.
+- **Une page « Ce fichier est trop volumineux », sans le menu du site** : le
+  fichier choisi est si lourd que le serveur l'a refusé avant même de le
+  transmettre. Même cause, même remède : rien n'a été modifié, choisir le bon
+  fichier et recommencer depuis **Revenir à l'administration**. Cette page
+  peut aussi apparaître en déposant un logo beaucoup trop lourd.
 - **« une fois décompressées, ses bases dépasseraient 200 Mo »** : ce fichier
   n'est pas une sauvegarde de l'application. Rien n'a été modifié ; choisir
   une archive de la liste ci-dessus.
