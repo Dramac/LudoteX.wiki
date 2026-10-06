@@ -4,7 +4,7 @@ Cette page s'adresse à toute personne (ou assistant IA) qui reprend le code
 de l'application. Elle donne un point d'entrée rapide ; la documentation
 technique de référence complète reste dans le dépôt, notamment
 `docs/specification.md` (conception générale), `docs/conception-tournois.md`,
-`docs/conception-planning.md`, `docs/deploiement.md` et `guide-developpeur.md`.
+`docs/conception-planning.md`, `docs/deploiement.md` et `docs/guide-developpeur.md`.
 
 ## Stack technique
 
@@ -138,9 +138,11 @@ environnement.
 
 ## Pour aller plus loin
 
-- `docs/specification.md` — la conception de référence du module de prêt.
+- `docs/specification.md` — ce que fait LudoteX et pourquoi : règles métier,
+  invariants, périmètre, et un renvoi vers la note de conception de chaque
+  module.
 - `docs/conception-tournois.md` et `docs/conception-planning.md` — les
   notes de conception détaillées des deux modules ajoutés.
-- `guide-developpeur.md` (à la racine du dépôt) — un point d'entrée plus
+- `docs/guide-developpeur.md` — un point d'entrée plus
   détaillé pour reprendre le code, avec le détail du flux d'une requête et
   des recettes pour étendre le projet.
