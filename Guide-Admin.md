@@ -496,6 +496,16 @@ nuanciers, et celle qui vous permet de reprendre **exactement** la couleur de
 votre charte graphique. Le petit carré à gauche du champ ouvre le sélecteur de
 couleurs de votre ordinateur, si vous préférez choisir à l'œil.
 
+**Vous ne savez pas quel code choisir ? Partez de votre logo.** Une fois
+votre logo déposé, l'écran **Identité** affiche, juste sous le champ, les
+**couleurs tirées de votre logo** : jusqu'à cinq, de la plus présente à la
+moins présente. Le fond transparent, le blanc et le noir sont laissés de côté,
+puisqu'ils ne sont presque jamais la couleur de l'association. Chaque couleur
+est montrée telle que le bandeau la porterait, avec son code. Touchez celle qui
+vous convient : son code s'inscrit dans le champ. Puis **Enregistrer**. Rien
+n'est appliqué avant : déposer un logo ne change jamais la couleur du site à
+votre place.
+
 **Vous ne réglez qu'une seule couleur.** Les nuances qui en découlent — le
 survol des boutons, les fonds teintés — sont **calculées automatiquement** à
 partir d'elle, dans la même teinte.
@@ -564,6 +574,18 @@ Deux points à savoir avant de choisir :
   (`#2a2724`), et rien d'autre : un nom de couleur (« bleu »), une forme courte
   (`#abc`) ou un code sans dièse sont refusés. Passer par le petit carré de
   sélection écrit la bonne forme toute seule.
+- **Aucune couleur n'est proposée sous le champ.** Les propositions
+  n'apparaissent qu'une fois **votre** logo déposé : le logo LudoteX n'en
+  donne pas. Un logo entièrement blanc n'en donne pas non plus. Dans ce cas,
+  utiliser le petit carré de sélection.
+- **J'ai touché une couleur, mais le site n'a pas changé.** Toucher une
+  couleur la recopie seulement dans le champ : appuyer ensuite sur
+  **Enregistrer**. Si toucher ne fait rien du tout, recopier son code (le
+  dièse et les six caractères affichés) dans le champ, puis enregistrer.
+- **La couleur proposée en premier n'est pas celle de l'association.** La
+  liste est classée par place occupée dans le logo, pas par importance : un
+  grand aplat secondaire peut passer devant. Choisir simplement celle qui
+  vous ressemble.
 - **La couleur ne change pas après l'enregistrement.** Vérifier que le message
   vert est bien apparu, puis forcer l'actualisation de la page — le navigateur
   garde en mémoire quelques instants la feuille de style de la page précédente.
