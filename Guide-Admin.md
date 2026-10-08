@@ -41,9 +41,17 @@ Depuis « Données & sauvegarde » :
   CSV. L'import est tolérant : il accepte les colonnes qu'il reconnaît et
   ignore les autres, et peut être relancé plusieurs fois sans dupliquer les
   jeux déjà en base. ⚠️ Pour un jeu déjà connu, une colonne **laissée vide
-  dans le fichier vide aussi la fiche** (sauf les colonnes de rangement,
-  qui sont préservées). Réimportez un fichier complet plutôt qu'un fichier
-  partiel.
+  dans le fichier vide aussi la fiche** (sauf les colonnes de rangement et
+  la colonne **Lettres classement**, qui sont préservées). Réimportez un
+  fichier complet plutôt qu'un fichier partiel.
+- **La colonne « Lettres classement »** reçoit les trois lettres du code de
+  classement (voir « Le code de classement » plus bas). Elle **restera vide**
+  tant que la classification automatique n'est pas en service, et vous
+  n'avez rien à y taper. Une case vide, ou un fichier sans cette colonne,
+  **n'efface jamais** des lettres déjà enregistrées. Si une case porte des
+  lettres que LudoteX ne reconnaît pas, le jeu est importé quand même, sans
+  ces lettres, et le message de fin d'import le signale : c'est normal
+  aujourd'hui, aucune lettre n'étant encore reconnue.
 - **Catalogue — exporter** : **Télécharger en CSV** (ré-importable tel
   quel) ou **Télécharger en Excel** (fait pour être lu : pour le
   réimporter, l'enregistrer d'abord au format CSV).
@@ -176,6 +184,36 @@ conservés (`00472` ne devient jamais `472`). Tous les codes sortent à la même
 taille, qu'ils fassent trois ou cinq caractères ; un code exceptionnellement
 long s'imprimerait un peu plus petit, jamais tronqué.
 
+### Le code de classement
+
+À droite du code de la boîte, le cadre du bas résume le jeu : **âge minimum,
+nombre de joueurs, durée en minutes**. Il aide à ranger et à conseiller ; il
+ne se tape jamais nulle part. Deux formes au choix, dans l'encadré
+**Forme du code de classement** de l'écran « Étiquettes » :
+
+- **Lisible** (choisie par défaut) : `8+ · 2-4j · 30min` — dès 8 ans, de 2 à
+  4 joueurs, 30 minutes. Une information absente de la fiche du jeu est
+  simplement omise ; un jeu dont la fiche ne dit rien laisse la case vide.
+- **Dense** : `8-2-4-30` — les mêmes nombres, dans le même ordre, sans unité.
+  Une information absente s'imprime « ? ».
+
+Choisir une forme, puis presser **Enregistrer ce réglage** (le même bouton que
+pour le code de la boîte) : un message confirme le choix avec un exemple.
+Comme le code de la boîte, ce réglage vaut pour toutes les étiquettes
+produites ensuite, réimpressions comprises.
+
+Trois **lettres de classement** viendront plus tard se placer devant, par
+exemple `TPC · 8+ · 2-4j · 30min` : la première pour le public (**E** enfant,
+**T** tout public, **I** initié, **X** expert, comme les catégories de l'As
+d'Or), la deuxième pour la façon de jouer, la troisième pour le matériel. Elles
+seront remplies par la classification automatique, qui n'est pas encore en
+service : **aujourd'hui, aucune étiquette ne porte de lettres**, et c'est
+normal. Elles ne s'impriment que lorsque les trois sont connues — jamais une
+ou deux seules.
+
+Le code de classement s'imprime à sa taille habituelle ; quand il est trop
+long pour sa case, il s'imprime un peu plus petit, jamais coupé.
+
 ### Si ça ne marche pas
 
 - **Le code n'apparaît pas sur les étiquettes.** Vérifier que la case
@@ -188,6 +226,18 @@ long s'imprimerait un peu plus petit, jamais tronqué.
 - **L'étiquette réimprimée depuis la fiche d'un jeu n'a pas le même aspect
   que les autres.** Le réglage a changé entre les deux impressions : le
   remettre dans l'état voulu et réimprimer.
+- **Le code de classement est écrit tout petit.** Il est long — un jeu à
+  beaucoup de joueurs et à longue durée, surtout en forme **Lisible** — et
+  s'est réduit pour tenir dans sa case. Choisir la forme **Dense**, plus
+  courte, puis **Enregistrer ce réglage** et réimprimer.
+- **La case du code de classement est vide.** La fiche du jeu n'indique ni
+  âge, ni nombre de joueurs, ni durée. Compléter ces colonnes dans le
+  fichier du catalogue puis le réimporter, ou choisir la forme **Dense**, qui
+  imprime alors « ?-?-?-? ».
+- **Les lettres de classement n'apparaissent pas.** C'est normal : la
+  classification automatique qui les remplira n'est pas encore en service.
+  Taper des lettres dans la colonne **Lettres classement** du catalogue n'y
+  change rien aujourd'hui.
 - **Le QR ne se lit toujours pas alors que le code est bien là.** Le code se
   tape à la main dans **Saisie manuelle**, sous la caméra du scanner : c'est
   précisément à cela qu'il sert. Inutile d'insister auprès des bénévoles sur
