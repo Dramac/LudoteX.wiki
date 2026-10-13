@@ -30,6 +30,13 @@ ce VPS avant de commencer.
   `pret.mon-asso.fr`), dont l'enregistrement DNS pointe vers l'adresse IP du
   VPS. On peut vérifier que ce réglage a bien pris effet avec la commande
   `dig +short pret.mon-asso.fr`, qui doit renvoyer l'IP du serveur.
+- Les **ports 80 et 443 ouverts chez l'hébergeur**. Beaucoup d'hébergeurs
+  placent devant le serveur un pare-feu qui leur est propre, réglé depuis
+  leur interface web (il s'appelle selon les cas « pare-feu réseau »,
+  « groupe de sécurité » ou « firewall »). L'installation ouvre le pare-feu
+  du serveur lui-même, mais elle n'a aucune prise sur celui de l'hébergeur.
+  Tant que le port 80 y est fermé, le certificat HTTPS ne peut pas être
+  délivré.
 - Le choix d'hébergeur, déjà validé par le bureau.
 
 ## 1. Préparer le serveur
@@ -111,6 +118,21 @@ Encrypt** (certbot), qui se renouvelle tout seul par la suite. Le **HTTPS
 est indispensable** : sans lui, le scanner de QR code (qui utilise
 l'appareil photo du téléphone) refuse de fonctionner, pour des raisons de
 sécurité du navigateur.
+
+### Si ça ne marche pas
+
+Si l'installation annonce un échec de l'obtention du certificat, c'est que
+Let's Encrypt n'a pas réussi à joindre le serveur. Vérifier, dans cet ordre :
+
+1. que le nom de domaine pointe bien vers le serveur (la commande
+   `dig +short pret.mon-asso.fr` doit renvoyer son adresse IP) ;
+2. que les ports 80 et 443 sont ouverts **dans l'interface de l'hébergeur**
+   (voir « Ce qu'il faut avant de commencer »). Pour le savoir, ouvrir
+   `http://pret.mon-asso.fr/sante` depuis un téléphone ou un autre
+   ordinateur : si la page ne charge jamais, c'est ce pare-feu qui bloque.
+
+Une fois la cause corrigée, relancer l'installation : elle reprend sans rien
+casser et redemande le certificat.
 
 ## 9. Vérifier que tout fonctionne
 
