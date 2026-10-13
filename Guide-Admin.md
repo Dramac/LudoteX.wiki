@@ -38,7 +38,12 @@ Depuis « Données & sauvegarde » :
   que celui utilisé pour la mise en place initiale), puis presser
   **Importer**, pour créer ou mettre à jour des fiches de jeux en une fois.
   Seul le CSV est accepté : un classeur Excel s'enregistre d'abord au format
-  CSV. L'import est tolérant : il accepte les colonnes qu'il reconnaît et
+  CSV, et le fichier obtenu s'importe tel quel, accents compris. Dans ce cas
+  le message de fin d'import précise que le fichier « a été lu comme un CSV
+  enregistré par Excel » : ouvrez alors le catalogue et vérifiez qu'un nom
+  accentué s'affiche correctement. S'il s'affiche avec des caractères
+  étranges, enregistrez le classeur au format « CSV UTF-8 » et réimportez-le.
+  L'import est tolérant : il accepte les colonnes qu'il reconnaît et
   ignore les autres, et peut être relancé plusieurs fois sans dupliquer les
   jeux déjà en base. ⚠️ Pour un jeu déjà connu, une colonne **laissée vide
   dans le fichier vide aussi la fiche** (sauf les colonnes de rangement et
