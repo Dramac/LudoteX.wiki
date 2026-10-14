@@ -69,10 +69,13 @@ Depuis « Données & sauvegarde » :
   aucune boîte » et propose **Ajouter un exemplaire**.
 - **La colonne « Fiche BoardGameGeek »** porte le numéro de la fiche du jeu
   sur BoardGameGeek (voir « Corriger la fiche d'un jeu »). On peut y mettre
-  le numéro ou l'adresse de la page. Une case vide, ou un fichier sans cette
-  colonne, **n'efface jamais** un numéro déjà enregistré ; une case illisible
-  laisse le jeu s'importer sans elle, et le message de fin d'import le
-  signale.
+  le numéro ou l'adresse de la page, ou **pas sur BGG** pour un jeu que
+  BoardGameGeek ne connaît pas (voir « Relier les jeux un par un ») :
+  l'export l'écrit ainsi, et l'import le relit, en majuscules comme en
+  minuscules. Une case vide, ou un fichier sans cette colonne, **n'efface
+  jamais** un numéro ni une marque déjà enregistrés ; un numéro dans la case
+  retire la marque ; une case illisible laisse le jeu s'importer sans elle, et
+  le message de fin d'import le signale.
 - **La colonne « Lettres classement »** reçoit les trois lettres du code de
   classement (voir « Le code de classement » plus bas). Elle **restera vide**
   tant que la classification automatique n'est pas en service, et vous
@@ -204,13 +207,16 @@ Ce qu'il faut savoir :
   alors juste sous la case — **Ouvrir *nom du jeu* sur BoardGameGeek**, ou
   **Ouvrir la fiche n° …** tant que LudoteX ne connaît pas encore son nom —,
   qui ouvre la page dans un nouvel onglet : c'est l'occasion de vérifier que
-  c'est le bon jeu. Vider la case retire le lien. Sur la fiche publique, ce
-  lien n'apparaît que si l'association l'a choisi (voir « L'identité de
-  l'association »).
+  c'est le bon jeu. Vider la case retire le lien. Écrire **pas sur BGG** dans
+  la case marque le jeu comme absent de BoardGameGeek, comme le bouton **Ce
+  jeu n'est pas sur BGG** (voir « Relier les jeux un par un »). Sur la fiche
+  publique, ce lien n'apparaît que si l'association l'a choisi (voir
+  « L'identité de l'association »).
 - **Retrouver les jeux qui n'ont pas encore de fiche BoardGameGeek** : sur
   l'écran **Rechercher un jeu**, cocher **Seulement les jeux sans fiche
   BoardGameGeek**, puis **Rechercher**. Le compte au-dessus de la liste dit
-  combien il en reste ; la case se combine avec un début de nom.
+  combien il en reste ; la case se combine avec un début de nom. Les jeux
+  marqués « pas sur BGG » n'y figurent pas.
 - **Quand l'étiquette change.** Si la correction touche à ce qui est imprimé
   sur l'étiquette — le nom, l'âge, le nombre de joueurs ou la durée —, la
   fiche le signale aussitôt : l'étiquette déjà collée sur les boîtes n'est
@@ -239,8 +245,8 @@ Ce qu'il faut savoir :
 - **Une année refusée** : l'année d'édition va de 1900 à 2099.
 - **« Collez le numéro de la fiche… »** : le texte collé dans **Fiche
   BoardGameGeek** n'est ni un numéro, ni l'adresse d'une page de jeu sur
-  boardgamegeek.com. Copier l'adresse depuis la barre du navigateur, sur la
-  page du jeu.
+  boardgamegeek.com, ni « pas sur BGG ». Copier l'adresse depuis la barre du
+  navigateur, sur la page du jeu.
 - **Le lien « Ouvrir … sur BoardGameGeek » mène au mauvais jeu** : le numéro
   est faux. Coller la bonne adresse et enregistrer.
 - **Le rappel d'étiquette n'est pas apparu** : la correction ne change rien à
@@ -336,6 +342,107 @@ Ce qu'il faut savoir :
   une valeur de BoardGameGeek ne convient pas telle quelle (par exemple un
   nombre maximum de joueurs que BoardGameGeek ne donne pas). Le message est
   sous la case concernée : la compléter, puis enregistrer de nouveau.
+
+## Relier les jeux un par un
+
+Une partie du catalogue a été reliée à BoardGameGeek d'un coup, à la mise en
+place. Les jeux qui restent se relient un par un, à la chaîne, depuis leur
+fiche. Le site cherche sur BoardGameGeek et propose des jeux qui
+ressemblent ; c'est **vous** qui reconnaissez le bon, la boîte en main.
+
+1. Sur l'écran **Rechercher un jeu**, une ligne dit combien de jeux restent à
+   relier. Presser **Relier les jeux un par un** : la fiche du premier
+   s'ouvre, sur l'encadré **Relier à BoardGameGeek**.
+2. Presser **Chercher sur BGG**. Après quelques secondes, jusqu'à cinq jeux
+   trouvés s'affichent, le plus probable en premier : leur nom chez
+   BoardGameGeek (souvent le nom anglais), leur année, jeu ou extension, et
+   leurs nombres comparés aux vôtres — **identique**, **différent** (avec
+   votre valeur entre parenthèses), ou « la case est vide chez nous ».
+3. Pour vérifier, presser **Ouvrir sur BoardGameGeek** : la page s'ouvre dans
+   un nouvel onglet. Comparer la photo de la boîte avec celle que vous avez en
+   main.
+4. Presser **C'est ce jeu** sous le bon. Le jeu est relié, et la fiche du jeu
+   **suivant** s'ouvre aussitôt, avec un message « … est relié à
+   BoardGameGeek » et un lien **Revenir à « … »** vers celui que vous venez de
+   traiter.
+5. Si BoardGameGeek ne trouve rien sous notre nom, remplacer le nom dans la
+   case **Chercher un autre nom** — par le nom anglais, ou celui du pays
+   d'origine — puis presser de nouveau **Chercher sur BGG**.
+6. Si le jeu n'existe vraiment pas sur BoardGameGeek, presser **Ce jeu n'est
+   pas sur BGG**. Il sort de la liste des jeux à relier, et le suivant
+   s'ouvre.
+7. Pour sauter un jeu sans rien décider (pas de boîte sous la main, doute),
+   presser **Passer au jeu suivant**.
+
+```mermaid
+flowchart TD
+    A[Relier les jeux un par un] --> B[Chercher sur BGG]
+    B --> C{Le bon jeu est proposé ?}
+    C -- oui --> D[C'est ce jeu]
+    C -- non --> E{Essayer un autre nom ?}
+    E -- oui --> F[Chercher un autre nom] --> B
+    E -- non --> G[Ce jeu n'est pas sur BGG]
+    C -- je ne sais pas --> H[Passer au jeu suivant]
+    D --> I[Le jeu suivant s'ouvre]
+    G --> I
+    H --> I
+    I --> B
+```
+
+Ce qu'il faut savoir :
+
+- **« Déjà relié à : … »** sous un jeu proposé : un autre jeu de votre
+  catalogue est déjà relié à cette fiche. C'est souvent le signe d'une
+  erreur (« Dobble Kids » relié à « Dobble »). Le choisir reste possible :
+  deux éditions d'un même jeu peuvent partager une fiche.
+- **Seul « Chercher sur BGG » contacte BoardGameGeek.** Ouvrir une fiche,
+  revenir en arrière ou recharger la page ne relance aucune recherche. Le nom
+  tapé dans **Chercher un autre nom** est envoyé à BoardGameGeek et n'est
+  gardé nulle part : n'y taper qu'un nom de jeu.
+- **Sans clé d'accès à BoardGameGeek** (sur le site de formation, par
+  exemple), le bouton **Chercher sur BGG** n'existe pas. **Ce jeu n'est pas
+  sur BGG** et **Passer au jeu suivant** fonctionnent quand même ; pour
+  relier un jeu, coller son numéro dans la case **Fiche BoardGameGeek**.
+- **Le dernier jeu** : la fiche dit « C'est le dernier jeu à relier. »
+  Après votre décision, l'écran **Rechercher un jeu** s'ouvre et dit « Il ne
+  reste plus aucun jeu à relier. »
+- **Retrouver les jeux marqués « pas sur BGG »** : sur l'écran **Rechercher
+  un jeu**, cocher **Seulement les jeux sans fiche BoardGameGeek**, puis
+  **Rechercher** ; sous le compte, le lien **voir les jeux marqués « pas sur
+  BGG »** les liste. La fiche d'un jeu marqué le dit, et propose **Annuler :
+  ce jeu est peut-être sur BGG**.
+
+### Si ça ne marche pas
+
+- **« BoardGameGeek ne trouve aucun jeu sous ce nom »** : essayer un autre
+  nom dans **Chercher un autre nom** — le nom anglais, le nom d'origine, ou
+  le nom sans son sous-titre. Si rien ne vient, presser **Ce jeu n'est pas
+  sur BGG**.
+- **Le bon jeu n'est pas dans la liste proposée** : seuls les cinq plus
+  proches s'affichent. Chercher un nom plus précis (avec le sous-titre, ou le
+  nom anglais exact relevé sur la boîte).
+- **Mauvais jeu choisi avec « C'est ce jeu »** : presser **Revenir à « … »**
+  dans le message, puis, dans l'encadré **Modifier la fiche**, corriger le
+  numéro de la case **Fiche BoardGameGeek** (ou la vider pour délier le jeu)
+  et presser **Enregistrer la fiche**. Un jeu délié revient dans la liste des
+  jeux à relier.
+- **Jeu marqué « pas sur BGG » par erreur** : presser **Revenir à « … »** dans
+  le message (ou le retrouver par **voir les jeux marqués « pas sur BGG »**),
+  puis **Annuler : ce jeu est peut-être sur BGG**. Il revient dans la liste ;
+  on peut chercher tout de suite.
+- **« BoardGameGeek demande d'attendre »** : BoardGameGeek limite le nombre
+  de demandes. Rien n'est perdu : attendre quelques minutes, puis presser de
+  nouveau **Chercher sur BGG**. En attendant, **Ce jeu n'est pas sur BGG** et
+  **Passer au jeu suivant** restent possibles.
+- **« La recherche a pris trop de temps »** : BoardGameGeek répond lentement,
+  ou quelqu'un d'autre cherche en même temps sur le site. Réessayer dans un
+  moment.
+- **Les autres messages sur BoardGameGeek** (clé refusée, demandes refusées,
+  site qui ne répond pas, réponse illisible) : mêmes réponses que dans
+  « Comparer une fiche avec BoardGameGeek », plus haut. Rien n'a été modifié.
+- **« Ce jeu est relié à une fiche BoardGameGeek : il ne peut pas être marqué
+  « pas sur BGG » »** : un jeu relié ne peut pas être marqué. Pour le délier,
+  vider la case **Fiche BoardGameGeek**, puis **Enregistrer la fiche**.
 
 ## Étiquettes QR
 

@@ -65,6 +65,10 @@ D'autres champs acceptent du texte libre, mais pour une autre raison :
 - **Les noms d'objets** : emplacements de rangement, catégories de
   signalement, types d'élément de programme, postes et créneaux du planning.
   Ils désignent une étagère, une panne, un atelier, un poste.
+- **La case « Chercher un autre nom »** (fiche d'un jeu, administration) :
+  le nom tapé part à BoardGameGeek le temps d'une recherche, et n'est gardé
+  nulle part — ni en base, ni dans le journal d'activité, ni dans l'adresse
+  de la page. La consigne sous la case demande de n'y taper qu'un nom de jeu.
 
 ## Le carnet de maintenance : décrire la boîte
 

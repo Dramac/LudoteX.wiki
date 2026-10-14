@@ -56,7 +56,8 @@ flowchart TD
    CSV : un classeur Excel s'enregistre d'abord au format CSV. ⚠️ Pour un
    jeu déjà connu, une colonne **laissée vide dans le fichier vide aussi la
    fiche** (sauf les colonnes de rangement, de lettres de classement et de
-   fiche BoardGameGeek, qui sont préservées). Réimportez un fichier complet
+   fiche BoardGameGeek — numéro ou marque « pas sur BGG » —, qui sont
+   préservées). Réimportez un fichier complet
    plutôt qu'un fichier partiel. Si des fiches ont été corrigées à l'écran
    depuis, partez d'un **export récent** du catalogue : un fichier plus
    ancien défait ces corrections (le message de fin d'import le signale).
