@@ -344,6 +344,27 @@ certificat HTTPS. On ne recopie aucune ligne à la main.
 > l'étape 3, elle, ne fait que **relire** le fichier : elle ne change rien à
 > ce qui tourne, et on peut la lancer autant de fois qu'on veut.
 
+**Étape 0 — écrire l'adresse du site, une seule fois.** Dans la première
+ligne ci-dessous, remplacer `ADRESSE-DU-SITE-A-REMPLACER` par l'adresse réelle
+du site (celle qui figure dans la barre du navigateur, sans `https://`), puis
+coller les trois lignes. Les commandes suivantes réutilisent cette adresse :
+il n'y a plus rien à remplacer ensuite.
+
+```bash
+DOMAINE=ADRESSE-DU-SITE-A-REMPLACER
+valeur_ok() { case "$1" in ""|*" "*|*"<"*|*">"*|*/*|*:*|*example*|*REMPLACER*) echo "STOP : « $1 » n'est pas une adresse de site. Reprendre l'étape 0." >&2; return 1;; esac; }
+valeur_ok "$DOMAINE" && echo "OK : le site est $DOMAINE"
+```
+
+*À voir :* une ligne « OK : le site est … » avec la bonne adresse. Si la
+ligne commence par **STOP**, l'adresse n'a pas été remplacée : recommencer
+l'étape 0. Tant qu'elle n'a pas répondu « OK », les étapes 2 et 4 refusent
+d'écrire quoi que ce soit.
+
+> **Si la connexion au serveur est coupée en cours de route**, l'adresse est
+> oubliée : refaire l'étape 0 en vous reconnectant, puis reprendre là où vous
+> en étiez.
+
 **Étape 1 — mettre l'ancien fichier de côté.** À faire avant tout le reste :
 c'est ce qui permet de revenir en arrière si quoi que ce soit se passe mal.
 
@@ -356,22 +377,22 @@ ls -l /root/sauvegarde-nginx/
 *À voir :* un fichier daté du jour apparaît dans la liste. Ne pas continuer
 sans l'avoir vu.
 
-**Étape 2 — installer le nouveau fichier.** Remplacer `VOTRE-DOMAINE` par
-l'adresse réelle du site (celle qui figure dans la barre du navigateur, sans
-`https://`) :
+**Étape 2 — installer le nouveau fichier.** Rien à remplacer : l'adresse
+vient de l'étape 0.
 
 ```bash
 sudo cp /opt/ludotex/deploy/nginx-ludotex.conf /etc/nginx/sites-available/ludotex
-sudo sed -i 's/pret\.example\.fr/VOTRE-DOMAINE/g' /etc/nginx/sites-available/ludotex
+valeur_ok "$DOMAINE" && sudo sed -i "s/pret\.example\.fr/$DOMAINE/g" /etc/nginx/sites-available/ludotex
 sudo grep -n 'example.fr' /etc/nginx/sites-available/ludotex
 sudo grep -n 'server_name' /etc/nginx/sites-available/ludotex
+sudo grep -c "server_name $DOMAINE;" /etc/nginx/sites-available/ludotex
 ```
 
-*À voir :* l'avant-dernière commande n'affiche **rien du tout** ; la
-dernière affiche **une seule ligne**, où l'on lit l'adresse du site
-**exactement**, sans rien devant ni derrière. Sinon, l'adresse n'a pas été
-bien remplacée : reprendre l'étape 2 sans aller plus loin, le site ne
-répondrait plus.
+*À voir :* la troisième commande n'affiche **rien du tout** ; la quatrième
+affiche **une seule ligne** ; la dernière affiche **`1`**. Sinon, ne pas
+aller plus loin : le site continue de fonctionner sur l'ancienne
+configuration tant qu'on ne recharge rien. Reprendre à l'étape 0, ou remettre
+la sauvegarde de l'étape 1 (voir « Si ça ne marche pas »).
 
 **Étape 3 — vérifier, sans rien appliquer.**
 
@@ -384,11 +405,11 @@ sudo nginx -t
 fonctionner normalement sur l'ancienne configuration : on a tout le temps de
 corriger.
 
-**Étape 4 — remettre le certificat HTTPS.** Même `VOTRE-DOMAINE` qu'à
-l'étape 2 :
+**Étape 4 — remettre le certificat HTTPS.** L'adresse vient toujours de
+l'étape 0 :
 
 ```bash
-sudo certbot --nginx -d VOTRE-DOMAINE --redirect
+valeur_ok "$DOMAINE" && sudo certbot --nginx -d "$DOMAINE" --redirect
 ```
 
 *À voir :* l'outil signale que le certificat existe déjà et propose un choix
@@ -410,14 +431,26 @@ le cadenas.
 Si le serveur porte aussi le site de formation, faire les cinq étapes pour
 lui **avant** la production : c'est le même geste, sur un site dont l'arrêt
 ne gêne personne. Les commandes ne sont **pas** celles de la production, avec
-un mot changé : les voici en entier. Remplacer `ADRESSE-FORMATION` par
-l'adresse du site de formation, en entier, sans `https://`.
+un mot changé : les voici en entier. L'adresse du site de formation s'écrit,
+elle aussi, une seule fois, à l'étape 0.
 
 > **Ne pas adapter les commandes de la production à la main.** Le fichier de
 > la formation contient déjà le mot `formation` : la commande de la
 > production y fabriquerait une adresse en double
 > (`formation.formation.…`), et le contrôle `example.fr` ne le verrait pas.
 > Et le dossier `/opt/ludotex` est **le même** pour les deux sites.
+
+**Étape 0 — écrire l'adresse du site de formation, une seule fois.**
+Remplacer `ADRESSE-FORMATION-A-REMPLACER` par l'adresse du site de formation,
+en entier, sans `https://` :
+
+```bash
+DOMAINE_FORMATION=ADRESSE-FORMATION-A-REMPLACER
+valeur_ok() { case "$1" in ""|*" "*|*"<"*|*">"*|*/*|*:*|*example*|*REMPLACER*) echo "STOP : « $1 » n'est pas une adresse de site. Reprendre l'étape 0." >&2; return 1;; esac; }
+valeur_ok "$DOMAINE_FORMATION" && echo "OK : le site de formation est $DOMAINE_FORMATION"
+```
+
+*À voir :* « OK : le site de formation est … », avec la bonne adresse.
 
 **Étape 1 — mettre l'ancien fichier de côté.**
 
@@ -431,13 +464,14 @@ ls -l /root/sauvegarde-nginx/
 
 ```bash
 sudo cp /opt/ludotex/deploy/nginx-ludotex-formation.conf /etc/nginx/sites-available/ludotex-formation
-sudo sed -i 's/formation\.pret\.example\.fr/ADRESSE-FORMATION/g' /etc/nginx/sites-available/ludotex-formation
+valeur_ok "$DOMAINE_FORMATION" && sudo sed -i "s/formation\.pret\.example\.fr/$DOMAINE_FORMATION/g" /etc/nginx/sites-available/ludotex-formation
 sudo grep -n 'example.fr' /etc/nginx/sites-available/ludotex-formation
 sudo grep -n 'server_name' /etc/nginx/sites-available/ludotex-formation
+sudo grep -c "server_name $DOMAINE_FORMATION;" /etc/nginx/sites-available/ludotex-formation
 ```
 
 *À voir :* rien pour la première recherche ; une seule ligne pour la
-seconde, avec l'adresse de la formation **exactement**.
+deuxième ; **`1`** pour la dernière.
 
 **Étape 3 — vérifier, sans rien appliquer.**
 
@@ -448,7 +482,7 @@ sudo nginx -t
 **Étape 4 — remettre le certificat HTTPS** (répondre `1`) :
 
 ```bash
-sudo certbot --nginx -d ADRESSE-FORMATION --redirect
+valeur_ok "$DOMAINE_FORMATION" && sudo certbot --nginx -d "$DOMAINE_FORMATION" --redirect
 ```
 
 **Étape 5 — confirmer.**
@@ -475,6 +509,16 @@ Sa **toute première** installation est un geste à part, décrit dans
 
 #### Si ça ne marche pas
 
+- **Une commande répond « STOP : … n'est pas une adresse de site »** : rien
+  n'a été écrit. L'adresse de l'étape 0 est restée celle de l'exemple, ou a
+  été tapée avec `https://`, des espaces ou des chevrons. Refaire l'étape 0
+  avec l'adresse seule (par exemple `jeux.monasso.fr`), puis reprendre.
+- **Une commande répond `valeur_ok: command not found`** : la connexion au
+  serveur a été coupée, ou une nouvelle fenêtre a été ouverte, et l'étape 0
+  est oubliée. Rien n'a été écrit. Refaire l'étape 0, puis reprendre.
+- **La dernière commande de l'étape 2 n'affiche pas `1`** : l'adresse n'est
+  pas en place. Ne pas aller plus loin : rien n'est cassé tant qu'on ne
+  recharge pas. Reprendre l'étape 2 **depuis la copie** (`sudo cp …`).
 - **`sudo nginx -t` affiche une erreur.** Rien n'est cassé : le site tourne
   toujours sur l'ancienne configuration. Le message indique le numéro de
   ligne en cause. En cas de doute, revenir en arrière (ci-dessous) et
@@ -496,7 +540,8 @@ Sa **toute première** installation est un geste à part, décrit dans
   site concerné.
 - **Une page semble cassée après coup** (bouton sans effet, image absente) :
   ouvrir la console du navigateur (touche F12, onglet « Console ») et
-  chercher une ligne commençant par « Refused to ». Elle signale une
+  chercher une ligne commençant par « Refused to », ou contenant « violates
+  the following Content Security Policy directive ». Elle signale une
   protection trop stricte, à signaler au référent technique — et revenir en
   arrière en attendant.
 - **`certbot` répond que le domaine est introuvable** : l'adresse tapée ne
