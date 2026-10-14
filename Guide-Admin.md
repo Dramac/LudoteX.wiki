@@ -62,7 +62,11 @@ Depuis « Données & sauvegarde » :
   boîte ajoutée dans le fichier sous ce nouveau nom rejoint le même jeu. En
   revanche, donner à une boîte **un autre nom** dans le fichier la fait
   changer de jeu, comme avant : c'est ainsi qu'on corrige une boîte rangée
-  sous le mauvais jeu.
+  sous le mauvais jeu. Si **toutes** les boîtes d'un jeu changent ainsi de
+  nom, l'ancien jeu reste, sans aucune boîte : il disparaît du catalogue et
+  de **Rechercher un jeu**. Si le message de fin d'import donne un lien vers
+  sa fiche, celle-ci s'ouvre normalement : elle indique « Ce jeu n'a plus
+  aucune boîte » et propose **Ajouter un exemplaire**.
 - **La colonne « Fiche BoardGameGeek »** porte le numéro de la fiche du jeu
   sur BoardGameGeek (voir « Corriger la fiche d'un jeu »). On peut y mettre
   le numéro ou l'adresse de la page. Une case vide, ou un fichier sans cette
