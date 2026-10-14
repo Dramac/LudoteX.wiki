@@ -266,7 +266,9 @@ fonctionne comme d'habitude.
 
 1. Dans l'encadré **Modifier la fiche**, presser **Récupérer les données
    BGG**. Le message « Données BGG récupérées » confirme, et la date de la
-   copie s'affiche (« Données BGG du 14/10/2026 »). Quand vous collez un
+   copie s'affiche (« Données BGG du 14/10/2026 »), avec en dessous la
+   petite image de la boîte chez BoardGameGeek : de quoi repérer d'un coup
+   d'œil un jeu relié à la mauvaise fiche. Quand vous collez un
    numéro de fiche **nouveau** puis enregistrez, la récupération se fait
    toute seule, dans la foulée.
 2. Lire les lignes **BGG :** sous les cases **Joueurs minimum**, **Joueurs
@@ -302,9 +304,17 @@ Ce qu'il faut savoir :
 - **Ouvrir une fiche ne contacte jamais BoardGameGeek.** Ce qui s'affiche
   est la copie gardée lors de la dernière récupération ; si BoardGameGeek
   est en panne, la fiche s'ouvre et s'enregistre comme d'habitude.
+- **L'image de la boîte vient directement de BoardGameGeek.** C'est votre
+  navigateur qui la demande à BoardGameGeek en ouvrant la fiche : le site
+  n'en garde aucune copie, seulement son adresse. Elle n'apparaît que dans
+  l'administration, jamais sur les pages publiques. Si elle ne vient pas
+  (réseau lent, image retirée), un cadre vide reste à sa place, avec le
+  texte « Boîte de … » : rien d'autre n'est gêné.
 - **Récupérer les jeux déjà reliés d'un coup** : sur l'écran **Jeux**
   (« Rechercher un jeu »), l'encadré **Données BoardGameGeek** dit combien de
-  fiches n'ont pas encore de données. Presser **Récupérer les données BGG
+  fiches n'ont pas encore de données BGG, « ou pas encore l'image de la
+  boîte » : les jeux récupérés avant l'arrivée des images sont repris pour
+  la chercher. Presser **Récupérer les données BGG
   manquantes** : chaque pression en traite une centaine, en une demi-minute
   environ, puis dit « … récupérées, … restantes ». Presser de nouveau jusqu'à
   ce qu'il n'en reste plus. Si l'opération est interrompue, une nouvelle
@@ -342,6 +352,19 @@ Ce qu'il faut savoir :
   une valeur de BoardGameGeek ne convient pas telle quelle (par exemple un
   nombre maximum de joueurs que BoardGameGeek ne donne pas). Le message est
   sous la case concernée : la compléter, puis enregistrer de nouveau.
+- **L'image de la boîte ne s'affiche pas** :
+  - *Aucun cadre, rien à la place de l'image* : soit les données de ce jeu
+    ont été récupérées avant l'arrivée des images — presser **Récupérer les
+    données BGG** sur la fiche, ou **Récupérer les données BGG manquantes**
+    sur l'écran **Jeux** —, soit BoardGameGeek n'a pas d'image pour ce jeu.
+  - *Un cadre vide avec « Boîte de … », sur **toutes** les fiches* : le
+    serveur n'a pas encore reçu la configuration qui autorise ces images.
+    Rien n'est cassé, tout le reste fonctionne. Prévenir la personne qui
+    administre le serveur : c'est un réglage à poser de son côté, une fois.
+  - *Un cadre vide sur une seule fiche, ou de temps en temps* : connexion
+    lente (wifi de salle), ou image retirée chez BoardGameGeek. Recharger la
+    page plus tard ; **Ouvrir … sur BoardGameGeek** montre la boîte en
+    attendant.
 
 ## Relier les jeux un par un
 
@@ -355,12 +378,14 @@ ressemblent ; c'est **vous** qui reconnaissez le bon, la boîte en main.
    s'ouvre, sur l'encadré **Relier à BoardGameGeek**.
 2. Presser **Chercher sur BGG**. Après quelques secondes, jusqu'à cinq jeux
    trouvés s'affichent, le plus probable en premier : leur nom chez
-   BoardGameGeek (souvent le nom anglais), leur année, jeu ou extension, et
+   BoardGameGeek (souvent le nom anglais), leur année, la petite image de
+   leur boîte, jeu ou extension, et
    leurs nombres comparés aux vôtres — **identique**, **différent** (avec
    votre valeur entre parenthèses), ou « la case est vide chez nous ».
-3. Pour vérifier, presser **Ouvrir sur BoardGameGeek** : la page s'ouvre dans
-   un nouvel onglet. Comparer la photo de la boîte avec celle que vous avez en
-   main.
+3. Comparer l'image de chaque boîte avec celle que vous avez en main : c'est
+   souvent le plus rapide pour reconnaître le bon jeu. Pour vérifier de plus
+   près, presser **Ouvrir sur BoardGameGeek** : la page s'ouvre dans un
+   nouvel onglet.
 4. Presser **C'est ce jeu** sous le bon. Le jeu est relié, et la fiche du jeu
    **suivant** s'ouvre aussitôt, avec un message « … est relié à
    BoardGameGeek » et un lien **Revenir à « … »** vers celui que vous venez de
@@ -440,6 +465,10 @@ Ce qu'il faut savoir :
 - **Les autres messages sur BoardGameGeek** (clé refusée, demandes refusées,
   site qui ne répond pas, réponse illisible) : mêmes réponses que dans
   « Comparer une fiche avec BoardGameGeek », plus haut. Rien n'a été modifié.
+- **Les images des boîtes ne s'affichent pas** (un cadre vide avec « Boîte de
+  … ») : voir « L'image de la boîte ne s'affiche pas », plus haut. Le nom,
+  l'année et les nombres suffisent à choisir ; **Ouvrir sur BoardGameGeek**
+  montre la boîte.
 - **« Ce jeu est relié à une fiche BoardGameGeek : il ne peut pas être marqué
   « pas sur BGG » »** : un jeu relié ne peut pas être marqué. Pour le délier,
   vider la case **Fiche BoardGameGeek**, puis **Enregistrer la fiche**.

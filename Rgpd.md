@@ -70,6 +70,17 @@ D'autres champs acceptent du texte libre, mais pour une autre raison :
   nulle part — ni en base, ni dans le journal d'activité, ni dans l'adresse
   de la page. La consigne sous la case demande de n'y taper qu'un nom de jeu.
 
+### L'image d'une boîte, en administration
+
+La fiche d'un jeu relié à BoardGameGeek montre, dans l'administration
+seulement, la petite image de sa boîte. Le site n'en garde que l'adresse,
+jamais l'image : c'est le **navigateur** de la personne du bureau qui la
+demande à BoardGameGeek en ouvrant la fiche. BoardGameGeek voit alors passer
+l'adresse internet de cet ordinateur, comme pour toute page web visitée —
+mais pas l'adresse de la page du site, ni rien de ce qu'elle contient. Aucun
+visiteur des pages publiques ni aucun bénévole sur le scanner n'est concerné :
+aucune image tierce n'y est chargée.
+
 ## Le carnet de maintenance : décrire la boîte
 
 Rien n'empêche un bénévole d'écrire, dans le **Détail (facultatif)** d'un
