@@ -52,13 +52,13 @@ jeu ni les échecs) :
 | Connexions à l'administration, **réussies et ratées** | « connexion réussie », « connexion échouée » |
 | Accès bénévole | « jeton réinitialisé », avec sa nouvelle date de validité |
 | Mot de passe administrateur changé | réussite comme échec (ancien mot de passe faux, nouveau trop court, confirmation différente) |
-| Catalogue | « import CSV » avec le nom du fichier, « jeu créé », « exemplaire ajouté » |
+| Catalogue | « import CSV » avec le nom du fichier, « jeu créé », « exemplaire ajouté » ; « données BGG récupérées » pour un jeu (son nom), ou pour un lot depuis l'écran **Jeux** (les **nombres** récupérées et restantes) — en cas d'échec, la raison (« BoardGameGeek demande d'attendre »…), jamais la clé d'accès |
 | Sauvegarde | « sauvegarde restaurée », y compris quand l'archive est refusée ; « sauvegarde téléchargée », avec sa nature (**Sauvegarde complète**, **Sauvegarde de routine**, filet…) et, pour une archive du serveur, son nom — jamais son contenu |
 | Fin d'événement | « clôture des prêts », avec le nombre de prêts refermés |
 | Modules activés ou désactivés | « Tournois → Désactivé » |
 | Rangement | changement de contexte, de visibilité, affectation d'emplacement en lot |
 | Écran de salle | « annonce posée », avec sa durée d'affichage, et « annonce effacée » — **jamais le texte de l'annonce**, qui peut nommer quelqu'un ; « alerte posée », « alerte effacée » pour le rappel avant un tournoi — le message enregistré, et seulement quand il change (ajuster les délais d'affichage n'écrit rien). L'affichage du rappel en salle, lui, n'est jamais enregistré : il se calcule tout seul, ce n'est pas une action de quelqu'un |
-| Identité de l'association | nom, présentation, adresse de contact, adresse du code source, couleur du site et logo, quand ils changent. Le **contenu** n'est pas enregistré pour la présentation, l'adresse de contact et le logo — seulement « renseigné », « effacé », « déposé » ou « retiré » : une adresse e-mail est une donnée personnelle, et le nom d'un fichier téléversé peut en contenir une |
+| Identité de l'association | nom, présentation, adresse de contact, adresse du code source, couleur du site, logo et lien BoardGameGeek sur les fiches publiques (« affiché » ou « masqué »), quand ils changent. Le **contenu** n'est pas enregistré pour la présentation, l'adresse de contact et le logo — seulement « renseigné », « effacé », « déposé » ou « retiré » : une adresse e-mail est une donnée personnelle, et le nom d'un fichier téléversé peut en contenir une |
 | Date de l'événement | la nouvelle date, ou « effacée » |
 | Inscription aux tournois | « visiteurs » ou « benevoles », quand le réglage change |
 | **Tournois** | création, modification, suppression, changement d'état, lancement (avec le mode choisi), saisie de résultats, ajout/retrait d'un participant, ouverture groupée des tournois du jour — **jamais un pseudo ni un nom d'équipe**, seulement le nom du tournoi |

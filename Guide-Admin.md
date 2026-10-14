@@ -200,11 +200,13 @@ Ce qu'il faut savoir :
   maximum, le même nombre pour un jeu qui se joue à un nombre fixe de
   joueurs, ou vider les deux cases.
 - **Fiche BoardGameGeek** : coller le numéro de la fiche du jeu sur
-  boardgamegeek.com, ou simplement l'adresse de sa page. La fiche affiche
-  alors un lien **Voir sur BoardGameGeek**, qui ouvre la page dans un nouvel
-  onglet : c'est l'occasion de vérifier que c'est le bon jeu. Ce lien
-  n'apparaît que dans l'administration, jamais sur la fiche publique. Vider
-  la case retire le lien.
+  boardgamegeek.com, ou simplement l'adresse de sa page. Un lien apparaît
+  alors juste sous la case — **Ouvrir *nom du jeu* sur BoardGameGeek**, ou
+  **Ouvrir la fiche n° …** tant que LudoteX ne connaît pas encore son nom —,
+  qui ouvre la page dans un nouvel onglet : c'est l'occasion de vérifier que
+  c'est le bon jeu. Vider la case retire le lien. Sur la fiche publique, ce
+  lien n'apparaît que si l'association l'a choisi (voir « L'identité de
+  l'association »).
 - **Retrouver les jeux qui n'ont pas encore de fiche BoardGameGeek** : sur
   l'écran **Rechercher un jeu**, cocher **Seulement les jeux sans fiche
   BoardGameGeek**, puis **Rechercher**. Le compte au-dessus de la liste dit
@@ -239,14 +241,101 @@ Ce qu'il faut savoir :
   BoardGameGeek** n'est ni un numéro, ni l'adresse d'une page de jeu sur
   boardgamegeek.com. Copier l'adresse depuis la barre du navigateur, sur la
   page du jeu.
-- **Le lien Voir sur BoardGameGeek mène au mauvais jeu** : le numéro est
-  faux. Coller la bonne adresse et enregistrer.
+- **Le lien « Ouvrir … sur BoardGameGeek » mène au mauvais jeu** : le numéro
+  est faux. Coller la bonne adresse et enregistrer.
 - **Le rappel d'étiquette n'est pas apparu** : la correction ne change rien à
   ce qui est imprimé (un éditeur, un descriptif…). Les étiquettes collées
   restent justes.
 - **La correction a disparu** : un fichier de catalogue plus ancien a été
   importé depuis. Le message de cet import l'a signalé ; refaire la
   correction, puis exporter le catalogue pour repartir d'un fichier à jour.
+
+## Comparer une fiche avec BoardGameGeek, et reprendre ses valeurs
+
+Quand le site a reçu une clé d'accès à BoardGameGeek (c'est la personne qui
+administre le serveur qui la pose), la fiche d'un jeu relié à BoardGameGeek
+peut afficher, sous les cases, ce que BoardGameGeek en dit : « BGG : 3 ». Sans
+cette clé, les boutons ci-dessous n'existent pas, et le reste de la fiche
+fonctionne comme d'habitude.
+
+1. Dans l'encadré **Modifier la fiche**, presser **Récupérer les données
+   BGG**. Le message « Données BGG récupérées » confirme, et la date de la
+   copie s'affiche (« Données BGG du 14/10/2026 »). Quand vous collez un
+   numéro de fiche **nouveau** puis enregistrez, la récupération se fait
+   toute seule, dans la foulée.
+2. Lire les lignes **BGG :** sous les cases **Joueurs minimum**, **Joueurs
+   maximum**, **Durée (minutes)**, **Âge minimum** et **Auteur**. Chacune dit
+   si la valeur de BoardGameGeek est **identique** à la vôtre, **différente**,
+   ou si votre case est vide. Pour une durée, BoardGameGeek donne souvent une
+   fourchette (« BGG : 30 à 45 ») : c'est la plus petite valeur qui se compare
+   à la vôtre.
+3. Pour reprendre ces valeurs, presser **Reprendre les valeurs BGG**. Le
+   formulaire se remplit avec les valeurs de BoardGameGeek, marquées
+   « repris de BGG » — **rien n'est encore enregistré**. Relire, corriger au
+   besoin, puis presser **Enregistrer la fiche**.
+
+```mermaid
+flowchart LR
+    A[Récupérer les données BGG] --> B[Lire les lignes « BGG : »]
+    B --> C{Reprendre ?}
+    C -- oui --> D[Reprendre les valeurs BGG]
+    D --> E[Relire]
+    E --> F[Enregistrer la fiche]
+    C -- non --> G[Rien à faire]
+```
+
+Ce qu'il faut savoir :
+
+- **La boîte que vous avez en main fait foi.** Une réédition peut annoncer
+  d'autres valeurs que BoardGameGeek. C'est pourquoi rien n'est jamais
+  recopié sans que vous relisiez et enregistriez.
+- **Une valeur que BoardGameGeek ne connaît pas ne vide jamais votre case.**
+- **Le nom, l'année, le descriptif et l'éditeur ne sont pas comparés** :
+  BoardGameGeek donne le nom anglais, l'année de première parution (pas celle
+  de votre boîte), et la liste de tous les éditeurs du monde.
+- **Ouvrir une fiche ne contacte jamais BoardGameGeek.** Ce qui s'affiche
+  est la copie gardée lors de la dernière récupération ; si BoardGameGeek
+  est en panne, la fiche s'ouvre et s'enregistre comme d'habitude.
+- **Récupérer les jeux déjà reliés d'un coup** : sur l'écran **Jeux**
+  (« Rechercher un jeu »), l'encadré **Données BoardGameGeek** dit combien de
+  fiches n'ont pas encore de données. Presser **Récupérer les données BGG
+  manquantes** : chaque pression en traite une centaine, en une demi-minute
+  environ, puis dit « … récupérées, … restantes ». Presser de nouveau jusqu'à
+  ce qu'il n'en reste plus. Si l'opération est interrompue, une nouvelle
+  pression reprend là où elle s'était arrêtée.
+
+### Si ça ne marche pas
+
+- **Les boutons « Récupérer les données BGG » n'apparaissent pas** : soit le
+  jeu n'a pas de numéro dans **Fiche BoardGameGeek** (le coller, puis
+  enregistrer), soit le site n'a pas de clé d'accès à BoardGameGeek. Dans ce
+  second cas, demander à la personne qui administre le serveur.
+- **« Ce site n'a pas de clé d'accès à BoardGameGeek »** : même réponse,
+  demander à la personne qui administre le serveur.
+- **« BoardGameGeek refuse la clé d'accès de ce site »** : la clé n'est plus
+  valable. Rien n'a été modifié ; prévenir la personne qui administre le
+  serveur.
+- **« BoardGameGeek refuse les demandes venant de ce serveur »** : rien n'a
+  été modifié. Réessayer plus tard ; si cela dure, prévenir la personne qui
+  administre le serveur.
+- **« BoardGameGeek demande d'attendre »** : BoardGameGeek limite le nombre
+  de demandes. Rien n'est perdu : réessayer dans quelques minutes. Sur
+  l'écran **Jeux**, ce qui avait été récupéré avant le message est gardé.
+- **« BoardGameGeek ne répond pas pour le moment »** : le site BoardGameGeek
+  est en panne, ou la connexion du serveur est coupée. Réessayer plus tard.
+- **« La réponse de BoardGameGeek est illisible »** : réessayer plus tard ;
+  si cela se répète, prévenir la personne qui administre le serveur.
+- **« BoardGameGeek ne connaît aucune fiche à ce numéro »** : le numéro
+  collé dans **Fiche BoardGameGeek** est faux. Ouvrir la page du jeu sur
+  boardgamegeek.com, copier son adresse, la coller, puis **Enregistrer la
+  fiche**.
+- **« Fiche enregistrée. » suivi d'un message sur BoardGameGeek** : vos
+  corrections **sont** enregistrées ; seule la copie des données BGG n'a pas
+  pu être faite. Presser **Récupérer les données BGG** plus tard.
+- **« La fiche n'est pas enregistrée » après avoir repris les valeurs BGG** :
+  une valeur de BoardGameGeek ne convient pas telle quelle (par exemple un
+  nombre maximum de joueurs que BoardGameGeek ne donne pas). Le message est
+  sous la case concernée : la compléter, puis enregistrer de nouveau.
 
 ## Étiquettes QR
 
@@ -489,10 +578,11 @@ confirmant l'ancien). Le nouveau doit compter **au moins 8 caractères**.
 
 ## L'identité de l'association
 
-Depuis **Identité** (`/admin/identite`), six réglages à poser **une fois**,
+Depuis **Identité** (`/admin/identite`), sept réglages à poser **une fois**,
 à l'installation : le nom de votre association, le texte qui la présente, votre
-adresse de contact, l'adresse du code source de l'application, votre logo et la
-couleur du site.
+adresse de contact, l'adresse du code source de l'application, votre logo, la
+couleur du site et, si vous le souhaitez, le lien BoardGameGeek sur les fiches
+publiques.
 
 ### Le nom de l'association
 
@@ -713,6 +803,30 @@ Deux points à savoir avant de choisir :
   n'apparaît que lorsque l'adresse du code source pointe vers GitHub, seul cas
   où l'application sait construire ce lien. Sur un autre hébergeur de code, le
   lien vers le dépôt reste affiché : l'historique des versions s'y trouve.
+
+### Le lien BoardGameGeek sur les fiches publiques
+
+BoardGameGeek est le site de référence des jeux de société (en anglais).
+Cocher **Afficher le lien BoardGameGeek sur les fiches publiques**, puis
+**Enregistrer** : la fiche publique de chaque jeu relié à BoardGameGeek porte
+alors un lien **Voir ce jeu sur BoardGameGeek**. Les jeux sans numéro de
+fiche BoardGameGeek n'en ont pas.
+
+La case est **décochée** au départ : tant que vous ne l'avez pas cochée, rien
+de BoardGameGeek n'apparaît au public. Dès que votre site utilise
+BoardGameGeek — case cochée, ou données BGG récupérées —, la page **À
+propos** le cite comme source, avec son logo « Powered by BGG » : ses
+conditions d'utilisation le demandent.
+
+#### Si ça ne marche pas
+
+- **Le lien n'apparaît pas sur la fiche publique d'un jeu** : vérifier que
+  la case est cochée (le message « Lien BoardGameGeek affiché sur les fiches
+  publiques » confirme l'enregistrement), puis que ce jeu a bien un numéro
+  dans **Fiche BoardGameGeek**, sur sa fiche d'administration.
+- **La mention BoardGameGeek reste sur « À propos » après avoir décoché** :
+  c'est normal si des données BGG ont déjà été récupérées. Elles ont pu
+  servir à corriger vos fiches, et la source doit rester citée.
 
 ## Le nom, la date et les inscriptions de l'événement
 

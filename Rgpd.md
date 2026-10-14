@@ -55,7 +55,8 @@ D'autres champs acceptent du texte libre, mais pour une autre raison :
 
 - **Les textes que le bureau publie** : présentation et adresse de contact
   de l'association, nom de l'événement, fiches des jeux (auteur, éditeur,
-  descriptif), programme (intitulé, description, lieu, public visé),
+  descriptif — et la copie des données BoardGameGeek, qui ne garde que le
+  nom du jeu, ses nombres et ses auteurs, imprimés sur la boîte), programme (intitulé, description, lieu, public visé),
   tournois (titre, emplacement), message du rappel avant un tournoi. Ils
   sont faits pour être lus du public ; y écrire un nom — celui d'un
   animateur, une adresse de contact personnelle — est une **publication**
