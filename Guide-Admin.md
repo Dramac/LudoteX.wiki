@@ -47,8 +47,28 @@ Depuis « Données & sauvegarde » :
   ignore les autres, et peut être relancé plusieurs fois sans dupliquer les
   jeux déjà en base. ⚠️ Pour un jeu déjà connu, une colonne **laissée vide
   dans le fichier vide aussi la fiche** (sauf les colonnes de rangement et
-  la colonne **Lettres classement**, qui sont préservées). Réimportez un
-  fichier complet plutôt qu'un fichier partiel.
+  les colonnes **Lettres classement** et **Fiche BoardGameGeek**, qui sont
+  préservées). Réimportez un fichier complet plutôt qu'un fichier partiel.
+- **Un fichier plus ancien qu'une correction faite à l'écran** (voir
+  « Corriger la fiche d'un jeu » plus bas) est importé quand même : c'est le
+  fichier qui fait foi. Mais le message de fin d'import le dit — combien de
+  fiches, lesquelles, et pour chacune ce qui valait avant et ce que le fichier
+  a mis à la place, avec un lien vers la fiche pour la corriger de nouveau.
+  Pour éviter cela, **exportez le catalogue après vos corrections** et
+  travaillez sur ce fichier-là : il les contient déjà, et son import ne
+  signale rien.
+- **Un jeu renommé à l'écran** se retrouve dans le fichier exporté sous son
+  nouveau nom, et le réimport le reconnaît : il ne crée pas de second jeu. Une
+  boîte ajoutée dans le fichier sous ce nouveau nom rejoint le même jeu. En
+  revanche, donner à une boîte **un autre nom** dans le fichier la fait
+  changer de jeu, comme avant : c'est ainsi qu'on corrige une boîte rangée
+  sous le mauvais jeu.
+- **La colonne « Fiche BoardGameGeek »** porte le numéro de la fiche du jeu
+  sur BoardGameGeek (voir « Corriger la fiche d'un jeu »). On peut y mettre
+  le numéro ou l'adresse de la page. Une case vide, ou un fichier sans cette
+  colonne, **n'efface jamais** un numéro déjà enregistré ; une case illisible
+  laisse le jeu s'importer sans elle, et le message de fin d'import le
+  signale.
 - **La colonne « Lettres classement »** reçoit les trois lettres du code de
   classement (voir « Le code de classement » plus bas). Elle **restera vide**
   tant que la classification automatique n'est pas en service, et vous
@@ -143,13 +163,91 @@ les filets au bout de 30 jours.
 Depuis « Créer un jeu » : remplir le nom, le type (jeu ou extension), la
 catégorie, le nombre de joueurs, la durée, l'âge conseillé, l'éditeur,
 l'auteur, l'année et un descriptif. Un identifiant d'exemplaire est
-attribué automatiquement.
+attribué automatiquement. La case **Catégorie** propose, pendant la frappe,
+les catégories déjà utilisées : en choisir une évite d'en créer une seconde
+qui ne diffère que d'une majuscule.
+
+## Corriger la fiche d'un jeu
+
+Une coquille dans un nom, un âge faux, un nombre de joueurs manquant : la
+fiche se corrige directement, sans passer par le fichier du catalogue.
+
+1. Depuis le tableau de bord, **Rechercher un jeu**, puis ouvrir le jeu.
+2. Dans l'encadré **Modifier la fiche**, corriger ce qui doit l'être. Pour
+   **retirer** une information fausse, vider sa case.
+3. Presser **Enregistrer la fiche**. Le message « Fiche enregistrée. »
+   confirme ; « Rien n'a changé » veut dire que la fiche était déjà ainsi.
+
+```mermaid
+flowchart LR
+    A[Rechercher un jeu] --> B[Modifier la fiche]
+    B --> C[Enregistrer la fiche]
+    C --> D{Le nom, l'âge, les joueurs<br/>ou la durée ont changé ?}
+    D -- oui --> E[Réimprimer les étiquettes de ce jeu]
+    D -- non --> F[Rien d'autre à faire]
+```
+
+Ce qu'il faut savoir :
+
+- **Le nom peut changer, les étiquettes restent bonnes.** Le QR code de
+  chaque boîte et les statistiques restent rattachés au jeu, quel que soit son
+  nouveau nom.
+- **Les nombres de joueurs vont par deux** : indiquer le minimum et le
+  maximum, le même nombre pour un jeu qui se joue à un nombre fixe de
+  joueurs, ou vider les deux cases.
+- **Fiche BoardGameGeek** : coller le numéro de la fiche du jeu sur
+  boardgamegeek.com, ou simplement l'adresse de sa page. La fiche affiche
+  alors un lien **Voir sur BoardGameGeek**, qui ouvre la page dans un nouvel
+  onglet : c'est l'occasion de vérifier que c'est le bon jeu. Ce lien
+  n'apparaît que dans l'administration, jamais sur la fiche publique. Vider
+  la case retire le lien.
+- **Quand l'étiquette change.** Si la correction touche à ce qui est imprimé
+  sur l'étiquette — le nom, l'âge, le nombre de joueurs ou la durée —, la
+  fiche le signale aussitôt : l'étiquette déjà collée sur les boîtes n'est
+  plus à jour. Le bouton **Réimprimer les étiquettes de ce jeu** produit, en
+  un geste, la planche de toutes ses boîtes, au format de 8 lignes sur 2
+  colonnes. Pour une autre mise en page, passer par l'écran « Étiquettes ».
+  Ce rappel n'apparaît qu'une fois, juste après l'enregistrement : LudoteX ne
+  sait pas ce qui a déjà été imprimé.
+- **Lettres de classement.** Quand un jeu en porte, la fiche les affiche dans
+  l'encadré **Lettres de classement**, avec leur sens. On ne peut pas les
+  taper ; on peut seulement les retirer, les trois ensemble, avec le bouton
+  **Effacer les trois lettres**.
+- **Corriger à l'écran, puis réimporter un ancien fichier** défait la
+  correction : voir « Importer / exporter le catalogue » plus haut.
+
+### Si ça ne marche pas
+
+- **« La fiche n'est pas enregistrée »** : une case au moins est refusée ;
+  son message est écrit juste dessous, et tout ce que vous aviez tapé est
+  conservé. Corriger cette case et presser de nouveau **Enregistrer la
+  fiche**.
+- **« n'est pas un nombre »** : un âge, une durée, un nombre de joueurs ou une
+  année ne prennent que des chiffres (« 10 », pas « 10 ans »).
+- **« Indiquez aussi le maximum »** (ou le minimum) : une seule des deux
+  cases de joueurs est remplie. Remplir l'autre, ou vider les deux.
+- **Une année refusée** : l'année d'édition va de 1900 à 2099.
+- **« Collez le numéro de la fiche… »** : le texte collé dans **Fiche
+  BoardGameGeek** n'est ni un numéro, ni l'adresse d'une page de jeu sur
+  boardgamegeek.com. Copier l'adresse depuis la barre du navigateur, sur la
+  page du jeu.
+- **Le lien Voir sur BoardGameGeek mène au mauvais jeu** : le numéro est
+  faux. Coller la bonne adresse et enregistrer.
+- **Le rappel d'étiquette n'est pas apparu** : la correction ne change rien à
+  ce qui est imprimé (un éditeur, un descriptif…). Les étiquettes collées
+  restent justes.
+- **La correction a disparu** : un fichier de catalogue plus ancien a été
+  importé depuis. Le message de cet import l'a signalé ; refaire la
+  correction, puis exporter le catalogue pour repartir d'un fichier à jour.
 
 ## Étiquettes QR
 
 - **Réimprimer une étiquette abîmée** : depuis la fiche admin d'un jeu,
   chaque exemplaire propose son étiquette individuelle (image PNG), prête à
   réimprimer, rigoureusement identique à l'originale.
+- **Réimprimer après une correction** : quand une correction de la fiche
+  change l'étiquette, la fiche propose **Réimprimer les étiquettes de ce
+  jeu** (voir « Corriger la fiche d'un jeu »).
 - **Imprimer des étiquettes en lot** : depuis « Étiquettes », cocher les
   jeux voulus (avec un filtre par catégorie et un bouton tout/aucun),
   régler la mise en page (marges, nombre de lignes et de colonnes), puis
@@ -214,7 +312,8 @@ d'Or), la deuxième pour la façon de jouer, la troisième pour le matériel. El
 seront remplies par la classification automatique, qui n'est pas encore en
 service : **aujourd'hui, aucune étiquette ne porte de lettres**, et c'est
 normal. Elles ne s'impriment que lorsque les trois sont connues — jamais une
-ou deux seules.
+ou deux seules. Des lettres fausses se retirent depuis la fiche du jeu,
+bouton **Effacer les trois lettres**.
 
 Le code de classement s'imprime à sa taille habituelle ; quand il est trop
 long pour sa case, il s'imprime un peu plus petit, jamais coupé.
@@ -236,9 +335,10 @@ long pour sa case, il s'imprime un peu plus petit, jamais coupé.
   s'est réduit pour tenir dans sa case. Choisir la forme **Dense**, plus
   courte, puis **Enregistrer ce réglage** et réimprimer.
 - **La case du code de classement est vide.** La fiche du jeu n'indique ni
-  âge, ni nombre de joueurs, ni durée. Compléter ces colonnes dans le
-  fichier du catalogue puis le réimporter, ou choisir la forme **Dense**, qui
-  imprime alors « ?-?-?-? ».
+  âge, ni nombre de joueurs, ni durée. Les compléter sur la fiche du jeu
+  (voir « Corriger la fiche d'un jeu ») ; pour beaucoup de jeux d'un coup,
+  dans le fichier du catalogue puis le réimporter. Ou choisir la forme
+  **Dense**, qui imprime alors « ?-?-?-? ».
 - **Les lettres de classement n'apparaissent pas.** C'est normal : la
   classification automatique qui les remplira n'est pas encore en service.
   Taper des lettres dans la colonne **Lettres classement** du catalogue n'y

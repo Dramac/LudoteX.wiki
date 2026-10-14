@@ -9,6 +9,14 @@ génère aussitôt un identifiant et permet d'imprimer son étiquette. Si
 plusieurs jeux manquent d'un coup, il est plus rapide de préparer un
 fichier CSV et de l'importer en une fois depuis « Données & sauvegarde ».
 
+## Une fiche de jeu contient une erreur
+
+Un administrateur la corrige directement : tableau de bord → **Rechercher un
+jeu** → ouvrir le jeu → **Modifier la fiche** → **Enregistrer la fiche**. Les
+QR codes déjà collés restent valables, même si le nom change. Si la
+correction touche à ce qui est imprimé, la fiche propose de réimprimer les
+étiquettes. Détail dans le [Guide administrateur](Guide-Admin).
+
 ## Le QR code ne scanne pas
 
 Quelques pistes, dans l'ordre :

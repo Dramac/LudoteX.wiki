@@ -55,9 +55,12 @@ flowchart TD
    `/admin/donnees` (« Données & sauvegarde »). L'import n'accepte que le
    CSV : un classeur Excel s'enregistre d'abord au format CSV. ⚠️ Pour un
    jeu déjà connu, une colonne **laissée vide dans le fichier vide aussi la
-   fiche** (sauf les colonnes de rangement, qui sont préservées). Réimportez
-   un fichier complet plutôt qu'un fichier partiel. Voir
-   [Guide administrateur](Guide-Admin).
+   fiche** (sauf les colonnes de rangement, de lettres de classement et de
+   fiche BoardGameGeek, qui sont préservées). Réimportez un fichier complet
+   plutôt qu'un fichier partiel. Si des fiches ont été corrigées à l'écran
+   depuis, partez d'un **export récent** du catalogue : un fichier plus
+   ancien défait ces corrections (le message de fin d'import le signale).
+   Voir [Guide administrateur](Guide-Admin).
 2. **Imprimer les étiquettes** des jeux nouvellement ajoutés, depuis
    `/admin/etiquettes`. ⚠️ Le QR contient l'adresse du site : n'imprimer la
    série définitive qu'une fois cette adresse figée. Et **noter cette adresse
