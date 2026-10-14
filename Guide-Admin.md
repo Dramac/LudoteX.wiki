@@ -205,6 +205,10 @@ Ce qu'il faut savoir :
   onglet : c'est l'occasion de vérifier que c'est le bon jeu. Ce lien
   n'apparaît que dans l'administration, jamais sur la fiche publique. Vider
   la case retire le lien.
+- **Retrouver les jeux qui n'ont pas encore de fiche BoardGameGeek** : sur
+  l'écran **Rechercher un jeu**, cocher **Seulement les jeux sans fiche
+  BoardGameGeek**, puis **Rechercher**. Le compte au-dessus de la liste dit
+  combien il en reste ; la case se combine avec un début de nom.
 - **Quand l'étiquette change.** Si la correction touche à ce qui est imprimé
   sur l'étiquette — le nom, l'âge, le nombre de joueurs ou la durée —, la
   fiche le signale aussitôt : l'étiquette déjà collée sur les boîtes n'est
