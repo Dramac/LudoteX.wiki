@@ -270,7 +270,9 @@ fonctionne comme d'habitude.
    petite image de la boîte chez BoardGameGeek : de quoi repérer d'un coup
    d'œil un jeu relié à la mauvaise fiche. Quand vous collez un
    numéro de fiche **nouveau** puis enregistrez, la récupération se fait
-   toute seule, dans la foulée.
+   toute seule, dans la foulée, et les cases vides se remplissent avec les
+   valeurs de BoardGameGeek, marquées « repris de BGG » : relire, puis
+   enregistrer de nouveau.
 2. Lire les lignes **BGG :** sous les cases **Joueurs minimum**, **Joueurs
    maximum**, **Durée (minutes)**, **Âge minimum** et **Auteur**. Chacune dit
    si la valeur de BoardGameGeek est **identique** à la vôtre, **différente**,
@@ -386,30 +388,45 @@ ressemblent ; c'est **vous** qui reconnaissez le bon, la boîte en main.
    souvent le plus rapide pour reconnaître le bon jeu. Pour vérifier de plus
    près, presser **Ouvrir sur BoardGameGeek** : la page s'ouvre dans un
    nouvel onglet.
-4. Presser **C'est ce jeu** sous le bon. Le jeu est relié, et la fiche du jeu
-   **suivant** s'ouvre aussitôt, avec un message « … est relié à
-   BoardGameGeek » et un lien **Revenir à « … »** vers celui que vous venez de
-   traiter.
-5. Si BoardGameGeek ne trouve rien sous notre nom, remplacer le nom dans la
+4. Presser **C'est ce jeu** sous le bon. Le jeu est relié, et la page
+   descend à l'encadré **Modifier la fiche** du **même** jeu. Les cases qui
+   étaient vides sont remplies avec les valeurs de BoardGameGeek, marquées
+   « repris de BGG » ; les cases déjà remplies gardent votre valeur, avec
+   celle de BoardGameGeek écrite dessous. **Rien n'est encore enregistré** :
+   ce sont des suggestions.
+5. Garder les valeurs proposées, ou les corriger d'après la boîte et votre
+   expérience. Pour prendre toutes les valeurs de BoardGameGeek, y compris
+   dans les cases déjà remplies, presser **Reprendre les valeurs BGG**.
+6. Presser **Enregistrer et passer au jeu suivant** : la fiche est
+   enregistrée, et le jeu suivant s'ouvre, avec un message « La fiche « … »
+   est enregistrée » et un lien **Revenir à « … »**. Pour enregistrer sans
+   changer de jeu, presser **Enregistrer la fiche**.
+7. Si BoardGameGeek ne trouve rien sous notre nom, remplacer le nom dans la
    case **Chercher un autre nom** — par le nom anglais, ou celui du pays
    d'origine — puis presser de nouveau **Chercher sur BGG**.
-6. Si le jeu n'existe vraiment pas sur BoardGameGeek, presser **Ce jeu n'est
-   pas sur BGG**. Il sort de la liste des jeux à relier, et le suivant
-   s'ouvre.
-7. Pour sauter un jeu sans rien décider (pas de boîte sous la main, doute),
-   presser **Passer au jeu suivant**.
+8. Si le jeu n'existe vraiment pas sur BoardGameGeek, presser **Ce jeu n'est
+   pas sur BGG**. Il sort de la liste des jeux à relier, et vous restez sur
+   sa fiche : la remplir à la main si besoin, puis presser **Enregistrer et
+   passer au jeu suivant**.
+9. Pour sauter un jeu sans rien décider (pas de boîte sous la main, doute),
+   presser **Passer au jeu suivant**. Sur un jeu déjà relié ou marqué, ce
+   lien s'appelle **Passer au jeu suivant sans enregistrer**, sous le
+   formulaire.
 
 ```mermaid
 flowchart TD
     A[Relier les jeux un par un] --> B[Chercher sur BGG]
     B --> C{Le bon jeu est proposé ?}
     C -- oui --> D[C'est ce jeu]
+    D --> R[Relire les cases « repris de BGG », corriger au besoin]
     C -- non --> E{Essayer un autre nom ?}
     E -- oui --> F[Chercher un autre nom] --> B
     E -- non --> G[Ce jeu n'est pas sur BGG]
+    G --> M[Remplir la fiche à la main si besoin]
+    R --> S[Enregistrer et passer au jeu suivant]
+    M --> S
     C -- je ne sais pas --> H[Passer au jeu suivant]
-    D --> I[Le jeu suivant s'ouvre]
-    G --> I
+    S --> I[Le jeu suivant s'ouvre]
     H --> I
     I --> B
 ```
@@ -428,9 +445,13 @@ Ce qu'il faut savoir :
   exemple), le bouton **Chercher sur BGG** n'existe pas. **Ce jeu n'est pas
   sur BGG** et **Passer au jeu suivant** fonctionnent quand même ; pour
   relier un jeu, coller son numéro dans la case **Fiche BoardGameGeek**.
-- **Le dernier jeu** : la fiche dit « C'est le dernier jeu à relier. »
-  Après votre décision, l'écran **Rechercher un jeu** s'ouvre et dit « Il ne
-  reste plus aucun jeu à relier. »
+- **Le dernier jeu** : la fiche dit « C'est le dernier jeu à relier. », et
+  le bouton s'appelle **Enregistrer et revenir à la liste**. L'écran
+  **Rechercher un jeu** s'ouvre alors et dit « Il ne reste plus aucun jeu à
+  relier. »
+- **Une étiquette à réimprimer** : si l'enregistrement change ce qui est
+  imprimé sur l'étiquette, vous restez sur la fiche pour la réimprimer ;
+  presser ensuite de nouveau **Enregistrer et passer au jeu suivant**.
 - **Retrouver les jeux marqués « pas sur BGG »** : sur l'écran **Rechercher
   un jeu**, cocher **Seulement les jeux sans fiche BoardGameGeek**, puis
   **Rechercher** ; sous le compte, le lien **voir les jeux marqués « pas sur
@@ -446,14 +467,17 @@ Ce qu'il faut savoir :
 - **Le bon jeu n'est pas dans la liste proposée** : seuls les cinq plus
   proches s'affichent. Chercher un nom plus précis (avec le sous-titre, ou le
   nom anglais exact relevé sur la boîte).
-- **Mauvais jeu choisi avec « C'est ce jeu »** : presser **Revenir à « … »**
-  dans le message, puis, dans l'encadré **Modifier la fiche**, corriger le
-  numéro de la case **Fiche BoardGameGeek** (ou la vider pour délier le jeu)
-  et presser **Enregistrer la fiche**. Un jeu délié revient dans la liste des
+- **Mauvais jeu choisi avec « C'est ce jeu »** : vous êtes encore sur sa
+  fiche (sinon, presser **Revenir à « … »** dans le message du jeu
+  suivant). Dans l'encadré **Modifier la fiche**, corriger le numéro de la
+  case **Fiche BoardGameGeek** (ou la vider pour délier le jeu) et presser
+  **Enregistrer la fiche**. Les valeurs proposées par le mauvais jeu n'ont
+  pas été enregistrées ; celles du bon jeu se proposent à leur tour. Un jeu délié revient dans la liste des
   jeux à relier.
-- **Jeu marqué « pas sur BGG » par erreur** : presser **Revenir à « … »** dans
-  le message (ou le retrouver par **voir les jeux marqués « pas sur BGG »**),
-  puis **Annuler : ce jeu est peut-être sur BGG**. Il revient dans la liste ;
+- **Jeu marqué « pas sur BGG » par erreur** : vous êtes encore sur sa fiche
+  (sinon, presser **Revenir à « … »** dans le message, ou le retrouver par
+  **voir les jeux marqués « pas sur BGG »**) ; presser **Annuler : ce jeu
+  est peut-être sur BGG**. Il revient dans la liste ;
   on peut chercher tout de suite.
 - **« BoardGameGeek demande d'attendre »** : BoardGameGeek limite le nombre
   de demandes. Rien n'est perdu : attendre quelques minutes, puis presser de
