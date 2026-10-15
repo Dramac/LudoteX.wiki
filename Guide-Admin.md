@@ -261,11 +261,24 @@ Ce qu'il faut savoir :
 Quand le site a reçu une clé d'accès à BoardGameGeek (c'est la personne qui
 administre le serveur qui la pose), la fiche d'un jeu relié à BoardGameGeek
 peut afficher, sous les cases, ce que BoardGameGeek en dit : « BGG : 3 ». Sans
-cette clé, les boutons ci-dessous n'existent pas, et le reste de la fiche
-fonctionne comme d'habitude.
+cette clé, le bouton **Interroger BoardGameGeek** n'existe pas, et le reste
+de la fiche fonctionne comme d'habitude.
 
-1. Dans l'encadré **Modifier la fiche**, presser **Récupérer les données
-   BGG**. Le message « Données BGG récupérées » confirme, et la date de la
+Deux boutons, deux gestes à ne pas confondre :
+
+- **Interroger BoardGameGeek** va chercher les valeurs **chez
+  BoardGameGeek** et met à jour les lignes « BGG : » sous les cases. Vos
+  valeurs ne changent pas ; seules les cases vides reçoivent une
+  proposition, marquée « repris de BGG ».
+- **Copier les valeurs BGG dans les cases** met les valeurs de
+  BoardGameGeek **dans vos cases**, y compris celles déjà remplies. Rien
+  n'est enregistré avant **Enregistrer la fiche**.
+
+Les deux rechargent la fiche : enregistrer d'abord ce que vous venez de
+taper.
+
+1. Dans l'encadré **Modifier la fiche**, presser **Interroger
+   BoardGameGeek**. Le message « Données BGG récupérées » confirme, et la date de la
    copie s'affiche (« Données BGG du 14/10/2026 »), avec en dessous la
    petite image de la boîte chez BoardGameGeek : de quoi repérer d'un coup
    d'œil un jeu relié à la mauvaise fiche. Quand vous collez un
@@ -279,16 +292,16 @@ fonctionne comme d'habitude.
    ou si votre case est vide. Pour une durée, BoardGameGeek donne souvent une
    fourchette (« BGG : 30 à 45 ») : c'est la plus petite valeur qui se compare
    à la vôtre.
-3. Pour reprendre ces valeurs, presser **Reprendre les valeurs BGG**. Le
-   formulaire se remplit avec les valeurs de BoardGameGeek, marquées
+3. Pour reprendre ces valeurs, presser **Copier les valeurs BGG dans les
+   cases**. Le formulaire se remplit avec les valeurs de BoardGameGeek, marquées
    « repris de BGG » — **rien n'est encore enregistré**. Relire, corriger au
    besoin, puis presser **Enregistrer la fiche**.
 
 ```mermaid
 flowchart LR
-    A[Récupérer les données BGG] --> B[Lire les lignes « BGG : »]
+    A[Interroger BoardGameGeek] --> B[Lire les lignes « BGG : »]
     B --> C{Reprendre ?}
-    C -- oui --> D[Reprendre les valeurs BGG]
+    C -- oui --> D[Copier les valeurs BGG dans les cases]
     D --> E[Relire]
     E --> F[Enregistrer la fiche]
     C -- non --> G[Rien à faire]
@@ -324,7 +337,7 @@ Ce qu'il faut savoir :
 
 ### Si ça ne marche pas
 
-- **Les boutons « Récupérer les données BGG » n'apparaissent pas** : soit le
+- **Le bouton « Interroger BoardGameGeek » n'apparaît pas** : soit le
   jeu n'a pas de numéro dans **Fiche BoardGameGeek** (le coller, puis
   enregistrer), soit le site n'a pas de clé d'accès à BoardGameGeek. Dans ce
   second cas, demander à la personne qui administre le serveur.
@@ -349,15 +362,15 @@ Ce qu'il faut savoir :
   fiche**.
 - **« Fiche enregistrée. » suivi d'un message sur BoardGameGeek** : vos
   corrections **sont** enregistrées ; seule la copie des données BGG n'a pas
-  pu être faite. Presser **Récupérer les données BGG** plus tard.
+  pu être faite. Presser **Interroger BoardGameGeek** plus tard.
 - **« La fiche n'est pas enregistrée » après avoir repris les valeurs BGG** :
   une valeur de BoardGameGeek ne convient pas telle quelle (par exemple un
   nombre maximum de joueurs que BoardGameGeek ne donne pas). Le message est
   sous la case concernée : la compléter, puis enregistrer de nouveau.
 - **L'image de la boîte ne s'affiche pas** :
   - *Aucun cadre, rien à la place de l'image* : soit les données de ce jeu
-    ont été récupérées avant l'arrivée des images — presser **Récupérer les
-    données BGG** sur la fiche, ou **Récupérer les données BGG manquantes**
+    ont été récupérées avant l'arrivée des images — presser **Interroger
+    BoardGameGeek** sur la fiche, ou **Récupérer les données BGG manquantes**
     sur l'écran **Jeux** —, soit BoardGameGeek n'a pas d'image pour ce jeu.
   - *Un cadre vide avec « Boîte de … », sur **toutes** les fiches* : le
     serveur n'a pas encore reçu la configuration qui autorise ces images.
@@ -396,7 +409,8 @@ ressemblent ; c'est **vous** qui reconnaissez le bon, la boîte en main.
    ce sont des suggestions.
 5. Garder les valeurs proposées, ou les corriger d'après la boîte et votre
    expérience. Pour prendre toutes les valeurs de BoardGameGeek, y compris
-   dans les cases déjà remplies, presser **Reprendre les valeurs BGG**.
+   dans les cases déjà remplies, presser **Copier les valeurs BGG dans les
+   cases**.
 6. Presser **Enregistrer et passer au jeu suivant** : la fiche est
    enregistrée, et le jeu suivant s'ouvre, avec un message « La fiche « … »
    est enregistrée » et un lien **Revenir à « … »**. Pour enregistrer sans
