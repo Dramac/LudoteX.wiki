@@ -245,6 +245,12 @@ Ce qu'il faut savoir :
   BoardGameGeek**, puis **Rechercher**. Le compte au-dessus de la liste dit
   combien il en reste ; la case se combine avec un début de nom. Les jeux
   marqués « pas sur BGG » n'y figurent pas.
+- **Retrouver les jeux d'une ou plusieurs catégories** : sur l'écran
+  **Rechercher un jeu**, ouvrir **Catégories**, cocher une ou plusieurs
+  cases, puis **Rechercher**. Comme au catalogue, la liste ne garde que les
+  jeux qui portent **toutes** les catégories cochées. Les cases se combinent
+  avec un début de nom et avec **Seulement les jeux sans fiche
+  BoardGameGeek**. Si la liste annonce « 0 jeu », décocher une catégorie.
 - **Quand l'étiquette change.** Si la correction touche à ce qui est imprimé
   sur l'étiquette — le nom, l'âge, le nombre de joueurs ou la durée —, la
   fiche le signale aussitôt : l'étiquette déjà collée sur les boîtes n'est
