@@ -73,13 +73,22 @@ D'autres champs acceptent du texte libre, mais pour une autre raison :
 ### L'image d'une boîte, en administration
 
 La fiche d'un jeu relié à BoardGameGeek montre, dans l'administration
-seulement, la petite image de sa boîte. Le site n'en garde que l'adresse,
-jamais l'image : c'est le **navigateur** de la personne du bureau qui la
-demande à BoardGameGeek en ouvrant la fiche. BoardGameGeek voit alors passer
+seulement, la petite image de sa boîte. C'est le **serveur du site** qui la
+copie chez BoardGameGeek, quand le bureau le demande, et qui la garde : en
+ouvrant la fiche, le navigateur de la personne du bureau la demande au site,
+pas à BoardGameGeek. Seul le serveur parle à BoardGameGeek.
+
+Une exception : **« Chercher sur BGG »** montre l'image de chaque jeu proposé,
+avant qu'il soit relié. Celle-là, c'est le **navigateur** de la personne du
+bureau qui la demande à BoardGameGeek. BoardGameGeek voit alors passer
 l'adresse internet de cet ordinateur, comme pour toute page web visitée —
-mais pas l'adresse de la page du site, ni rien de ce qu'elle contient. Aucun
-visiteur des pages publiques ni aucun bénévole sur le scanner n'est concerné :
-aucune image tierce n'y est chargée.
+mais pas l'adresse de la page du site, ni rien de ce qu'elle contient.
+
+Aucun visiteur des pages publiques ni aucun bénévole sur le scanner n'est
+concerné : aucune image de boîte n'y est montrée, et aucune image tierce n'y
+est chargée. Une image de BoardGameGeek montre presque toujours une boîte ;
+il arrive qu'elle montre des joueurs autour d'une table. Elle reste alors
+réservée à l'administration.
 
 ## Le carnet de maintenance : décrire la boîte
 

@@ -114,7 +114,9 @@ Depuis « Données & sauvegarde » :
 
 > La sauvegarde contient les **données**, pas les images : après une
 > restauration, **le logo est à redéposer** depuis « Identité ». Voir
-> « L'identité de l'association » plus bas.
+> « L'identité de l'association » plus bas. Les images des boîtes, elles, se
+> recopient depuis BoardGameGeek : écran **Jeux**, **Récupérer les données
+> BGG manquantes**.
 
 ### Récupérer une archive du serveur
 
@@ -319,8 +321,8 @@ taper.
 1. Dans l'encadré **Modifier la fiche**, presser **Interroger
    BoardGameGeek**. Le message « Données BGG récupérées » confirme, et la date de la
    copie s'affiche (« Données BGG du 14/10/2026 »), avec en dessous la
-   petite image de la boîte chez BoardGameGeek : de quoi repérer d'un coup
-   d'œil un jeu relié à la mauvaise fiche. Quand vous collez un
+   petite image de la boîte, copiée sur le site depuis BoardGameGeek : de
+   quoi repérer d'un coup d'œil un jeu relié à la mauvaise fiche. Quand vous collez un
    numéro de fiche **nouveau** puis enregistrez, la récupération se fait
    toute seule, dans la foulée, et les cases vides se remplissent avec les
    valeurs de BoardGameGeek, marquées « repris de BGG » : relire, puis
@@ -358,21 +360,22 @@ Ce qu'il faut savoir :
 - **Ouvrir une fiche ne contacte jamais BoardGameGeek.** Ce qui s'affiche
   est la copie gardée lors de la dernière récupération ; si BoardGameGeek
   est en panne, la fiche s'ouvre et s'enregistre comme d'habitude.
-- **L'image de la boîte vient directement de BoardGameGeek.** C'est votre
-  navigateur qui la demande à BoardGameGeek en ouvrant la fiche : le site
-  n'en garde aucune copie, seulement son adresse. Elle n'apparaît que dans
-  l'administration, jamais sur les pages publiques. Si elle ne vient pas
-  (réseau lent, image retirée), un cadre vide reste à sa place, avec le
-  texte « Boîte de … » : rien d'autre n'est gêné.
+- **L'image de la boîte est une copie gardée par le site.** Le site la copie
+  depuis BoardGameGeek quand vous pressez **Interroger BoardGameGeek** ou
+  **C'est ce jeu**, et quand vous pressez **Récupérer les données BGG
+  manquantes** sur l'écran **Jeux**. Ouvrir la fiche ne contacte donc pas
+  BoardGameGeek. Elle n'apparaît que dans l'administration, jamais sur les
+  pages publiques. Tant qu'elle n'est pas copiée, la fiche le dit en une
+  phrase, sous la date des données.
 - **Récupérer les jeux déjà reliés d'un coup** : sur l'écran **Jeux**
   (« Rechercher un jeu »), l'encadré **Données BoardGameGeek** dit combien de
   fiches n'ont pas encore de données BGG, « ou pas encore l'image de la
-  boîte » : les jeux récupérés avant l'arrivée des images sont repris pour
-  la chercher. Presser **Récupérer les données BGG
-  manquantes** : chaque pression en traite une centaine, en une demi-minute
-  environ, puis dit « … récupérées, … restantes ». Presser de nouveau jusqu'à
-  ce qu'il n'en reste plus. Si l'opération est interrompue, une nouvelle
-  pression reprend là où elle s'était arrêtée.
+  boîte ». Presser **Récupérer les données BGG manquantes** : chaque pression
+  récupère d'abord les données qui manquent, puis copie les images, une
+  centaine à la fois, en une demi-minute environ, et dit « … fiches
+  récupérées, … images de boîte copiées, … restantes ». Presser de nouveau
+  jusqu'à ce qu'il n'en reste plus. Si l'opération est interrompue, une
+  nouvelle pression reprend là où elle s'était arrêtée.
 
 ### Si ça ne marche pas
 
@@ -406,19 +409,37 @@ Ce qu'il faut savoir :
   une valeur de BoardGameGeek ne convient pas telle quelle (par exemple un
   nombre maximum de joueurs que BoardGameGeek ne donne pas). Le message est
   sous la case concernée : la compléter, puis enregistrer de nouveau.
-- **L'image de la boîte ne s'affiche pas** :
-  - *Aucun cadre, rien à la place de l'image* : soit les données de ce jeu
-    ont été récupérées avant l'arrivée des images — presser **Interroger
-    BoardGameGeek** sur la fiche, ou **Récupérer les données BGG manquantes**
-    sur l'écran **Jeux** —, soit BoardGameGeek n'a pas d'image pour ce jeu.
-  - *Un cadre vide avec « Boîte de … », sur **toutes** les fiches* : le
-    serveur n'a pas encore reçu la configuration qui autorise ces images.
-    Rien n'est cassé, tout le reste fonctionne. Prévenir la personne qui
-    administre le serveur : c'est un réglage à poser de son côté, une fois.
-  - *Un cadre vide sur une seule fiche, ou de temps en temps* : connexion
-    lente (wifi de salle), ou image retirée chez BoardGameGeek. Recharger la
-    page plus tard ; **Ouvrir … sur BoardGameGeek** montre la boîte en
-    attendant.
+- **L'image de la boîte ne s'affiche pas** sur la fiche d'un jeu relié :
+  - *« L'image de la boîte n'est pas encore copiée sur ce site »* : presser
+    **Interroger BoardGameGeek** sur la fiche, ou **Récupérer les données
+    BGG manquantes** sur l'écran **Jeux**.
+  - *Ni image, ni phrase* : BoardGameGeek n'a pas d'image pour ce jeu, ou
+    son image n'a pas pu être copiée (voir le message suivant). **Interroger
+    BoardGameGeek** réessaie ; **Ouvrir … sur BoardGameGeek** montre la boîte
+    en attendant.
+- **« … images n'ont pas pu être copiées (absente de BoardGameGeek, ou
+  fichier refusé) »** : ces jeux s'affichent sans image, et la copie n'est
+  plus retentée à chaque pression. Rien d'autre n'est gêné. Pour un jeu
+  précis, **Interroger BoardGameGeek** sur sa fiche réessaie.
+- **« Les images de BoardGameGeek ne répondent pas pour le moment »**, ou
+  **« Le site d'images de BoardGameGeek demande d'attendre »** : les données
+  et les images déjà copiées sont gardées. Presser de nouveau plus tard.
+- **« Le site d'images de BoardGameGeek refuse les demandes venant de ce
+  serveur »** : réessayer plus tard ; si cela dure, prévenir la personne qui
+  administre le serveur.
+- **« Les images n'ont pas pu être enregistrées sur le serveur »** : le
+  serveur manque de place, ou son dossier est protégé. Prévenir la personne
+  qui administre le serveur ; les jeux s'affichent sans image en attendant.
+- **Les images des jeux proposés par « Chercher sur BGG » ne s'affichent
+  pas** (un cadre vide avec « Boîte de … ») : celles-là viennent directement
+  de BoardGameGeek, avant que le jeu soit relié.
+  - *Sur **tous** les jeux proposés* : le serveur n'a pas encore reçu la
+    configuration qui autorise ces images. Rien n'est cassé, tout le reste
+    fonctionne. Prévenir la personne qui administre le serveur : c'est un
+    réglage à poser de son côté, une fois.
+  - *Sur un seul, ou de temps en temps* : connexion lente (wifi de salle),
+    ou image retirée chez BoardGameGeek. **Ouvrir … sur BoardGameGeek**
+    montre la boîte.
 
 ## Relier les jeux un par un
 
@@ -543,7 +564,8 @@ Ce qu'il faut savoir :
   site qui ne répond pas, réponse illisible) : mêmes réponses que dans
   « Comparer une fiche avec BoardGameGeek », plus haut. Rien n'a été modifié.
 - **Les images des boîtes ne s'affichent pas** (un cadre vide avec « Boîte de
-  … ») : voir « L'image de la boîte ne s'affiche pas », plus haut. Le nom,
+  … ») : voir « Les images des jeux proposés par « Chercher sur BGG » ne
+  s'affichent pas », plus haut. Le nom,
   l'année et les nombres suffisent à choisir ; **Ouvrir sur BoardGameGeek**
   montre la boîte.
 - **« Ce jeu est relié à une fiche BoardGameGeek : il ne peut pas être marqué
