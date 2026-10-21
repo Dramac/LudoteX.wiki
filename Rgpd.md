@@ -70,13 +70,16 @@ D'autres champs acceptent du texte libre, mais pour une autre raison :
   nulle part — ni en base, ni dans le journal d'activité, ni dans l'adresse
   de la page. La consigne sous la case demande de n'y taper qu'un nom de jeu.
 
-### L'image d'une boîte, en administration
+### L'image d'une boîte
 
-La fiche d'un jeu relié à BoardGameGeek montre, dans l'administration
-seulement, la petite image de sa boîte. C'est le **serveur du site** qui la
-copie chez BoardGameGeek, quand le bureau le demande, et qui la garde : en
-ouvrant la fiche, le navigateur de la personne du bureau la demande au site,
-pas à BoardGameGeek. Seul le serveur parle à BoardGameGeek.
+La fiche d'un jeu relié à BoardGameGeek montre, dans l'administration, la
+petite image de sa boîte ; et sur la fiche publique aussi, si le bureau a
+coché **Afficher l'image de la boîte sur les fiches publiques** (décochée au
+départ). C'est le **serveur du site** qui la copie chez BoardGameGeek, quand
+le bureau récupère les données, et qui la garde : en ouvrant une fiche, le
+navigateur du visiteur, du bénévole ou de la personne du bureau la demande
+au site, pas à BoardGameGeek. **Aucun visiteur ne se connecte à
+BoardGameGeek en ouvrant une fiche** ; seul le serveur parle à BoardGameGeek.
 
 Une exception : **« Chercher sur BGG »** montre l'image de chaque jeu proposé,
 avant qu'il soit relié. Celle-là, c'est le **navigateur** de la personne du
@@ -84,11 +87,12 @@ bureau qui la demande à BoardGameGeek. BoardGameGeek voit alors passer
 l'adresse internet de cet ordinateur, comme pour toute page web visitée —
 mais pas l'adresse de la page du site, ni rien de ce qu'elle contient.
 
-Aucun visiteur des pages publiques ni aucun bénévole sur le scanner n'est
-concerné : aucune image de boîte n'y est montrée, et aucune image tierce n'y
-est chargée. Une image de BoardGameGeek montre presque toujours une boîte ;
-il arrive qu'elle montre des joueurs autour d'une table. Elle reste alors
-réservée à l'administration.
+Aucun visiteur des pages publiques ni aucun bénévole n'est concerné par
+cette exception : aucune image venue d'un autre site n'est chargée sur les
+pages publiques. Une image de BoardGameGeek montre presque toujours une
+boîte ; il arrive, rarement, qu'elle montre des joueurs autour d'une table.
+Si cela gêne, le bureau décoche la case : plus aucune image n'est montrée au
+public, et elles restent visibles dans l'administration seulement.
 
 ## Le carnet de maintenance : décrire la boîte
 

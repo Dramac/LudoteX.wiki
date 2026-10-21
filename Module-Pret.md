@@ -57,6 +57,12 @@ Ambiance »), qui ouvre le catalogue filtré sur cette catégorie. Quand le jeu
 est tout sorti, la phrase devient **Voir les jeux disponibles** et les liens
 ne montrent que ce qu'on peut emprunter tout de suite.
 
+Si le bureau l'a choisi, la fiche montre aussi **l'image de la boîte**, avec
+la mention « Image : BoardGameGeek » en dessous, juste avant les
+caractéristiques. Pour un bénévole, elle vient **après** le bouton
+**📷 Prêter / rendre ce jeu**, qui reste à sa place habituelle. Un jeu sans
+image n'a ni cadre vide ni message.
+
 ## Le scanner (bénévoles)
 
 Sur `/scanner`, un bénévole ayant activé son accès peut utiliser l'appareil

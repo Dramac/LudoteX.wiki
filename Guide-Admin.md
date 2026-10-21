@@ -814,11 +814,11 @@ confirmant l'ancien). Le nouveau doit compter **au moins 8 caractères**.
 
 ## L'identité de l'association
 
-Depuis **Identité** (`/admin/identite`), sept réglages à poser **une fois**,
+Depuis **Identité** (`/admin/identite`), huit réglages à poser **une fois**,
 à l'installation : le nom de votre association, le texte qui la présente, votre
 adresse de contact, l'adresse du code source de l'application, votre logo, la
-couleur du site et, si vous le souhaitez, le lien BoardGameGeek sur les fiches
-publiques.
+couleur du site et, si vous le souhaitez, le lien BoardGameGeek et l'image de
+la boîte sur les fiches publiques.
 
 ### Le nom de l'association
 
@@ -1063,6 +1063,41 @@ conditions d'utilisation le demandent.
 - **La mention BoardGameGeek reste sur « À propos » après avoir décoché** :
   c'est normal si des données BGG ont déjà été récupérées. Elles ont pu
   servir à corriger vos fiches, et la source doit rester citée.
+
+### L'image de la boîte sur les fiches publiques
+
+Le site garde une copie de l'image de la boîte de chaque jeu relié à
+BoardGameGeek (voir plus haut, « L'image de la boîte est une copie gardée par
+le site »). Au départ, seule l'administration la montre. Cocher **Afficher
+l'image de la boîte sur les fiches publiques**, puis **Enregistrer** : la
+fiche publique de chaque jeu qui a une image la montre, avec la mention
+« Image : BoardGameGeek » juste en dessous. Le message « Image de la boîte
+affichée sur les fiches publiques » confirme l'enregistrement.
+
+- L'image s'affiche **après** le bouton **📷 Prêter / rendre ce jeu** des
+  bénévoles : elle ne le fait jamais descendre sur le téléphone.
+- C'est le site qui montre l'image : les visiteurs ne se connectent pas à
+  BoardGameGeek en ouvrant une fiche.
+- Les cartes du catalogue, elles, restent sans image.
+- La case est **décochée** au départ. Décochée de nouveau, l'image disparaît
+  des fiches publiques ; un visiteur qui l'avait déjà vue peut la garder en
+  mémoire sur son téléphone une journée au plus, sans pouvoir la recharger.
+
+#### Si ça ne marche pas
+
+- **La case est cochée, mais la fiche publique d'un jeu n'a pas d'image** :
+  - le jeu n'est pas relié à BoardGameGeek : remplir **Fiche
+    BoardGameGeek** sur sa fiche d'administration, ou **Chercher sur BGG** ;
+  - l'image n'est pas encore copiée sur le site : sa fiche d'administration
+    le dit (« L'image de la boîte n'est pas encore copiée sur ce site »).
+    Presser **Récupérer les données BGG manquantes** depuis l'écran
+    **Jeux** ;
+  - BoardGameGeek n'a pas d'image pour ce jeu, ou elle n'a pas pu être
+    copiée : voir « L'image de la boîte ne s'affiche pas » plus haut.
+- **Une image montre des personnes** : c'est rare, une image de
+  BoardGameGeek montre presque toujours une boîte. On ne peut pas masquer
+  une seule image ; décocher la case retire toutes les images des fiches
+  publiques. Elles restent visibles dans l'administration.
 
 ## Le nom, la date et les inscriptions de l'événement
 
