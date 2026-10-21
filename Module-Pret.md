@@ -31,7 +31,14 @@ la liste de tous les jeux, avec pour chacun :
   total (ex. « 2/3 disponibles »).
 
 Un panneau de recherche permet de filtrer par nom, catégorie, âge ou nombre
-de joueurs, et une case **« Afficher uniquement les jeux disponibles »**
+de joueurs. Les catégories se cochent dans le bloc **Catégories**, autant
+qu'on veut : la liste ne garde alors que les jeux qui portent **toutes** les
+catégories cochées (cocher « Cartes » et « Ambiance » montre les jeux de
+cartes d'ambiance, pas tous les jeux de cartes et tous les jeux d'ambiance).
+Le bloc dit combien de cases sont cochées, par exemple **Catégories (2)**.
+Après **Filtrer**, chaque catégorie cochée apparaît en pastille sous le
+panneau : toucher sa pastille la retire, sans toucher aux autres. Une case
+**« Afficher uniquement les jeux disponibles »**
 permet de ne voir que ce qu'on peut emprunter tout de suite — pratique le
 jour de l'événement, quand une bonne partie des jeux est déjà sortie.
 L'application n'enregistre aucune de ces recherches ; le serveur web, lui,
@@ -44,7 +51,11 @@ toute l'année, pas seulement pendant l'événement.
 Chaque boîte physique a sa propre fiche, à l'adresse `/jeu/<identifiant>`.
 C'est cette adresse qui est encodée dans le QR code collé sur la boîte. La
 fiche est en lecture seule pour le public : elle montre les caractéristiques
-du jeu et sa disponibilité, sans aucun bouton d'action.
+du jeu et sa disponibilité, sans aucun bouton d'action. En bas de la fiche,
+**Voir les autres jeux** propose un lien par catégorie du jeu (« Cartes ·
+Ambiance »), qui ouvre le catalogue filtré sur cette catégorie. Quand le jeu
+est tout sorti, la phrase devient **Voir les jeux disponibles** et les liens
+ne montrent que ce qu'on peut emprunter tout de suite.
 
 ## Le scanner (bénévoles)
 
@@ -335,6 +346,13 @@ erreur bloquante. Elle affiche un message explicite et propose une action
 de rattrapage en un geste (comme « Le re-prêter »).
 
 ## Si ça ne marche pas
+
+**Au catalogue : « Aucun jeu ne porte toutes ces catégories. »**
+Aucun jeu ne porte à la fois toutes les catégories cochées. Toucher **Retirer
+les catégories**, juste dessous : les autres filtres (nom, âge, joueurs,
+disponibles) sont gardés. Ou retirer une seule catégorie en touchant sa
+pastille. Si d'autres filtres sont posés, le message est « Aucun jeu ne
+correspond à ces critères. », avec le même lien.
 
 **« Cet exemplaire était déjà sorti (pochette n°… ). Rien n'a été
 modifié. »**

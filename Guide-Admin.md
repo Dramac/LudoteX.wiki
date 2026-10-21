@@ -189,12 +189,13 @@ les filets au bout de 30 jours.
 Depuis « Créer un jeu » : remplir le nom, le type (jeu ou extension), la
 catégorie, le nombre de joueurs, la durée, l'âge conseillé, l'éditeur,
 l'auteur, l'année et un descriptif. Un identifiant d'exemplaire est
-attribué automatiquement. La case **Catégorie** accepte plusieurs
-catégories, séparées par une virgule (« Cartes, Ambiance »), et propose,
-pendant la frappe, celles déjà utilisées. Une catégorie déjà connue est
-reconnue même tapée sans ses majuscules ni ses accents : « bluff » rejoint
-« Bluff », sans en créer une seconde. Même règle quand on corrige la case sur
-la fiche d'un jeu : retaper la même liste autrement écrite ne change rien.
+attribué automatiquement. Les catégories existantes sont proposées en cases
+dans le bloc **Catégories** : cocher celles du jeu, autant qu'il en faut.
+Pour une catégorie qui n'est pas dans la liste, la taper dans le champ
+**Ajouter une catégorie** ; plusieurs, séparées par une virgule (« Cartes,
+Ambiance »). Une catégorie déjà connue est reconnue même tapée sans ses
+majuscules ni ses accents : « bluff » rejoint « Bluff », sans en créer une
+seconde. Même règle quand on corrige la fiche d'un jeu.
 
 ## Corriger la fiche d'un jeu
 
@@ -221,6 +222,11 @@ Ce qu'il faut savoir :
 - **Le nom peut changer, les étiquettes restent bonnes.** Le QR code de
   chaque boîte et les statistiques restent rattachés au jeu, quel que soit son
   nouveau nom.
+- **Les catégories** : les cases de celles du jeu sont déjà cochées.
+  Décocher pour retirer, cocher pour ajouter, ou taper une nouvelle catégorie
+  dans **Ajouter une catégorie**. L'ordre des catégories du jeu, celui du
+  tableur, est gardé : les nouvelles viennent à la suite. Enregistrer sans
+  rien toucher ne change rien.
 - **Les nombres de joueurs vont par deux** : indiquer le minimum et le
   maximum, le même nombre pour un jeu qui se joue à un nombre fixe de
   joueurs, ou vider les deux cases.
@@ -259,7 +265,12 @@ Ce qu'il faut savoir :
 - **« La fiche n'est pas enregistrée »** : une case au moins est refusée ;
   son message est écrit juste dessous, et tout ce que vous aviez tapé est
   conservé. Corriger cette case et presser de nouveau **Enregistrer la
-  fiche**.
+  fiche**. Les cases de catégories cochées et le champ **Ajouter une
+  catégorie** reviennent eux aussi tels que vous les aviez laissés.
+- **« Ce texte fait … caractères : 200 au plus. »** sous **Ajouter une
+  catégorie** : le champ a reçu un texte trop long, sans doute un collage
+  par erreur. Cocher les catégories existantes ne compte pas dans cette
+  limite.
 - **« n'est pas un nombre »** : un âge, une durée, un nombre de joueurs ou une
   année ne prennent que des chiffres (« 10 », pas « 10 ans »).
 - **« Indiquez aussi le maximum »** (ou le minimum) : une seule des deux
@@ -542,7 +553,8 @@ Ce qu'il faut savoir :
   change l'étiquette, la fiche propose **Réimprimer les étiquettes de ce
   jeu** (voir « Corriger la fiche d'un jeu »).
 - **Imprimer des étiquettes en lot** : depuis « Étiquettes », cocher les
-  jeux voulus (avec un filtre par catégorie et un bouton tout/aucun),
+  jeux voulus (avec un menu **Catégorie**, qui garde les jeux portant cette
+  catégorie parmi d'autres, et un bouton tout/aucun),
   régler la mise en page (marges, nombre de lignes et de colonnes), puis
   générer un PDF prêt à imprimer sur planche A4.
 

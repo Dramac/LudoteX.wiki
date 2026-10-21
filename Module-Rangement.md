@@ -85,7 +85,10 @@ sur celle nouvellement prêtée.
 
 La page **« Ranger les jeux »** (`/admin/rangement/ranger`) liste les jeux
 du catalogue (un jeu = une ligne, ex. « Catan — 3 boîtes »), avec les mêmes
-filtres que le catalogue public (nom, catégorie, âge, joueurs). Un bandeau
+filtres que le catalogue public (nom, catégorie, âge, joueurs). La catégorie
+se choisit ici dans un menu, une seule à la fois : la liste garde les jeux
+qui la portent, parmi d'autres (« Cartes » trouve aussi les jeux « Cartes,
+Ambiance »). Un bandeau
 en tête rappelle le **contexte actif**. Par défaut, seuls les jeux pas
 encore rangés apparaissent ; un interrupteur permet d'afficher aussi ceux
 déjà rangés.
@@ -145,6 +148,12 @@ catalogue et peuvent être remplies dans le fichier avant réimport :
   qui a été tapé. Vérifier qu'il s'agit du **grand nombre** du cadre du bas de
   l'étiquette, et non du petit code de rangement à côté. Les zéros du début et
   les majuscules, eux, n'ont pas d'importance.
+- **« Cette catégorie n'existe plus (un import a pu la retirer
+  entre-temps) : rien n'a été modifié. »** : la catégorie du filtre a
+  disparu entre l'affichage de la page et le clic, le plus souvent parce
+  qu'un import l'a retirée de tous les jeux. Rien n'a été rangé, et surtout
+  pas tout le catalogue. Choisir de nouveau la catégorie dans le menu,
+  **Filtrer**, puis appliquer.
 - **Un emplacement ne s'affiche pas au retour d'un prêt** : c'est normal si
   aucune valeur n'a encore été saisie pour cette boîte — direction la page
   **Ranger les jeux** ou la fiche admin pour la compléter.
