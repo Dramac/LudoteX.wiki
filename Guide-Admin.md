@@ -67,6 +67,19 @@ Depuis « Données & sauvegarde » :
   de **Rechercher un jeu**. Si le message de fin d'import donne un lien vers
   sa fiche, celle-ci s'ouvre normalement : elle indique « Ce jeu n'a plus
   aucune boîte » et propose **Ajouter un exemplaire**.
+- **La colonne « Type jeu »** porte les catégories du jeu. Un jeu peut en
+  avoir plusieurs : séparez-les par une virgule, par exemple
+  « Cartes, Ambiance ». LudoteX reconnaît une catégorie déjà connue même
+  écrite autrement — « bluff », « BLUFF » ou « Bluff », « strategie » ou
+  « Stratégie » : c'est la même, et elle garde l'écriture qu'elle a déjà dans
+  le catalogue. Changer seulement les majuscules ou les accents d'une
+  catégorie dans le fichier ne la renomme donc pas. Une catégorie que
+  LudoteX ne connaît pas encore est **créée**, et le message de fin d'import
+  la nomme, par exemple « 1 nouvelle catégorie créée : Hasard. » : relisez
+  ce message, une faute de frappe dans le fichier y apparaît tout de suite.
+  Une catégorie que plus aucun jeu ne porte disparaît du catalogue. Pour
+  corriger une catégorie mal écrite partout, corrigez-la dans le fichier,
+  puis réimportez-le.
 - **La colonne « Fiche BoardGameGeek »** porte le numéro de la fiche du jeu
   sur BoardGameGeek (voir « Corriger la fiche d'un jeu »). On peut y mettre
   le numéro ou l'adresse de la page, ou **pas sur BGG** pour un jeu que
@@ -164,15 +177,24 @@ les filets au bout de 30 jours.
 - **« il ne ressemble pas à un catalogue »** (import) : le fichier compte
   plus de 20 000 lignes, bien plus qu'un catalogue de jeux. Rien n'a été
   importé : vérifier qu'il s'agit du bon export, puis recommencer.
+- **Le message d'import annonce des dizaines de nouvelles catégories**
+  (« … et 40 autres ») : la colonne « Type jeu » ne contient sans doute pas
+  des catégories — une colonne décalée dans le tableur, le plus souvent. Les
+  jeux sont importés quand même. Corriger le fichier, puis le réimporter :
+  les catégories créées par erreur disparaissent d'elles-mêmes, dès que plus
+  aucun jeu ne les porte.
 
 ## Créer une fiche de jeu
 
 Depuis « Créer un jeu » : remplir le nom, le type (jeu ou extension), la
 catégorie, le nombre de joueurs, la durée, l'âge conseillé, l'éditeur,
 l'auteur, l'année et un descriptif. Un identifiant d'exemplaire est
-attribué automatiquement. La case **Catégorie** propose, pendant la frappe,
-les catégories déjà utilisées : en choisir une évite d'en créer une seconde
-qui ne diffère que d'une majuscule.
+attribué automatiquement. La case **Catégorie** accepte plusieurs
+catégories, séparées par une virgule (« Cartes, Ambiance »), et propose,
+pendant la frappe, celles déjà utilisées. Une catégorie déjà connue est
+reconnue même tapée sans ses majuscules ni ses accents : « bluff » rejoint
+« Bluff », sans en créer une seconde. Même règle quand on corrige la case sur
+la fiche d'un jeu : retaper la même liste autrement écrite ne change rien.
 
 ## Corriger la fiche d'un jeu
 
