@@ -125,7 +125,7 @@ GitHub** (pas de connecteur GitHub ni de CLI `gh` dans son environnement).
   jamais par la conversation avec l'assistant.
 
 Ce même principe s'applique à ce wiki : une fois les pages rédigées dans le
-dossier `wiki/`, c'est Simon qui exécute
+dossier `wiki/`, c'est le propriétaire qui exécute
 `git add . && git commit -m "..." && git push` depuis ce dossier pour les
 publier sur GitHub.
 
