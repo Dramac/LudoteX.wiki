@@ -61,12 +61,18 @@ Depuis « Données & sauvegarde » :
   nouveau nom, et le réimport le reconnaît : il ne crée pas de second jeu. Une
   boîte ajoutée dans le fichier sous ce nouveau nom rejoint le même jeu. En
   revanche, donner à une boîte **un autre nom** dans le fichier la fait
-  changer de jeu, comme avant : c'est ainsi qu'on corrige une boîte rangée
-  sous le mauvais jeu. Si **toutes** les boîtes d'un jeu changent ainsi de
-  nom, l'ancien jeu reste, sans aucune boîte : il disparaît du catalogue et
+  changer de jeu, comme avant. Pour réunir deux jeux saisis sous deux noms,
+  préférez l'écran : « Rattacher les boîtes d'un jeu à un autre jeu », plus
+  bas. Si **toutes** les boîtes d'un jeu changent de nom dans le fichier,
+  l'ancien jeu reste, sans aucune boîte : il disparaît du catalogue et
   de **Rechercher un jeu**. Si le message de fin d'import donne un lien vers
   sa fiche, celle-ci s'ouvre normalement : elle indique « Ce jeu n'a plus
   aucune boîte » et propose **Ajouter un exemplaire**.
+- **Un fichier exporté avant un rattachement** remet les boîtes sous leur
+  ancien nom, donc dans leur ancien jeu, qui est recréé : le fichier fait
+  foi. Le message de fin d'import le signale, comme une correction défaite,
+  sur la fiche du jeu qui avait reçu les boîtes. Exportez le catalogue après
+  un rattachement, et travaillez sur ce fichier-là.
 - **La colonne « Type jeu »** porte les catégories du jeu. Un jeu peut en
   avoir plusieurs : séparez-les par une virgule, par exemple
   « Cartes, Ambiance ». LudoteX reconnaît une catégorie déjà connue même
@@ -223,7 +229,8 @@ Ce qu'il faut savoir :
 
 - **Le nom peut changer, les étiquettes restent bonnes.** Le QR code de
   chaque boîte et les statistiques restent rattachés au jeu, quel que soit son
-  nouveau nom.
+  nouveau nom. Donner à un jeu le nom d'un jeu qui existe déjà ne les réunit
+  pas : voir « Rattacher les boîtes d'un jeu à un autre jeu », juste après.
 - **Les catégories** : les cases de celles du jeu sont déjà cochées.
   Décocher pour retirer, cocher pour ajouter, ou taper une nouvelle catégorie
   dans **Ajouter une catégorie**. L'ordre des catégories du jeu, celui du
@@ -296,6 +303,82 @@ Ce qu'il faut savoir :
 - **La correction a disparu** : un fichier de catalogue plus ancien a été
   importé depuis. Le message de cet import l'a signalé ; refaire la
   correction, puis exporter le catalogue pour repartir d'un fichier à jour.
+
+## Rattacher les boîtes d'un jeu à un autre jeu
+
+Un même jeu saisi deux fois, sous deux noms (« time line » et « Timelines »,
+une faute de frappe, une ancienne graphie) : LudoteX en voit deux, et compte
+leurs boîtes à part, au catalogue comme dans les statistiques. Corriger le
+nom de l'un ne suffit pas à les réunir. Le rattachement fait passer les
+boîtes d'un jeu dans l'autre.
+
+1. Ouvrir la fiche du jeu **à faire disparaître** (le plus souvent celui au
+   nom fautif).
+2. Tout en bas, dans **Rattacher ces boîtes à un autre jeu**, taper une
+   partie du nom du bon jeu dans **Nom de l'autre jeu**, puis presser
+   **Chercher le jeu**.
+3. Presser **Choisir « … »** sous le bon jeu. Le jeu ouvert n'est jamais
+   proposé.
+4. Un écran de confirmation dit ce qui va se passer : les boîtes qui
+   changent de jeu, ce qui sera repris, ce qui sera perdu. Rien n'a encore
+   bougé. Presser **Rattacher les … boîtes à « … »**, ou **Annuler et revenir
+   à la fiche « … »**.
+5. La fiche du jeu qui a reçu les boîtes s'ouvre, avec un message qui dit
+   combien de boîtes l'ont rejointe et ce qui a été repris.
+
+```mermaid
+flowchart LR
+    A[Fiche du jeu en double] --> B[Chercher le jeu]
+    B --> C["Choisir « … »"]
+    C --> D[Confirmation :<br/>repris, perdu]
+    D --> E["Rattacher les … boîtes"]
+    E --> F[Fiche du bon jeu,<br/>avec toutes les boîtes]
+```
+
+**Deux jeux qui portent déjà le même nom** (à la casse et aux accents
+près) : leurs fiches le signalent en haut, dans un encadré « Un autre jeu
+porte déjà ce nom », avec un lien vers l'autre fiche et un bouton
+**Rattacher les boîtes de ce jeu à « … » (…)**, qui mène droit à la
+confirmation. Le bouton rattache les boîtes **de la fiche ouverte** à
+l'autre jeu ; pour faire l'inverse, ouvrir l'autre fiche et presser son
+bouton. Les deux noms affichés étant identiques, la **référence** entre
+parenthèses dit lequel est lequel.
+
+Ce qu'il faut savoir :
+
+- **Les boîtes gardent tout** : leur QR code, leurs prêts (un jeu sorti se
+  rattache aussi, et se rend comme d'habitude), leurs signalements, leur
+  rangement. Les statistiques les comptent désormais avec le bon jeu.
+- **Le jeu vidé est supprimé.** Avant cela, ce qu'il porte remplit les cases
+  **vides** du bon jeu : éditeur, durée, âge, catégories, lettres de
+  classement, fiche BoardGameGeek… Le bon jeu garde **toujours** ses propres
+  valeurs. Ce que le jeu supprimé était seul à porter, et que le bon jeu a
+  déjà sous une autre valeur, est perdu : la confirmation en dresse la liste.
+- **Ce geste ne se défait pas** en le refaisant dans l'autre sens, puisque
+  le jeu supprimé n'existe plus. D'où la confirmation.
+- **L'étiquette** : si les boîtes déplacées n'impriment plus la même chose
+  (le nom, ou le code de classement), la fiche propose **Réimprimer les
+  étiquettes de ce jeu**. La planche contient toutes les boîtes du jeu ; pour
+  une seule boîte, utiliser **Ouvrir / imprimer l'étiquette** sous elle.
+- **Après un rattachement, exportez le catalogue** : un fichier plus ancien
+  remettrait les boîtes dans leur ancien jeu (voir « Importer / exporter le
+  catalogue »).
+
+### Si ça ne marche pas
+
+- **« Aucun autre jeu ne porte un nom qui contient … »** : taper une partie
+  plus courte du nom (« timel » plutôt que « Timelines 2e édition »). Un jeu
+  qui n'a aucune boîte n'est pas proposé.
+- **« … jeux trouvés, les 20 premiers affichés »** : préciser le nom.
+- **Le bouton de l'encadré n'apparaît pas** : la fiche ouverte n'a aucune
+  boîte, il n'y a rien à rattacher. Ouvrir l'autre fiche, par le lien.
+- **« Ce jeu n'existe plus »** : le rattachement a déjà été fait, sans doute
+  depuis un autre onglet. Ouvrir le bon jeu par **Rechercher un jeu**.
+- **« Le jeu choisi n'existe pas, ou plus »** : le chercher de nouveau par son
+  nom.
+- **Les boîtes sont revenues dans l'ancien jeu** : un fichier de catalogue
+  plus ancien a été importé depuis. Refaire le rattachement, puis exporter le
+  catalogue pour repartir d'un fichier à jour.
 
 ## Comparer une fiche avec BoardGameGeek, et reprendre ses valeurs
 
