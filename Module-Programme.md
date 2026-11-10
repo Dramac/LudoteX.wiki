@@ -57,6 +57,23 @@ besoin de la calculer soi-même.
 L'élément est toujours créé en **brouillon** : il faut le **publier**
 explicitement pour qu'il apparaisse au public.
 
+## Lier des jeux à un élément
+
+Une initiation ou un tournoi présente souvent un ou plusieurs jeux de la
+ludothèque. Pour les indiquer :
+
+1. Ouvrir l'élément avec **Modifier** (il doit déjà avoir été créé ; si vous
+   venez de changer quelque chose, touchez d'abord **Enregistrer**).
+2. Toucher **Choisir les jeux liés**.
+3. Taper une partie du nom du jeu, puis toucher **Chercher**.
+4. Toucher **Lier** en face de chaque jeu concerné. La recherche reste
+   affichée : vous pouvez en lier plusieurs à la suite.
+
+Un jeu lié par erreur se retire avec **Retirer**. Sur la page publique de
+l'élément, les jeux liés apparaissent sous « Jeux » ; chacun mène au
+catalogue, où le visiteur voit les boîtes et si elles sont disponibles.
+Renommer un jeu dans le catalogue ne casse rien : le lien suit.
+
 ## Filtrer la liste et tout publier d'un coup
 
 Quand le programme compte plusieurs dizaines d'éléments, ouvrir le bloc
@@ -123,7 +140,7 @@ archiver si besoin.
   des tournois (lecture seule, rien n'y est cliquable — c'est un écran
   projeté).
 - **Page d'un élément** (`/programme/<id>`) : intitulé, type, horaire, lieu,
-  public visé, jauge indicative et description, avec le bouton **« Ajouter à
+  public visé, jeux liés, jauge indicative et description, avec le bouton **« Ajouter à
   mon agenda »**. Un élément **annulé** reste accessible avec un bandeau
   « Annulé » — une personne qui a le lien ou l'a déjà mis à son agenda
   apprend l'annulation au lieu de tomber sur une page introuvable. Un
@@ -146,6 +163,13 @@ archiver si besoin.
 - **Un élément tout public n'apparaît pas quand on filtre sur « Familles »**
   : la case « Familles » n'est pas cochée sur cet élément. Ouvrir
   **Modifier** et cocher tous les publics qui conviennent.
+- **« ⚠ jeu introuvable » sur une ligne de la liste de gestion** : un jeu lié
+  n'existe plus au catalogue, souvent parce que ses boîtes ont été
+  rattachées à un autre jeu. Il n'apparaît plus au public. Toucher l'alerte,
+  **Retirer** le jeu introuvable, puis lier le bon jeu.
+- **Je ne trouve pas un jeu dans la recherche** : la recherche porte sur le
+  nom tel qu'il est écrit au catalogue ; essayer un seul mot du nom. Au-delà
+  de vingt résultats, seuls les premiers sont affichés : préciser le nom.
 - **Le bouton « Tout publier » n'apparaît pas** : aucun brouillon n'est
   affiché avec les filtres en cours. Vérifier les puces de filtre, ou
   toucher **Tout effacer**.
