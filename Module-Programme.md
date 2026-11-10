@@ -51,6 +51,34 @@ besoin de la calculer soi-même.
 L'élément est toujours créé en **brouillon** : il faut le **publier**
 explicitement pour qu'il apparaisse au public.
 
+## Filtrer la liste et tout publier d'un coup
+
+Quand le programme compte plusieurs dizaines d'éléments, ouvrir le bloc
+**Filtrer** en haut de la liste de gestion et choisir un **Type**, un
+**Lieu** et/ou un **État** (brouillon, publié, annulé), puis toucher
+**Filtrer**. Les filtres se combinent ; chaque filtre actif apparaît sous
+forme de puce, qu'un tap retire. Ils restent en place après chaque action
+(publier, modifier, dupliquer, supprimer) : vous retrouvez la liste comme
+vous l'aviez laissée.
+
+Les lieux proposés sont ceux déjà saisis. Deux écritures qui ne diffèrent
+que par les majuscules (« Salle du fond », « salle du fond ») sont
+regroupées dans le filtre, mais restent écrites telles quelles sur les pages
+publiques : corrigez l'élément si vous voulez une seule écriture.
+
+Deux boutons agissent sur **les éléments affichés**, filtres compris :
+
+- **Tout publier** rend visibles du public tous les brouillons affichés ;
+- **Tout dépublier** repasse en brouillon tous les éléments publiés
+  affichés.
+
+Le chiffre entre parenthèses indique combien d'éléments sont concernés. Une
+page de confirmation en donne la liste avant de rien changer. Les éléments
+**annulés** ne sont jamais concernés : on ne republie pas par mégarde un
+atelier qui n'aura pas lieu. Exemple : filtrer sur le type « Tournoi » puis
+toucher **Tout publier** met en ligne tous les tournois d'un coup, sans
+toucher au reste du programme.
+
 ## Dupliquer un élément
 
 Une animation se rejoue souvent à un autre horaire. Le bouton **Dupliquer**
@@ -100,6 +128,11 @@ que si plus aucun élément n'y est rattaché.
   été archivé depuis l'administration ; les éléments qui l'utilisent déjà
   le conservent, il suffit de le **réactiver** si besoin d'en recréer
   d'autres.
+- **Le bouton « Tout publier » n'apparaît pas** : aucun brouillon n'est
+  affiché avec les filtres en cours. Vérifier les puces de filtre, ou
+  toucher **Tout effacer**.
+- **« La base était occupée, rien n'a été changé »** : un autre bénévole
+  enregistrait au même moment. Rien n'a bougé ; toucher **Réessayer**.
 - **Je veux supprimer un type mais le bouton n'apparaît pas** : la
   suppression définitive n'est proposée que si plus aucun élément n'y est
   rattaché — archiver le type en attendant.
@@ -109,7 +142,8 @@ que si plus aucun élément n'y est rattaché.
 
 ## Suivi dans le journal d'activité
 
-Création, modification, suppression et changement d'état d'un élément, ainsi
+Création, modification, suppression et changement d'état d'un élément (une
+ligne par élément, y compris avec **Tout publier** et **Tout dépublier**), ainsi
 que la création/modification/suppression d'un type, laissent une ligne dans
 le [journal d'activité](Journal-Activite), avec l'intitulé de l'élément (ou
 le nom du type) concerné.
