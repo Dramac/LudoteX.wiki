@@ -44,7 +44,13 @@ volontairement une page « introuvable »).
 
 Pour créer un élément, seul l'**intitulé** est obligatoire. Le **type**, la
 **description**, le **lieu**, le **public visé** et la **jauge** (indicative,
-sans réservation ni liste d'inscrits) sont facultatifs. Renseigner un
+sans réservation ni liste d'inscrits) sont facultatifs.
+
+Le **public visé** se coche : cochez **tous** les publics qui conviennent
+(par exemple « Enfants 8 ans et plus », « Ados » et « Familles » pour un
+atelier ouvert à tous à partir de 8 ans). Le visiteur qui filtre la page
+Programme sur un public voit tous les éléments où ce public est coché : un
+élément tout public doit donc avoir toutes ses cases cochées. Renseigner un
 **début** et une **fin** : la durée en est déduite automatiquement — pas
 besoin de la calculer soi-même.
 
@@ -55,7 +61,7 @@ explicitement pour qu'il apparaisse au public.
 
 Quand le programme compte plusieurs dizaines d'éléments, ouvrir le bloc
 **Filtrer** en haut de la liste de gestion et choisir un **Type**, un
-**Lieu** et/ou un **État** (brouillon, publié, annulé), puis toucher
+**Lieu**, un **Public** et/ou un **État** (brouillon, publié, annulé), puis toucher
 **Filtrer**. Les filtres se combinent ; chaque filtre actif apparaît sous
 forme de puce, qu'un tap retire. Ils restent en place après chaque action
 (publier, modifier, dupliquer, supprimer) : vous retrouvez la liste comme
@@ -85,7 +91,7 @@ Une animation se rejoue souvent à un autre horaire. Le bouton **Dupliquer**
 crée une copie en brouillon, **sans date**, et ouvre directement son
 édition — il ne reste qu'à fixer le nouvel horaire.
 
-## Les types (administration)
+## Les types et les publics (administration)
 
 La liste des types (Animation, Atelier, Initiation, Temps fort, Intervention
 partenaire, par défaut) se gère depuis `/admin` → **Types de programme**,
@@ -95,10 +101,19 @@ concernés, **archiver** retire un type des nouveaux formulaires sans toucher
 aux éléments déjà saisis, et la **suppression définitive** n'est proposée
 que si plus aucun élément n'y est rattaché.
 
+La liste des publics (Enfants moins de 8 ans, Enfants 8 ans et plus, Ados,
+Adultes, Familles, Joueurs confirmés, par défaut) se gère de la même façon,
+depuis `/admin` → **Publics du programme**, avec les mêmes boutons
+**Renommer**, **Archiver**, **Réactiver** et **Supprimer**. Les publics que
+vous aviez écrits à la main avant cette liste ont été repris
+automatiquement : « tout public » est devenu « tous les publics cochés »,
+les autres écritures sont devenues des publics de la liste, à renommer ou
+archiver si besoin.
+
 ## Consulter le programme
 
 - **Page `/programme`** : la grille horaire du week-end (éléments publiés
-  uniquement), filtrable par **jour** et par **type**, avec des puces pour
+  uniquement), filtrable par **jour**, par **type** et par **public**, avec des puces pour
   retirer un filtre en un tap. Chaque case de la grille est un lien vers la
   page de l'élément.
 - **Page d'accueil** : les prochaines animations et tournois qui commencent
@@ -127,7 +142,10 @@ que si plus aucun élément n'y est rattaché.
 - **Le type choisi n'apparaît plus dans le formulaire** : il a probablement
   été archivé depuis l'administration ; les éléments qui l'utilisent déjà
   le conservent, il suffit de le **réactiver** si besoin d'en recréer
-  d'autres.
+  d'autres. Même chose pour un public qui n'apparaît plus dans les cases.
+- **Un élément tout public n'apparaît pas quand on filtre sur « Familles »**
+  : la case « Familles » n'est pas cochée sur cet élément. Ouvrir
+  **Modifier** et cocher tous les publics qui conviennent.
 - **Le bouton « Tout publier » n'apparaît pas** : aucun brouillon n'est
   affiché avec les filtres en cours. Vérifier les puces de filtre, ou
   toucher **Tout effacer**.
