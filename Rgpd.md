@@ -42,7 +42,7 @@ les autres pages du guide y renvoient.
 |---|---|---|---|---|
 | **Détail d'un signalement** (carnet de maintenance) | les bénévoles ayant activé leur accès | les bénévoles ayant activé leur accès, le bureau ; exports réservés au bureau | **sans limite** | rien, aujourd'hui : un signalement ne se supprime pas |
 | **Libellé d'un appareil** (Accès et jeton) | le bureau | le bureau | tant que l'appareil figure au registre | le bureau, en vidant le champ ; la clôture de fin d'événement, pour un appareil inactif depuis plus d'un an |
-| **Annonce de l'écran de salle** | le bureau | **tout le monde** (écran de salle) | 30 minutes par défaut, **12 heures au plus** | la fin de sa durée, le bouton **Effacer l'annonce**, la clôture, la réinitialisation du site de formation |
+| **Annonce de l'écran de salle** | le bureau et, si le bureau l'a permis, les bénévoles ayant activé leur accès | **tout le monde** (écran de salle) | 30 minutes par défaut, **12 heures au plus** | la fin de sa durée, le bouton **Effacer l'annonce**, la clôture, la réinitialisation du site de formation |
 | **Pseudo ou nom d'équipe, et pseudos des membres** (tournois) | le public ou un bénévole, à l'inscription | **tout le monde** pour le pseudo ou le nom d'équipe, une fois le tournoi lancé ; les bénévoles pour les membres | jusqu'à la suppression du tournoi | la personne, avec son code de désinscription ; la suppression du tournoi |
 | **Nom, contact, note** (questionnaire du planning) | chaque bénévole, pour lui-même | le bureau ; **tout le monde** pour le nom, une fois le planning publié | jusqu'à la purge | la purge de l'édition par le bureau |
 
@@ -150,9 +150,17 @@ adresse internet.
 ## L'écran de salle : une annonce qui ne dure pas
 
 Le bureau peut afficher une annonce libre sur l'écran de salle, qui est
-**public**. L'application demande de décrire une situation, jamais une
-personne, mais **elle ne peut pas empêcher qu'on y tape un nom**. Pour que
-rien ne dure :
+**public** — et, s'il coche **Les bénévoles peuvent afficher une annonce**,
+les bénévoles ayant activé leur accès le peuvent aussi, depuis leur
+téléphone. La case est décochée tant que le bureau ne l'a pas cochée.
+
+**Aucune donnée nouvelle n'entre dans l'application**, mais la porte
+s'élargit : beaucoup plus de personnes peuvent taper dans ce champ, dans
+l'urgence. La même consigne figure sous le champ des deux côtés.
+L'application demande de décrire une situation, jamais une personne, mais
+**elle ne peut pas empêcher qu'on y tape un nom**. Le journal d'activité
+indique quel appareil a posé ou effacé une annonce, **jamais son texte** ;
+rien, en base, ne dit qui l'a posée. Pour que rien ne dure :
 
 - une annonce s'affiche **12 heures au plus**, 30 minutes si l'on ne change
   rien ;
@@ -163,6 +171,8 @@ rien ne dure :
   réinitialisation ;
 - il est aussi effacé à la **clôture de fin d'événement** et à la
   **réinitialisation du site de formation** ;
+- décocher la case des bénévoles **ne l'efface pas** : l'annonce en cours
+  reste jusqu'à son heure de fin, ou jusqu'au bouton **Effacer l'annonce** ;
 - il n'est **jamais** écrit dans le journal d'activité, ni dans aucune
   sauvegarde.
 

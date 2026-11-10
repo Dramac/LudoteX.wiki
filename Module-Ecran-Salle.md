@@ -158,6 +158,38 @@ salle, pour vérifier d'un coup d'œil sans avoir à ouvrir `/live` à côté. S
 rappel de tournoi occupe le bandeau à cet instant (voir plus bas), c'est lui
 qui apparaît dans l'aperçu, avec l'heure à laquelle votre annonce reprendra.
 
+### Laisser les bénévoles afficher une annonce
+
+Pendant l'événement, ce sont souvent les bénévoles du stand qui ont
+l'information urgente (« Tournoi déplacé en salle B ») et un téléphone en
+main. Le bureau peut leur permettre d'afficher eux-mêmes l'annonce :
+
+1. Ouvrir `/admin` → **Écran de salle**.
+2. Dans le bloc **Annonce par les bénévoles**, cocher **Les bénévoles peuvent
+   afficher une annonce**.
+3. Appuyer sur **Enregistrer ce réglage**.
+
+Les bénévoles trouvent alors **Annonce en salle** dans leur menu, juste après
+**Écran salle**. La case est **décochée** tant que le bureau ne l'a pas
+cochée : sans ce geste, rien ne change pour eux.
+
+Ce que les bénévoles peuvent faire, et seulement cela : poser une annonce,
+la remplacer, l'effacer. Les panneaux et le rappel de tournoi restent réglés
+par le bureau. Ils ont les mêmes limites que vous — 200 caractères, la même
+consigne sous le champ — et choisissent la durée parmi **15 min**,
+**30 min**, **1 h** et **2 h**.
+
+**La dernière annonce posée l'emporte**, qu'elle vienne du bureau ou d'un
+bénévole : une annonce posée par un bénévole remplace la vôtre, et
+inversement. Il n'y a ni verrou ni mention de qui l'a posée sur l'écran ;
+chacun voit l'annonce en cours, et son heure de fin, avant de la remplacer.
+Le journal d'activité indique quel appareil a posé ou effacé l'annonce,
+**jamais ce qu'elle disait**.
+
+**Décocher la case ne retire pas l'annonce en cours**, même si c'est un
+bénévole qui l'a posée : elle reste affichée jusqu'à son heure de fin. Pour la
+retirer tout de suite, utiliser **Effacer l'annonce**, juste au-dessus.
+
 ## Rappeler de rapporter les jeux avant un tournoi
 
 Un tournoi ne peut pas commencer si les boîtes du jeu concerné sont encore
@@ -272,6 +304,19 @@ dans la barre du navigateur.
 - **Mon annonce ne reste pas affichée toute la journée.** Une annonce dure
   12 heures au plus, et 30 minutes si la durée n'est pas changée. Choisir
   **4 h** ou **12 h** avant d'enregistrer.
+- **Mon annonce a été remplacée par une autre.** Si les bénévoles peuvent
+  afficher une annonce, la dernière posée l'emporte. Le journal d'activité
+  indique quel appareil l'a posée, pas ce qu'elle disait. Pour que vous seul
+  puissiez poser l'annonce, décocher **Les bénévoles peuvent afficher une
+  annonce**.
+- **J'ai décoché la case, mais l'annonce d'un bénévole est toujours là.**
+  C'est voulu : décocher empêche d'en poser une nouvelle, sans retirer celle
+  qui passe. Appuyer sur **Effacer l'annonce**.
+- **Les bénévoles ne trouvent pas « Annonce en salle » dans leur menu.**
+  Vérifier que la case **Les bénévoles peuvent afficher une annonce** est
+  cochée et enregistrée, et que l'écran de salle n'est pas désactivé dans
+  « Fonctionnalités ». Le lien n'apparaît que sur un téléphone où l'accès
+  bénévole est activé.
 - **L'application a raccourci ma durée.** Au-delà de 12 heures, la durée est
   ramenée au maximum, et le message de confirmation le signale. Pour une
   information valable plusieurs jours, reposer l'annonce chaque matin.

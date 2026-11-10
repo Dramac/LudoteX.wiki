@@ -1237,6 +1237,12 @@ plus — au bout de laquelle elle disparaît et son texte est **effacé** : pour
 la reposer, il faut la retaper. Le journal d'activité ne garde jamais son
 texte.
 
+Le bloc **Annonce par les bénévoles** permet, case cochée, que les bénévoles
+affichent eux-mêmes une annonce depuis leur téléphone (lien **Annonce en
+salle** de leur menu). La case est décochée tant que vous ne l'avez pas
+cochée. La dernière annonce posée l'emporte, et décocher ne retire pas
+l'annonce en cours. Voir [Module Écran de salle](Module-Ecran-Salle).
+
 La même page porte l'**alerte avant un tournoi** : un rappel affiché tout seul
 en salle peu avant chaque tournoi, pour demander qu'on rapporte les boîtes du
 jeu au stand de prêt. Il s'écrit une fois pour toutes avant l'événement et ne

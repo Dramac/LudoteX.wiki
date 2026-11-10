@@ -248,7 +248,51 @@ libre, en faire un fichier qui circule est une décision du bureau.
   vérifier les **Filtres actifs** affichés au-dessus de la liste et presser
   **Tout effacer**.
 
-## 9. En cas de problème
+## 9. Afficher une annonce en salle
+
+Une information urgente pour tout le public — « Tournoi déplacé en salle B »,
+« Un enfant attend ses parents à l'accueil » — peut passer en bandeau sur
+l'écran de la salle, si le bureau l'a permis.
+
+1. Ouvrir **Annonce en salle** dans le menu, en haut de chaque page.
+2. Regarder ce qui passe **en ce moment** : l'annonce en cours, et l'heure à
+   laquelle elle s'arrêtera, sont affichées en haut de la page. S'il n'y en a
+   pas, la page indique « Aucune annonce n'est affichée ».
+3. Taper le texte (200 caractères au plus).
+4. Choisir la **Durée d'affichage** : **15 min**, **30 min** (choisi
+   d'office), **1 h** ou **2 h**. Passé ce délai, l'annonce disparaît d'elle-même.
+5. Appuyer sur **Afficher en salle** — ou sur **Remplacer l'annonce** si une
+   annonce est déjà en cours : la vôtre prend sa place aussitôt.
+
+Pour retirer l'annonce avant la fin, appuyer sur **Effacer l'annonce**.
+
+**Une situation, jamais une personne.** L'écran de salle est public, dans la
+salle comme sur internet. Écrire « Un enfant attend ses parents à
+l'accueil », jamais son nom ni son prénom : cela suffit pour que les parents
+viennent. La consigne est rappelée sous le champ.
+
+**La dernière annonce posée l'emporte**, qu'elle vienne du bureau ou d'un
+autre bénévole. Le journal d'activité garde quel téléphone a posé ou effacé
+l'annonce, jamais ce qu'elle disait.
+
+### Si ça ne marche pas
+
+- **Pas d'entrée « Annonce en salle » dans le menu** : le bureau n'a pas
+  ouvert l'annonce aux bénévoles (c'est son choix, la case est décochée tant
+  qu'il ne l'a pas cochée), ou votre téléphone n'est pas activé (voir le §1).
+  Le demander au bureau.
+- **La page dit « Le bureau n'a pas ouvert l'annonce aux bénévoles »** : le
+  bureau a refermé l'annonce depuis que vous avez ouvert la page. Rien n'a
+  été affiché. Passer par le bureau.
+- **La page dit qu'une alerte de tournoi occupe le bandeau** : avant chaque
+  tournoi, un rappel de rapporter les jeux prend la place de l'annonce. Votre
+  annonce n'est pas perdue : elle s'affiche d'elle-même à l'heure indiquée.
+- **Mon annonce a été remplacée** : quelqu'un d'autre — un bénévole ou le
+  bureau — en a posé une après vous. La dernière l'emporte.
+- **L'annonce doit rester plus de 2 heures** : la reposer à la fin, ou
+  demander au bureau, qui peut l'afficher jusqu'à 12 heures.
+
+## 10. En cas de problème
 
 L'application est conçue pour ne **jamais bloquer** : si quelque chose ne
 correspond pas exactement (par exemple un jeu marqué disponible qui est en

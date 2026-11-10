@@ -120,7 +120,9 @@ flowchart TD
    jour tout seul, aucune manipulation nécessaire. Une annonce ponctuelle
    peut y être affichée depuis `/admin/ecran-salle`, pour une durée limitée
    (30 minutes proposées, 12 heures au plus) — elle décrit une situation,
-   jamais une personne. Elle laisse temporairement la place aux rappels
+   jamais une personne. Si le bureau a coché **Les bénévoles peuvent afficher
+   une annonce**, les bénévoles du stand peuvent aussi la poser depuis leur
+   téléphone (**Annonce en salle**, dans leur menu). Elle laisse temporairement la place aux rappels
    d'avant-tournoi, et revient d'elle-même ensuite.
 4. **Prêter, rendre, scanner** — le geste du jour, voir
    [Guide bénévole](Guide-Benevole).
