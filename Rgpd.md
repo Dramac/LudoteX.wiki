@@ -42,7 +42,7 @@ les autres pages du guide y renvoient.
 |---|---|---|---|---|
 | **Détail d'un signalement** (carnet de maintenance) | les bénévoles ayant activé leur accès | les bénévoles ayant activé leur accès, le bureau ; exports réservés au bureau | **sans limite** | rien, aujourd'hui : un signalement ne se supprime pas |
 | **Libellé d'un appareil** (Accès et jeton) | le bureau | le bureau | tant que l'appareil figure au registre | le bureau, en vidant le champ ; la clôture de fin d'événement, pour un appareil inactif depuis plus d'un an |
-| **Annonce de l'écran de salle** | le bureau et, si le bureau l'a permis, les bénévoles ayant activé leur accès | **tout le monde** (écran de salle) | 30 minutes par défaut, **12 heures au plus** | la fin de sa durée, le bouton **Effacer l'annonce**, la clôture, la réinitialisation du site de formation |
+| **Annonces de l'écran de salle** | le bureau et, si le bureau l'a permis, les bénévoles ayant activé leur accès | **tout le monde** (écran de salle) | chacune 30 minutes par défaut, **12 heures au plus** | la fin de sa durée, son bouton **Effacer**, la clôture, la réinitialisation du site de formation |
 | **Pseudo ou nom d'équipe, et pseudos des membres** (tournois) | le public ou un bénévole, à l'inscription | **tout le monde** pour le pseudo ou le nom d'équipe, une fois le tournoi lancé ; les bénévoles pour les membres | jusqu'à la suppression du tournoi | la personne, avec son code de désinscription ; la suppression du tournoi |
 | **Nom, contact, note** (questionnaire du planning) | chaque bénévole, pour lui-même | le bureau ; **tout le monde** pour le nom, une fois le planning publié | jusqu'à la purge | la purge de l'édition par le bureau |
 
@@ -147,37 +147,42 @@ adresse internet.
   2 »), jamais une personne. La consigne est sous le champ — voir
   [Accès et jeton](Acces-et-Token).
 
-## L'écran de salle : une annonce qui ne dure pas
+## L'écran de salle : des annonces qui ne durent pas
 
-Le bureau peut afficher une annonce libre sur l'écran de salle, qui est
+Le bureau peut afficher des annonces libres sur l'écran de salle, qui est
 **public** — et, s'il coche **Les bénévoles peuvent afficher une annonce**,
 les bénévoles ayant activé leur accès le peuvent aussi, depuis leur
 téléphone. La case est décochée tant que le bureau ne l'a pas cochée.
 
 **Aucune donnée nouvelle n'entre dans l'application**, mais la porte
 s'élargit : beaucoup plus de personnes peuvent taper dans ce champ, dans
-l'urgence. La même consigne figure sous le champ des deux côtés.
+l'urgence, et **plusieurs annonces peuvent être affichées en même temps** —
+elles défilent l'une après l'autre. Il y a donc plusieurs textes libres
+publics à la fois, et plus de place pour un nom. La même consigne figure sous le champ des deux côtés.
 L'application demande de décrire une situation, jamais une personne, mais
 **elle ne peut pas empêcher qu'on y tape un nom**. Le journal d'activité
 indique quel appareil a posé ou effacé une annonce, **jamais son texte** ;
-rien, en base, ne dit qui l'a posée. Pour que rien ne dure :
+rien, en base, ne dit qui l'a posée. En contrepartie, **chacun peut effacer
+n'importe quelle annonce** : un bénévole qui voit passer un nom peut la
+retirer aussitôt, sans attendre le bureau. Pour que rien ne dure :
 
-- une annonce s'affiche **12 heures au plus**, 30 minutes si l'on ne change
-  rien ;
+- chaque annonce s'affiche **12 heures au plus**, 30 minutes si l'on ne
+  change rien ;
 - son texte est **effacé** une fois sa durée écoulée — au plus tard lors du
   passage suivant de la sauvegarde automatique du serveur, soit dans les
   12 heures ; sur le site de formation, qui n'a pas de sauvegarde
-  automatique, au prochain redémarrage, enregistrement de la page ou
+  automatique, au prochain redémarrage, ajout d'une annonce ou
   réinitialisation ;
-- il est aussi effacé à la **clôture de fin d'événement** et à la
+- toutes sont effacées à la **clôture de fin d'événement** et à la
   **réinitialisation du site de formation** ;
-- décocher la case des bénévoles **ne l'efface pas** : l'annonce en cours
-  reste jusqu'à son heure de fin, ou jusqu'au bouton **Effacer l'annonce** ;
+- décocher la case des bénévoles **n'en efface aucune** : les annonces en
+  cours restent jusqu'à leur heure de fin, ou jusqu'à leur bouton
+  **Effacer** ;
 - il n'est **jamais** écrit dans le journal d'activité, ni dans aucune
   sauvegarde.
 
-Pendant sa durée d'affichage, l'annonce est servie à quiconque ouvre l'écran
-de salle : c'est sa raison d'être. Détail dans
+Pendant sa durée d'affichage, une annonce est servie à quiconque ouvre
+l'écran de salle : c'est sa raison d'être. Détail dans
 [Écran de salle](Module-Ecran-Salle).
 
 Le reste de l'écran de salle (jeux sortis, tournois, programme) n'affiche
@@ -258,7 +263,7 @@ est faite pendant l'événement, les numéros de pochette des prêts en cours.
 - **Chaque téléchargement est inscrit au journal d'activité**, avec l'heure
   et la sauvegarde concernée : c'est la seule trace possible d'un fichier
   sorti du serveur.
-- L'annonce de l'écran de salle n'entre dans aucune sauvegarde.
+- Aucune annonce de l'écran de salle n'entre dans une sauvegarde.
 
 ## Le journal d'activité : l'action, jamais la personne
 
@@ -309,7 +314,7 @@ qui administre le serveur.
 | [Prêt](Module-Pret) (catalogue, scan, prêt/retour) | **Aucune dans le modèle de données** — un numéro de pochette, effacé au retour |
 | Carnet de maintenance | Aucune **si la consigne est suivie** — le détail libre est une porte, lisible des bénévoles et du bureau, conservé sans limite |
 | Appareils bénévoles ([Accès et jeton](Acces-et-Token)) | Aucune — six caractères tirés au hasard ; le libellé est une porte ; purgés au bout d'un an |
-| [Écran de salle](Module-Ecran-Salle) | Aucune **si la consigne est suivie** — l'annonce est une porte, publique, 12 heures au plus, jamais archivée |
+| [Écran de salle](Module-Ecran-Salle) | Aucune **si la consigne est suivie** — les annonces sont une porte, publique, plusieurs à la fois, 12 heures au plus chacune, jamais archivées |
 | [Tournois](Module-Tournois) | Un pseudo, public, au choix du participant ; aucun e-mail |
 | [Planning bénévole](Module-Planning) | **Oui** — nom, contact, disponibilités, affectations, dans une base séparée, jusqu'à la purge |
 | [Statistiques](Module-Statistiques) | Aucune — agrégats calculés sur l'historique des prêts |

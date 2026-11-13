@@ -255,25 +255,33 @@ Une information urgente pour tout le public — « Tournoi déplacé en salle B 
 l'écran de la salle, si le bureau l'a permis.
 
 1. Ouvrir **Annonce en salle** dans le menu, en haut de chaque page.
-2. Regarder ce qui passe **en ce moment** : l'annonce en cours, et l'heure à
-   laquelle elle s'arrêtera, sont affichées en haut de la page. S'il n'y en a
-   pas, la page indique « Aucune annonce n'est affichée ».
-3. Taper le texte (200 caractères au plus).
-4. Choisir la **Durée d'affichage** : **15 min**, **30 min** (choisi
+2. Taper le texte dans **Texte de l'annonce** (200 caractères au plus).
+3. Choisir la **Durée d'affichage** : **15 min**, **30 min** (choisi
    d'office), **1 h** ou **2 h**. Passé ce délai, l'annonce disparaît d'elle-même.
-5. Appuyer sur **Afficher en salle** — ou sur **Remplacer l'annonce** si une
-   annonce est déjà en cours : la vôtre prend sa place aussitôt.
+4. Appuyer sur **Ajouter une annonce**. Le message « Annonce ajoutée,
+   affichée en salle jusqu'à 15:30. » le confirme.
 
-Pour retirer l'annonce avant la fin, appuyer sur **Effacer l'annonce**.
+Votre annonce **s'ajoute** à celles qui passent déjà : elle ne les remplace
+pas. Quand il y en a plusieurs, elles **défilent** à l'écran l'une après
+l'autre, quelques secondes chacune.
+
+Sous le formulaire, la liste **Affichées en salle** montre tout ce qui
+défile, la plus récente en haut : le texte, l'heure de pose et l'heure de
+fin. S'il n'y en a pas, la page indique « Aucune annonce n'est affichée. ».
+
+Pour retirer une annonce avant la fin, appuyer sur **Effacer** sous cette
+annonce. N'importe quelle annonce peut être effacée, y compris celle du
+bureau ou d'un autre bénévole : vérifier que c'est bien la bonne avant
+d'appuyer. Le message « Annonce retirée de l'écran : « … ». » rappelle
+laquelle est partie.
 
 **Une situation, jamais une personne.** L'écran de salle est public, dans la
 salle comme sur internet. Écrire « Un enfant attend ses parents à
 l'accueil », jamais son nom ni son prénom : cela suffit pour que les parents
 viennent. La consigne est rappelée sous le champ.
 
-**La dernière annonce posée l'emporte**, qu'elle vienne du bureau ou d'un
-autre bénévole. Le journal d'activité garde quel téléphone a posé ou effacé
-l'annonce, jamais ce qu'elle disait.
+Le journal d'activité garde quel téléphone a posé ou effacé une annonce,
+jamais ce qu'elle disait.
 
 ### Si ça ne marche pas
 
@@ -283,12 +291,21 @@ l'annonce, jamais ce qu'elle disait.
   Le demander au bureau.
 - **La page dit « Le bureau n'a pas ouvert l'annonce aux bénévoles »** : le
   bureau a refermé l'annonce depuis que vous avez ouvert la page. Rien n'a
-  été affiché. Passer par le bureau.
+  été affiché ni effacé. Passer par le bureau.
 - **La page dit qu'une alerte de tournoi occupe le bandeau** : avant chaque
-  tournoi, un rappel de rapporter les jeux prend la place de l'annonce. Votre
-  annonce n'est pas perdue : elle s'affiche d'elle-même à l'heure indiquée.
-- **Mon annonce a été remplacée** : quelqu'un d'autre — un bénévole ou le
-  bureau — en a posé une après vous. La dernière l'emporte.
+  tournoi, un rappel de rapporter les jeux prend la place des annonces. Les
+  annonces ne sont pas perdues : elles reprennent d'elles-mêmes à l'heure
+  indiquée.
+- **« Rien à afficher : le texte est vide. »** : le champ était vide. Taper
+  le texte, puis appuyer de nouveau sur **Ajouter une annonce**.
+- **« Cette annonce n'était plus affichée. »** : quelqu'un d'autre l'a
+  effacée juste avant vous, ou sa durée venait de s'écouler. Rien n'a changé.
+- **« L'écran affiche déjà 50 annonces : effacez-en une avant d'en
+  ajouter. »** : c'est une sécurité, qui n'arrive pas en temps normal. Votre
+  texte est resté dans le champ : effacer une annonce qui ne sert plus, puis
+  appuyer de nouveau sur **Ajouter une annonce**.
+- **Mon annonce a disparu de la liste** : sa durée est écoulée, ou quelqu'un
+  l'a effacée. La reposer si elle est encore utile.
 - **L'annonce doit rester plus de 2 heures** : la reposer à la fin, ou
   demander au bureau, qui peut l'afficher jusqu'à 12 heures.
 

@@ -10,7 +10,7 @@ de ce qui se passe, sans qu'aucune action n'y soit possible : c'est un
 L'écran est organisé en deux bandes, pensées pour un téléviseur 16/9 ou
 16/10 lu à distance :
 
-- **en haut**, le bandeau d'annonce et les chiffres à gauche, le flux des
+- **en haut**, le bandeau des annonces et les chiffres à gauche, le flux des
   prêts et retours à droite ;
 - **en bas**, qui occupe les deux tiers de la hauteur, les tournois à gauche
   et les animations à droite.
@@ -93,6 +93,7 @@ que montre l'écran projeté :
 - **Panneau Animations** (programme du week-end) ;
 - **Panneau Derniers prêts & retours**.
 
+Cocher ou décocher les cases, puis appuyer sur **Enregistrer les panneaux**.
 Décocher une case retire le panneau de l'écran ; les autres s'élargissent
 pour occuper la place. C'est utile pour un week-end sans tournoi, ou si vous
 préférez ne pas projeter en continu la liste des jeux empruntés.
@@ -107,15 +108,47 @@ Deux points à connaître :
   vous le signale.
 
 Vous pouvez décocher les quatre cases : l'écran se réduit alors au titre, à
-l'horloge et à l'annonce. C'est possible, et parfois voulu (un écran
+l'horloge et aux annonces. C'est possible, et parfois voulu (un écran
 d'annonces à l'entrée), mais l'application vous prévient pour éviter que ce
 soit un oubli.
 
-## Afficher une annonce
+## Afficher des annonces
 
-Depuis le même écran d'administration (« Écran de salle »), un second champ
-permet d'afficher un **message ponctuel** en bandeau sur `/live` — par
-exemple « Tombola à 15 h, stand accueil. » — jusqu'à 200 caractères.
+Depuis le même écran d'administration (« Écran de salle »), le bloc
+**Ajouter une annonce** permet d'afficher un **message ponctuel** en bandeau
+sur `/live` — par exemple « Tombola à 15 h, stand accueil. » — jusqu'à 200
+caractères.
+
+1. Ouvrir `/admin` → **Écran de salle**.
+2. Taper le message dans **Texte de l'annonce**.
+3. Choisir la **Durée d'affichage (minutes)**.
+4. Appuyer sur **Ajouter une annonce**.
+
+Le message « Annonce ajoutée, affichée en salle jusqu'à 15:30. » confirme
+l'ajout, et l'annonce apparaît dans la liste **Affichées en salle**, juste
+en dessous.
+
+### Plusieurs annonces à la fois : elles défilent
+
+Ajouter une annonce **ne remplace pas** celles qui sont déjà affichées : elle
+s'ajoute à elles. Quand il y en a plusieurs, elles **défilent l'une après
+l'autre** dans le même bandeau, environ 8 secondes chacune, dans l'ordre où
+elles ont été posées. Un repère « 2/4 » dans le coin du bandeau indique
+laquelle passe et combien il y en a. Avec une seule annonce, l'écran reste
+exactement le même qu'avant : pas de repère, pas de défilement.
+
+```mermaid
+flowchart LR
+    A["Annonce 1"] -->|8 s| B["Annonce 2"] -->|8 s| C["Annonce 3"] -->|8 s| A
+```
+
+Sous la liste, la ligne **Tour complet de l'écran** dit combien de temps il
+faut pour que toutes les annonces soient passées une fois (« 24 s » pour
+trois annonces). C'est une information, pas une limite : plus il y a
+d'annonces, plus chacune attend son tour.
+
+Le bandeau garde la hauteur de la plus longue des annonces : le reste de
+l'écran ne bouge pas quand on passe d'une annonce à l'autre.
 
 ### Une situation, jamais une personne
 
@@ -126,43 +159,50 @@ personne** — pas de nom ni de prénom. Pour un enfant qui a perdu ses parents,
 pour que les parents viennent, sans afficher son nom. La consigne est rappelée
 sous le champ.
 
-### Une durée toujours limitée
+### Une durée toujours limitée, propre à chaque annonce
 
-Toute annonce a une **durée d'affichage en minutes**, obligatoire : le champ
-est prérempli avec **30 minutes**, et une annonce reste affichée **12 heures
-au plus**. Des boutons **15 min**, **30 min**, **1 h**, **4 h** et **12 h**
-remplissent ce champ en un tap. Passé ce délai, le bandeau disparaît tout
-seul, sans rien à faire.
+Chaque annonce a sa propre **durée d'affichage en minutes**, obligatoire : le
+champ est prérempli avec **30 minutes**, et une annonce reste affichée
+**12 heures au plus**. Des boutons **15 min**, **30 min**, **1 h**, **4 h**
+et **12 h** remplissent ce champ en un tap. Passé ce délai, l'annonce quitte
+le bandeau toute seule, sans rien à faire ; les autres continuent de
+défiler.
 
 Une durée vide, à zéro ou mal tapée ne bloque jamais l'annonce : elle est
 affichée pour 30 minutes, et le message de confirmation le dit. Une durée
 de plus de 12 heures est ramenée à 12 heures, et le message le dit aussi.
 
-Pour retirer une annonce avant la fin de sa durée, utiliser le bouton
-**Effacer l'annonce**.
+Un texte vide n'affiche rien : le message « Rien à afficher : le texte est
+vide. » le dit, et les annonces déjà affichées ne bougent pas.
+
+### Retirer une annonce
+
+Dans la liste **Affichées en salle**, la plus récente en haut, chaque annonce
+porte son texte, l'heure à laquelle elle a été posée, son heure de fin et un
+bouton **Effacer**. Un appui suffit, sans confirmation : le message
+« Annonce retirée de l'écran : « … ». » rappelle laquelle vient de partir.
+Les autres continuent de défiler.
 
 ### Une annonce terminée est effacée
 
 Quand sa durée est écoulée, l'annonce n'est pas seulement retirée de
-l'écran : **son texte est effacé**. L'écran de réglage ne la repropose donc
-pas ; il indique simplement à quelle heure la précédente a expiré. Pour la
-reposer, il faut la retaper.
+l'écran : **son texte est effacé**. Elle disparaît donc aussi de la liste ;
+pour la reposer, il faut la retaper.
 
-La **clôture de fin d'événement** efface aussi l'annonce en cours, et elle
-n'est jamais recopiée dans les sauvegardes. Le journal d'activité note
-qu'une annonce a été posée et pour combien de temps, **jamais ce qu'elle
-disait**.
+La **clôture de fin d'événement** efface toutes les annonces, et aucune n'est
+jamais recopiée dans les sauvegardes. Le journal d'activité note qu'une
+annonce a été posée et pour combien de temps, ou retirée, **jamais ce
+qu'elle disait**.
 
-L'écran de réglage affiche un aperçu de ce qui est actuellement visible en
-salle, pour vérifier d'un coup d'œil sans avoir à ouvrir `/live` à côté. Si un
-rappel de tournoi occupe le bandeau à cet instant (voir plus bas), c'est lui
-qui apparaît dans l'aperçu, avec l'heure à laquelle votre annonce reprendra.
+Si un rappel de tournoi occupe le bandeau à cet instant (voir plus bas),
+l'écran de réglage le montre en haut, avec l'heure à laquelle les annonces
+reprendront.
 
-### Laisser les bénévoles afficher une annonce
+### Laisser les bénévoles afficher des annonces
 
 Pendant l'événement, ce sont souvent les bénévoles du stand qui ont
 l'information urgente (« Tournoi déplacé en salle B ») et un téléphone en
-main. Le bureau peut leur permettre d'afficher eux-mêmes l'annonce :
+main. Le bureau peut leur permettre d'afficher eux-mêmes des annonces :
 
 1. Ouvrir `/admin` → **Écran de salle**.
 2. Dans le bloc **Annonce par les bénévoles**, cocher **Les bénévoles peuvent
@@ -173,22 +213,21 @@ Les bénévoles trouvent alors **Annonce en salle** dans leur menu, juste après
 **Écran salle**. La case est **décochée** tant que le bureau ne l'a pas
 cochée : sans ce geste, rien ne change pour eux.
 
-Ce que les bénévoles peuvent faire, et seulement cela : poser une annonce,
-la remplacer, l'effacer. Les panneaux et le rappel de tournoi restent réglés
+Ce que les bénévoles peuvent faire, et seulement cela : ajouter une annonce
+et effacer une annonce. Les panneaux et le rappel de tournoi restent réglés
 par le bureau. Ils ont les mêmes limites que vous — 200 caractères, la même
 consigne sous le champ — et choisissent la durée parmi **15 min**,
 **30 min**, **1 h** et **2 h**.
 
-**La dernière annonce posée l'emporte**, qu'elle vienne du bureau ou d'un
-bénévole : une annonce posée par un bénévole remplace la vôtre, et
-inversement. Il n'y a ni verrou ni mention de qui l'a posée sur l'écran ;
-chacun voit l'annonce en cours, et son heure de fin, avant de la remplacer.
-Le journal d'activité indique quel appareil a posé ou effacé l'annonce,
-**jamais ce qu'elle disait**.
+**Les annonces des bénévoles s'ajoutent aux vôtres** et défilent avec elles.
+**Chacun peut effacer celles des autres** : un bénévole peut retirer une
+annonce du bureau, et vous les leurs. Il n'y a ni verrou ni mention de qui
+l'a posée sur l'écran. Le journal d'activité indique quel appareil a posé ou
+effacé une annonce, **jamais ce qu'elle disait**.
 
-**Décocher la case ne retire pas l'annonce en cours**, même si c'est un
-bénévole qui l'a posée : elle reste affichée jusqu'à son heure de fin. Pour la
-retirer tout de suite, utiliser **Effacer l'annonce**, juste au-dessus.
+**Décocher la case ne retire aucune annonce**, même posée par un bénévole :
+elles restent affichées jusqu'à leur heure de fin. Pour en retirer une tout
+de suite, utiliser son bouton **Effacer**, dans la liste.
 
 ## Rappeler de rapporter les jeux avant un tournoi
 
@@ -253,16 +292,17 @@ Un seul rappel est affiché à la fois, celui du tournoi **le plus proche** : un
 écran lu de loin porte une consigne, pas deux. Le suivant prend la place dès
 que le premier a commencé.
 
-### Elle prend la place de l'annonce
+### Il prend la place des annonces
 
-Tant qu'un rappel de tournoi est affiché, il **occupe le bandeau à la place de
-l'annonce** : l'écran de salle ne montre qu'une bande à la fois, pour rester
-lisible de loin.
+Tant qu'un rappel de tournoi est affiché, il **occupe le bandeau à la place
+des annonces** : l'écran de salle ne montre qu'une bande à la fois, pour
+rester lisible de loin. Le défilement est mis en pause.
 
-Votre annonce n'est pas perdue et il n'y a rien à refaire : elle revient
-d'elle-même dès que le rappel s'efface, si sa durée d'affichage n'est pas
-écoulée entre-temps. L'écran d'administration vous le dit, avec l'heure à
-laquelle elle reprendra.
+Vos annonces ne sont pas perdues et il n'y a rien à refaire : elles
+reprennent leur défilement d'elles-mêmes dès que le rappel s'efface, là où il
+s'était arrêté, sauf celles dont la durée s'est écoulée entre-temps. L'écran
+d'administration vous le dit : « L'alerte de tournoi occupe le bandeau
+jusqu'à 14:30 : les 3 annonces reprendront ensuite, toutes seules. ».
 
 ## Usage pratique le jour J
 
@@ -294,24 +334,39 @@ dans la barre du navigateur.
 - **Un panneau attendu n'apparaît pas.** Soit il est décoché dans `/admin` →
   « Écran de salle », soit son module est désactivé dans « Fonctionnalités »
   (le module l'emporte toujours), soit il n'a rien à afficher.
-- **Mon annonce a disparu de l'écran.** Deux causes possibles. Soit un
-  rappel de tournoi l'occupe : l'écran de salle n'affiche qu'une bande à la
-  fois. Ouvrir `/admin` → « Écran de salle » : l'aperçu montre ce qui passe
-  en ce moment et l'heure à laquelle l'annonce reprendra, il n'y a rien à
-  faire. Soit sa durée d'affichage est écoulée : la page indique alors
-  « L'annonce précédente a expiré », et il faut la retaper avec une durée
-  plus longue.
+- **Mon annonce a disparu de l'écran.** Trois causes possibles. Soit un
+  rappel de tournoi occupe le bandeau : l'écran de salle n'affiche qu'une
+  bande à la fois. Ouvrir `/admin` → « Écran de salle » : la page montre le
+  rappel et l'heure à laquelle les annonces reprendront, il n'y a rien à
+  faire. Soit sa durée d'affichage est écoulée : elle n'est plus dans la
+  liste **Affichées en salle**, et il faut la retaper avec une durée plus
+  longue. Soit quelqu'un l'a retirée avec **Effacer** : le journal d'activité
+  indique quel appareil.
+- **Mon annonce n'apparaît que de temps en temps.** Plusieurs annonces
+  sont affichées : elles défilent, environ 8 secondes chacune. La ligne
+  **Tour complet de l'écran** dit au bout de combien de temps chacune
+  revient. Pour qu'une annonce passe plus souvent, effacer celles qui ne
+  servent plus.
+- **Les annonces ne défilent pas.** Il n'y en a peut-être qu'une : le
+  défilement ne commence qu'à partir de deux. Ou un rappel de tournoi est
+  affiché : le défilement reprend quand il s'efface. Si l'écran de salle
+  était ouvert avant la mise à jour de l'application, le recharger (touche
+  F5) : il n'affiche sinon que la dernière annonce posée.
+- **« L'écran affiche déjà 50 annonces : effacez-en une avant d'en
+  ajouter. »** C'est une sécurité, jamais atteinte en usage normal (50
+  annonces mettent près de 7 minutes à défiler). Le texte tapé est resté
+  dans le champ : effacer une annonce dans la liste, puis appuyer de nouveau
+  sur **Ajouter une annonce**.
+- **« Cette annonce n'était plus affichée. »** L'annonce a déjà été retirée,
+  par quelqu'un d'autre ou parce que sa durée s'est écoulée, entre le moment
+  où la page s'est affichée et l'appui sur **Effacer**. Rien n'a changé ; la
+  liste montre ce qui passe réellement.
 - **Mon annonce ne reste pas affichée toute la journée.** Une annonce dure
   12 heures au plus, et 30 minutes si la durée n'est pas changée. Choisir
-  **4 h** ou **12 h** avant d'enregistrer.
-- **Mon annonce a été remplacée par une autre.** Si les bénévoles peuvent
-  afficher une annonce, la dernière posée l'emporte. Le journal d'activité
-  indique quel appareil l'a posée, pas ce qu'elle disait. Pour que vous seul
-  puissiez poser l'annonce, décocher **Les bénévoles peuvent afficher une
-  annonce**.
+  **4 h** ou **12 h** avant d'appuyer sur **Ajouter une annonce**.
 - **J'ai décoché la case, mais l'annonce d'un bénévole est toujours là.**
-  C'est voulu : décocher empêche d'en poser une nouvelle, sans retirer celle
-  qui passe. Appuyer sur **Effacer l'annonce**.
+  C'est voulu : décocher empêche d'en ajouter une nouvelle, sans retirer
+  celles qui passent. Appuyer sur **Effacer** sous l'annonce.
 - **Les bénévoles ne trouvent pas « Annonce en salle » dans leur menu.**
   Vérifier que la case **Les bénévoles peuvent afficher une annonce** est
   cochée et enregistrée, et que l'écran de salle n'est pas désactivé dans
@@ -335,4 +390,4 @@ dans la barre du navigateur.
 - [Fonctionnalités](Fonctionnalites) pour le détail des quatre états de
   visibilité possibles pour chaque module.
 - [RGPD](Rgpd) pour ce que l'écran de salle affiche au public, et ce que
-  devient le texte d'une annonce.
+  devient le texte des annonces.

@@ -1225,28 +1225,35 @@ en cours : écran de salle, types de programme, planning bénévole.
 
 ## L'écran de salle
 
-Depuis « Écran de salle », régler l'**annonce** du moment et les **panneaux**
-affichés sur le [tableau de bord `/live`](Module-Ecran-Salle). Le titre, lui,
+Depuis « Écran de salle », gérer les **annonces** du moment et les
+**panneaux** affichés sur le [tableau de bord `/live`](Module-Ecran-Salle). Le titre, lui,
 ne se règle pas ici : c'est le nom de l'événement (la page le rappelle et
 renvoie vers « Gestion de l'événement »).
 
+**Ajouter une annonce** l'ajoute à celles qui passent déjà : plusieurs
+annonces **défilent** l'une après l'autre dans le même bandeau, environ
+8 secondes chacune. La liste **Affichées en salle** les montre toutes, avec
+un bouton **Effacer** pour chacune, et la ligne **Tour complet de l'écran**
+dit combien de temps il faut pour les voir toutes passer.
+
 L'écran de salle est public : une annonce **décrit une situation, jamais une
-personne** (« Un enfant attend ses parents à l'accueil », sans son nom). Elle
-a toujours une **durée d'affichage** — 30 minutes proposées, 12 heures au
-plus — au bout de laquelle elle disparaît et son texte est **effacé** : pour
-la reposer, il faut la retaper. Le journal d'activité ne garde jamais son
-texte.
+personne** (« Un enfant attend ses parents à l'accueil », sans son nom).
+Chacune a sa propre **durée d'affichage** — 30 minutes proposées, 12 heures
+au plus — au bout de laquelle elle disparaît et son texte est **effacé** :
+pour la reposer, il faut la retaper. Le journal d'activité ne garde jamais
+son texte.
 
 Le bloc **Annonce par les bénévoles** permet, case cochée, que les bénévoles
 affichent eux-mêmes une annonce depuis leur téléphone (lien **Annonce en
 salle** de leur menu). La case est décochée tant que vous ne l'avez pas
-cochée. La dernière annonce posée l'emporte, et décocher ne retire pas
-l'annonce en cours. Voir [Module Écran de salle](Module-Ecran-Salle).
+cochée. Leurs annonces s'ajoutent aux vôtres, chacun peut effacer celles des
+autres, et décocher ne retire aucune annonce déjà affichée. Voir
+[Module Écran de salle](Module-Ecran-Salle).
 
 La même page porte l'**alerte avant un tournoi** : un rappel affiché tout seul
 en salle peu avant chaque tournoi, pour demander qu'on rapporte les boîtes du
 jeu au stand de prêt. Il s'écrit une fois pour toutes avant l'événement et ne
-demande plus rien le jour J. Attention, il **prend la place de l'annonce**
+demande plus rien le jour J. Attention, il **prend la place des annonces**
 pendant qu'il est affiché — la page le dit, avec l'heure de reprise. Voir
 [Module Écran de salle](Module-Ecran-Salle).
 
@@ -1287,8 +1294,9 @@ La page regroupe :
 - **Jeton bénévole** — si un jeton est défini, et s'il est valide, s'il
   **expire bientôt** (moins de trois jours) ou s'il est déjà expiré (voir
   [Accès et jeton](Acces-et-Token)).
-- **Écran de salle** — n'apparaît que lorsqu'une annonce est affichée en
-  salle, pour ne pas l'oublier.
+- **Écran de salle** — n'apparaît que lorsque des annonces sont affichées en
+  salle, avec leur texte et l'heure de fin de la dernière, pour ne pas les
+  oublier.
 - **Journal d'activité** — la taille du journal et la date de sa dernière
   écriture. « Attention » si un prêt ou un retour a été enregistré après
   cette date : le journal a cessé d'être écrit. Un journal qui reste muet
@@ -1361,7 +1369,7 @@ pseudo, aucun code personnel, aucun détail libre de signalement).
 Une fois l'événement terminé, le bouton **« Clôturer tous les prêts en
 cours »** (section « Fin d'événement » du tableau de bord) referme d'un
 coup tous les prêts et sorties encore ouverts, libère tous les numéros
-de pochette et **efface l'annonce de l'écran de salle**. **L'historique
+de pochette et **efface les annonces de l'écran de salle**. **L'historique
 n'est jamais supprimé** : les statistiques restent consultables, y compris
 rétrospectivement par période. Les panneaux choisis pour l'écran de salle
 restent tels quels.

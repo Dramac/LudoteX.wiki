@@ -117,13 +117,15 @@ flowchart TD
 2. **Ouvrir tous les tournois du jour** en un clic, depuis `/tournois` — plus
    rapide que de les ouvrir un par un le matin même.
 3. **Projeter l'écran de salle** (`/live`) : une fois ouvert, il se met à
-   jour tout seul, aucune manipulation nécessaire. Une annonce ponctuelle
-   peut y être affichée depuis `/admin/ecran-salle`, pour une durée limitée
-   (30 minutes proposées, 12 heures au plus) — elle décrit une situation,
-   jamais une personne. Si le bureau a coché **Les bénévoles peuvent afficher
-   une annonce**, les bénévoles du stand peuvent aussi la poser depuis leur
-   téléphone (**Annonce en salle**, dans leur menu). Elle laisse temporairement la place aux rappels
-   d'avant-tournoi, et revient d'elle-même ensuite.
+   jour tout seul, aucune manipulation nécessaire. Des annonces ponctuelles
+   peuvent y être affichées depuis `/admin/ecran-salle`, chacune pour une
+   durée limitée (30 minutes proposées, 12 heures au plus) — elles décrivent
+   une situation, jamais une personne. Plusieurs annonces défilent l'une
+   après l'autre. Si le bureau a coché **Les bénévoles peuvent afficher une
+   annonce**, les bénévoles du stand peuvent aussi en ajouter et en effacer
+   depuis leur téléphone (**Annonce en salle**, dans leur menu). Elles
+   laissent temporairement la place aux rappels d'avant-tournoi, et
+   reprennent d'elles-mêmes ensuite.
 4. **Prêter, rendre, scanner** — le geste du jour, voir
    [Guide bénévole](Guide-Benevole).
 5. **Vérifier la supervision en passant** (`/admin/supervision`, aussi
@@ -146,7 +148,7 @@ flowchart TD
 2. **Clôturer tous les prêts en cours** (tableau de bord, section
    « Fin d'événement ») : tous les jeux encore sortis redeviennent
    disponibles, les numéros de pochette sont libérés et **effacés** des
-   prêts terminés, et l'annonce de l'écran de salle est effacée
+   prêts terminés, et les annonces de l'écran de salle sont effacées
    (l'historique et les statistiques restent intacts).
    Récupérer les dernières pièces d'identité **avant** cette étape.
 3. **Télécharger une sauvegarde complète** (`/admin/donnees`) et la mettre à
