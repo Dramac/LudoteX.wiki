@@ -3,7 +3,8 @@
 En plus du système d'accès décrit dans [Accès et jeton](Acces-et-Token),
 l'application permet de régler, module par module, **qui peut voir et
 utiliser** chaque grande fonctionnalité : Tournois, Programme, Statistiques,
-Planning bénévole, Écran de salle, À propos et Carnet de maintenance.
+Planning bénévole, Écran de salle, À propos, Carnet de maintenance et
+Tombola.
 
 C'est utile par exemple pour masquer le module Tournois en dehors des
 périodes d'événement, ou pour cacher le lien vers l'écran de salle du menu
@@ -24,6 +25,11 @@ monde. C'est le réglage par défaut.
 > abîmées et contient le texte libre saisi au comptoir : elle n'a pas à être
 > lisible par le public. Son réglage par défaut est donc
 > **Bénévoles uniquement**.
+
+> **La tombola part désactivée.** Une association sans tombola ne doit rien
+> voir changer : tant que le bureau ne l'a pas activée, son réglage est
+> **Désactivé**. Pour l'utiliser, choisir **Bénévoles uniquement** — voir
+> [Module Tombola](Module-Tombola).
 
 ### Bénévoles uniquement
 Le module n'apparaît dans les menus, et ne fonctionne, que pour les
@@ -56,7 +62,7 @@ la nouvelle édition.
 1. Se connecter à `/admin` avec le mot de passe administrateur.
 2. Ouvrir « Fonctionnalités ».
 3. Pour chaque module (Tournois, Programme, Statistiques, Planning bénévoles,
-   Écran de salle, À propos, Carnet de maintenance), cocher l'un des quatre
+   Écran de salle, À propos, Carnet de maintenance, Tombola), cocher l'un des quatre
    états.
 4. Enregistrer.
 
@@ -74,6 +80,7 @@ Le changement est immédiat pour tous les visiteurs.
 | [Écran de salle](Module-Ecran-Salle) | Oui |
 | À propos | Oui |
 | Carnet de maintenance (`/maintenance`) | Oui, sauf « Visible par tous » |
+| [Tombola](Module-Tombola) | Oui — désactivée au départ |
 
 Le [journal d'activité](Journal-Activite) n'apparaît pas dans cette liste :
 ce n'est pas un module public que l'on montre ou cache, mais un outil

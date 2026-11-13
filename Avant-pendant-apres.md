@@ -149,7 +149,10 @@ flowchart TD
    « Fin d'événement ») : tous les jeux encore sortis redeviennent
    disponibles, les numéros de pochette sont libérés et **effacés** des
    prêts terminés, et les annonces de l'écran de salle sont effacées
-   (l'historique et les statistiques restent intacts).
+   (l'historique et les statistiques restent intacts). Si vous avez une
+   tombola, elle est terminée en même temps : les numéros dont le lot n'a
+   pas été retiré passent en « non réclamés » (voir
+   [Module Tombola](Module-Tombola)).
    Récupérer les dernières pièces d'identité **avant** cette étape.
 3. **Télécharger une sauvegarde complète** (`/admin/donnees`) et la mettre à
    l'abri ailleurs que sur le serveur (ordinateur du bureau, disque externe,

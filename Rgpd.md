@@ -62,6 +62,12 @@ D'autres champs acceptent du texte libre, mais pour une autre raison :
   animateur, une adresse de contact personnelle — est une **publication**
   que le bureau décide en connaissance de cause. L'adresse de contact n'entre
   pas dans le journal d'activité.
+- **La tombola** n'a aucun champ de texte : on y tape des numéros de
+  billet, de 1 à 9999, et l'application ne garde que ces numéros et des
+  heures (tirage, remise). Elle ne sait pas qui détient quel billet, ne note
+  jamais le nom d'un gagnant ni ce qu'il a gagné. Un numéro ne désigne donc
+  personne : c'est pourquoi il peut figurer au journal d'activité. Voir
+  [Module Tombola](Module-Tombola).
 - **Les noms d'objets** : emplacements de rangement, catégories de
   signalement, types d'élément de programme, postes et créneaux du planning.
   Ils désignent une étagère, une panne, un atelier, un poste.

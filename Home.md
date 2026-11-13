@@ -63,6 +63,7 @@ Cherchez ce que vous voulez faire, pas le nom du module qui le fait :
 | signaler qu'une boîte est abîmée ou incomplète | [Module Prêt](Module-Pret) |
 | savoir ce qu'il y a à réparer ou à racheter | [Guide bénévole](Guide-Benevole) (carnet de maintenance) · [Guide administrateur](Guide-Admin) |
 | savoir où ranger les boîtes | [Module Rangement](Module-Rangement) |
+| saisir les numéros gagnants de la tombola et remettre les lots | [Module Tombola](Module-Tombola) |
 | projeter un tableau de bord dans la salle | [Module Écran de salle](Module-Ecran-Salle) |
 | consulter et exporter les statistiques | [Module Statistiques](Module-Statistiques) |
 | m'entraîner sans toucher aux vraies données | [Mode formation](Mode-Formation) |
@@ -98,6 +99,8 @@ Cherchez ce que vous voulez faire, pas le nom du module qui le fait :
   projeter pendant l'événement.
 - [Module Statistiques](Module-Statistiques) — ce qu'on peut consulter et
   exporter après (ou pendant) l'événement.
+- [Module Tombola](Module-Tombola) — numéros gagnants en attente, remise
+  des lots, tirage de secours.
 
 ### Accès et réglages
 - [Accès et jeton](Acces-et-Token) — la page à lire pour comprendre qui

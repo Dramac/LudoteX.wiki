@@ -1260,8 +1260,10 @@ pendant qu'il est affiché — la page le dit, avec l'heure de reprise. Voir
 ## Fonctionnalités (visibilité des modules)
 
 Depuis « Fonctionnalités », régler pour chaque module (Tournois,
-Statistiques, Planning, Écran de salle, À propos) l'un des quatre états de
-visibilité. Voir le détail complet sur la page
+Programme, Statistiques, Planning, Écran de salle, À propos, Carnet de
+maintenance, Tombola) l'un des quatre états de visibilité. La **Tombola**
+part **Désactivée** : la régler sur **Bénévoles uniquement** pour s'en servir
+(voir [Module Tombola](Module-Tombola)). Voir le détail complet sur la page
 [Fonctionnalités](Fonctionnalites).
 
 ## Supervision : vérifier que tout va bien
@@ -1348,7 +1350,8 @@ Depuis « Journal d'activité » (`/admin/journal`), un historique en lecture
 seule de qui a fait quoi et quand : connexions à l'administration (réussies
 **et** ratées), réinitialisations de l'accès bénévole, imports de catalogue,
 sauvegardes restaurées, modules activés ou désactivés, annonces de l'écran
-de salle, clôture de fin d'événement. Filtrable par module, type de
+de salle, tirages et remises de la tombola, clôture de fin d'événement.
+Filtrable par module, type de
 visiteur, action, appareil ou période, avec un bouton pour télécharger le
 fichier complet.
 
@@ -1369,7 +1372,11 @@ pseudo, aucun code personnel, aucun détail libre de signalement).
 Une fois l'événement terminé, le bouton **« Clôturer tous les prêts en
 cours »** (section « Fin d'événement » du tableau de bord) referme d'un
 coup tous les prêts et sorties encore ouverts, libère tous les numéros
-de pochette et **efface les annonces de l'écran de salle**. **L'historique
+de pochette et **efface les annonces de l'écran de salle**. Elle **termine
+aussi la tombola** : les numéros encore en attente passent en « non
+réclamés », et le message de clôture dit combien (rien n'est dit s'il n'y en
+a aucun). La tombola se termine même si son module est désactivé ; la
+fenêtre de confirmation ne la mentionne que s'il est activé. **L'historique
 n'est jamais supprimé** : les statistiques restent consultables, y compris
 rétrospectivement par période. Les panneaux choisis pour l'écran de salle
 restent tels quels.

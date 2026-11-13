@@ -333,6 +333,10 @@ secours, puis la rattraper quand le site revient : voir
 - Consulter les [tournois](Module-Tournois) en cours ou à venir.
 - Consulter le [programme](Module-Programme) : animations, ateliers et
   temps forts hors tournoi.
+- Saisir les numéros gagnants de la tombola et remettre les lots, depuis
+  l'entrée **Tombola** du menu, si le bureau a activé ce module : voir
+  [Module Tombola](Module-Tombola). Taper le numéro présenté, puis
+  **Lot remis** ; une erreur s'annule dans la minute avec **Annuler**.
 
 ## Voir aussi
 
