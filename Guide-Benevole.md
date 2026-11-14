@@ -113,6 +113,11 @@ En le pressant :
 Glisser la pièce d'identité de la personne dans la pochette portant ce
 numéro, et lui indiquer ce numéro pour la restitution.
 
+Si vous préférez une autre pochette (celle proposée manque, ou vous en
+tenez déjà une en main) : presser **Utiliser une autre pochette**, juste
+sous le grand numéro, taper son numéro et presser **Changer**. Si ce numéro
+est déjà pris par un autre prêt, l'application le dit et ne change rien.
+
 ## 4. Rendre un jeu
 
 Si le jeu scanné est **déjà sorti**, trois boutons apparaissent :

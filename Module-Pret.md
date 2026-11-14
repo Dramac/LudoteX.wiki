@@ -140,6 +140,14 @@ automatiquement le plus petit numéro de pochette libre et l'affiche en
 grand à l'écran (« Pochette n°7 »). Le bénévole glisse la pièce d'identité
 de l'emprunteur dans la pochette portant ce numéro. Un seul geste suffit.
 
+**Prendre une autre pochette que celle proposée.** Si la pochette annoncée
+est introuvable ou abîmée, ou si vous en avez déjà une autre en main :
+juste sous le grand numéro, presser **Utiliser une autre pochette**, taper
+le numéro de la pochette choisie, puis presser **Changer**. Le grand numéro
+affiche alors la pochette choisie, et celle d'abord proposée redevient
+libre pour le prochain emprunt. Ce lien n'apparaît qu'aussitôt après le
+prêt.
+
 ### Le jeu est déjà sorti
 Trois actions sont proposées :
 
@@ -367,6 +375,17 @@ Quelqu'un a déjà enregistré ce prêt, ou vous avez appuyé deux fois. Rien
 n'a été dupliqué. Si la boîte est devant vous et qu'elle repart avec une
 autre personne, utiliser **Le re-prêter** : l'ancien prêt est clos et un
 nouveau numéro est attribué.
+
+**« La pochette n°… est déjà prise par … Rien n'a été modifié. »**
+Vous avez demandé, avec **Utiliser une autre pochette**, un numéro qu'un
+autre prêt en cours occupe déjà : l'application refuse de mettre deux
+pièces d'identité dans la même pochette. Le prêt reste sur le numéro
+indiqué juste dessous. Choisir un autre numéro dans le champ resté ouvert,
+ou garder celui-là.
+
+**« … n'est pas un numéro de pochette »**
+Le champ attend un nombre entier entre 1 et 9999, sans lettre ni espace.
+Rien n'a été modifié : retaper le numéro.
 
 **« Cet exemplaire était déjà disponible. Rien à rendre. »**
 Le retour a déjà été enregistré, par vous ou par un autre bénévole. Il n'y
