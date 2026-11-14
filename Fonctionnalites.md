@@ -28,8 +28,8 @@ monde. C'est le réglage par défaut.
 
 > **La tombola part désactivée.** Une association sans tombola ne doit rien
 > voir changer : tant que le bureau ne l'a pas activée, son réglage est
-> **Désactivé**. Pour l'utiliser, choisir **Bénévoles uniquement** — voir
-> [Module Tombola](Module-Tombola).
+> **Désactivé**. Pour l'utiliser, choisir **Visible par tous** — voir
+> [Module Tombola](Module-Tombola) et le tableau plus bas.
 
 ### Bénévoles uniquement
 Le module n'apparaît dans les menus, et ne fonctionne, que pour les
@@ -81,6 +81,21 @@ Le changement est immédiat pour tous les visiteurs.
 | À propos | Oui |
 | Carnet de maintenance (`/maintenance`) | Oui, sauf « Visible par tous » |
 | [Tombola](Module-Tombola) | Oui — désactivée au départ |
+
+### Ce que chaque état montre de la tombola
+
+Les numéros gagnants s'affichent à trois endroits, qui ne suivent pas tous
+la même règle : l'écran de salle est un écran projeté, pas un lien de menu.
+
+| État de la Tombola | Écran de salle | Page de la tombola | Page d'accueil | Statistiques |
+|---|---|---|---|---|
+| **Visible par tous** | oui | oui | oui | oui |
+| **Accessible, lien masqué** | oui | oui, pour qui connaît l'adresse | bénévoles seulement | bénévoles seulement |
+| **Bénévoles uniquement** | oui | bénévoles seulement | bénévoles seulement | bénévoles seulement |
+| **Désactivé** | non | « Module indisponible » | non | non |
+
+En **Accessible, lien masqué**, la page de la tombola répond, mais l'accueil
+ne la montre pas aux visiteurs : c'est le sens de « lien masqué ».
 
 Le [journal d'activité](Journal-Activite) n'apparaît pas dans cette liste :
 ce n'est pas un module public que l'on montre ou cache, mais un outil

@@ -336,7 +336,8 @@ secours, puis la rattraper quand le site revient : voir
 - Saisir les numéros gagnants de la tombola et remettre les lots, depuis
   l'entrée **Tombola** du menu, si le bureau a activé ce module : voir
   [Module Tombola](Module-Tombola). Taper le numéro présenté, puis
-  **Lot remis** ; une erreur s'annule dans la minute avec **Annuler**.
+  **Lot remis** ; une erreur s'annule dans la minute avec **Annuler**. Un
+  numéro mal tapé se corrige par **Erreur de saisie**, puis **Remplacer**.
 
 ## Voir aussi
 

@@ -6,10 +6,9 @@ module tient la liste des **numéros gagnants en attente**, retire un numéro
 quand son lot est remis, et garde l'heure de chaque tirage et de chaque
 remise.
 
-> **Pour l'instant, les numéros ne s'affichent que sur la page des
-> bénévoles.** Leur affichage pour le public (écran de salle, page d'accueil)
-> est prévu dans une prochaine version. En attendant, annoncez les numéros
-> comme d'habitude : de vive voix, ou sur un panneau.
+Les numéros en attente s'affichent pour le public sur **l'écran de salle**,
+sur la **page de la tombola** et sur la **page d'accueil** (voir « Ce que voit
+le public »). Ils en disparaissent dès que le lot est remis.
 
 **Aucune donnée personnelle.** La tombola ne garde que des numéros et des
 heures. On n'y note jamais le nom d'un gagnant, ni ce qu'il a gagné : il
@@ -21,16 +20,30 @@ La tombola est **désactivée** tant que le bureau ne l'a pas activée : une
 association sans tombola ne voit rien changer.
 
 1. Se connecter à l'administration, ouvrir **Fonctionnalités**.
-2. Sur la ligne **Tombola**, cocher **Bénévoles uniquement**.
+2. Sur la ligne **Tombola**, cocher **Visible par tous** — ou
+   **Bénévoles uniquement** pour essayer d'abord la saisie entre bénévoles.
 3. **Enregistrer**.
 
-L'entrée **Tombola** apparaît alors dans le menu des bénévoles. Voir
-[Fonctionnalités](Fonctionnalites) pour les quatre états possibles.
+L'entrée **Tombola** apparaît alors dans le menu des bénévoles. Ce que le
+public voit dépend de l'état choisi :
+
+| État | Écran de salle | Page de la tombola | Page d'accueil |
+|---|---|---|---|
+| **Visible par tous** | oui | oui | oui |
+| **Accessible, lien masqué** | oui | oui, pour qui connaît l'adresse | bénévoles seulement |
+| **Bénévoles uniquement** | oui | bénévoles seulement | bénévoles seulement |
+| **Désactivé** | non | « Module indisponible » | non |
+
+L'écran de salle montre les numéros dans tous les états sauf **Désactivé** :
+c'est un écran projeté, pas un lien de menu. Voir
+[Fonctionnalités](Fonctionnalites) pour les quatre états.
 
 ## La page Tombola
 
 Elle s'ouvre par l'entrée **Tombola** du menu, sur un téléphone activé comme
-bénévole (voir [Guide bénévole](Guide-Benevole)). De haut en bas :
+bénévole (voir [Guide bénévole](Guide-Benevole)). Le lien **Voir la page
+publique**, sous le titre, montre ce que voient les visiteurs. De haut en
+bas :
 
 1. **Remettre un lot** : le champ **Numéro présenté** et le bouton
    **Lot remis**, le geste qu'on répète toute la journée ;
@@ -107,12 +120,73 @@ une minute, le bouton disparaît.
 ## Corriger une erreur de saisie
 
 Un numéro mal tapé dans un tirage se retire **sans compter comme un lot
-remis** : appuyer sur **Erreur de saisie** sous ce numéro. Le bouton reste
-proposé **5 minutes** après le tirage, le temps de relire. Un numéro retiré
-ainsi peut être saisi à nouveau, correctement.
+remis**, puis se remplace par le bon, **dans le même tirage** :
 
-Passé ce délai, le bouton disparaît : un numéro affiché depuis longtemps est
-un vrai gagnant, et on ne doit pas pouvoir le faire disparaître sans trace.
+1. Appuyer sur **Erreur de saisie** sous le numéro mal tapé (87 au lieu de
+   78, par exemple). Le bouton reste proposé **5 minutes** après le tirage,
+   le temps de relire.
+2. Le message « Numéro 87 retiré : erreur de saisie. » propose un champ
+   **Numéro correct** : y taper le bon numéro.
+3. Appuyer sur **Remplacer**.
+
+Le message « Numéro 78 affiché à la place du 87, dans le même tirage. » le
+confirme. Sur l'écran de salle, le tirage reste un seul tirage, à son heure.
+Le remplacement est possible **pendant 5 minutes après le retrait**. Si vous
+ne tapez rien, le numéro reste simplement retiré.
+
+Passé ces délais, les boutons disparaissent : un numéro affiché depuis
+longtemps est un vrai gagnant, et on ne doit pas pouvoir le faire
+disparaître sans trace. Un numéro oublié se saisit alors comme un nouveau
+tirage, dans **Saisir un tirage**.
+
+## Ce que voit le public
+
+### Sur l'écran de salle
+
+Tant qu'il reste des numéros à retirer, un panneau **Tombola** s'ajoute à
+droite des tournois et des animations. Il montre **un tirage à la fois**
+(« Tirage de 15:02 ») avec ses numéros en très grand, et passe au suivant
+toutes les douze secondes ; un repère « 2/3 » dit combien il y en a.
+
+- Un **nouveau tirage** s'affiche **tout de suite**, marqué **Nouveau**
+  pendant 5 minutes.
+- Un tirage dont tous les lots sont remis disparaît.
+- Sans numéro en attente, le panneau n'apparaît pas : l'écran reste celui de
+  d'habitude.
+
+Le bureau peut retirer ce panneau de l'écran, sans toucher au reste de la
+tombola : case **Panneau Tombola** dans **Écran de salle** (voir
+[Module Écran de salle](Module-Ecran-Salle)).
+
+### Sur la page de la tombola
+
+Une page à elle, lisible sur téléphone : tous les tirages en attente, le plus
+récent en haut, avec la phrase « Votre numéro est affiché ? Présentez votre
+ticket aux bénévoles pour retirer votre lot. ». La page ne se recharge pas
+seule : le lien **Actualiser** et l'heure de mise à jour (« Mis à jour à
+15:12 ») le permettent. Sans numéro en attente, elle dit « Aucun numéro en
+attente pour le moment. ».
+
+### Sur la page d'accueil
+
+Le bloc **Tombola — numéros à retirer** se place sous la présentation de
+l'événement, avec **tous** les numéros en attente groupés par tirage et le
+lien **Voir la page de la tombola**. Il n'apparaît que s'il y a des numéros
+en attente, et seulement si le module est **Visible par tous** (voir le
+tableau de « Activer le module »).
+
+## Les statistiques
+
+La page **Statistiques** a une section **Tombola** dès qu'un tirage a eu lieu
+dans la période choisie : numéros tirés, lots remis, numéros encore affichés,
+non réclamés, **délai médian de remise**, erreurs de saisie ; puis un tableau
+**Par tirage** et un tableau **Par mode de tirage**. Voir
+[Module Statistiques](Module-Statistiques).
+
+Le **délai médian** est le temps entre l'affichage d'un numéro et la remise
+de son lot : la moitié des gagnants est venue plus vite, l'autre moitié plus
+tard. Il ne compte que les lots **remis** : un numéro non réclamé à la
+clôture n'y entre pas. Une erreur de saisie n'entre dans aucun chiffre.
 
 ## La vie d'un numéro
 
@@ -122,6 +196,7 @@ stateDiagram-v2
     Attente --> Remis : Lot remis
     Remis --> Attente : Annuler (moins d'une minute)
     Attente --> Retire : Erreur de saisie (moins de 5 minutes)
+    Retire --> Attente : Remplacer (le bon numéro, même tirage)
     Attente --> NonReclame : clôture de fin d'événement
     Remis --> [*]
     Retire --> [*]
@@ -161,6 +236,29 @@ années séparées. Voir [Avant, pendant, après](Avant-pendant-apres).
   une erreur, le signaler au bureau.
 - **Le bouton « Erreur de saisie » a disparu** : le tirage date de plus de
   5 minutes. Le numéro reste affiché jusqu'à la remise du lot ou la clôture.
+- **Le champ « Numéro correct » a disparu** (page rechargée, téléphone mis
+  en veille) : le numéro mal tapé reste retiré. Saisir le bon numéro dans
+  **Saisir un tirage** : il sera affiché, comme un tirage à part.
+- **« Le numéro 5 est déjà sorti pendant cette tombola : il ne peut pas
+  remplacer le 87. »** : vérifier le numéro sur l'urne ; le champ **Numéro
+  correct** reste proposé pour le retaper.
+- **« Le numéro 87 a été retiré il y a plus de 5 minutes »** : le
+  remplacement n'est plus possible. Saisir le bon numéro dans **Saisir un
+  tirage**.
+- **« Le formulaire est parti deux fois : un seul remplacement a été
+  enregistré. »** : vous avez appuyé deux fois ; un seul numéro a été
+  ajouté.
+- **Le panneau Tombola n'apparaît pas sur l'écran de salle** : il n'y a
+  aucun numéro en attente, ou la case **Panneau Tombola** est décochée dans
+  **Écran de salle**, ou le module est **Désactivé**. L'écran se met à jour
+  tout seul en moins de 10 secondes.
+- **Les numéros ne sont pas sur la page d'accueil** : le module est réglé
+  sur **Accessible, lien masqué** ou **Bénévoles uniquement**. Dans ces
+  états, l'accueil ne montre pas la tombola aux visiteurs ; la page de la
+  tombola, elle, répond en état **Accessible, lien masqué**. Choisir
+  **Visible par tous** pour l'afficher sur l'accueil.
+- **Un visiteur ne voit pas encore le dernier tirage sur la page de la
+  tombola** : la page ne se recharge pas seule ; appuyer sur **Actualiser**.
 - **« Le formulaire est parti deux fois : un seul tirage a été
   enregistré. »** : vous avez appuyé deux fois, ou le réseau a renvoyé
   l'envoi. Un seul tirage compte ; les numéros affichés sont les bons.
@@ -172,6 +270,9 @@ années séparées. Voir [Avant, pendant, après](Avant-pendant-apres).
 
 - [Guide bénévole](Guide-Benevole) — activer son téléphone.
 - [Fonctionnalités](Fonctionnalites) — activer ou désactiver le module.
+- [Module Écran de salle](Module-Ecran-Salle) — le panneau Tombola.
+- [Module Statistiques](Module-Statistiques) — la section Tombola et les
+  exports.
 - [Journal d'activité](Journal-Activite) — ce qui est enregistré pour
   chaque tirage et chaque remise.
 - [RGPD](Rgpd) — pourquoi la tombola ne garde aucune donnée personnelle.

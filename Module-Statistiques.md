@@ -90,6 +90,29 @@ sorti à l'instant présent :
 C'est l'écran à consulter en fin d'événement pour relancer les retours
 manquants avant de tout clôturer.
 
+## La tombola
+
+Si le module Tombola est utilisé (voir [Module Tombola](Module-Tombola)), une
+section **Tombola** s'ajoute à la page dès qu'un tirage a eu lieu dans la
+période choisie :
+
+- les **numéros tirés**, les **lots remis**, les numéros **encore
+  affichés** et les **non réclamés** à la clôture ;
+- le **délai médian de remise** : le temps entre l'affichage d'un numéro et
+  la remise de son lot. La moitié des gagnants est venue plus vite, l'autre
+  moitié plus tard. Seuls les lots **remis** comptent : un numéro non
+  réclamé n'y entre jamais ;
+- les **erreurs de saisie**, comptées à part et hors de tous les autres
+  chiffres ;
+- un tableau **Par tirage** (heure, « à la main » ou « par l'application »,
+  numéros, remis, délai médian) et un tableau **Par mode de tirage** ; un
+  tableau **Par édition** s'y ajoute quand la période couvre deux tombolas
+  (deux années, par exemple).
+
+Un numéro compte dans la période de **son tirage**, même si son lot a été
+remis plus tard. La section n'apparaît pas si le module est désactivé, ni
+pour un visiteur quand il est réservé aux bénévoles ou à lien masqué.
+
 ## Filtrer par période
 
 Un filtre permet de restreindre l'affichage (et les exports) à une période
@@ -101,11 +124,12 @@ d'une seule journée d'un événement qui s'étend sur deux jours.
 Depuis la page statistiques, deux exports sont disponibles, qui respectent
 le filtre de période en cours :
 
-- **Excel** (`.xlsx`) — l'ensemble complet des données.
+- **Excel** (`.xlsx`) — l'ensemble complet des données, avec une feuille
+  **Tombola** quand la section Tombola existe.
 - **PDF** — avec des sections cochables (synthèse, palmarès des plus
-  prêtés, palmarès des moins prêtés, détail ligne par ligne — cette
-  dernière section étant décochée par défaut pour garder un document
-  compact).
+  prêtés, palmarès des moins prêtés, **Tombola** quand elle existe, détail
+  ligne par ligne — cette dernière section étant décochée par défaut pour
+  garder un document compact).
 
 ## Adresses alternatives
 
@@ -127,6 +151,11 @@ souvient plus de l'orthographe exacte.
 - **Le PDF n'a pas le détail ligne par ligne** : la section **Détail des
   prêts** est décochée par défaut. Cocher les sections voulues avant de
   presser **Télécharger le PDF**. L'export Excel, lui, contient tout.
+- **Pas de section Tombola, ni de case Tombola dans l'export PDF** : aucun
+  tirage n'a eu lieu dans la période choisie, ou le module Tombola n'est pas
+  visible pour vous (voir [Fonctionnalités](Fonctionnalites)).
+- **Le délai médian de la tombola affiche « — »** : aucun lot n'a encore été
+  remis dans la période. Un délai de moins d'une minute s'affiche « 0 min ».
 - **Le numéro de pochette n'apparaît pas** : c'est voulu pour un visiteur.
   Il n'apparaît que pour une personne dont l'accès bénévole est activé ou
   qui est connectée à l'administration — voir [Accès et jeton](Acces-et-Token).

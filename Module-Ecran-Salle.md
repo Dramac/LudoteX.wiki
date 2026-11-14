@@ -13,7 +13,8 @@ L'écran est organisé en deux bandes, pensées pour un téléviseur 16/9 ou
 - **en haut**, le bandeau des annonces et les chiffres à gauche, le flux des
   prêts et retours à droite ;
 - **en bas**, qui occupe les deux tiers de la hauteur, les tournois à gauche
-  et les animations à droite.
+  et les animations à droite — et, s'il reste des numéros de tombola à
+  retirer, un troisième panneau **Tombola** à droite.
 
 Dans le détail :
 
@@ -35,6 +36,13 @@ Dans le détail :
 - Un **flux des derniers mouvements** (prêts et retours), avec le nom du
   jeu, l'heure, et une pastille de couleur : orange pour une sortie, vert
   pour un retour.
+- Les **numéros gagnants de la tombola** dont le lot n'a pas encore été
+  remis, un tirage à la fois, en très grand (« Tirage de 15:02 »), avec un
+  repère « 2/3 » quand il y a plusieurs tirages : ils défilent toutes les
+  douze secondes. Un nouveau tirage passe devant tout de suite, marqué
+  **Nouveau** pendant 5 minutes. Pendant que ce panneau est affiché, les
+  tournois et les animations sont plus étroits : leurs places (« 4 places
+  libres / 12 ») passent sous le nom. Voir [Module Tombola](Module-Tombola).
 
 Les panneaux s'adaptent d'eux-mêmes : un panneau sans rien à montrer laisse
 sa place aux autres, plutôt que d'afficher un cadre vide.
@@ -85,13 +93,15 @@ salle, mais aussi sur la page d'accueil, le programme et les tournois.
 
 ## Choisir les panneaux affichés
 
-Toujours depuis `/admin` → « Écran de salle », quatre cases décident de ce
+Toujours depuis `/admin` → « Écran de salle », cinq cases décident de ce
 que montre l'écran projeté :
 
 - **Barre de chiffres** (jeux sortis, disponibles, total) ;
 - **Panneau Tournois** (en cours et prochains) ;
 - **Panneau Animations** (programme du week-end) ;
-- **Panneau Derniers prêts & retours**.
+- **Panneau Derniers prêts & retours** ;
+- **Panneau Tombola (numéros à retirer, seulement s'il y en a)**. Cochée,
+  elle n'affiche rien tant qu'il n'y a pas de numéro en attente.
 
 Cocher ou décocher les cases, puis appuyer sur **Enregistrer les panneaux**.
 Décocher une case retire le panneau de l'écran ; les autres s'élargissent
@@ -107,7 +117,7 @@ Deux points à connaître :
   s'affiche pas en salle **même si la case est cochée**. L'écran de réglage
   vous le signale.
 
-Vous pouvez décocher les quatre cases : l'écran se réduit alors au titre, à
+Vous pouvez décocher les cinq cases : l'écran se réduit alors au titre, à
 l'horloge et aux annonces. C'est possible, et parfois voulu (un écran
 d'annonces à l'entrée), mais l'application vous prévient pour éviter que ce
 soit un oubli.
@@ -317,6 +327,10 @@ l'affichage. Pour revenir au reste de l'application, taper l'adresse du site
 dans la barre du navigateur.
 
 ## Si ça ne marche pas
+
+- **Le panneau Tombola n'apparaît pas.** Il n'y a aucun numéro en attente,
+  la case **Panneau Tombola** est décochée, ou le module Tombola est
+  désactivé dans « Fonctionnalités ». Voir [Module Tombola](Module-Tombola).
 
 - **L'écran semble figé.** Un point vert clignote à côté de l'heure tant que
   les données arrivent. S'il devient rouge et que la mention « hors ligne »

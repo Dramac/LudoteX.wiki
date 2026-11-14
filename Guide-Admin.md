@@ -1262,8 +1262,9 @@ pendant qu'il est affiché — la page le dit, avec l'heure de reprise. Voir
 Depuis « Fonctionnalités », régler pour chaque module (Tournois,
 Programme, Statistiques, Planning, Écran de salle, À propos, Carnet de
 maintenance, Tombola) l'un des quatre états de visibilité. La **Tombola**
-part **Désactivée** : la régler sur **Bénévoles uniquement** pour s'en servir
-(voir [Module Tombola](Module-Tombola)). Voir le détail complet sur la page
+part **Désactivée** : la régler sur **Visible par tous** pour afficher les
+numéros gagnants sur l'accueil (voir [Module Tombola](Module-Tombola), qui dit
+ce que montre chaque état). Voir le détail complet sur la page
 [Fonctionnalités](Fonctionnalites).
 
 ## Supervision : vérifier que tout va bien

@@ -99,8 +99,9 @@ Cherchez ce que vous voulez faire, pas le nom du module qui le fait :
   projeter pendant l'événement.
 - [Module Statistiques](Module-Statistiques) — ce qu'on peut consulter et
   exporter après (ou pendant) l'événement.
-- [Module Tombola](Module-Tombola) — numéros gagnants en attente, remise
-  des lots, tirage de secours.
+- [Module Tombola](Module-Tombola) — numéros gagnants en attente, sur
+  l'écran de salle, la page de la tombola et l'accueil ; remise des lots,
+  tirage de secours, statistiques.
 
 ### Accès et réglages
 - [Accès et jeton](Acces-et-Token) — la page à lire pour comprendre qui
