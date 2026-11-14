@@ -117,9 +117,8 @@ numéro, et lui indiquer ce numéro pour la restitution.
 
 Si le jeu scanné est **déjà sorti**, trois boutons apparaissent :
 
-- **Rendre** (le bouton principal) — enregistre le retour et rappelle le
-  numéro de pochette à restituer à la personne.
-- **Rendre et prêter un nouveau jeu sans retour PI** — à utiliser quand la
+- **Rendre et prêter un nouveau jeu sans retour PI** (le premier, en
+  vert) — à utiliser quand la
   personne rapporte un jeu et repart aussitôt avec un autre. La pièce
   d'identité reste dans sa pochette : scanner le nouveau jeu, vérifier les
   deux jeux affichés à l'écran, puis presser **Confirmer**. Rien n'est
@@ -129,6 +128,8 @@ Si le jeu scanné est **déjà sorti**, trois boutons apparaissent :
   prêt, ni le bleu du retour), avec la consigne « ne touchez pas à la
   pochette ». Voir [Module Prêt](Module-Pret) pour le détail des trois
   écrans.
+- **Rendre** (le deuxième, en orange) — enregistre le retour et rappelle le
+  numéro de pochette à restituer à la personne.
 - **Le re-prêter** — à utiliser seulement si un retour a été oublié par le
   passé (voir ci-dessous). L'écran demande alors de vérifier que la pochette
   annoncée est bien vide.

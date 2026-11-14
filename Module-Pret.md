@@ -143,15 +143,16 @@ de l'emprunteur dans la pochette portant ce numéro. Un seul geste suffit.
 ### Le jeu est déjà sorti
 Trois actions sont proposées :
 
-- **Rendre** (action principale, mise en avant) — enregistre le retour et
+- **Rendre et prêter un nouveau jeu sans retour PI** (en premier, bouton
+  vert, sous-titré « la pièce d'identité reste dans la pochette n°… ») —
+  pour la personne qui rapporte un jeu et repart aussitôt avec un autre.
+  Voir la section ci-dessous. Presser ce bouton par erreur ne coûte rien :
+  il ouvre un écran de scan et n'enregistre rien.
+- **Rendre** (en second, bouton orange) — enregistre le retour et
   libère le numéro de pochette affiché. Si le jeu vient d'être prêté (moins
   d'une minute), l'application y voit une **erreur de prêt** : le geste ne
   change pas, mais ce prêt ne sera pas compté dans les statistiques. Voir
   [Module Statistiques](Module-Statistiques).
-- **Rendre et prêter un nouveau jeu sans retour PI** (sous-titrée « la
-  pièce d'identité reste dans la pochette n°… ») — pour la personne qui
-  rapporte un jeu et repart aussitôt avec un autre. Voir la section
-  ci-dessous.
 - **Le re-prêter** (action secondaire) — pour le cas où un bénévole a
   oublié de scanner un retour précédent : l'ancien prêt est automatiquement
   clôturé (comme s'il venait d'être rendu), et un nouveau prêt démarre avec
@@ -172,7 +173,7 @@ associé change.
 
 Le déroulé, en trois écrans :
 
-1. Sur l'écran du jeu sorti, sous **Rendre**, presser **« Rendre et prêter
+1. Sur l'écran du jeu sorti, presser le premier bouton, en vert, **« Rendre et prêter
    un nouveau jeu sans retour PI »**.
 2. Un écran caméra s'ouvre : « Pochette n°… conservée — scannez le nouveau
    jeu. » Une **saisie manuelle** est disponible en dessous si le QR ne

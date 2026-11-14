@@ -57,8 +57,8 @@ statistiques, ce prêt compte, mais pas sa durée : voir
 
 ## Une personne rend un jeu et en reprend un autre tout de suite — faut-il lui rendre sa pièce d'identité ?
 
-Non, ce n'est plus nécessaire : sur l'écran du jeu qu'elle rapporte, sous
-**Rendre**, presser **« Rendre et prêter un nouveau jeu sans retour PI »**.
+Non, ce n'est plus nécessaire : sur l'écran du jeu qu'elle rapporte, presser
+le premier bouton, en vert, **« Rendre et prêter un nouveau jeu sans retour PI »**.
 Un écran caméra s'ouvre pour scanner le nouveau jeu, un écran de
 confirmation affiche les deux jeux avant tout enregistrement, puis le
 résultat rappelle, avec un numéro qui n'est ni vert ni bleu, que la pièce
