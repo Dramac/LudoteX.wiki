@@ -90,6 +90,16 @@ sorti à l'instant présent :
 C'est l'écran à consulter en fin d'événement pour relancer les retours
 manquants avant de tout clôturer.
 
+**Chercher un jeu sorti.** En tête de la section, le champ **Chercher un jeu
+sorti** retrouve une boîte par le nom du jeu ou par son code : taper
+quelques lettres (« ecl » trouve « Éclipse », majuscules et accents ne
+comptent pas) ou quelques chiffres du code, puis presser **Chercher**. Les
+deux blocs, prêts au public et tournois, ne gardent que les boîtes qui
+correspondent, et une ligne indique combien ont été trouvées sur le total
+des sorties. **Tout afficher** revient à la liste complète. La recherche ne
+change rien au reste de la page : totaux, palmarès et exports restent ceux
+de la période choisie.
+
 ## La tombola
 
 Si le module Tombola est utilisé (voir [Module Tombola](Module-Tombola)), une
@@ -139,6 +149,10 @@ souvient plus de l'orthographe exacte.
 
 ## Si ça ne marche pas
 
+- **La recherche dans « Jeux actuellement sortis » affiche « 0 boîte
+  trouvée »** : aucune boîte sortie ne porte ce nom ni ce code, le jeu est
+  peut-être déjà revenu. Vérifier l'orthographe ou taper moins de lettres,
+  ou presser **Tout afficher** pour revoir toute la liste.
 - **« Aucun prêt sur la période » alors que la journée a été chargée** : le
   filtre de période est resté actif (la période choisie figure en haut de la
   page, ligne « Période »). Utiliser le lien **Réinitialiser**, à côté du
