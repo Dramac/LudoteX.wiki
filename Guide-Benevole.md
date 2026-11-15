@@ -117,6 +117,8 @@ Si vous préférez une autre pochette (celle proposée manque, ou vous en
 tenez déjà une en main) : presser **Utiliser une autre pochette**, juste
 sous le grand numéro, taper son numéro et presser **Changer**. Si ce numéro
 est déjà pris par un autre prêt, l'application le dit et ne change rien.
+La pochette d'abord proposée ne sera plus proposée jusqu'à la fin de
+l'événement ; pour la reprendre, la choisir à la main de la même façon.
 
 ## 4. Rendre un jeu
 

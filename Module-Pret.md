@@ -153,8 +153,12 @@ de l'emprunteur dans la pochette portant ce numéro. Un seul geste suffit.
 est introuvable ou abîmée, ou si vous en avez déjà une autre en main :
 juste sous le grand numéro, presser **Utiliser une autre pochette**, taper
 le numéro de la pochette choisie, puis presser **Changer**. Le grand numéro
-affiche alors la pochette choisie, et celle d'abord proposée redevient
-libre pour le prochain emprunt. Ce lien n'apparaît qu'aussitôt après le
+affiche alors la pochette choisie. Celle d'abord proposée **n'est plus
+proposée jusqu'à la fin de l'événement** : si vous l'avez écartée, c'est
+sans doute qu'elle manque ou qu'elle est abîmée. Pour la reprendre malgré
+tout, il suffit de la choisir à la main de la même façon lors d'un prochain
+prêt ; elle redevient alors normale. La clôture de fin d'événement remet
+toutes les pochettes en service. Ce lien n'apparaît qu'aussitôt après le
 prêt.
 
 ### Le jeu est déjà sorti
