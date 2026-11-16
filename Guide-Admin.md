@@ -1223,6 +1223,64 @@ réglage-ci dit *qui* peut les prendre.
 Cette page renvoie aussi vers les autres réglages qui concernent l'édition
 en cours : écran de salle, types de programme, planning bénévole.
 
+### Les éditions
+
+Sur la même page, la section **Éditions** garde les **jours** de
+l'événement de chaque année : un nom (« Festival du jeu 2026 ») et un
+**Premier jour** et un **Dernier jour**, tous deux inclus. Les éditions
+servent aux **statistiques** : le menu **Période** de la page des
+statistiques les propose, de la plus récente à la plus ancienne, au lieu de
+dates et d'heures à retaper (voir [Module Statistiques](Module-Statistiques)).
+Les éditions passées restent : elles permettent de revoir, plus tard, les
+chiffres d'une année précise.
+
+- **Ajouter une édition** : remplir **Nom de l'édition**, **Premier jour**
+  et **Dernier jour**, puis **Enregistrer l'édition**. Un nom laissé vide
+  devient « Édition » suivi de l'année ; un dernier jour laissé vide vaut
+  le premier (événement d'un seul jour).
+- **Créer l'édition à partir de l'événement** : préremplit le formulaire
+  avec le nom et le premier jour réglés plus haut. **Rien n'est
+  enregistré** tant que vous n'avez pas appuyé sur **Enregistrer
+  l'édition**.
+- **Corriger** (sur la ligne d'une édition) : rouvre le formulaire avec ses
+  valeurs ; **Enregistrer l'édition** pour valider, **Annuler la
+  correction** pour renoncer.
+- **Supprimer** (sur la ligne d'une édition) : une page demande de cocher
+  **Je confirme vouloir supprimer cette édition.**, puis **Supprimer
+  l'édition**. **Aucun prêt n'est supprimé** : seul le nom de cette période
+  disparaît du menu des statistiques, les prêts restent dans « Toute la
+  période ». L'édition peut être recréée à tout moment.
+
+Créer l'édition **avant** l'événement est le plus simple, mais rien n'est
+perdu si on l'oublie : créée après coup, elle retrouve tous les prêts de
+ses jours. Ces éditions ne changent ni le nom ni la date réglés plus haut,
+qui servent l'accueil, le programme et l'écran de salle.
+
+```mermaid
+flowchart LR
+    A[Gestion de l'événement] --> B[Section Éditions]
+    B --> C[Nom, premier jour, dernier jour]
+    C --> D[Enregistrer l'édition]
+    D --> E[Statistiques : menu Période]
+```
+
+#### Si ça ne marche pas
+
+- **« Indiquez le premier jour de l'édition. »** ou **« Date invalide »** :
+  le jour manque ou n'est pas une date. Rien n'a été enregistré ; corriger
+  le champ signalé, les autres valeurs sont restées.
+- **« Le dernier jour doit être le même que le premier, ou après. »** : les
+  deux jours sont inversés.
+- **« Ces jours croisent ceux de l'édition … »** : deux éditions ne peuvent
+  pas se chevaucher, sinon un même prêt compterait deux fois. Vérifier
+  l'année, puis corriger l'une ou l'autre — le lien **Corriger** du message
+  ouvre directement l'autre édition.
+- **« Cette édition n'existe plus »** : elle a été supprimée entre-temps,
+  par exemple depuis un autre onglet. En ajouter une nouvelle si besoin.
+- **Les statistiques d'une édition sont à zéro** : ses jours sont sans
+  doute faux (une année ou un mois de travers). Les vérifier sur cette page
+  et les corriger : les chiffres suivent aussitôt.
+
 ## L'écran de salle
 
 Depuis « Écran de salle », gérer les **annonces** du moment et les

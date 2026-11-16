@@ -13,7 +13,7 @@ flowchart TD
         A2 --> A3["Ranger les boîtes<br/>contexte LOCAL"]
         A3 --> A4["Ouvrir la collecte<br/>du planning"]
         A4 --> A5["Créer les tournois<br/>et ouvrir les inscriptions"]
-        A5 --> A6["Régler le nom et la date de l'événement"]
+        A5 --> A6["Régler le nom et la date de l'événement<br/>et créer l'édition"]
         A6 --> A7["Générer le jeton bénévole<br/>et le diffuser"]
     end
     AV --> PE
@@ -87,7 +87,13 @@ flowchart TD
    ne s'affiche pas du tout — c'est l'oubli le plus courant d'une édition à
    l'autre. Le nom (« Festival du Jeu 2026 ») est facultatif : renseigné, il
    est rappelé aux visiteurs sur l'accueil, le programme et les tournois, et
-   sert de titre à l'écran de salle.
+   sert de titre à l'écran de salle. Sur la même page, **créer l'édition**
+   de l'année dans la section **Éditions** (le bouton **Créer l'édition à
+   partir de l'événement** reprend le nom et le premier jour, il reste à
+   vérifier le dernier jour, puis **Enregistrer l'édition**). C'est elle
+   qui permet, après l'événement, de retrouver ses statistiques d'un seul
+   choix dans le menu **Période**, et de les comparer d'une année sur
+   l'autre — sans retaper d'heures.
 8. **Écrire le rappel « rapportez les jeux »** (`/admin` → **Écran de
    salle**, bloc *Alerte avant un tournoi*) : une fois pour toutes, avec le
    texte proposé si vous n'avez pas d'idée. Il s'affichera ensuite tout seul
@@ -144,7 +150,10 @@ flowchart TD
 ## Après l'événement (les jours suivants)
 
 1. **Exporter les statistiques en premier**, depuis `/stats` (Excel ou PDF) —
-   à faire **avant** l'étape suivante.
+   à faire **avant** l'étape suivante. Vérifier que le menu **Période**
+   montre bien l'édition qui vient de se terminer : l'export porte son nom
+   et ses jours. Si l'édition n'a pas été créée avant, il n'est pas trop
+   tard : la créer maintenant, ses prêts y apparaissent aussitôt.
 2. **Clôturer tous les prêts en cours** (tableau de bord, section
    « Fin d'événement ») : tous les jeux encore sortis redeviennent
    disponibles, les numéros de pochette sont libérés et **effacés** des

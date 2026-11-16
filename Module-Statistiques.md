@@ -115,23 +115,50 @@ période choisie :
   chiffres ;
 - un tableau **Par tirage** (heure, « à la main » ou « par l'application »,
   numéros, remis, délai médian) et un tableau **Par mode de tirage** ; un
-  tableau **Par édition** s'y ajoute quand la période couvre deux tombolas
-  (deux années, par exemple).
+  tableau **Par session de tombola** s'y ajoute quand la période couvre
+  deux tombolas (deux années, par exemple).
 
 Un numéro compte dans la période de **son tirage**, même si son lot a été
 remis plus tard. La section n'apparaît pas si le module est désactivé, ni
 pour un visiteur quand il est réservé aux bénévoles ou à lien masqué.
 
-## Filtrer par période
+## Choisir la période
 
-Un filtre permet de restreindre l'affichage (et les exports) à une période
-précise, en heure locale — utile par exemple pour isoler les statistiques
-d'une seule journée d'un événement qui s'étend sur deux jours.
+En haut de la page, le menu **Période** choisit les jours que montrent les
+chiffres, les palmarès, l'histogramme, la tombola, le détail des prêts et
+les deux exports :
+
+- **chaque édition** de l'événement, la plus récente en premier, par
+  exemple « Festival du jeu 2026 — 14 et 15 novembre ». Les éditions se
+  créent dans l'administration, écran **Gestion de l'événement** (voir
+  [Guide administrateur](Guide-Admin)) ;
+- **Toute la période** : tous les prêts depuis le début ;
+- **Autre période…** : deux dates et heures au choix, en heure locale —
+  utile par exemple pour isoler une seule journée.
+
+Choisir une ligne, puis appuyer sur **Afficher**. Pour **Autre période…**,
+le volet du même nom s'ouvre : saisir **Début** et **Fin**, puis
+**Appliquer**. Ce volet peut aussi s'ouvrir directement, en touchant
+**Autre période…** sous le menu.
+
+Une édition compte ses jours **en entier** : un prêt de 23 h 30 le dernier
+soir est dedans. En arrivant sur la page sans rien choisir, vous voyez la
+**dernière édition commencée** ; s'il n'y en a aucune, toute la période.
+La période affichée est rappelée en haut de la page, ligne « Période ».
+
+```mermaid
+flowchart LR
+    A[Ouvrir les statistiques] --> B{Une édition a commencé ?}
+    B -- oui --> C[La dernière édition]
+    B -- non --> D[Toute la période]
+    C --> E[Menu Période : une autre édition, Toute la période, Autre période…]
+    D --> E
+```
 
 ## Exports Excel et PDF
 
-Depuis la page statistiques, deux exports sont disponibles, qui respectent
-le filtre de période en cours :
+Depuis la page statistiques, deux exports sont disponibles, qui portent la
+période choisie — le nom de l'édition et ses jours y sont écrits en tête :
 
 - **Excel** (`.xlsx`) — l'ensemble complet des données, avec une feuille
   **Tombola** quand la section Tombola existe.
@@ -161,11 +188,22 @@ souvient plus de l'orthographe exacte.
   déménagé sur la page [Jeux sortis](Jeux-Sortis), entrée **Jeux sortis** du
   menu bénévole. Une ancienne recherche enregistrée en favori y mène
   d'elle-même.
-- **« Aucun prêt sur la période » alors que la journée a été chargée** : le
-  filtre de période est resté actif (la période choisie figure en haut de la
-  page, ligne « Période »). Utiliser le lien **Réinitialiser**, à côté du
-  bouton **Appliquer**, pour revenir à « toutes périodes ». Les heures se saisissent
-  en heure locale (France).
+- **« Aucun prêt sur la période » alors que la journée a été chargée** :
+  regarder la ligne « Période » en haut de la page. Si c'est une édition,
+  ses **jours** sont sans doute faux (une année ou un mois de travers) : les
+  corriger dans **Gestion de l'événement**, ou choisir **Toute la période**
+  dans le menu. Si c'est **Autre période…**, vérifier **Début** et **Fin**
+  (heure locale, France), ou utiliser le lien **Réinitialiser**.
+- **Une édition manque dans le menu Période** : elle n'a pas été créée, ou
+  elle a été supprimée. La créer dans **Gestion de l'événement** ; les prêts
+  de ces jours-là n'ont pas disparu, ils réapparaissent aussitôt.
+- **« Cette édition n'existe pas ou a été supprimée »** : un ancien lien ou
+  un favori désignait une édition qui n'existe plus. La page montre toute la
+  période ; choisir une autre édition dans le menu.
+- **En ouvrant la page, ce n'est pas l'édition attendue** : la page montre
+  la dernière édition **commencée**. Une édition dont le premier jour n'est
+  pas encore arrivé n'est jamais choisie d'office, mais elle reste dans le
+  menu.
 - **Un chiffre paraît trop bas** : les erreurs de prêt (jeu rendu en moins
   d'une minute) sont comptées à part et sortent de tous les autres chiffres,
   et les retours non scannés ne comptent pas dans la durée moyenne — voir
@@ -178,9 +216,9 @@ souvient plus de l'orthographe exacte.
   visible pour vous (voir [Fonctionnalités](Fonctionnalites)).
 - **Le délai médian de la tombola affiche « — »** : aucun lot n'a encore été
   remis dans la période. Un délai de moins d'une minute s'affiche « 0 min ».
-- **Le numéro de pochette n'apparaît pas** : c'est voulu pour un visiteur.
-  Il n'apparaît que pour une personne dont l'accès bénévole est activé ou
-  qui est connectée à l'administration — voir [Accès et jeton](Acces-et-Token).
+- **Le numéro de pochette n'apparaît pas** : c'est voulu, pour tout le
+  monde, sur cette page. Il se lit sur la page [Jeux sortis](Jeux-Sortis),
+  réservée aux bénévoles.
 - **L'entrée Statistiques n'est pas dans le menu** : pour un visiteur,
   c'est le réglage par défaut (« Bénévoles uniquement »). Le bureau peut
   aussi l'avoir réglée en « Accessible, lien masqué » ou « Désactivé » —
