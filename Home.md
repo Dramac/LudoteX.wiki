@@ -62,6 +62,7 @@ Cherchez ce que vous voulez faire, pas le nom du module qui le fait :
 | répartir les bénévoles sur les créneaux | [Module Planning bénévole](Module-Planning) |
 | signaler qu'une boîte est abîmée ou incomplète | [Module Prêt](Module-Pret) |
 | savoir ce qu'il y a à réparer ou à racheter | [Guide bénévole](Guide-Benevole) (carnet de maintenance) · [Guide administrateur](Guide-Admin) |
+| retrouver un jeu sorti et son numéro de pochette | [Jeux sortis](Jeux-Sortis) |
 | savoir où ranger les boîtes | [Module Rangement](Module-Rangement) |
 | saisir les numéros gagnants de la tombola et remettre les lots | [Module Tombola](Module-Tombola) |
 | projeter un tableau de bord dans la salle | [Module Écran de salle](Module-Ecran-Salle) |

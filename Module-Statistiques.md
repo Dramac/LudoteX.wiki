@@ -68,37 +68,18 @@ même chose.
 Les prêts enregistrés avant l'apparition de ce compteur ne sont pas
 reclassés : rien ne permet, après coup, de les distinguer d'un prêt long.
 
-## La vue « Jeux actuellement sortis »
+## Les jeux sortis en ce moment
 
-Une section dédiée (ancre `#sortis` sur la page stats, accessible aussi
-depuis le menu bénévole) montre, en deux blocs séparés, tout ce qui est
-sorti à l'instant présent :
+La liste des boîtes dehors à l'instant, avec leur numéro de pochette, n'est
+plus sur cette page : elle a sa propre page, **Jeux sortis**, réservée aux
+bénévoles. Voir [Jeux sortis](Jeux-Sortis).
 
-1. **Prêtés au public** — avec le nom du jeu, son code, son numéro de
-   pochette, et l'heure de sortie ;
-2. **En tournoi** — avec le nom du jeu, son code, et l'heure de sortie (pas
-   de numéro de pochette, puisqu'aucune pièce d'identité n'est en jeu).
-
-> La page des statistiques est consultable par tout le monde, mais le
-> **numéro de pochette n'y apparaît que pour les bénévoles et les
-> administrateurs** : il indique où se trouve une pièce d'identité, et n'a
-> donc rien à faire sous les yeux d'un visiteur. La liste détaillée des
-> prêts, plus bas dans la page, ne l'affiche jamais — elle porte sur des
-> prêts déjà terminés, dont le numéro a été effacé (voir
-> [Module Prêt](Module-Pret)).
-
-C'est l'écran à consulter en fin d'événement pour relancer les retours
-manquants avant de tout clôturer.
-
-**Chercher un jeu sorti.** En tête de la section, le champ **Chercher un jeu
-sorti** retrouve une boîte par le nom du jeu ou par son code : taper
-quelques lettres (« ecl » trouve « Éclipse », majuscules et accents ne
-comptent pas) ou quelques chiffres du code, puis presser **Chercher**. Les
-deux blocs, prêts au public et tournois, ne gardent que les boîtes qui
-correspondent, et une ligne indique combien ont été trouvées sur le total
-des sorties. **Tout afficher** revient à la liste complète. La recherche ne
-change rien au reste de la page : totaux, palmarès et exports restent ceux
-de la période choisie.
+Pour un bénévole ou un administrateur, un lien **Jeux sortis** figure en haut
+de la page des statistiques, sous le titre. Un visiteur ne le voit pas, et
+**aucun numéro de pochette n'apparaît sur la page des statistiques**, pour
+personne : il indique où se trouve une pièce d'identité. La liste détaillée
+des prêts ne l'affiche pas non plus : elle porte sur des prêts déjà
+terminés, dont le numéro a été effacé (voir [Module Prêt](Module-Pret)).
 
 ## La tombola
 
@@ -149,10 +130,10 @@ souvient plus de l'orthographe exacte.
 
 ## Si ça ne marche pas
 
-- **La recherche dans « Jeux actuellement sortis » affiche « 0 boîte
-  trouvée »** : aucune boîte sortie ne porte ce nom ni ce code, le jeu est
-  peut-être déjà revenu. Vérifier l'orthographe ou taper moins de lettres,
-  ou presser **Tout afficher** pour revoir toute la liste.
+- **La liste des jeux sortis n'est plus en bas de la page** : elle a
+  déménagé sur la page [Jeux sortis](Jeux-Sortis), entrée **Jeux sortis** du
+  menu bénévole. Une ancienne recherche enregistrée en favori y mène
+  d'elle-même.
 - **« Aucun prêt sur la période » alors que la journée a été chargée** : le
   filtre de période est resté actif (la période choisie figure en haut de la
   page, ligne « Période »). Utiliser le lien **Réinitialiser**, à côté du

@@ -109,7 +109,7 @@ Tout dépend du message affiché :
 - **« Ce lien d'activation n'est pas valide »** : ce lien a été remplacé.
   C'est le cas d'une année sur l'autre, le jeton étant **régénéré chaque
   année**. Demandez le lien actuel au bureau.
-- **« Cet écran (prêt / retour, scanner) est réservé aux bénévoles »**, avec
+- **« Cet écran (prêt / retour, scanner, jeux sortis) est réservé aux bénévoles »**, avec
   l'invitation à ouvrir le lien d'activation, alors que vous aviez activé votre
   téléphone : il ne s'en souvient plus (données du navigateur effacées,
   navigation privée, autre navigateur). Rouvrez le lien d'activation.

@@ -58,7 +58,7 @@ l'événement. Pas besoin de le refaire à chaque prêt.
   qu'il l'a prolongé, vous reprenez sans rien refaire.
 - **« Ce lien d'activation n'est pas valide »** : le lien a été remplacé ou
   mal copié. Demandez le lien actuel au bureau.
-- **« Cet écran (prêt / retour, scanner) est réservé aux bénévoles »**, avec
+- **« Cet écran (prêt / retour, scanner, jeux sortis) est réservé aux bénévoles »**, avec
   l'invitation à ouvrir le lien d'activation, alors que votre téléphone était
   activé : il ne s'en souvient plus (navigation privée, données effacées,
   autre navigateur). Rouvrez le lien d'activation.
@@ -334,8 +334,9 @@ secours, puis la rattraper quand le site revient : voir
 
 ## Autres modules utiles pendant l'événement
 
-- Consulter la [page Statistiques](Module-Statistiques) pour voir les
-  jeux actuellement sortis.
+- Ouvrir **Jeux sortis**, dans le menu, pour voir les boîtes dehors et
+  leur numéro de pochette, les plus anciennes en tête : voir
+  [Jeux sortis](Jeux-Sortis).
 - Consulter son [planning](Module-Planning) (« Mon planning ») pour
   savoir sur quel poste et quel créneau on est attendu.
 - Consulter les [tournois](Module-Tournois) en cours ou à venir.
