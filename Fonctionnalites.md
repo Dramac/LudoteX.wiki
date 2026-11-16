@@ -31,6 +31,12 @@ monde. C'est le réglage par défaut.
 > **Désactivé**. Pour l'utiliser, choisir **Visible par tous** — voir
 > [Module Tombola](Module-Tombola) et le tableau plus bas.
 
+> **Les statistiques partent réservées aux bénévoles.** Elles servent
+> d'abord au bilan du bureau : leur réglage de départ est **Bénévoles
+> uniquement**. Comme elles ne contiennent aucune donnée personnelle,
+> **Visible par tous** reste proposé, pour qui veut les montrer au public —
+> voir [Module Statistiques](Module-Statistiques).
+
 ### Bénévoles uniquement
 Le module n'apparaît dans les menus, et ne fonctionne, que pour les
 appareils reconnus comme bénévoles (jeton activé) ou pour un administrateur
@@ -75,7 +81,7 @@ Le changement est immédiat pour tous les visiteurs.
 | Catalogue et prêt (`/catalogue`, `/pret`, `/scanner`) | Non — toujours actif, c'est le cœur de l'application |
 | [Tournois](Module-Tournois) | Oui |
 | [Programme](Module-Programme) | Oui |
-| [Statistiques](Module-Statistiques) | Oui |
+| [Statistiques](Module-Statistiques) | Oui — bénévoles uniquement au départ |
 | [Planning bénévole](Module-Planning) | Oui |
 | [Écran de salle](Module-Ecran-Salle) | Oui |
 | À propos | Oui |
@@ -113,6 +119,12 @@ d'administration toujours disponible depuis `/admin`.
 - **« Visible par tous » n'est pas proposé pour le carnet de maintenance** :
   c'est voulu, ce carnet reste réservé aux bénévoles (son réglage normal est
   « Bénévoles uniquement »).
+- **Après une mise à jour, les statistiques sont toujours « Visible par
+  tous »** : leur nouveau réglage de départ, « Bénévoles uniquement », ne
+  s'applique que si cette page n'a jamais été enregistrée. Une fois
+  enregistrée, elle garde le réglage de chaque module, statistiques
+  comprises. Cocher **Bénévoles uniquement** sur la ligne **Statistiques**,
+  puis **Enregistrer**.
 - **Une rubrique reste visible alors qu'elle est réglée « Bénévoles
   uniquement »** : la personne qui regarde a peut-être activé l'accès
   bénévole sur son téléphone — c'est alors normal qu'elle la voie.

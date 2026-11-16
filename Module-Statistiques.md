@@ -1,8 +1,26 @@
 # Module Statistiques
 
 La page `/stats` rassemble tous les chiffres tirés de l'historique des
-prêts, publique et consultable à tout moment (pas seulement après
-l'événement).
+prêts, consultable à tout moment (pas seulement après l'événement). Elle
+est **réservée aux bénévoles** tant que le bureau ne l'a pas ouverte à
+tous : voir [Qui voit cette page](#qui-voit-cette-page).
+
+## Qui voit cette page
+
+Par défaut, seuls les **bénévoles** (accès activé sur le téléphone) et les
+personnes **connectées à l'administration** voient la page, ses exports et
+l'entrée **Statistiques** du menu et du bas de page. Un visiteur qui tape
+l'adresse arrive sur une page « Accès réservé aux bénévoles ».
+
+Les statistiques ne contiennent aucune donnée personnelle. Le bureau peut
+donc choisir de les montrer à tout le monde :
+
+1. Ouvrir l'administration, puis **Fonctionnalités**.
+2. Sur la ligne **Statistiques**, cocher **Visible par tous**.
+3. Presser **Enregistrer**.
+
+Pour les réserver de nouveau aux bénévoles, cocher **Bénévoles uniquement**
+de la même façon. Voir [Fonctionnalités](Fonctionnalites).
 
 ## Ce qu'on y trouve
 
@@ -130,6 +148,15 @@ souvient plus de l'orthographe exacte.
 
 ## Si ça ne marche pas
 
+- **Un visiteur tombe sur « Accès réservé aux bénévoles »** : c'est le
+  réglage par défaut, la page est réservée aux bénévoles. Un bénévole
+  active son accès avec le lien distribué par l'association (voir
+  [Accès et jeton](Acces-et-Token)). Pour la montrer à tout le monde, voir
+  [Qui voit cette page](#qui-voit-cette-page).
+- **Les statistiques sont restées visibles par tous après la mise à jour** :
+  si la page **Fonctionnalités** avait déjà été enregistrée une fois, le
+  réglage **Visible par tous** a été gardé tel quel. Le changer sur la ligne
+  **Statistiques**, puis **Enregistrer**.
 - **La liste des jeux sortis n'est plus en bas de la page** : elle a
   déménagé sur la page [Jeux sortis](Jeux-Sortis), entrée **Jeux sortis** du
   menu bénévole. Une ancienne recherche enregistrée en favori y mène
@@ -154,13 +181,14 @@ souvient plus de l'orthographe exacte.
 - **Le numéro de pochette n'apparaît pas** : c'est voulu pour un visiteur.
   Il n'apparaît que pour une personne dont l'accès bénévole est activé ou
   qui est connectée à l'administration — voir [Accès et jeton](Acces-et-Token).
-- **La page n'existe pas dans le menu** : le bureau peut avoir réglé les
-  statistiques en « Bénévoles uniquement » ou en « Accessible, lien
-  masqué » — voir [Fonctionnalités](Fonctionnalites).
+- **L'entrée Statistiques n'est pas dans le menu** : pour un visiteur,
+  c'est le réglage par défaut (« Bénévoles uniquement »). Le bureau peut
+  aussi l'avoir réglée en « Accessible, lien masqué » ou « Désactivé » —
+  voir [Fonctionnalités](Fonctionnalites).
 
 ## Voir aussi
 
 - [Guide administrateur](Guide-Admin) pour la clôture de fin
   d'événement, qui referme tous les prêts en cours d'un coup.
-- [Fonctionnalités](Fonctionnalites) pour rendre cette page visible
-  uniquement aux bénévoles si besoin.
+- [Fonctionnalités](Fonctionnalites) pour rendre cette page visible par
+  tous, ou la masquer.

@@ -1264,8 +1264,10 @@ Programme, Statistiques, Planning, Écran de salle, À propos, Carnet de
 maintenance, Tombola) l'un des quatre états de visibilité. La **Tombola**
 part **Désactivée** : la régler sur **Visible par tous** pour afficher les
 numéros gagnants sur l'accueil (voir [Module Tombola](Module-Tombola), qui dit
-ce que montre chaque état). Voir le détail complet sur la page
-[Fonctionnalités](Fonctionnalites).
+ce que montre chaque état). Les **Statistiques** partent en **Bénévoles
+uniquement** : cocher **Visible par tous** pour les montrer au public (voir
+[Module Statistiques](Module-Statistiques)). Voir le détail complet sur la
+page [Fonctionnalités](Fonctionnalites).
 
 ## Supervision : vérifier que tout va bien
 

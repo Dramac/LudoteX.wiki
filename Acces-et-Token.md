@@ -8,10 +8,10 @@ Le schéma ci-dessous résume les trois niveaux et ce que chacun débloque.
 
 ```mermaid
 flowchart LR
-    V["👤 Visiteur<br/>rien à activer"] --> VP["Catalogue<br/>Fiches de jeux<br/>Tournois : inscription<br/>Planning publié<br/>Statistiques"]
+    V["👤 Visiteur<br/>rien à activer"] --> VP["Catalogue<br/>Fiches de jeux<br/>Tournois : inscription<br/>Planning publié"]
 
     B["🙋 Bénévole<br/>a ouvert le lien d'activation"] --> VP
-    B --> BP["Scanner<br/>Prêter / Rendre<br/>Mode rangement<br/>Gérer les tournois<br/>N° de pochette visibles"]
+    B --> BP["Scanner<br/>Prêter / Rendre<br/>Statistiques<br/>Mode rangement<br/>Gérer les tournois<br/>N° de pochette visibles"]
 
     A["🔑 Administrateur<br/>mot de passe"] --> VP
     A --> BP
@@ -41,15 +41,17 @@ suivante.
 
 ### 1. Visiteur (public)
 Personne n'a besoin de rien activer pour : consulter le catalogue des
-jeux, voir la fiche d'un exemplaire, consulter les statistiques, voir la
-liste des tournois et s'y inscrire, ou regarder l'écran de salle. C'est de
-la pure consultation, sans aucune action possible qui modifierait quoi que
-ce soit.
+jeux, voir la fiche d'un exemplaire, voir la liste des tournois et s'y
+inscrire, ou regarder l'écran de salle. C'est de la pure consultation, sans
+aucune action possible qui modifierait quoi que ce soit. Les statistiques
+sont réservées aux bénévoles, sauf si le bureau les a rendues visibles par
+tous (voir [Module Statistiques](Module-Statistiques)).
 
 ### 2. Bénévole (jeton)
 Un bénévole qui a **activé son accès** (voir plus bas) peut, en plus de
 tout ce que voit un visiteur : scanner les jeux, enregistrer des prêts et
-des retours, gérer les tournois et le planning bénévole. C'est ce niveau
+des retours, consulter les statistiques, gérer les tournois et le planning
+bénévole. C'est ce niveau
 d'accès qui est protégé par le **jeton**.
 
 ### 3. Administrateur (mot de passe)
