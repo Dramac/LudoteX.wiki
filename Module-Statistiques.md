@@ -154,20 +154,29 @@ Cette section aide le bureau à décider **quoi racheter**, **quoi mettre en
 avant** et **quoi retirer du catalogue**. Elle porte sur la période choisie
 dans le menu **Période** : choisir l'édition qui vient de se terminer.
 
-Elle a trois parties.
+Elle a quatre parties.
 
 ### Les jeux dont toutes les boîtes étaient dehors
 
-Un tableau, avec les colonnes **Jeu**, **Boîtes**, **Toutes dehors** et
-**La plus longue fois**. Pour chaque jeu : le nombre de ses boîtes, le
-temps total pendant lequel **toutes** étaient prêtées en même temps, et la
-plus longue de ces périodes, avec son heure de début et de fin
-(« 2 h 31 sam. 15:54 → 18:25 »). Le jeu dehors le plus longtemps est en
-tête. La page montre les **20 premiers** ; l'export Excel les donne tous,
-feuille **Tous sortis**.
+Deux tableaux, car un jeu qui n'a qu'une boîte n'en dit pas autant qu'un
+jeu qui en a plusieurs.
 
-Un jeu en tête de ce tableau, surtout à une seule boîte, est un bon
-candidat pour **une boîte de plus**.
+- **Jeux à plusieurs boîtes, toutes dehors en même temps** : colonnes
+  **Jeu**, **Boîtes**, **Toutes dehors** et **La plus longue fois**. Toutes
+  les boîtes du jeu étaient prêtées en même temps : c'est le signe le plus
+  net qu'**une boîte de plus** servirait.
+- **Jeux à une seule boîte, souvent prêtés** : colonnes **Jeu**, **Prêts**,
+  **Dehors** et **La plus longue fois**. Pour un jeu à une seule boîte,
+  « dehors » veut seulement dire « prêté » : un seul long prêt ne dit pas
+  qu'il en faudrait une deuxième. Le tableau ne garde donc que les jeux
+  **prêtés au moins 3 fois** sur la période ; une phrase dessous dit
+  combien d'autres ont été écartés.
+
+Dans les deux tableaux : le temps total pendant lequel aucune boîte n'était
+disponible, et la plus longue de ces périodes, avec son heure de début et
+de fin (« 2 h 31 sam. 15:54 → 18:25 »). Le jeu dehors le plus longtemps est
+en tête. La page montre les **20 premiers** de chaque tableau ; l'export
+Excel les donne tous, feuille **Tous sortis**.
 
 #### Comment lire « toutes dehors »
 
@@ -197,7 +206,7 @@ Ce qui est compté :
   ajoutée depuis l'édition peut ne jamais paraître « tous sortis ».
 - Un jeu dont toutes les boîtes ont été dehors **moins de 15 minutes en
   tout** n'est pas montré : ce n'est pas un signe qu'il en manque. Une
-  phrase sous le tableau dit combien de jeux ont été écartés ainsi.
+  phrase sous les tableaux dit combien de jeux ont été écartés ainsi.
 
 ### Les plus prêtés
 
@@ -311,7 +320,7 @@ période choisie — le nom de l'édition et ses jours y sont écrits en tête :
 
 - **Excel** (`.xlsx`) — l'ensemble complet des données, en feuilles :
   **Synthèse** ; **Plus prêtés** (les 50 premiers, avec leur rang) ; **Tous
-  sortis** (tous les jeux dont toutes les boîtes étaient dehors, avec
+  sortis** (les deux tableaux en entier, avec le nombre de prêts et
   l'heure de début et de fin de la plus longue fois) ; **Jamais sortis**
   (voir [plus haut](#les-jeux-jamais-sortis)) ; **Heure par heure** (les
   mêmes lignes et colonnes que le tableau « Les chiffres heure par
@@ -392,16 +401,17 @@ souvient plus de l'orthographe exacte.
   sont restés dehors la nuit, ou des retours n'ont pas été scannés (ils
   restent dehors jusqu'à ce qu'on s'en aperçoive). Les jeux rendus à la
   clôture, eux, restent dehors jusqu'à la clôture.
-- **« Aucun jeu n'a eu toutes ses boîtes dehors en même temps sur la
-  période. »** : sur une petite période, ou avec beaucoup de boîtes par
-  jeu, c'est possible. Vérifier d'abord la ligne « Période ». Si une phrase
+- **« Aucun jeu à plusieurs boîtes n'a eu toutes ses boîtes dehors en même
+  temps sur la période. »** : sur une petite période, ou avec beaucoup de
+  boîtes par jeu, c'est possible. Vérifier d'abord la ligne « Période ». Si une phrase
   dit que des jeux ont été écartés, ils ont eu toutes leurs boîtes dehors
   moins de 15 minutes en tout.
 - **Un jeu qu'on sait très demandé n'apparaît pas dans « toutes
   dehors »** : une boîte de ce jeu a peut-être été ajoutée depuis
   l'édition (le nombre de boîtes est celui d'aujourd'hui), ou une boîte
   restait sur l'étagère, ou en tournoi ; ou le total est sous les 15
-  minutes. Regarder aussi **Les plus prêtés**, qui compte les prêts.
+  minutes ; ou, pour un jeu à une seule boîte, il a été prêté moins de 3
+  fois. Regarder aussi **Les plus prêtés**, qui compte les prêts.
 - **Un jeu reste « toutes dehors » des heures alors que la boîte était sur
   l'étagère** : son retour n'a pas été scanné. La boîte compte dehors
   jusqu'à ce qu'on s'en aperçoive, et au plus jusqu'à la fermeture du jour.

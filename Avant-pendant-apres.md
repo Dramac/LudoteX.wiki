@@ -188,9 +188,9 @@ flowchart TD
    Voir [Module Statistiques](Module-Statistiques#le-comptoir-heure-par-heure).
 6. **Préparer les achats et trier le catalogue** (`/stats`, section **Pour
    les achats**, la même édition choisie dans **Période**) :
-   - les jeux en tête de **Les jeux dont toutes les boîtes étaient
-     dehors**, surtout ceux à une seule boîte, sont les candidats à **une
-     boîte de plus** ; croiser avec **Les plus prêtés** ;
+   - les jeux en tête de **Jeux à plusieurs boîtes, toutes dehors en même
+     temps**, puis de **Jeux à une seule boîte, souvent prêtés**, sont les
+     candidats à **une boîte de plus** ; croiser avec **Les plus prêtés** ;
    - **Télécharger l'Excel**, feuille **Jamais sortis** : la liste des jeux
      que personne n'a empruntés, avec leur emplacement au local, pour les
      **mettre en avant** à la prochaine édition, ou les **retirer** du
