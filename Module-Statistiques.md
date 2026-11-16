@@ -28,17 +28,14 @@ de la même façon. Voir [Fonctionnalités](Fonctionnalites).
 - Le nombre de **titres différents** ayant été prêtés.
 - La **durée moyenne** d'un prêt (calculée uniquement sur les prêts déjà
   terminés, sans les retours non scannés).
-- Un **palmarès des jeux les plus prêtés**, et un **palmarès des jeux les
-  moins prêtés** — ce second palmarès inclut volontairement les jeux
-  **jamais empruntés** (à zéro), pour ne pas les rendre invisibles.
-  Deux façons de compter sont proposées : par titre (toutes les boîtes d'un
-  même jeu additionnées) ou par exemplaire (pour ne pas avantager
-  mécaniquement les jeux présents en plusieurs boîtes).
 - **Le comptoir heure par heure** : les prêts et les retours de chaque
   heure, et le nombre de jeux dehors au même moment (voir
   [plus bas](#le-comptoir-heure-par-heure)). Son pic est repris en tête de
   page, dans la case **jeux dehors au pic**, avec son heure (« dim.
   15 h »).
+- **Pour les achats** : les jeux dont toutes les boîtes étaient dehors en
+  même temps, le palmarès des jeux les plus prêtés et le nombre de jeux
+  jamais sortis (voir [plus bas](#pour-les-achats)).
 - Une **liste détaillée** de chaque prêt, avec sa durée.
 - Le nombre de **retours non scannés** (voir plus bas).
 - Le nombre d'**erreurs de prêt** (voir juste en dessous).
@@ -151,6 +148,93 @@ nuit ne l'est pas. Une soirée qui finit après minuit reste sur sa journée
 Si plusieurs heures font jeu égal au pic, c'est **la première** qui est
 retenue.
 
+## Pour les achats
+
+Cette section aide le bureau à décider **quoi racheter**, **quoi mettre en
+avant** et **quoi retirer du catalogue**. Elle porte sur la période choisie
+dans le menu **Période** : choisir l'édition qui vient de se terminer.
+
+Elle a trois parties.
+
+### Les jeux dont toutes les boîtes étaient dehors
+
+Un tableau, avec les colonnes **Jeu**, **Boîtes**, **Toutes dehors** et
+**La plus longue fois**. Pour chaque jeu : le nombre de ses boîtes, le
+temps total pendant lequel **toutes** étaient prêtées en même temps, et la
+plus longue de ces périodes, avec son heure de début et de fin
+(« 2 h 31 sam. 15:54 → 18:25 »). Le jeu dehors le plus longtemps est en
+tête. La page montre les **20 premiers** ; l'export Excel les donne tous,
+feuille **Tous sortis**.
+
+Un jeu en tête de ce tableau, surtout à une seule boîte, est un bon
+candidat pour **une boîte de plus**.
+
+#### Comment lire « toutes dehors »
+
+Pendant ces durées, plus aucune boîte du jeu n'était disponible au
+comptoir. Cela ne veut **pas** dire qu'un visiteur l'a demandé et est
+reparti sans : l'application ne sait pas qui a cherché quoi. Pour décider
+d'un achat, regarder aussi le palmarès juste en dessous.
+
+Ce qui est compté :
+
+- **Seules les heures d'ouverture** : chaque journée, de la première à la
+  dernière heure de prêts ou de retours, comme le comptoir heure par heure.
+  La nuit ne compte pas.
+- Une boîte est dehors de son prêt à son retour, et **au plus jusqu'à la
+  fermeture du jour de son prêt**. Une boîte encore dehors le soir est
+  presque toujours un retour qu'on n'a pas scanné : on ne sait pas quand
+  elle est revenue, elle n'est donc pas comptée le lendemain. Les jeux
+  rendus à la clôture suivent la même règle.
+- Un **retour non scanné** laisse la boîte dehors jusqu'à ce qu'on s'en
+  aperçoive, le même jour : la durée peut être un peu trop longue.
+- Les sorties pour un **tournoi** ne comptent pas : c'est le bureau qui
+  choisit les jeux de tournoi, et leur absence est voulue. Un jeu à deux
+  boîtes, l'une en tournoi et l'autre prêtée, n'est donc pas « tous
+  sortis ». Les **erreurs de prêt** ne comptent pas non plus.
+- Le **nombre de boîtes est celui d'aujourd'hui** : l'application ne garde
+  pas l'historique des achats de boîtes. Un jeu dont une boîte a été
+  ajoutée depuis l'édition peut ne jamais paraître « tous sortis ».
+- Un jeu dont toutes les boîtes ont été dehors **moins de 15 minutes en
+  tout** n'est pas montré : ce n'est pas un signe qu'il en manque. Une
+  phrase sous le tableau dit combien de jeux ont été écartés ainsi.
+
+### Les plus prêtés
+
+Le classement des jeux les plus empruntés, jusqu'à **50 jeux**. Les **10
+premiers** sont visibles ; **Voir la suite du classement** déplie les
+suivants. Deux façons de compter, au choix sur la ligne **Classement** :
+**par total** (toutes les boîtes d'un même jeu additionnées) ou **par
+exemplaire** (pour ne pas avantager mécaniquement les jeux présents en
+plusieurs boîtes). Changer de façon de compter garde la période choisie.
+
+Deux jeux à égalité portent **le même rang**, avec la mention « ex
+aequo » ; le suivant prend le rang de sa place (1, 2, 2, 4). À égalité, les
+jeux sont rangés par ordre alphabétique. Un jeu jamais prêté n'est pas
+dans ce classement : il est parmi les jamais sortis.
+
+### Les jeux jamais sortis
+
+Une seule ligne donne le **nombre de jeux jamais prêtés au public** sur la
+période, par exemple « 355 jeux ne sont jamais sortis au public, période :
+Festival du jeu 2026, … ». La liste est dans l'export Excel, feuille
+**Jamais sortis** : le lien **Télécharger l'Excel** de cette ligne le
+télécharge, pour la même période.
+
+Cette feuille donne, pour chaque jeu, de quoi **retrouver la boîte** et
+décider de la garder : **Jeu**, **Référence**, **Boîtes**, **Catégories**,
+**Date d'achat**, **Emplacement au local**, **Emplacement à l'événement**
+(plusieurs emplacements séparés par « / » quand le jeu a plusieurs
+boîtes), et **Sorti en tournoi seulement** (« oui » pour un jeu sorti
+uniquement pour un tournoi : il compte parmi les jamais sortis au public).
+
+Le chiffre dépend beaucoup de la période : sur **Toute la période**,
+presque tout est déjà sorti une fois ; sur une édition qui n'a pas encore
+eu lieu, rien ne l'est. La phrase rappelle toujours la période.
+
+L'ancien **palmarès des moins prêtés** a quitté la page : son bas n'était
+fait que de jeux à zéro. Il reste pour l'instant dans l'export PDF.
+
 ## Les jeux sortis en ce moment
 
 La liste des boîtes dehors à l'instant, avec leur numéro de pochette, n'est
@@ -190,8 +274,8 @@ pour un visiteur quand il est réservé aux bénévoles ou à lien masqué.
 ## Choisir la période
 
 En haut de la page, le menu **Période** choisit les jours que montrent les
-chiffres, les palmarès, le comptoir heure par heure, la tombola, le détail des prêts et
-les deux exports :
+chiffres, le comptoir heure par heure, la section « Pour les achats », la
+tombola, le détail des prêts et les deux exports :
 
 - **chaque édition** de l'événement, la plus récente en premier, par
   exemple « Festival du jeu 2026 — 14 et 15 novembre ». Les éditions se
@@ -225,12 +309,18 @@ flowchart LR
 Depuis la page statistiques, deux exports sont disponibles, qui portent la
 période choisie — le nom de l'édition et ses jours y sont écrits en tête :
 
-- **Excel** (`.xlsx`) — l'ensemble complet des données, avec une feuille
-  **Heure par heure** (les mêmes lignes et colonnes que le tableau « Les
-  chiffres heure par heure », et la phrase sur les jeux rendus à la clôture
-  s'il y en a) et une feuille **Tombola** quand la section Tombola existe.
-- **PDF** — avec des sections cochables (synthèse, palmarès des plus
-  prêtés, palmarès des moins prêtés, **Tombola** quand elle existe, détail
+- **Excel** (`.xlsx`) — l'ensemble complet des données, en feuilles :
+  **Synthèse** ; **Plus prêtés** (les 50 premiers, avec leur rang) ; **Tous
+  sortis** (tous les jeux dont toutes les boîtes étaient dehors, avec
+  l'heure de début et de fin de la plus longue fois) ; **Jamais sortis**
+  (voir [plus haut](#les-jeux-jamais-sortis)) ; **Heure par heure** (les
+  mêmes lignes et colonnes que le tableau « Les chiffres heure par
+  heure », et la phrase sur les jeux rendus à la clôture s'il y en a) ;
+  **Détail** ; et **Tombola** quand la section Tombola existe. La feuille
+  **Palmarès** des versions précédentes s'appelle désormais **Plus
+  prêtés** et ne porte plus les moins prêtés.
+- **PDF** — avec des sections cochables (synthèse, palmarès des 15 plus
+  prêtés, palmarès des 15 moins prêtés, **Tombola** quand elle existe, détail
   ligne par ligne — cette dernière section étant décochée par défaut pour
   garder un document compact).
 
@@ -302,6 +392,25 @@ souvient plus de l'orthographe exacte.
   sont restés dehors la nuit, ou des retours n'ont pas été scannés (ils
   restent dehors jusqu'à ce qu'on s'en aperçoive). Les jeux rendus à la
   clôture, eux, restent dehors jusqu'à la clôture.
+- **« Aucun jeu n'a eu toutes ses boîtes dehors en même temps sur la
+  période. »** : sur une petite période, ou avec beaucoup de boîtes par
+  jeu, c'est possible. Vérifier d'abord la ligne « Période ». Si une phrase
+  dit que des jeux ont été écartés, ils ont eu toutes leurs boîtes dehors
+  moins de 15 minutes en tout.
+- **Un jeu qu'on sait très demandé n'apparaît pas dans « toutes
+  dehors »** : une boîte de ce jeu a peut-être été ajoutée depuis
+  l'édition (le nombre de boîtes est celui d'aujourd'hui), ou une boîte
+  restait sur l'étagère, ou en tournoi ; ou le total est sous les 15
+  minutes. Regarder aussi **Les plus prêtés**, qui compte les prêts.
+- **Un jeu reste « toutes dehors » des heures alors que la boîte était sur
+  l'étagère** : son retour n'a pas été scanné. La boîte compte dehors
+  jusqu'à ce qu'on s'en aperçoive, et au plus jusqu'à la fermeture du jour.
+- **La ligne des jamais sortis n'a pas de lien** : tous les jeux sont
+  sortis au moins une fois sur la période, ou le catalogue est vide.
+- **Il manque des jeux dans Les plus prêtés** : seuls les 10 premiers sont
+  visibles ; presser **Voir la suite du classement**. Le classement
+  s'arrête à 50 jeux ; ceux qui ne sont jamais sortis sont dans la feuille
+  **Jamais sortis** de l'export Excel.
 - **L'entrée Statistiques n'est pas dans le menu** : pour un visiteur,
   c'est le réglage par défaut (« Bénévoles uniquement »). Le bureau peut
   aussi l'avoir réglée en « Accessible, lien masqué » ou « Désactivé » —

@@ -186,7 +186,17 @@ flowchart TD
      heure par heure** et la feuille **Heure par heure** de l'export Excel
      donnent les chiffres exacts.
    Voir [Module Statistiques](Module-Statistiques#le-comptoir-heure-par-heure).
-6. **Faire remettre en route les mises à jour automatiques du serveur**,
+6. **Préparer les achats et trier le catalogue** (`/stats`, section **Pour
+   les achats**, la même édition choisie dans **Période**) :
+   - les jeux en tête de **Les jeux dont toutes les boîtes étaient
+     dehors**, surtout ceux à une seule boîte, sont les candidats à **une
+     boîte de plus** ; croiser avec **Les plus prêtés** ;
+   - **Télécharger l'Excel**, feuille **Jamais sortis** : la liste des jeux
+     que personne n'a empruntés, avec leur emplacement au local, pour les
+     **mettre en avant** à la prochaine édition, ou les **retirer** du
+     catalogue.
+   Voir [Module Statistiques](Module-Statistiques#pour-les-achats).
+7. **Faire remettre en route les mises à jour automatiques du serveur**,
    suspendues la veille de l'événement (voir [Déploiement](Deploiement)).
    Tant qu'elles restent en pause, le serveur ne reçoit plus aucun
    correctif de sécurité.
