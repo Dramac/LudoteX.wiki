@@ -174,7 +174,19 @@ flowchart TD
    La sauvegarde mise à l'abri à l'étape 3 contient encore le planning :
    une fois la purge faite, refaire une sauvegarde, la mettre à l'abri à sa
    place et supprimer l'ancienne.
-5. **Faire remettre en route les mises à jour automatiques du serveur**,
+5. **Préparer la prochaine édition avec le comptoir heure par heure**
+   (`/stats`, section **Le comptoir heure par heure**, l'édition qui vient
+   de se terminer choisie dans **Période**) :
+   - les heures où la barre **hachurée** des retours dépasse nettement la
+     barre pleine des prêts (souvent avant les repas, et en fin de journée)
+     sont celles où **ouvrir une file réservée aux retours** ;
+   - la courbe **Jeux dehors à la fin de chaque heure** et la somme des
+     prêts et des retours d'une heure disent **combien de bénévoles placer au
+     comptoir** sur chaque créneau du planning ; le tableau **Les chiffres
+     heure par heure** et la feuille **Heure par heure** de l'export Excel
+     donnent les chiffres exacts.
+   Voir [Module Statistiques](Module-Statistiques#le-comptoir-heure-par-heure).
+6. **Faire remettre en route les mises à jour automatiques du serveur**,
    suspendues la veille de l'événement (voir [Déploiement](Deploiement)).
    Tant qu'elles restent en pause, le serveur ne reçoit plus aucun
    correctif de sécurité.
