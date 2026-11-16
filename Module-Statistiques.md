@@ -36,6 +36,9 @@ de la même façon. Voir [Fonctionnalités](Fonctionnalites).
 - **Pour les achats** : les jeux dont toutes les boîtes étaient dehors en
   même temps, le palmarès des jeux les plus prêtés et le nombre de jeux
   jamais sortis (voir [plus bas](#pour-les-achats)).
+- **Ce qui plaît** : les genres de jeux que le public emprunte le plus, par
+  catégorie, par nombre de joueurs et par âge, et la durée d'un prêt
+  comparée à celle écrite sur la boîte (voir [plus bas](#ce-qui-plaît)).
 - Une **liste détaillée** de chaque prêt, avec sa durée.
 - Le nombre de **retours non scannés** (voir plus bas).
 - Le nombre d'**erreurs de prêt** (voir juste en dessous).
@@ -244,6 +247,74 @@ eu lieu, rien ne l'est. La phrase rappelle toujours la période.
 L'ancien **palmarès des moins prêtés** a quitté la page : son bas n'était
 fait que de jeux à zéro. Il reste pour l'instant dans l'export PDF.
 
+## Ce qui plaît
+
+Cette section dit **quels genres de jeux le public emprunte**, pour
+orienter les achats et choisir les jeux à mettre en avant sur les tables.
+Elle porte sur la période choisie dans le menu **Période**.
+
+Elle a quatre tableaux : **Par catégorie**, **Par nombre de joueurs**,
+**Par âge conseillé**, et **Durée sur la boîte et durée du prêt**.
+
+### Pourquoi « prêts par jeu » et pas le nombre de prêts
+
+Les trois premiers tableaux ont trois colonnes : **Jeux** (combien de jeux
+du catalogue sont dans le groupe, prêtés ou non), **Prêts** (combien de
+prêts au public ils ont eus sur la période), et **Prêts par jeu** (les
+prêts divisés par les jeux). C'est cette dernière colonne qui classe, et
+la barre sous chaque nom la montre.
+
+Le nombre de prêts seul tromperait : il dit surtout **combien de jeux** le
+groupe contient. Une catégorie de 187 jeux qui a eu 189 prêts a un prêt par
+jeu ; une catégorie de 6 jeux qui en a eu 24 en a quatre. La seconde plaît
+bien davantage, même si la première a plus de prêts.
+
+Quelques règles à connaître :
+
+- **Un jeu qui a plusieurs catégories compte dans chacune.** Le total des
+  prêts des catégories dépasse donc le nombre de prêts de la période.
+- **Une catégorie de moins de 5 jeux n'est pas classée** : avec deux jeux,
+  un seul jeu très prêté suffirait à la mettre en tête. Elle rejoint la
+  ligne **Autres catégories**, avec les catégories qui suivent les dix
+  premières. Toutes les catégories, petites comprises, sont dans l'export
+  Excel, feuille **Ce qui plaît**.
+- **Non renseigné** réunit les jeux auxquels manque l'information. Il
+  n'est jamais classé. Pour les catégories, une phrase sous le tableau dit
+  combien de prêts lui échappent, par exemple « 181 prêts sur 1143, soit
+  16 %, portent sur des jeux sans catégorie et échappent à ce tableau » :
+  c'est le signe qu'il faut **compléter le catalogue** (voir
+  [Avant, pendant, après](Avant-pendant-apres#après-lévénement-les-jours-suivants)).
+- **Les groupes de joueurs se chevauchent** : un jeu de 2 à 6 joueurs
+  compte dans **Se joue à 2**, **Se joue à 3 ou 4** et **Se joue à 5 et
+  plus**. **Se joue à 2 seulement** réunit les jeux pour deux joueurs
+  exactement. Un jeu dont on ne connaît qu'un nombre (« 4 ») se joue à ce
+  nombre-là.
+- **Les tranches d'âge ne se chevauchent pas** : moins de 6 ans, 6 et 7
+  ans, 8 et 9 ans, 10 et 11 ans, 12 et 13 ans, 14 ans et plus. Une tranche
+  de moins de 5 jeux garde sa ligne, mais sans barre : trop peu de jeux
+  pour comparer.
+- Catégories, nombre de joueurs, âge et durée sont **ceux du catalogue
+  d'aujourd'hui** : une catégorie corrigée après l'édition change les
+  chiffres de cette édition.
+
+### Durée sur la boîte et durée du prêt
+
+Le dernier tableau range les prêts selon la durée écrite sur la boîte
+(**15 min ou moins**, **16 à 30 min**, **31 à 60 min**, **Plus de 60
+min**), et donne pour chaque tranche **Sur la boîte** (la durée annoncée)
+et **Durée du prêt** (le temps réel entre le prêt et le retour). La ligne
+**Toutes durées** donne l'ensemble.
+
+- Ce sont des **médianes** : la moitié des prêts a duré moins, l'autre
+  moitié plus. Quelques jeux gardés plusieurs heures ne les déplacent pas,
+  alors qu'ils tireraient une moyenne vers le haut.
+- **La durée du prêt dépasse presque toujours celle de la boîte** : elle
+  comprend l'explication des règles, et les parties rejouées.
+- **Ne sont mesurés que les prêts rendus et scannés le jour même.** Un
+  retour non scanné, un jeu encore dehors, un jeu rendu par la clôture de
+  fin d'événement ou rendu le lendemain n'ont pas de vraie durée : ils sont
+  écartés, et une phrase sous le tableau en dit le nombre.
+
 ## Les jeux sortis en ce moment
 
 La liste des boîtes dehors à l'instant, avec leur numéro de pochette, n'est
@@ -322,7 +393,11 @@ période choisie — le nom de l'édition et ses jours y sont écrits en tête :
   **Synthèse** ; **Plus prêtés** (les 50 premiers, avec leur rang) ; **Tous
   sortis** (les deux tableaux en entier, avec le nombre de prêts et
   l'heure de début et de fin de la plus longue fois) ; **Jamais sortis**
-  (voir [plus haut](#les-jeux-jamais-sortis)) ; **Heure par heure** (les
+  (voir [plus haut](#les-jeux-jamais-sortis)) ; **Ce qui plaît** (les
+  quatre tableaux en entier, toutes les catégories, la colonne **Moins de 5
+  jeux** marquant celles que la page ne classe pas) ; **Sans catégorie**
+  (les jeux à compléter, les plus prêtés d'abord : **Jeu**, **Référence**,
+  **Boîtes**, **Prêts**) ; **Heure par heure** (les
   mêmes lignes et colonnes que le tableau « Les chiffres heure par
   heure », et la phrase sur les jeux rendus à la clôture s'il y en a) ;
   **Détail** ; et **Tombola** quand la section Tombola existe. La feuille
@@ -374,6 +449,19 @@ souvient plus de l'orthographe exacte.
   d'une minute) sont comptées à part et sortent de tous les autres chiffres,
   et les retours non scannés ne comptent pas dans la durée moyenne — voir
   les deux sections ci-dessus.
+- **« Non renseigné » est très gros dans Ce qui plaît** : beaucoup de jeux
+  n'ont pas de catégorie (ou pas de nombre de joueurs, d'âge, de durée). Ce
+  n'est pas une panne : l'information manque au catalogue. Télécharger
+  l'Excel, feuille **Sans catégorie**, et compléter les jeux les plus
+  prêtés d'abord (voir [Corriger la fiche d'un jeu](Guide-Admin#corriger-la-fiche-dun-jeu)).
+  Les chiffres se mettent à jour aussitôt, même pour une édition passée.
+- **Une catégorie attendue n'apparaît pas dans Par catégorie** : elle a
+  moins de 5 jeux, ou elle n'est pas dans les dix premières. Elle est
+  comptée dans **Autres catégories** ; sa ligne est dans l'export Excel,
+  feuille **Ce qui plaît**.
+- **« Aucun prêt rendu le jour même sur la période : rien à mesurer. »** :
+  les prêts de la période n'ont pas été scannés au retour, ou ont tous été
+  rendus par la clôture. Les trois autres tableaux restent justes.
 - **Le PDF n'a pas le détail ligne par ligne** : la section **Détail des
   prêts** est décochée par défaut. Cocher les sections voulues avant de
   presser **Télécharger le PDF**. L'export Excel, lui, contient tout.

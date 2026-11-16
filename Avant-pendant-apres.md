@@ -196,7 +196,19 @@ flowchart TD
      **mettre en avant** à la prochaine édition, ou les **retirer** du
      catalogue.
    Voir [Module Statistiques](Module-Statistiques#pour-les-achats).
-7. **Faire remettre en route les mises à jour automatiques du serveur**,
+7. **Compléter les catégories manquantes** (`/stats`, section **Ce qui
+   plaît**) : la phrase sous **Par catégorie** dit combien de prêts portent
+   sur des jeux sans catégorie, et échappent donc au tableau.
+   **Télécharger l'Excel**, feuille **Sans catégorie** : c'est la liste de
+   travail, les jeux les plus prêtés en tête. Pour chacun, depuis le tableau
+   de bord d'administration, **Rechercher un jeu**, l'ouvrir, cocher ses
+   catégories dans **Modifier la fiche**, puis **Enregistrer la fiche**
+   (voir [Corriger la fiche d'un jeu](Guide-Admin#corriger-la-fiche-dun-jeu)).
+   Le tableau se met à jour aussitôt, même pour l'édition passée. Les
+   tableaux **Par nombre de joueurs** et **Par âge conseillé** disent ensuite
+   quels publics viennent emprunter.
+   Voir [Module Statistiques](Module-Statistiques#ce-qui-plaît).
+8. **Faire remettre en route les mises à jour automatiques du serveur**,
    suspendues la veille de l'événement (voir [Déploiement](Deploiement)).
    Tant qu'elles restent en pause, le serveur ne reçoit plus aucun
    correctif de sécurité.
