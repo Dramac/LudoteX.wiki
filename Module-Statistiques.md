@@ -24,28 +24,41 @@ de la même façon. Voir [Fonctionnalités](Fonctionnalites).
 
 ## Ce qu'on y trouve
 
-- Le **nombre total de prêts** effectués et le nombre de **prêts en cours**.
-- Le nombre de **titres différents** ayant été prêtés.
-- La **durée moyenne** d'un prêt (calculée uniquement sur les prêts déjà
+**En tête de page**, quatre chiffres pour la période choisie :
+
+- **prêts** : le nombre total de prêts au public ;
+- **jeux différents prêtés** : combien de jeux du catalogue sont sortis au
+  moins une fois, sur le nombre de jeux du catalogue (« 241 / 674 ») ;
+- **jeux dehors au pic** : le plus grand nombre de jeux dehors en même
+  temps, avec son heure (« sam. 21 h ») — voir
+  [le comptoir heure par heure](#le-comptoir-heure-par-heure) ;
+- **durée moyenne** d'un prêt (calculée uniquement sur les prêts déjà
   terminés, sans les retours non scannés).
+
+Juste dessous, un **sommaire** : un lien par section de la page. Une section
+absente (une tombola sans tirage, par exemple) n'a pas de lien. Les liens
+**Tombola**, **Tournois et programme** et **Détail des prêts** ouvrent le
+volet replié correspondant.
+
+Puis les sections, dans cet ordre :
+
 - **Le comptoir heure par heure** : les prêts et les retours de chaque
   heure, et le nombre de jeux dehors au même moment (voir
-  [plus bas](#le-comptoir-heure-par-heure)). Son pic est repris en tête de
-  page, dans la case **jeux dehors au pic**, avec son heure (« dim.
-  15 h »).
+  [plus bas](#le-comptoir-heure-par-heure)).
 - **Pour les achats** : les jeux dont toutes les boîtes étaient dehors en
   même temps, le palmarès des jeux les plus prêtés et le nombre de jeux
   jamais sortis (voir [plus bas](#pour-les-achats)).
 - **Ce qui plaît** : les genres de jeux que le public emprunte le plus, par
   catégorie, par nombre de joueurs et par âge, et la durée d'un prêt
   comparée à celle écrite sur la boîte (voir [plus bas](#ce-qui-plaît)).
-- Une **liste détaillée** de chaque prêt, avec sa durée.
-- Le nombre de **retours non scannés** (voir plus bas).
-- Le nombre d'**erreurs de prêt** (voir juste en dessous).
+- **Organisation**, pour les seuls bénévoles : les **erreurs de prêt**, les
+  **retours non scannés**, les **prêts encore ouverts**, les signalements du
+  carnet, et repliés dessous la tombola, les tournois et le programme, et la
+  **liste détaillée** de chaque prêt (voir [plus bas](#organisation)).
 
 Les jeux sortis pour un **tournoi** (voir [Module Tournois](Module-Tournois))
 sont **exclus de toutes ces statistiques** : ce ne sont pas des prêts au
-public.
+public. Ils sont comptés à part, dans **Organisation**.
 
 ## Les erreurs de prêt
 
@@ -53,7 +66,7 @@ Un jeu rendu **moins d'une minute** après avoir été prêté n'a pas vraiment
 été emprunté : le bénévole a scanné la mauvaise boîte, ou le visiteur s'est
 ravisé pendant qu'on lui prenait sa pièce d'identité. L'application le
 détecte toute seule et compte ces cas à part, sous le libellé **erreurs de
-prêt**.
+prêt**, dans la section [Organisation](#organisation).
 
 Ces prêts n'entrent alors dans **aucun** des autres chiffres : ni le total,
 ni le palmarès du jeu concerné, ni la durée moyenne — qu'un prêt de dix
@@ -79,10 +92,11 @@ sait pas quand le jeu est réellement revenu — peut-être une heure plus tôt,
 peut-être la veille.
 
 Ces prêts sont de **vrais prêts** : ils comptent dans le total, le palmarès,
-le nombre de titres prêtés et les prêts du comptoir heure par heure. Mais
+le nombre de jeux différents prêtés et les prêts du comptoir heure par heure. Mais
 leur durée est inconnue :
 ils sont **exclus de la durée moyenne**, qu'ils fausseraient. La page les
-compte à part, sous le libellé **retours non scannés**, et la liste
+compte à part, sous le libellé **retours non scannés** de la section
+[Organisation](#organisation), et la liste
 détaillée les affiche avec **non scanné** dans la colonne « Retour » et
 **inconnue** dans la colonne « Durée ». Les exports Excel et PDF disent la
 même chose.
@@ -315,6 +329,75 @@ et **Durée du prêt** (le temps réel entre le prêt et le retour). La ligne
   fin d'événement ou rendu le lendemain n'ont pas de vraie durée : ils sont
   écartés, et une phrase sous le tableau en dit le nombre.
 
+## Organisation
+
+Cette section sert à relire le travail au comptoir et l'état des boîtes,
+pour préparer la prochaine édition. Elle n'est **montrée qu'aux
+bénévoles** (accès activé, ou administration connectée), **même quand le
+bureau a ouvert la page à tous** : elle parle du travail des bénévoles et
+des boîtes abîmées. Un visiteur ne la voit pas, ni son lien dans le
+sommaire.
+
+Elle commence par trois chiffres :
+
+- **erreurs de prêt** et **retours non scannés**, chacun suivi de sa
+  définition (voir [Les erreurs de prêt](#les-erreurs-de-prêt) et
+  [Les retours non scannés](#les-retours-non-scannés)) ;
+- **prêts encore ouverts** : les prêts de la période qui n'ont pas été
+  rendus.
+
+### Ce que veut dire « prêts encore ouverts »
+
+Pendant l'événement, ce sont simplement les jeux dehors. **Après
+l'événement**, un nombre qui n'est pas zéro veut dire que **la clôture de
+fin d'événement n'a pas été faite** : des prêts restent ouverts, et des
+boîtes paraissent toujours sorties. Quand la période choisie est terminée,
+la page le dit en toutes lettres :
+
+> La période est terminée, mais 2 prêts sont encore ouverts : la clôture
+> de fin d'événement n'a pas été faite. Elle les ferme sans rien perdre de
+> l'historique.
+
+- Une personne **connectée à l'administration** voit dessous le lien
+  **Faire la clôture dans l'administration**, qui mène à la section « Fin
+  d'événement » du tableau de bord. La clôture se fait là, avec le bouton
+  **Clôturer tous les prêts en cours** : la page des statistiques n'a aucun
+  bouton d'action.
+- Un bénévole voit à la place : « Pour la faire, demandez au bureau. »
+
+Une fois la clôture faite, la page affiche « Aucun prêt de la période n'est
+encore ouvert. » Voir [Avant, pendant, après](Avant-pendant-apres).
+
+### Signalements du carnet
+
+Les signalements faits au [carnet de maintenance](Guide-Benevole#8-consulter-le-carnet-de-maintenance)
+pendant la période, en nombres seulement, par catégorie : colonnes
+**Catégorie**, **Signalés**, **Traités**, **À traiter**. Les signalements
+sans catégorie sont sur la ligne **Non classé**, toujours en dernier. Un
+signalement compte dans la période où il a été **fait**, qu'il ait été
+traité depuis ou non.
+
+La page ne montre **jamais** le texte d'un signalement ni la boîte
+concernée : le détail reste dans le carnet. Le lien **Ouvrir le carnet de
+maintenance** y mène, quand le carnet est activé.
+
+### Les volets repliés
+
+Trois volets, fermés au départ ; un appui sur le titre les ouvre :
+
+- **Tombola** : voir [plus bas](#la-tombola).
+- **Tournois et programme** : le nombre de tournois de la période par état
+  (**Brouillon**, **Inscriptions ouvertes**, **En cours**, **Terminé**),
+  le nombre de joueurs et d'équipes inscrits, le nombre de **sorties
+  « tournoi »** du prêt, et le nombre d'animations publiées au programme.
+  Un tournoi compte à la date où il a lieu ; un tournoi **sans date** n'est
+  pas compté, et la page le dit (« 2 tournois sans date ne sont pas
+  comptés. »). **Aucun pseudo, aucun nom d'équipe** n'apparaît : des nombres
+  seulement. Le volet est absent quand les modules Tournois et Programme
+  sont désactivés.
+- **Détail des prêts**, avec le nombre de lignes : chaque prêt de la
+  période, avec sa sortie, son retour et sa durée.
+
 ## Les jeux sortis en ce moment
 
 La liste des boîtes dehors à l'instant, avec leur numéro de pochette, n'est
@@ -330,9 +413,9 @@ terminés, dont le numéro a été effacé (voir [Module Prêt](Module-Pret)).
 
 ## La tombola
 
-Si le module Tombola est utilisé (voir [Module Tombola](Module-Tombola)), une
-section **Tombola** s'ajoute à la page dès qu'un tirage a eu lieu dans la
-période choisie :
+Si le module Tombola est utilisé (voir [Module Tombola](Module-Tombola)), un
+volet **Tombola** s'ajoute à la section [Organisation](#organisation) dès
+qu'un tirage a eu lieu dans la période choisie :
 
 - les **numéros tirés**, les **lots remis**, les numéros **encore
   affichés** et les **non réclamés** à la clôture ;
@@ -348,8 +431,9 @@ période choisie :
   deux tombolas (deux années, par exemple).
 
 Un numéro compte dans la période de **son tirage**, même si son lot a été
-remis plus tard. La section n'apparaît pas si le module est désactivé, ni
-pour un visiteur quand il est réservé aux bénévoles ou à lien masqué.
+remis plus tard. Le volet n'apparaît pas si le module est désactivé, ni
+pour un visiteur : comme toute la section Organisation, il est réservé aux
+bénévoles.
 
 ## Choisir la période
 
@@ -465,9 +549,26 @@ souvient plus de l'orthographe exacte.
 - **Le PDF n'a pas le détail ligne par ligne** : la section **Détail des
   prêts** est décochée par défaut. Cocher les sections voulues avant de
   presser **Télécharger le PDF**. L'export Excel, lui, contient tout.
-- **Pas de section Tombola, ni de case Tombola dans l'export PDF** : aucun
+- **Pas de volet Tombola, ni de case Tombola dans l'export PDF** : aucun
   tirage n'a eu lieu dans la période choisie, ou le module Tombola n'est pas
   visible pour vous (voir [Fonctionnalités](Fonctionnalites)).
+- **Pas de section Organisation** (ni de lien **Organisation** dans le
+  sommaire) : vous n'êtes pas reconnu comme bénévole sur cet appareil. La
+  page est ouverte à tous, mais cette section reste réservée aux bénévoles.
+  Activer l'accès bénévole avec le lien distribué par l'association (voir
+  [Accès et jeton](Acces-et-Token)), ou se connecter à l'administration.
+- **Pas de volet Tournois et programme** : les modules Tournois et
+  Programme sont désactivés (voir [Fonctionnalités](Fonctionnalites)).
+- **« Les tournois et le programme n'ont pas pu être calculés »** : la
+  base des tournois est absente ou abîmée sur le serveur. Le reste de la
+  page est juste. Prévenir la personne qui s'occupe du serveur.
+- **« La période est terminée, mais … prêts sont encore ouverts »** : la
+  clôture de fin d'événement n'a pas été faite. La faire depuis le tableau
+  de bord, section « Fin d'événement », après avoir exporté les
+  statistiques (voir [Ce que veut dire « prêts encore ouverts »](#ce-que-veut-dire-prêts-encore-ouverts)).
+- **La liste détaillée des prêts a disparu** : elle est repliée dans le
+  volet **Détail des prêts**, en bas de la section Organisation. Un appui
+  sur le titre l'ouvre.
 - **Le délai médian de la tombola affiche « — »** : aucun lot n'a encore été
   remis dans la période. Un délai de moins d'une minute s'affiche « 0 min ».
 - **Le numéro de pochette n'apparaît pas** : c'est voulu, pour tout le

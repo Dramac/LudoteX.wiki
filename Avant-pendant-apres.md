@@ -163,6 +163,15 @@ flowchart TD
    pas été retiré passent en « non réclamés » (voir
    [Module Tombola](Module-Tombola)).
    Récupérer les dernières pièces d'identité **avant** cette étape.
+   **Ne pas l'oublier** : sans clôture, les derniers prêts restent ouverts
+   et les boîtes paraissent toujours sorties. La section **Organisation**
+   de `/stats` le rappelle : pour une édition terminée, elle affiche « La
+   période est terminée, mais … prêts sont encore ouverts : la clôture de
+   fin d'événement n'a pas été faite. », et, pour une personne connectée à
+   l'administration, le lien **Faire la clôture dans l'administration**.
+   Une fois la clôture faite, elle affiche « Aucun prêt de la période n'est
+   encore ouvert. » (voir
+   [Module Statistiques](Module-Statistiques#ce-que-veut-dire-prêts-encore-ouverts)).
 3. **Télécharger une sauvegarde complète** (`/admin/donnees`) et la mettre à
    l'abri ailleurs que sur le serveur (ordinateur du bureau, disque externe,
    stockage en ligne).
@@ -208,7 +217,12 @@ flowchart TD
    tableaux **Par nombre de joueurs** et **Par âge conseillé** disent ensuite
    quels publics viennent emprunter.
    Voir [Module Statistiques](Module-Statistiques#ce-qui-plaît).
-8. **Faire remettre en route les mises à jour automatiques du serveur**,
+8. **Relire l'organisation** (`/stats`, section **Organisation**, réservée
+   aux bénévoles) : le nombre d'**erreurs de prêt** et de **retours non
+   scannés** dit où la formation des bénévoles peut porter ; le tableau
+   **Signalements du carnet** dit ce qui reste **À traiter** avant la
+   prochaine édition (lien **Ouvrir le carnet de maintenance**).
+9. **Faire remettre en route les mises à jour automatiques du serveur**,
    suspendues la veille de l'événement (voir [Déploiement](Deploiement)).
    Tant qu'elles restent en pause, le serveur ne reçoit plus aucun
    correctif de sécurité.

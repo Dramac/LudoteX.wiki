@@ -323,7 +323,7 @@ qui administre le serveur.
 | [Écran de salle](Module-Ecran-Salle) | Aucune **si la consigne est suivie** — les annonces sont une porte, publique, plusieurs à la fois, 12 heures au plus chacune, jamais archivées |
 | [Tournois](Module-Tournois) | Un pseudo, public, au choix du participant ; aucun e-mail |
 | [Planning bénévole](Module-Planning) | **Oui** — nom, contact, disponibilités, affectations, dans une base séparée, jusqu'à la purge |
-| [Statistiques](Module-Statistiques) | Aucune — agrégats calculés sur l'historique des prêts ; réservées aux bénévoles, sauf si le bureau les montre à tous |
+| [Statistiques](Module-Statistiques) | Aucune — agrégats calculés sur l'historique des prêts ; réservées aux bénévoles, sauf si le bureau les montre à tous. La section Organisation, toujours réservée aux bénévoles, compte les signalements et les inscrits aux tournois sans jamais montrer un texte de signalement ni un pseudo |
 | [Journal d'activité](Journal-Activite) | Aucune — l'action et son objet (nom de jeu, de tournoi…), jamais un pseudo, un nom de bénévole ou un secret |
 | Sauvegardes | Tout ce qui précède, planning compris ; une trentaine de jours sur le serveur, sans limite pour une copie téléchargée |
 | Serveur web | Adresse IP et adresse demandée, une quinzaine de jours |
