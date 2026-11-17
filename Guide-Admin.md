@@ -1442,9 +1442,10 @@ n'est jamais supprimé** : les statistiques restent consultables, y compris
 rétrospectivement par période. Les panneaux choisis pour l'écran de salle
 restent tels quels.
 
-> Conseil : exporter les statistiques (voir
-> [Module Statistiques](Module-Statistiques)) **avant** de clôturer, si
-> un export figé de l'édition est souhaité.
+> Conseil : une fois la clôture faite, télécharger le bilan de l'édition
+> (page des statistiques, section **Bilan et exports** : voir
+> [Module Statistiques](Module-Statistiques#bilan-et-exports)). Après la
+> clôture, il est complet : plus aucun prêt ouvert, et la tombola terminée.
 
 ## Modules Tournois et Planning
 

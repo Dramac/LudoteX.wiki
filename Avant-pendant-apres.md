@@ -25,18 +25,18 @@ flowchart TD
     end
     PE --> AP
     subgraph AP["APRÈS — les jours suivants"]
-        C1["Exporter les statistiques"] --> C2["Clôturer tous les prêts"]
+        C1["Clôturer tous les prêts"] --> C2["Télécharger le bilan<br/>de l'édition"]
         C2 --> C3["Télécharger une sauvegarde"]
         C3 --> C4["Purger les données du planning<br/>RGPD"]
     end
 ```
 
-> ⚠️ Deux points d'ordre à respecter scrupuleusement : **exporter les
-> statistiques AVANT de clôturer les prêts** (la clôture efface les numéros
-> de pochette, ce n'est pas grave pour l'historique mais autant garder une
-> copie hors de l'application), et **purger le planning APRÈS** en avoir
+> ⚠️ Deux points d'ordre à respecter scrupuleusement : **récupérer les
+> dernières pièces d'identité AVANT de clôturer les prêts** (la clôture
+> efface les numéros de pochette), et **purger le planning APRÈS** en avoir
 > tiré ce dont on a besoin — c'est la seule opération du produit qui détruit
-> vraiment des données, et elle est irréversible.
+> vraiment des données, et elle est irréversible. Le bilan, lui, se
+> télécharge **après** la clôture : il est alors complet et définitif.
 
 ## En bref
 
@@ -44,7 +44,8 @@ flowchart TD
   bureau qui garde la main sur le rythme, via des boutons explicites plutôt
   que des dates limites.
 - Rien n'est bloquant si l'ordre n'est pas respecté à la lettre — sauf les
-  deux points signalés ci-dessus (export avant clôture, purge après usage),
+  deux points signalés ci-dessus (pièces d'identité avant la clôture, purge
+  après usage),
   qui font perdre une information une fois l'action passée.
 - Chaque étape ci-dessous renvoie vers la page qui explique le geste en
   détail.
@@ -149,12 +150,7 @@ flowchart TD
 
 ## Après l'événement (les jours suivants)
 
-1. **Exporter les statistiques en premier**, depuis `/stats` (Excel ou PDF) —
-   à faire **avant** l'étape suivante. Vérifier que le menu **Période**
-   montre bien l'édition qui vient de se terminer : l'export porte son nom
-   et ses jours. Si l'édition n'a pas été créée avant, il n'est pas trop
-   tard : la créer maintenant, ses prêts y apparaissent aussitôt.
-2. **Clôturer tous les prêts en cours** (tableau de bord, section
+1. **Clôturer tous les prêts en cours** (tableau de bord, section
    « Fin d'événement ») : tous les jeux encore sortis redeviennent
    disponibles, les numéros de pochette sont libérés et **effacés** des
    prêts terminés, et les annonces de l'écran de salle sont effacées
@@ -172,6 +168,18 @@ flowchart TD
    Une fois la clôture faite, elle affiche « Aucun prêt de la période n'est
    encore ouvert. » (voir
    [Module Statistiques](Module-Statistiques#ce-que-veut-dire-prêts-encore-ouverts)).
+2. **Télécharger le bilan de l'édition** (`/stats`, en bas de la page,
+   section **Bilan et exports**) : vérifier que le menu **Période** montre
+   bien l'édition qui vient de se terminer, puis appuyer sur **Télécharger
+   le bilan de l'édition (PDF)**. C'est le document à joindre au compte
+   rendu du bureau ou à une demande de subvention. Le télécharger depuis un
+   téléphone où l'accès bénévole est activé, ou connecté à
+   l'administration : sinon la section **Organisation** n'y est pas. Le
+   lien **Tout en Excel**, juste dessous, garde une copie de toutes les
+   lignes hors de l'application. Si l'édition n'a pas été créée avant, il
+   n'est pas trop tard : la créer maintenant dans **Gestion de
+   l'événement**, ses prêts y apparaissent aussitôt. Voir
+   [Module Statistiques](Module-Statistiques#bilan-et-exports).
 3. **Télécharger une sauvegarde complète** (`/admin/donnees`) et la mettre à
    l'abri ailleurs que sur le serveur (ordinateur du bureau, disque externe,
    stockage en ligne).

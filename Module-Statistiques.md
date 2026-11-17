@@ -32,8 +32,11 @@ de la même façon. Voir [Fonctionnalités](Fonctionnalites).
 - **jeux dehors au pic** : le plus grand nombre de jeux dehors en même
   temps, avec son heure (« sam. 21 h ») — voir
   [le comptoir heure par heure](#le-comptoir-heure-par-heure) ;
-- **durée moyenne** d'un prêt (calculée uniquement sur les prêts déjà
-  terminés, sans les retours non scannés).
+- **durée moyenne** d'un prêt : calculée uniquement sur les prêts rendus
+  au comptoir. Les retours non scannés et les jeux rendus à la clôture de
+  fin d'événement n'y entrent pas, car leur durée n'est pas celle d'une
+  partie. La définition s'affiche quand on laisse le doigt ou la souris sur
+  le chiffre.
 
 Juste dessous, un **sommaire** : un lien par section de la page. Une section
 absente (une tombola sans tirage, par exemple) n'a pas de lien. Les liens
@@ -259,7 +262,7 @@ presque tout est déjà sorti une fois ; sur une édition qui n'a pas encore
 eu lieu, rien ne l'est. La phrase rappelle toujours la période.
 
 L'ancien **palmarès des moins prêtés** a quitté la page : son bas n'était
-fait que de jeux à zéro. Il reste pour l'instant dans l'export PDF.
+fait que de jeux à zéro. Il a aussi quitté le bilan PDF.
 
 ## Ce qui plaît
 
@@ -468,29 +471,85 @@ flowchart LR
     D --> E
 ```
 
-## Exports Excel et PDF
+## Bilan et exports
 
-Depuis la page statistiques, deux exports sont disponibles, qui portent la
-période choisie — le nom de l'édition et ses jours y sont écrits en tête :
+La dernière section de la page, **Bilan et exports**, sert à emporter les
+chiffres hors de l'application. Tout ce qu'elle produit porte la période
+choisie dans le menu **Période** : le nom de l'édition et ses jours y sont
+écrits en tête.
 
-- **Excel** (`.xlsx`) — l'ensemble complet des données, en feuilles :
-  **Synthèse** ; **Plus prêtés** (les 50 premiers, avec leur rang) ; **Tous
-  sortis** (les deux tableaux en entier, avec le nombre de prêts et
-  l'heure de début et de fin de la plus longue fois) ; **Jamais sortis**
-  (voir [plus haut](#les-jeux-jamais-sortis)) ; **Ce qui plaît** (les
-  quatre tableaux en entier, toutes les catégories, la colonne **Moins de 5
-  jeux** marquant celles que la page ne classe pas) ; **Sans catégorie**
-  (les jeux à compléter, les plus prêtés d'abord : **Jeu**, **Référence**,
-  **Boîtes**, **Prêts**) ; **Heure par heure** (les
-  mêmes lignes et colonnes que le tableau « Les chiffres heure par
-  heure », et la phrase sur les jeux rendus à la clôture s'il y en a) ;
-  **Détail** ; et **Tombola** quand la section Tombola existe. La feuille
-  **Palmarès** des versions précédentes s'appelle désormais **Plus
-  prêtés** et ne porte plus les moins prêtés.
-- **PDF** — avec des sections cochables (synthèse, palmarès des 15 plus
-  prêtés, palmarès des 15 moins prêtés, **Tombola** quand elle existe, détail
-  ligne par ligne — cette dernière section étant décochée par défaut pour
-  garder un document compact).
+### Télécharger le bilan de l'édition
+
+Le bilan est un document PDF de quelques pages, à joindre à un compte rendu
+de conseil d'administration ou à une demande de subvention.
+
+1. Choisir l'édition dans le menu **Période**, puis appuyer sur **Afficher**.
+2. Descendre jusqu'à **Bilan et exports**.
+3. Appuyer sur **Télécharger le bilan de l'édition (PDF)**.
+
+Quand la période n'est pas une édition (**Toute la période**, **Autre
+période…**), le bouton s'appelle **Télécharger le bilan (PDF)** et le titre
+du document dit la période.
+
+Le bilan reprend les sections de la page, dans le même ordre et avec les
+mêmes chiffres :
+
+- la **synthèse** : les quatre chiffres de tête ;
+- **le comptoir heure par heure** : le pic des jeux dehors, les deux heures
+  où l'on a rendu le plus de jeux, et le graphique des prêts (barres
+  pleines) et des retours (barres hachurées), lisible imprimé en noir et
+  blanc ;
+- **pour les achats** : les dix premiers jeux de chacune des deux listes
+  « toutes dehors », les 15 plus prêtés et le **nombre** de jeux jamais
+  sortis (leur liste est dans l'Excel) ;
+- **ce qui plaît** : les tableaux par catégorie, par nombre de joueurs, par
+  âge, et celui des durées ;
+- pour un **bénévole** seulement : la section **Organisation**, avec les
+  tournois et le programme, et la **Tombola** si elle a eu lieu.
+
+Pour une édition comme celle de 2026, le bilan tient en trois pages, et
+une de plus avec l'Organisation.
+
+### Tout en Excel
+
+Le lien **Tout en Excel** télécharge un classeur (`.xlsx`) avec toutes les
+lignes, sans la coupe de la page, en feuilles dans l'ordre de la page :
+**Synthèse** ; **Heure par heure** (les mêmes lignes et colonnes que le
+tableau « Les chiffres heure par heure ») ; **Plus prêtés** (les 50
+premiers, avec leur rang) ; **Tous sortis** (les deux tableaux en entier,
+avec le nombre de prêts et l'heure de début et de fin de la plus longue
+fois) ; **Jamais sortis** (voir [plus haut](#les-jeux-jamais-sortis)) ;
+**Ce qui plaît** (toutes les catégories, la colonne **Moins de 5 jeux**
+marquant celles que la page ne classe pas) ; **Sans catégorie** (les jeux à
+compléter, les plus prêtés d'abord). Un bénévole a en plus les feuilles
+**Organisation** (des nombres seulement), **Tombola** quand elle a eu lieu,
+et **Détail** (un prêt par ligne).
+
+### PDF à la carte
+
+Pour un document plus court, ou pour y ajouter la liste de tous les prêts :
+
+1. Ouvrir le volet **PDF à la carte**.
+2. Cocher les sections voulues. Toutes sont cochées, sauf **Détail des
+   prêts**, qui peut faire des dizaines de pages.
+3. Appuyer sur **Télécharger le PDF**.
+
+Une case n'apparaît que si la section existe pour vous : **Organisation**
+et **Détail des prêts** pour un bénévole, **Tombola** pour un bénévole et
+seulement si un tirage a eu lieu dans la période. Si aucune case n'est
+cochée, vous recevez le bilan complet.
+
+### Qui voit quoi
+
+Quand le bureau a ouvert la page à tous, un visiteur peut télécharger le
+bilan et l'Excel, mais **sans rien de ce qui est réservé aux bénévoles** :
+ni la section Organisation (erreurs de prêt, retours non scannés, prêts
+encore ouverts, signalements du carnet, tournois et programme), ni les
+chiffres de la tombola, ni la liste détaillée des prêts. La liste publique
+des numéros gagnants reste la page [Tombola](Module-Tombola).
+
+Aucun export ne contient de numéro de pochette, de texte de signalement ni
+de pseudo de tournoi : seulement des nombres.
 
 ## Adresses alternatives
 
@@ -533,6 +592,10 @@ souvient plus de l'orthographe exacte.
   d'une minute) sont comptées à part et sortent de tous les autres chiffres,
   et les retours non scannés ne comptent pas dans la durée moyenne — voir
   les deux sections ci-dessus.
+- **La durée moyenne a baissé depuis la dernière mise à jour** : les jeux
+  rendus à la clôture de fin d'événement n'y comptent plus. Ils restaient
+  « dehors » jusqu'au soir ou au lendemain et allongeaient la moyenne ; le
+  nombre de prêts, lui, n'a pas changé.
 - **« Non renseigné » est très gros dans Ce qui plaît** : beaucoup de jeux
   n'ont pas de catégorie (ou pas de nombre de joueurs, d'âge, de durée). Ce
   n'est pas une panne : l'information manque au catalogue. Télécharger
@@ -546,12 +609,29 @@ souvient plus de l'orthographe exacte.
 - **« Aucun prêt rendu le jour même sur la période : rien à mesurer. »** :
   les prêts de la période n'ont pas été scannés au retour, ou ont tous été
   rendus par la clôture. Les trois autres tableaux restent justes.
-- **Le PDF n'a pas le détail ligne par ligne** : la section **Détail des
-  prêts** est décochée par défaut. Cocher les sections voulues avant de
-  presser **Télécharger le PDF**. L'export Excel, lui, contient tout.
-- **Pas de volet Tombola, ni de case Tombola dans l'export PDF** : aucun
-  tirage n'a eu lieu dans la période choisie, ou le module Tombola n'est pas
-  visible pour vous (voir [Fonctionnalités](Fonctionnalites)).
+- **Le bilan n'a pas le détail ligne par ligne** : la section **Détail des
+  prêts** est décochée par défaut. Ouvrir **PDF à la carte**, cocher
+  **Détail des prêts**, puis presser **Télécharger le PDF**. La feuille
+  **Détail** de **Tout en Excel** contient aussi chaque prêt.
+- **Le bilan n'a pas de section Organisation** (et pas de case
+  **Organisation** ni **Détail des prêts** dans **PDF à la carte**) : vous
+  n'êtes pas reconnu comme bénévole sur cet appareil. Activer l'accès
+  bénévole avec le lien distribué par l'association (voir
+  [Accès et jeton](Acces-et-Token)), ou se connecter à l'administration,
+  puis télécharger de nouveau. Même chose pour les feuilles
+  **Organisation**, **Tombola** et **Détail** de l'Excel.
+- **Le bilan n'a pas de graphique du comptoir, seulement une phrase** : la
+  période couvre plus d'une semaine d'activité (par exemple **Toute la
+  période**). Choisir l'édition dans le menu **Période**, appuyer sur
+  **Afficher**, puis télécharger de nouveau.
+- **Le bilan dit « Bilan — toutes périodes » au lieu du nom de l'édition** :
+  le menu **Période** n'était pas sur l'édition. La choisir, appuyer sur
+  **Afficher**, puis télécharger de nouveau. Si l'édition n'existe pas
+  encore, la créer dans **Gestion de l'événement**.
+- **Pas de volet Tombola, ni de case Tombola dans PDF à la carte** : aucun
+  tirage n'a eu lieu dans la période choisie, le module Tombola n'est pas
+  visible pour vous (voir [Fonctionnalités](Fonctionnalites)), ou vous
+  n'êtes pas reconnu comme bénévole sur cet appareil.
 - **Pas de section Organisation** (ni de lien **Organisation** dans le
   sommaire) : vous n'êtes pas reconnu comme bénévole sur cet appareil. La
   page est ouverte à tous, mais cette section reste réservée aux bénévoles.
@@ -564,8 +644,7 @@ souvient plus de l'orthographe exacte.
   page est juste. Prévenir la personne qui s'occupe du serveur.
 - **« La période est terminée, mais … prêts sont encore ouverts »** : la
   clôture de fin d'événement n'a pas été faite. La faire depuis le tableau
-  de bord, section « Fin d'événement », après avoir exporté les
-  statistiques (voir [Ce que veut dire « prêts encore ouverts »](#ce-que-veut-dire-prêts-encore-ouverts)).
+  de bord, section « Fin d'événement », puis télécharger le bilan (voir [Ce que veut dire « prêts encore ouverts »](#ce-que-veut-dire-prêts-encore-ouverts)).
 - **La liste détaillée des prêts a disparu** : elle est repliée dans le
   volet **Détail des prêts**, en bas de la section Organisation. Un appui
   sur le titre l'ouvre.
