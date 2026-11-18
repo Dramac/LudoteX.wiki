@@ -78,6 +78,35 @@ Si **aucun** numéro n'est valable, rien n'est affiché et votre saisie reste
 dans les champs : la corriger, puis appuyer de nouveau sur **Afficher les
 numéros**.
 
+### Depuis la page « Annonce en salle »
+
+Au stand, c'est souvent la même personne qui pose les annonces de l'écran de
+salle et qui saisit les numéros tirés. La page **Annonce en salle** a donc,
+sous les annonces, un bloc **Tombola** qui permet de saisir un tirage sans
+changer de page :
+
+1. Faire défiler jusqu'au bloc **Tombola**.
+2. Taper les numéros tirés dans **Numéro 1**, **Numéro 2**… (de 1 à 5).
+3. Appuyer sur **Afficher les numéros**.
+
+La page revient d'elle-même à la hauteur du bloc : le message, juste sous le
+titre **Tombola**, montre les numéros affichés en grand et, s'il y en a, les
+numéros écartés avec leur raison, exactement comme sur la page Tombola.
+Dessous, **En attente en salle** rappelle les numéros encore affichés,
+groupés par tirage, **sans aucun bouton**.
+
+Ce bloc ne sert **qu'à saisir un tirage à la main**. Pour **remettre un
+lot**, **annuler une remise**, signaler une **erreur de saisie** ou faire un
+**tirage par l'application**, appuyer sur **Gérer la tombola** : ces gestes
+restent sur la page Tombola.
+
+Le bloc n'apparaît que si le module Tombola est activé. Il ne dépend pas de
+l'autorisation des annonces : même quand le bureau n'a pas ouvert les
+annonces aux bénévoles, la page **Annonce en salle** montre le bloc Tombola
+sous son explication. Mais l'entrée **Annonce en salle** du menu, elle,
+n'apparaît que si les annonces sont ouvertes : sans elle, passer par
+l'entrée **Tombola** du menu, qui fait tout.
+
 ### En secours : le tirage par l'application
 
 Si le tirage à la main est impossible (urne oubliée, par exemple),
@@ -221,6 +250,14 @@ années séparées. Voir [Avant, pendant, après](Avant-pendant-apres).
   (voir [Guide bénévole](Guide-Benevole)).
 - **La page affiche « Module indisponible »** : le bureau a désactivé la
   tombola.
+- **Pas de bloc « Tombola » sur la page Annonce en salle** : le module
+  Tombola est désactivé. Le bloc revient dès que le bureau le réactive (voir
+  « Activer le module »).
+- **Un numéro tapé dans le bloc « Tombola » est « écarté »** : le message
+  dit pourquoi (pas un numéro entre 1 et 9999, tapé deux fois, déjà sorti).
+  Les autres numéros sont affichés quand même. Si aucun n'est valable, votre
+  saisie reste dans les cases : la corriger, puis appuyer de nouveau sur
+  **Afficher les numéros**.
 - **« Le numéro 45 n'a pas été tiré. »** : vérifier le billet du visiteur.
   Si le numéro a bien été tiré, il n'a pas été saisi : le saisir dans
   **Saisir un tirage**, puis remettre le lot.
@@ -270,7 +307,8 @@ années séparées. Voir [Avant, pendant, après](Avant-pendant-apres).
 
 - [Guide bénévole](Guide-Benevole) — activer son téléphone.
 - [Fonctionnalités](Fonctionnalites) — activer ou désactiver le module.
-- [Module Écran de salle](Module-Ecran-Salle) — le panneau Tombola.
+- [Module Écran de salle](Module-Ecran-Salle) — le panneau Tombola, et la
+  page Annonce en salle.
 - [Module Statistiques](Module-Statistiques) — la section Tombola et les
   exports.
 - [Journal d'activité](Journal-Activite) — ce qui est enregistré pour

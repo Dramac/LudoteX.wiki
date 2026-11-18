@@ -239,6 +239,20 @@ effacé une annonce, **jamais ce qu'elle disait**.
 elles restent affichées jusqu'à leur heure de fin. Pour en retirer une tout
 de suite, utiliser son bouton **Effacer**, dans la liste.
 
+**Le bloc Tombola de la page Annonce en salle.** Quand le module Tombola est
+activé, la page **Annonce en salle** des bénévoles porte, sous la liste des
+annonces, un bloc **Tombola** : cinq cases et le bouton **Afficher les
+numéros**, pour saisir un tirage sans changer de page, puis les numéros
+encore en attente en salle, en lecture seule. On n'y remet aucun lot et on
+n'y corrige rien : le lien **Gérer la tombola** mène à la page qui fait tout
+(voir [Module Tombola](Module-Tombola)).
+
+Ce bloc **ne dépend pas de la case ci-dessus** : case décochée, la page
+explique qu'on ne peut pas poser d'annonce, et montre le bloc Tombola
+dessous. L'entrée **Annonce en salle** du menu, en revanche, n'apparaît que
+case cochée : sans elle, les bénévoles saisissent les tirages depuis
+l'entrée **Tombola**.
+
 ## Rappeler de rapporter les jeux avant un tournoi
 
 Un tournoi ne peut pas commencer si les boîtes du jeu concerné sont encore
@@ -386,6 +400,13 @@ dans la barre du navigateur.
   cochée et enregistrée, et que l'écran de salle n'est pas désactivé dans
   « Fonctionnalités ». Le lien n'apparaît que sur un téléphone où l'accès
   bénévole est activé.
+- **Pas de bloc « Tombola » sur la page Annonce en salle.** Le module
+  Tombola est désactivé dans « Fonctionnalités ». Le bloc ne dépend pas de
+  la case **Les bénévoles peuvent afficher une annonce**.
+- **Un numéro tapé dans le bloc « Tombola » est « écarté ».** Le message dit
+  pourquoi : pas un numéro entre 1 et 9999, tapé deux fois dans le tirage,
+  ou déjà sorti. Les autres numéros sont affichés ; si aucun n'est valable,
+  la saisie reste dans les cases. Voir [Module Tombola](Module-Tombola).
 - **L'application a raccourci ma durée.** Au-delà de 12 heures, la durée est
   ramenée au maximum, et le message de confirmation le signale. Pour une
   information valable plusieurs jours, reposer l'annonce chaque matin.

@@ -291,6 +291,12 @@ viennent. La consigne est rappelée sous le champ.
 Le journal d'activité garde quel téléphone a posé ou effacé une annonce,
 jamais ce qu'elle disait.
 
+**La tombola sur la même page.** Si le bureau a activé la tombola, un bloc
+**Tombola** vient sous la liste des annonces : taper les numéros tirés dans
+**Numéro 1** à **Numéro 5**, puis appuyer sur **Afficher les numéros**. On
+n'y remet aucun lot : pour cela, et pour corriger un numéro, appuyer sur
+**Gérer la tombola**. Voir [Module Tombola](Module-Tombola).
+
 ### Si ça ne marche pas
 
 - **Pas d'entrée « Annonce en salle » dans le menu** : le bureau n'a pas
@@ -299,7 +305,13 @@ jamais ce qu'elle disait.
   Le demander au bureau.
 - **La page dit « Le bureau n'a pas ouvert l'annonce aux bénévoles »** : le
   bureau a refermé l'annonce depuis que vous avez ouvert la page. Rien n'a
-  été affiché ni effacé. Passer par le bureau.
+  été affiché ni effacé. Passer par le bureau. Le bloc **Tombola**, s'il
+  est là, reste utilisable : il ne dépend pas de ce réglage.
+- **Pas de bloc « Tombola » sous les annonces** : le bureau n'a pas activé la
+  tombola.
+- **Un numéro de tombola est « écarté »** : le message, sous le titre
+  **Tombola**, dit pourquoi. Les autres numéros sont affichés quand même ; si
+  aucun n'est valable, la saisie reste dans les cases pour la corriger.
 - **La page dit qu'une alerte de tournoi occupe le bandeau** : avant chaque
   tournoi, un rappel de rapporter les jeux prend la place des annonces. Les
   annonces ne sont pas perdues : elles reprennent d'elles-mêmes à l'heure
@@ -347,6 +359,8 @@ secours, puis la rattraper quand le site revient : voir
   [Module Tombola](Module-Tombola). Taper le numéro présenté, puis
   **Lot remis** ; une erreur s'annule dans la minute avec **Annuler**. Un
   numéro mal tapé se corrige par **Erreur de saisie**, puis **Remplacer**.
+  Les numéros tirés se saisissent aussi depuis la page **Annonce en salle**
+  (§9), dans son bloc **Tombola**.
 
 ## Voir aussi
 
