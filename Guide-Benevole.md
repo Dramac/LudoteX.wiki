@@ -9,12 +9,14 @@ Le geste qui se répète toute la journée, en un coup d'œil :
 flowchart TD
     A["Le bénévole scanne<br/>le QR de la boîte"] --> B{"Que dit<br/>l'écran ?"}
 
-    B -->|"Disponible"| C["Bouton unique :<br/>PRÊTER"]
+    B -->|"Disponible"| C["Bouton principal :<br/>PRÊTER"]
     B -->|"Déjà sorti"| D["Trois boutons"]
 
     C --> C1["L'appli affiche en grand<br/>le n° de pochette"]
     C1 --> C2["Glisser la pièce d'identité<br/>dans la pochette de ce numéro"]
 
+    C --> X["Ou : ÉCHANGER CONTRE UN JEU RENDU<br/>(la personne rapporte aussi un jeu)"]
+    X --> X1["Scanner le jeu rapporté<br/>la pochette ne bouge pas"]
     C --> E["Ou : SORTIR POUR UN TOURNOI<br/>(pas de pièce d'identité,<br/>hors statistiques)"]
 
     D -->|"La personne rapporte le jeu"| F["RENDRE"]
@@ -29,6 +31,7 @@ flowchart TD
     C2 --> H["Scanner le jeu suivant"]
     F1 --> H
     T1 --> H
+    X1 --> H
     E --> H
 ```
 
@@ -103,8 +106,8 @@ l'appareil.
 
 ## 3. Prêter un jeu
 
-Si le jeu scanné est **disponible**, un seul bouton apparaît : **Prêter**.
-En le pressant :
+Si le jeu scanné est **disponible**, le bouton principal, en vert, est
+**Prêter**. En le pressant :
 
 - l'application attribue automatiquement le **plus petit numéro de
   pochette libre** ;
@@ -119,6 +122,17 @@ sous le grand numéro, taper son numéro et presser **Changer**. Si ce numéro
 est déjà pris par un autre prêt, l'application le dit et ne change rien.
 La pochette d'abord proposée ne sera plus proposée jusqu'à la fin de
 l'événement ; pour la reprendre, la choisir à la main de la même façon.
+
+**La personne rapporte aussi un jeu ?** Si elle vous tend d'abord celui
+qu'elle veut emporter, inutile de revenir en arrière : presser **Échanger
+contre un jeu rendu**, juste sous **Prêter**, puis scanner le jeu qu'elle
+rapporte. Vérifier les deux jeux affichés (« … (rendu) → … (emporté) ») et
+presser **Confirmer** : sa pièce d'identité reste dans sa pochette, comme
+avec **Rendre et prêter un nouveau jeu sans retour PI** (voir ci-dessous).
+Rien n'est enregistré avant **Confirmer**. Si l'écran répond que le jeu
+rapporté n'est pas noté sorti, il n'y a pas de pochette à garder : presser
+le bouton **Prêter …** qu'il propose. Détail et messages : [Module
+Prêt](Module-Pret), « Le visiteur vous tend d'abord le jeu qu'il veut ».
 
 ## 4. Rendre un jeu
 

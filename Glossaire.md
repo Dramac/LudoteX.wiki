@@ -172,7 +172,9 @@ personne qui l'a prise. Au retour, la pochette se libère et son numéro peut
 resservir : l'application attribue le plus petit numéro libre, sans limite
 haute. Seule exception : un **transfert** (la personne rend un jeu et en
 reprend un autre aussitôt) garde le même numéro, puisque la pièce
-d'identité ne quitte jamais sa pochette.
+d'identité ne quitte jamais sa pochette — qu'on le commence par le jeu rendu
+(**Rendre et prêter un nouveau jeu sans retour PI**) ou par le jeu emporté
+(**Échanger contre un jeu rendu**).
 
 *Ne pas confondre avec* l'**emplacement** de rangement ni le **lieu** d'un
 tournoi. Par sécurité, le numéro n'apparaît jamais sur un écran public.

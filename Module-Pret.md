@@ -144,10 +144,18 @@ C'est l'écran central, ouvert après un scan (ou en tapant directement
 toujours l'action la plus probable**, pour aller vite :
 
 ### Le jeu est disponible
-Une seule action proposée : **Prêter**. L'application attribue
+L'action principale, en premier et en vert : **Prêter**. L'application attribue
 automatiquement le plus petit numéro de pochette libre et l'affiche en
 grand à l'écran (« Pochette n°7 »). Le bénévole glisse la pièce d'identité
 de l'emprunteur dans la pochette portant ce numéro. Un seul geste suffit.
+
+Deux actions secondaires suivent, en blanc :
+
+- **Échanger contre un jeu rendu** (sous-titré « sa pièce d'identité reste
+  dans sa pochette ») — le visiteur rapporte aussi un jeu : voir « Le
+  visiteur vous tend d'abord le jeu qu'il veut », plus bas. Le presser par
+  erreur ne coûte rien : il ouvre un écran de scan et n'enregistre rien.
+- **Sortir pour un tournoi** — voir « Sortir un jeu pour un tournoi ».
 
 **Prendre une autre pochette que celle proposée.** Si la pochette annoncée
 est introuvable ou abîmée, ou si vous en avez déjà une autre en main :
@@ -287,6 +295,45 @@ Quelques points à connaître :
   cours de route (fermer l'écran, appuyer sur Annuler) ne casse rien : le
   jeu reste simplement noté sorti, et **Rendre** reste disponible en un
   tap.
+
+### Le visiteur vous tend d'abord le jeu qu'il veut
+
+En pleine affluence, le visiteur tend souvent le jeu qu'il veut emporter
+**avant** celui qu'il rapporte. Vous l'avez scanné : l'écran dit
+« Disponible ». Inutile de revenir en arrière : c'est le même échange de
+pochette, pris par l'autre bout.
+
+1. Sur l'écran du jeu qu'il veut, presser **Échanger contre un jeu rendu**,
+   juste sous **Prêter**.
+2. Un écran caméra s'ouvre : « **…** — scannez le jeu que le visiteur
+   rapporte. » Scanner le jeu rapporté, ou taper son code dans la **saisie
+   manuelle**, en dessous. Le lien **« Annuler — rien n'a été écrit, le
+   prêt simple reste possible »** ramène sur le jeu voulu, où **Prêter**
+   reste à un tap.
+3. L'écran **Confirmer l'échange** affiche les deux jeux dans l'ordre du
+   geste, par exemple « Catan (rendu) → Dixit (emporté) », et le numéro de
+   pochette conservé. **Rien n'est encore enregistré** : les liens
+   **Rescanner le jeu rendu** et **Annuler — rien n'a été écrit** permettent
+   de rattraper un mauvais scan.
+4. Presser **Confirmer**. L'écran de résultat est celui du transfert
+   habituel : la pochette ne bouge pas, puis l'emplacement où ranger le jeu
+   rendu.
+
+```mermaid
+flowchart TD
+    A["Scanner le jeu que le visiteur veut"] --> B["Écran « Disponible »"]
+    B --> C["Échanger contre un jeu rendu"]
+    C --> D["Scanner le jeu qu'il rapporte"]
+    D --> E{"Ce jeu est-il noté sorti, sur une pochette ?"}
+    E -- "Oui" --> F["Confirmer l'échange"]
+    F --> G["La pochette ne bouge pas,<br/>seul le jeu change"]
+    E -- "Non" --> H["Message : pas de pochette à reprendre"]
+    H --> I["Prêter le jeu voulu,<br/>ou scanner un autre jeu rapporté"]
+```
+
+Le résultat est exactement celui de **Rendre et prêter un nouveau jeu sans
+retour PI** : les deux chemins mènent au même enregistrement. Choisissez
+celui qui suit l'ordre dans lequel le visiteur vous tend les boîtes.
 
 ### Sortir un jeu pour un tournoi
 Sur un jeu disponible, un bouton secondaire « Sortir pour un tournoi »
@@ -494,6 +541,34 @@ affichés dans le message.
   ne se distinguent que par un zéro du début. L'application ne choisit pas à
   la place du bénévole : recopier le code **exactement** tel qu'il est écrit
   sur l'étiquette, zéros compris.
+
+**Pendant un échange (le jeu voulu scanné en premier) :**
+
+- **« C'est le jeu que le visiteur emporte. Scannez celui qu'il
+  rapporte. »** — vous avez scanné à nouveau le jeu qu'il veut. Rien n'a été
+  enregistré ; la caméra reste active : viser l'autre boîte.
+- **« … n'est pas noté sorti : il n'y a pas de pochette à reprendre. »** —
+  le jeu rapporté a déjà été rendu (par vous ou par un autre bénévole), ou
+  n'a jamais été prêté. Il n'y a pas de pochette à garder : le visiteur a
+  déjà récupéré sa pièce d'identité, ou ne l'a jamais déposée. Presser
+  **Prêter …** pour un prêt ordinaire, avec une nouvelle pochette, ou viser
+  un autre jeu rapporté avec la caméra.
+- **« … est sorti pour un tournoi : il n'a pas de pièce d'identité. »** —
+  le jeu rapporté revient d'une table de tournoi. Presser **Ouvrir … pour le
+  rendre** pour enregistrer son retour, puis **Prêter …** sur le jeu voulu ;
+  ou presser directement **Prêter …** sur cet écran.
+- **« Aucune boîte ne porte le code « … ». Vérifiez et réessayez. »** — le
+  code scanné ou tapé ne correspond à aucune boîte du catalogue. Vérifier le
+  **grand nombre** de l'étiquette, ou scanner à nouveau.
+- **« … est déjà sortie, enregistrée sur la pochette n°… »** sur l'écran
+  **Confirmer l'échange** — un autre bénévole a prêté le jeu voulu pendant
+  que vous scanniez. Si la boîte est devant vous, c'est un retour qui n'a
+  pas été scanné : mêmes boutons que pour le transfert, ci-dessus.
+- **« La boîte … a été retirée du catalogue »** — le bureau a retiré le jeu
+  voulu entre-temps. Rien n'a été enregistré : proposer une autre boîte.
+- Après **Confirmer**, un refus s'affiche comme pour un transfert habituel
+  (voir la liste juste au-dessus) : rien n'a été enregistré, la pièce
+  d'identité reste dans sa pochette.
 
 **En signalant un problème : « Choisissez une catégorie avant d'envoyer. »**
 Aucune catégorie n'a été cochée. Le formulaire revient **avec le détail déjà

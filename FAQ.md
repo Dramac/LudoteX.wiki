@@ -66,6 +66,10 @@ d'identité reste en place — elle
 n'a jamais besoin de sortir de sa pochette. Voir
 [Module Prêt](Module-Pret) pour le déroulé complet.
 
+Si elle vous tend d'abord le jeu qu'elle **veut**, l'écran dit
+« Disponible » : presser **Échanger contre un jeu rendu**, sous **Prêter**,
+puis scanner le jeu qu'elle rapporte. Le résultat est le même.
+
 ## Comment réimprimer une étiquette ?
 
 Depuis `/admin` → rechercher le jeu concerné → sa fiche admin propose,
