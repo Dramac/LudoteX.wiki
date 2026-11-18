@@ -221,9 +221,12 @@ Ce qui est compté :
   choisit les jeux de tournoi, et leur absence est voulue. Un jeu à deux
   boîtes, l'une en tournoi et l'autre prêtée, n'est donc pas « tous
   sortis ». Les **erreurs de prêt** ne comptent pas non plus.
-- Le **nombre de boîtes est celui d'aujourd'hui** : l'application ne garde
-  pas l'historique des achats de boîtes. Un jeu dont une boîte a été
-  ajoutée depuis l'édition peut ne jamais paraître « tous sortis ».
+- Le **nombre de boîtes** est celui des boîtes **au catalogue pendant la
+  période** : une boîte retirée depuis (perdue, donnée…) y compte encore,
+  le bilan d'une édition passée ne bouge donc pas ; une boîte retirée avant
+  la période n'y compte plus. L'application ne garde pas, en revanche, la
+  date d'achat de chaque boîte : un jeu dont une boîte a été ajoutée depuis
+  l'édition peut ne jamais paraître « tous sortis ».
 - Un jeu dont toutes les boîtes ont été dehors **moins de 15 minutes en
   tout** n'est pas montré : ce n'est pas un signe qu'il en manque. Une
   phrase sous les tableaux dit combien de jeux ont été écartés ainsi.
@@ -676,7 +679,7 @@ souvient plus de l'orthographe exacte.
   moins de 15 minutes en tout.
 - **Un jeu qu'on sait très demandé n'apparaît pas dans « toutes
   dehors »** : une boîte de ce jeu a peut-être été ajoutée depuis
-  l'édition (le nombre de boîtes est celui d'aujourd'hui), ou une boîte
+  l'édition (les boîtes ajoutées depuis comptent aussi), ou une boîte
   restait sur l'étagère, ou en tournoi ; ou le total est sous les 15
   minutes ; ou, pour un jeu à une seule boîte, il a été prêté moins de 3
   fois. Regarder aussi **Les plus prêtés**, qui compte les prêts.

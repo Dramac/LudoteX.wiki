@@ -297,6 +297,25 @@ dans les statistiques de prêt (ce n'est pas un prêt au public), mais le jeu
 apparaît bien comme « sorti » ailleurs dans l'application, pour ne pas le
 proposer par erreur à quelqu'un d'autre.
 
+### La boîte est retirée du catalogue
+
+Une boîte perdue, abîmée, donnée ou vendue est **retirée** par le bureau
+(voir le [guide administrateur](Guide-Admin), « Retirer une boîte du
+catalogue »). Son QR code reste peut-être collé. La scanner, ou taper son
+code, ouvre un écran **Boîte retirée** : « Cette boîte ne fait plus partie du
+catalogue depuis le … : elle ne peut plus être prêtée ni sortie pour un
+tournoi. Si vous l'avez en main, remettez-la au bureau. » Il n'y a aucun
+bouton de prêt, seulement **Voir le catalogue**.
+
+Un visiteur qui ouvre son QR code lit « Cette boîte ne fait plus partie du
+catalogue », avec **Voir « … » au catalogue** s'il reste d'autres boîtes du
+même jeu.
+
+Si vous proposez une boîte retirée lors d'un transfert de pochette, l'écran
+le dit (« La boîte … a été retirée du catalogue ») et rien n'est enregistré :
+la pièce d'identité reste dans sa pochette, sur le jeu rendu. Proposez une
+autre boîte.
+
 ## Signaler un problème sur une boîte
 
 Il manque un dé, le livret de règles a disparu, le couvercle est déchiré :
@@ -395,6 +414,15 @@ autre prêt en cours occupe déjà : l'application refuse de mettre deux
 pièces d'identité dans la même pochette. Le prêt reste sur le numéro
 indiqué juste dessous. Choisir un autre numéro dans le champ resté ouvert,
 ou garder celui-là.
+
+**« Boîte retirée » au scan d'une boîte que vous avez en main**
+Le bureau l'a retirée du catalogue. Ne la prêtez pas : remettez-la au
+bureau, qui la remettra en service si c'est une erreur.
+
+**« Cette boîte a été retirée du catalogue entre-temps. Rien n'a été
+enregistré. »**
+Le bureau l'a retirée pendant que son écran était ouvert. Proposez une autre
+boîte du même jeu.
 
 **« … n'est pas un numéro de pochette »**
 Le champ attend un nombre entier entre 1 et 9999, sans lettre ni espace.
@@ -526,8 +554,9 @@ Chaque prêt, retour, re-prêt, sortie pour un tournoi et transfert de
 pochette laisse une ligne dans le [journal d'activité](Journal-Activite),
 avec le **nom du jeu** (jamais le numéro de pochette) — un transfert porte
 les **deux** noms de jeux (« Catan → Dixit »). Les **échecs** aussi :
-« déjà sorti », « déjà disponible », un transfert refusé (boîte déjà
-rendue, boîte déjà prêtée, sortie de tournoi), ou un conflit d'accès
+« déjà sorti », « déjà disponible », une boîte retirée du catalogue, un
+transfert refusé (boîte déjà rendue, boîte déjà prêtée, boîte retirée,
+sortie de tournoi), ou un conflit d'accès
 simultané (« occupé », si deux bénévoles scannent la même boîte au même
 instant) — c'est justement le genre d'incident qu'on cherche à comprendre
 après coup. Ce journal

@@ -380,6 +380,84 @@ Ce qu'il faut savoir :
   plus ancien a été importé depuis. Refaire le rattachement, puis exporter le
   catalogue pour repartir d'un fichier à jour.
 
+## Retirer une boîte du catalogue
+
+Une boîte perdue, abîmée, donnée ou vendue se **retire** : elle quitte le
+catalogue, mais elle n'est pas effacée. Ses prêts passés restent comptés
+dans les statistiques des périodes où elle était au catalogue : le bilan
+d'une édition déjà passée ne change pas.
+
+1. Ouvrir la fiche du jeu. Plus vite : scanner la boîte, puis, connecté en
+   administrateur, toucher **Gérer cette boîte** en bas de sa page de prêt.
+   La fiche s'ouvre sur cette boîte.
+2. Sous la boîte, toucher **Retirer**.
+3. Un écran dit ce que fait le retrait et ce qu'il ne fait pas. Rien n'a
+   encore bougé. Choisir, si on le veut, un motif : **Perdue**, **Abîmée**,
+   **Donnée ou vendue** ou **Autre**.
+4. Toucher **Retirer cette boîte**, ou **Annuler et revenir à la fiche du
+   jeu**.
+5. La fiche revient sur la boîte, marquée « retirée le … », avec le message
+   « La boîte … est retirée du catalogue. »
+6. **Mettre ensuite votre tableur à jour** : supprimer la ligne de la boîte.
+
+```mermaid
+flowchart LR
+    A[Scanner la boîte] --> B[Gérer cette boîte]
+    B --> C[Retirer]
+    C --> D[Confirmation,<br/>motif au choix]
+    D --> E[Retirer cette boîte]
+    E --> F[Fiche du jeu :<br/>« retirée le … »]
+    F --> G[Supprimer la ligne<br/>du tableur]
+```
+
+Ce que fait le retrait :
+
+- La boîte disparaît du catalogue, des étiquettes, du rangement et des
+  compteurs de l'accueil et de l'écran de salle.
+- Elle ne peut plus être prêtée ni sortie pour un tournoi. Un bénévole qui
+  la scanne voit **Boîte retirée**, sans bouton de prêt. Son QR code, ouvert
+  par un visiteur, dit « Cette boîte ne fait plus partie du catalogue », avec
+  un lien vers le jeu s'il lui reste d'autres boîtes.
+- Si c'était la **dernière boîte** du jeu, le jeu disparaît du catalogue
+  public. Sa fiche reste ouverte ici, avec ses boîtes retirées.
+
+Ce qu'il ne fait pas :
+
+- La boîte n'est pas supprimée, ses prêts non plus.
+- Son code n'est pas libéré : aucune autre boîte ne pourra le porter.
+- Le tableur n'est pas modifié. Un import ne remet **jamais** une boîte
+  retirée en service, et ne retire jamais une boîte absente du tableur : le
+  message de fin d'import signale les boîtes retirées qu'il porte encore
+  (« 1 boîte retirée est encore dans le tableur : … »).
+- L'export du catalogue ne contient que les boîtes au catalogue.
+
+**Remettre en service** : une boîte retirée par erreur, ou retrouvée, se
+remet d'un tap. Sur la fiche du jeu, sous la boîte marquée « retirée le … »,
+toucher **Remettre en service**. Elle se prête de nouveau aussitôt. Pensez
+à remettre sa ligne dans le tableur.
+
+### Si ça ne marche pas
+
+- **« Cette boîte est sortie : elle ne peut pas être retirée tant qu'elle
+  est dehors »** : la boîte est prêtée, ou sortie pour un tournoi. Toucher
+  **Ouvrir sa page de prêt pour la rendre**, puis **Rendre**, et
+  recommencer. Une boîte jamais revenue : attendre la **clôture de fin
+  d'événement**, qui la rend, puis la retirer.
+- **Une boîte retirée est réapparue après un import** : elle ne réapparaît
+  pas, un import ne remet jamais une boîte en service. Relire le message de
+  fin d'import : il nomme les boîtes retirées que le tableur porte encore.
+  Supprimer leurs lignes du tableur.
+- **« Le code … est celui d'une boîte retirée »**, au message de fin
+  d'import : le tableur donne à un autre jeu le code d'une boîte retirée.
+  Cette ligne n'a pas été importée. Donner un autre code à ce jeu dans le
+  tableur, puis réimporter.
+- **Un jeu a disparu du catalogue** : toutes ses boîtes sont retirées. Il
+  reste dans **Rechercher un jeu**, marqué « toutes ses boîtes sont
+  retirées ». Sa fiche le dit aussi ; **Remettre en service** une boîte le
+  fait revenir au catalogue.
+- **« Rien n'a changé »** après avoir touché deux fois le bouton : le
+  premier tap avait suffi.
+
 ## Comparer une fiche avec BoardGameGeek, et reprendre ses valeurs
 
 Quand le site a reçu une clé d'accès à BoardGameGeek (c'est la personne qui
