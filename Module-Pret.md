@@ -164,15 +164,17 @@ Trois actions secondaires suivent, en blanc :
 
 **Prendre une autre pochette que celle proposée.** Si la pochette annoncée
 est introuvable ou abîmée, ou si vous en avez déjà une autre en main :
-juste sous le grand numéro, presser **Utiliser une autre pochette**, taper
+juste sous le grand numéro, presser le bouton **Utiliser une autre
+pochette**, taper
 le numéro de la pochette choisie, puis presser **Changer**. Le grand numéro
 affiche alors la pochette choisie. Celle d'abord proposée **n'est plus
 proposée jusqu'à la fin de l'événement** : si vous l'avez écartée, c'est
 sans doute qu'elle manque ou qu'elle est abîmée. Pour la reprendre malgré
 tout, il suffit de la choisir à la main de la même façon lors d'un prochain
 prêt ; elle redevient alors normale. La clôture de fin d'événement remet
-toutes les pochettes en service. Ce lien n'apparaît qu'aussitôt après le
-prêt.
+toutes les pochettes en service. Ce bouton n'apparaît qu'aussitôt après le
+prêt ou après **Le re-prêter** ; jamais après un transfert ni un échange,
+où la pochette ne change pas.
 
 ### Le jeu est déjà sorti
 Trois actions sont proposées :
@@ -195,6 +197,8 @@ Trois actions sont proposées :
   d'identité : si la personne précédente n'est jamais revenue, la sienne peut
   encore s'y trouver. Dans ce cas, presser **« Pochette pas vide — prévenir le
   bureau »** (voir plus bas, « Une pochette annoncée vide ne l'est pas »).
+  Si vous tenez une autre pochette, le bouton **Utiliser une autre
+  pochette** est proposé sous le grand numéro, comme après un prêt.
 
 ### Rendre un jeu et en prêter un autre sans toucher à la pochette
 

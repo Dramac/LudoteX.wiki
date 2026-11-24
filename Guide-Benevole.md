@@ -124,8 +124,8 @@ Glisser la pièce d'identité de la personne dans la pochette portant ce
 numéro, et lui indiquer ce numéro pour la restitution.
 
 Si vous préférez une autre pochette (celle proposée manque, ou vous en
-tenez déjà une en main) : presser **Utiliser une autre pochette**, juste
-sous le grand numéro, taper son numéro et presser **Changer**. Si ce numéro
+tenez déjà une en main) : presser le bouton **Utiliser une autre pochette**,
+juste sous le grand numéro, taper son numéro et presser **Changer**. Si ce numéro
 est déjà pris par un autre prêt, l'application le dit et ne change rien.
 La pochette d'abord proposée ne sera plus proposée jusqu'à la fin de
 l'événement ; pour la reprendre, la choisir à la main de la même façon.
@@ -179,6 +179,9 @@ est bien vide** avant d'y glisser la pièce d'identité. Si la personne
 précédente n'est jamais repassée, la sienne peut encore s'y trouver : presser
 **« Pochette pas vide — prévenir le bureau »**, sortir cette pièce
 d'identité de la pochette et la remettre au bureau.
+
+Vous tenez une autre pochette que celle annoncée ? Le bouton **Utiliser une
+autre pochette**, sous le grand numéro, marche comme après un prêt.
 
 **Et si c'est le jeu à emporter qui est marqué « sorti » ?** Cela arrive
 pendant un transfert : la personne rapporte un jeu et veut en prendre un
