@@ -69,6 +69,8 @@ rythme, via ces deux boutons explicites.
 
 ## Le formulaire de souhaits (côté bénévole)
 
+![Formulaire de souhaits d'un bénévole sur téléphone](images/module-planning-collecte-preferences.png)
+
 Chaque bénévole indique :
 
 - son **nom (ou pseudo)** et un moyen de contact ;
@@ -101,6 +103,8 @@ en compte automatique de l'expérience d'un bénévole sur un poste a été
 main, au moment de la retouche.
 
 ## Ajuster la grille
+
+![Grille du planning bénévole, avec des cases en manque](images/module-planning-grille-trous.png)
 
 Une fois le brouillon généré, l'écran de gestion permet de cliquer sur
 chaque case (créneau × poste) pour : remplacer la personne affectée, en

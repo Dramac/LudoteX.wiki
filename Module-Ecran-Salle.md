@@ -7,6 +7,8 @@ de ce qui se passe, sans qu'aucune action n'y soit possible : c'est un
 
 ## Ce qu'affiche l'écran
 
+![Écran de salle avec une annonce dans le bandeau](images/module-ecran-salle-annonce.png)
+
 L'écran est organisé en deux bandes, pensées pour un téléviseur 16/9 ou
 16/10 lu à distance :
 

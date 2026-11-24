@@ -13,6 +13,8 @@ fois connecté, le tableau de bord regroupe tous les outils d'administration
 ainsi que les mêmes raccourcis que le menu bénévole (catalogue, scanner,
 statistiques…).
 
+![Tableau de bord de l'administration : les liens vers chaque réglage, rangés par thème](images/guide-admin-tableau-de-bord.png)
+
 ## L'aide en ligne
 
 L'entrée **❓ Aide** du tableau de bord (groupe « Configuration ») ouvre un
@@ -33,6 +35,8 @@ de l'événement.
 ## Importer / exporter le catalogue
 
 Depuis « Données & sauvegarde » :
+
+![Écran Données et sauvegarde : import, export et sauvegarde](images/guide-admin-donnees-sauvegarde.png)
 
 - **Catalogue — importer (CSV)** : choisir un fichier CSV (le même format
   que celui utilisé pour la mise en place initiale), puis presser
@@ -386,6 +390,8 @@ Une boîte perdue, abîmée, donnée ou vendue se **retire** : elle quitte le
 catalogue, mais elle n'est pas effacée. Ses prêts passés restent comptés
 dans les statistiques des périodes où elle était au catalogue : le bilan
 d'une édition déjà passée ne change pas.
+
+![Écran de retrait d'une boîte du catalogue, avec son motif facultatif](images/guide-admin-retirer-boite.png)
 
 1. Ouvrir la fiche du jeu. Plus vite : scanner la boîte, puis, connecté en
    administrateur, toucher **Gérer cette boîte** en bas de sa page de prêt.
@@ -979,6 +985,8 @@ les flèches, **Supprimer**.
 
 Depuis « Accès bénévole » (`/admin/jeton`) :
 
+![Écran du jeton bénévole, le jeton et le lien masqués](images/guide-admin-jeton.png)
+
 - consulter le lien d'activation en vigueur et sa **date de fin de
   validité** ;
 - le **partager** par WhatsApp, e-mail, SMS, ou le copier pour Discord ;
@@ -1024,6 +1032,8 @@ Depuis **Identité** (`/admin/identite`), huit réglages à poser **une fois**,
 adresse de contact, l'adresse du code source de l'application, votre logo, la
 couleur du site et, si vous le souhaitez, le lien BoardGameGeek et l'image de
 la boîte sur les fiches publiques.
+
+![Écran Identité de l'association, rempli avec un nom d'association fictif](images/guide-admin-identite.png)
 
 ### Le nom de l'association
 

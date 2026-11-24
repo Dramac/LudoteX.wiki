@@ -46,6 +46,8 @@ cherchez.
 
 Avant de pouvoir scanner quoi que ce soit, il faut activer son téléphone :
 
+![Écran Scanner un jeu, ouvert juste après le lien d'activation, avec le cadre de la caméra](images/guide-benevole-activation-lien.png)
+
 1. Ouvrir le **lien d'activation** transmis par l'association (envoyé par
    WhatsApp, e-mail ou SMS avant l'événement).
 2. C'est tout — le téléphone s'en souvient. Une nouvelle page s'ouvre
@@ -107,12 +109,16 @@ l'appareil.
 
 ## 3. Prêter un jeu
 
+![Écran d'un jeu disponible, avec le bouton Prêter en tête](images/guide-benevole-pret-disponible.png)
+
 Si le jeu scanné est **disponible**, le bouton principal, en vert, est
 **Prêter**. En le pressant :
 
 - l'application attribue automatiquement le **plus petit numéro de
   pochette libre** ;
 - ce numéro s'affiche en grand à l'écran.
+
+![Écran après un prêt : le numéro de pochette affiché en grand](images/guide-benevole-pret-numero-pochette.png)
 
 Glisser la pièce d'identité de la personne dans la pochette portant ce
 numéro, et lui indiquer ce numéro pour la restitution.
@@ -136,6 +142,8 @@ le bouton **Prêter …** qu'il propose. Détail et messages : [Module
 Prêt](Module-Pret), « Le visiteur vous tend d'abord le jeu qu'il veut ».
 
 ## 4. Rendre un jeu
+
+![Écran d'un jeu déjà sorti, avec ses boutons de transfert et de retour](images/guide-benevole-deja-sorti.png)
 
 Si le jeu scanné est **déjà sorti**, trois boutons apparaissent :
 
@@ -193,6 +201,8 @@ prêté à quelqu'un, utiliser le bouton **« Sortir pour un tournoi »** sur
 l'écran du jeu disponible. Aucune pièce d'identité n'est nécessaire dans ce
 cas, et ce mouvement n'apparaît pas dans les statistiques de prêt.
 
+![Écran d'un jeu sorti pour une démo, sans numéro de pochette](images/guide-benevole-sortie-demo.png)
+
 Pour **montrer un jeu à une table** (expliquer les règles, animer une
 partie de découverte), utiliser de même **« Sortir pour une démo »**, juste
 en dessous. Même règle que le tournoi : pas de pièce d'identité, pas de
@@ -249,6 +259,8 @@ ce qui est réparé, racheté ou retiré.
 Le bandeau ne montre que la boîte que vous tenez. Pour voir **toutes** les
 boîtes signalées — ce qu'il y a à réparer, avant même d'aller les chercher —
 ouvrir **Carnet** dans le menu, en haut de chaque page.
+
+![Carnet de maintenance sur téléphone : les boîtes signalées, en cartes](images/guide-benevole-carnet-maintenance.png)
 
 La page s'ouvre sur les signalements **à traiter**. Chacun indique le jeu, le
 code de la boîte, la catégorie, le détail éventuel, la date, et où retrouver

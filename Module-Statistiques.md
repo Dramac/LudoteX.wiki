@@ -24,6 +24,8 @@ de la même façon. Voir [Fonctionnalités](Fonctionnalites).
 
 ## Ce qu'on y trouve
 
+![Page des statistiques : les quatre chiffres et le sommaire](images/module-statistiques-chiffres.png)
+
 **En tête de page**, quatre chiffres pour la période choisie :
 
 - **prêts** : le nombre total de prêts au public ;

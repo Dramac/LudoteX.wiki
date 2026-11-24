@@ -185,6 +185,9 @@ exemple « 2-1 ») apparaît sur la page de suivi public.
   un tournoi qui mêle plusieurs jeux. Inutile d'écrire « Tournoi » ni le mode
   de scoring dans ce titre : les écrans indiquent déjà qu'il s'agit d'un
   tournoi, dans quel état il se trouve et comment il est compté.
+
+![Liste des inscrits d'un tournoi, sur son écran de gestion](images/module-tournois-gerer-inscriptions.png)
+
 - **Participants** (ou **Équipes**, pour un tournoi par équipes) : ajout
   ou retrait manuel, en plus des
   inscriptions faites par le public lui-même.
@@ -197,6 +200,8 @@ exemple « 2-1 ») apparaît sur la page de suivi public.
   éviter une suppression accidentelle.
 
 ## Écrans publics
+
+![Page publique d'un tournoi en cours, avec son classement](images/module-tournois-public-classement.png)
 
 - **Liste des tournois** (`/tournois`) : à venir, en cours, terminés.
 - **Page d'un tournoi** : informations pratiques, liste des participants (ou

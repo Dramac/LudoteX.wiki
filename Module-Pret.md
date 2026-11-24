@@ -23,6 +23,8 @@ continuer jusqu'à l'écran de prêt.
 
 ## Le catalogue public
 
+![Catalogue public filtré sur quatre joueurs et les jeux disponibles](images/module-pret-catalogue-filtres.png)
+
 Accessible à tout le monde, sans rien activer, sur `/catalogue`. On y trouve
 la liste de tous les jeux, avec pour chacun :
 
@@ -47,6 +49,8 @@ les garde une quinzaine de jours dans son journal technique (voir
 toute l'année, pas seulement pendant l'événement.
 
 ## La fiche d'un exemplaire
+
+![Fiche publique d'un jeu vue par un visiteur, sans bouton d'action](images/module-pret-fiche-visiteur.png)
 
 Chaque boîte physique a sa propre fiche, à l'adresse `/jeu/<identifiant>`.
 C'est cette adresse qui est encodée dans le QR code collé sur la boîte. La
@@ -201,6 +205,8 @@ pochette). Le bouton **« Rendre et prêter un nouveau jeu sans retour PI »**
 évite ce double geste : la pochette ne bouge pas, seul le jeu qui lui est
 associé change.
 
+![Écran du transfert : scanner le nouveau jeu, la pièce d'identité reste dans sa pochette](images/module-pret-transfert.png)
+
 Le déroulé, en trois écrans :
 
 1. Sur l'écran du jeu sorti, presser le premier bouton, en vert, **« Rendre et prêter
@@ -304,6 +310,8 @@ En pleine affluence, le visiteur tend souvent le jeu qu'il veut emporter
 « Disponible ». Inutile de revenir en arrière : c'est le même échange de
 pochette, pris par l'autre bout.
 
+![Écran de l'échange : scanner le jeu que le visiteur rend](images/module-pret-echange.png)
+
 1. Sur l'écran du jeu qu'il veut, presser **Échanger contre un jeu rendu**,
    juste sous **Prêter**.
 2. Un écran caméra s'ouvre : « **…** — scannez le jeu que le visiteur
@@ -366,6 +374,8 @@ Un jeu arrivé **sans étiquette** — apporté pendant l'événement, ou trop
 récent pour avoir été étiqueté — reçoit un **QR éphémère** : une étiquette
 vierge, imprimée d'avance par le bureau, qui porte un code `X01`, `X02`… et
 une ligne **Nom du jeu** où l'on écrit le nom au crayon.
+
+![QR éphémère pas encore nommé : le champ Nom du jeu et le bouton Nommer ce jeu](images/module-pret-qr-ephemere.png)
 
 1. Coller le QR éphémère sur la boîte et écrire le nom du jeu au crayon.
 2. Scanner le QR (ou taper son code dans la saisie manuelle : `x1` suffit

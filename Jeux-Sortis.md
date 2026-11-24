@@ -16,6 +16,8 @@ aux bénévoles.
 
 ## Ce qu'on y voit
 
+![Liste des jeux sortis sur téléphone, avec le numéro de pochette de chacun](images/jeux-sortis-liste.png)
+
 Une phrase en tête donne le total des jeux dehors (« 12 jeux dehors en ce
 moment, dont 2 en tournoi et 1 en démo »). Viennent ensuite trois blocs :
 

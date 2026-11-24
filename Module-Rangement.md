@@ -37,6 +37,8 @@ flowchart LR
 
 ## Régler le contexte actif
 
+![Écran Rangement : le contexte actif et la liste des emplacements](images/module-rangement-admin-contextes.png)
+
 Depuis `/admin` → **Rangement**, un administrateur bascule le contexte entre
 **Événement** et **Local**. Ce réglage est unique pour toute l'application :
 il détermine lequel des deux emplacements les écrans lisent et modifient à

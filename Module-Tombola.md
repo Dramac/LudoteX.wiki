@@ -45,6 +45,8 @@ bénévole (voir [Guide bénévole](Guide-Benevole)). Le lien **Voir la page
 publique**, sous le titre, montre ce que voient les visiteurs. De haut en
 bas :
 
+![Gestion de la tombola sur téléphone : remise des lots et saisie d'un tirage](images/module-tombola-gestion.png)
+
 1. **Remettre un lot** : le champ **Numéro présenté** et le bouton
    **Lot remis**, le geste qu'on répète toute la journée ;
 2. **Numéros en attente** : les numéros tirés dont le lot n'a pas encore été
@@ -188,6 +190,8 @@ tombola : case **Panneau Tombola** dans **Écran de salle** (voir
 [Module Écran de salle](Module-Ecran-Salle)).
 
 ### Sur la page de la tombola
+
+![Page publique de la tombola, avec les numéros tirés](images/module-tombola-page-publique.png)
 
 Une page à elle, lisible sur téléphone : tous les tirages en attente, le plus
 récent en haut, avec la phrase « Votre numéro est affiché ? Présentez votre

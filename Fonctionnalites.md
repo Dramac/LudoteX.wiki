@@ -65,6 +65,8 @@ la nouvelle édition.
 
 ## Comment régler l'état d'un module
 
+![Écran Fonctionnalités : un module par ligne, quatre états au choix](images/fonctionnalites-quatre-etats.png)
+
 1. Se connecter à `/admin` avec le mot de passe administrateur.
 2. Ouvrir « Fonctionnalités ».
 3. Pour chaque module (Tournois, Programme, Statistiques, Planning bénévoles,

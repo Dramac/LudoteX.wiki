@@ -76,6 +76,8 @@ Renommer un jeu dans le catalogue ne casse rien : le lien suit.
 
 ## Filtrer la liste et tout publier d'un coup
 
+![Liste de gestion du programme, avec ses filtres et les boutons Tout publier et Tout dépublier](images/module-programme-gestion.png)
+
 Quand le programme compte plusieurs dizaines d'éléments, ouvrir le bloc
 **Filtrer** en haut de la liste de gestion et choisir un **Type**, un
 **Lieu**, un **Public** et/ou un **État** (brouillon, publié, annulé), puis toucher
@@ -129,6 +131,8 @@ archiver si besoin.
 
 ## Consulter le programme
 
+![Programme du week-end sur téléphone, avec ses filtres](images/module-programme-grille-publique.png)
+
 - **Page `/programme`** : la grille horaire du week-end (éléments publiés
   uniquement), filtrable par **jour**, par **type** et par **public**, avec des puces pour
   retirer un filtre en un tap. Chaque case de la grille est un lien vers la
@@ -149,6 +153,8 @@ archiver si besoin.
 - **Ajouter à mon agenda** : depuis la page de l'élément, ajout à l'agenda
   personnel au format standard (`.ics`), sans aucune donnée personnelle
   transmise.
+
+![Bloc Ça commence bientôt de la page d'accueil : les prochains tournois et animations](images/module-programme-accueil-ca-commence-bientot.png)
 
 ## Si ça ne marche pas
 
