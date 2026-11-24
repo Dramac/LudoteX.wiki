@@ -414,7 +414,7 @@ Ce que fait le retrait :
 
 - La boîte disparaît du catalogue, des étiquettes, du rangement et des
   compteurs de l'accueil et de l'écran de salle.
-- Elle ne peut plus être prêtée ni sortie pour un tournoi. Un bénévole qui
+- Elle ne peut plus être prêtée ni sortie pour un tournoi ou une démo. Un bénévole qui
   la scanne voit **Boîte retirée**, sans bouton de prêt. Son QR code, ouvert
   par un visiteur, dit « Cette boîte ne fait plus partie du catalogue », avec
   un lien vers le jeu s'il lui reste d'autres boîtes.
@@ -439,7 +439,8 @@ toucher **Remettre en service**. Elle se prête de nouveau aussitôt. Pensez
 ### Si ça ne marche pas
 
 - **« Cette boîte est sortie : elle ne peut pas être retirée tant qu'elle
-  est dehors »** : la boîte est prêtée, ou sortie pour un tournoi. Toucher
+  est dehors »** : la boîte est prêtée, ou sortie pour un tournoi ou une
+  démo. Toucher
   **Ouvrir sa page de prêt pour la rendre**, puis **Rendre**, et
   recommencer. Une boîte jamais revenue : attendre la **clôture de fin
   d'événement**, qui la rend, puis la retirer.

@@ -208,6 +208,20 @@ L'ensemble des signalements forme le **carnet de maintenance**.
 Voir aussi : [Carnet de maintenance](#carnet-de-maintenance),
 [Module Prêt](Module-Pret), [Guide administrateur](Guide-Admin).
 
+### Sortie pour un tournoi, pour une démo
+
+Une boîte sortie du prêt **sans pièce d'identité ni pochette** : pour une
+table de tournoi (**Sortir pour un tournoi**), ou pour qu'un bénévole montre
+le jeu à une table (**Sortir pour une démo**). Elle compte comme « sortie »
+partout dans l'application, mais **jamais** dans les statistiques de prêt :
+la page des statistiques en donne seulement le nombre, à part, une phrase
+pour les tournois et une pour les démos. Elle se rend avec **Rendre**.
+
+*Ne pas confondre avec* un **prêt** au public, qui demande une pièce
+d'identité et une pochette.
+
+Voir aussi : [Module Prêt](Module-Pret), [Pochette](#pochette).
+
 ### Titre
 
 Le **jeu en général**, indépendamment du nombre de boîtes possédées (« Catan »

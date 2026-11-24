@@ -154,8 +154,8 @@ dire beaucoup de pièces d'identité en pochette et peu de jeux sur les
   les graphiques le dit, par exemple « 28 jeux rendus à la clôture ne sont
   pas comptés comme retours ». Ils restent comptés dehors jusqu'à la
   clôture.
-- Les sorties pour un **tournoi** et les **erreurs de prêt** ne sont
-  comptées nulle part.
+- Les sorties pour un **tournoi** ou une **démo** et les **erreurs de
+  prêt** ne sont comptées nulle part.
 
 ### Les heures montrées
 
@@ -217,10 +217,10 @@ Ce qui est compté :
   rendus à la clôture suivent la même règle.
 - Un **retour non scanné** laisse la boîte dehors jusqu'à ce qu'on s'en
   aperçoive, le même jour : la durée peut être un peu trop longue.
-- Les sorties pour un **tournoi** ne comptent pas : c'est le bureau qui
-  choisit les jeux de tournoi, et leur absence est voulue. Un jeu à deux
-  boîtes, l'une en tournoi et l'autre prêtée, n'est donc pas « tous
-  sortis ». Les **erreurs de prêt** ne comptent pas non plus.
+- Les sorties pour un **tournoi** ou une **démo** ne comptent pas : ce
+  n'est pas le public qui choisit ces jeux, et leur absence est voulue. Un
+  jeu à deux boîtes, l'une en tournoi (ou en démo) et l'autre prêtée, n'est
+  donc pas « tous sortis ». Les **erreurs de prêt** ne comptent pas non plus.
 - Le **nombre de boîtes** est celui des boîtes **au catalogue pendant la
   période** : une boîte retirée depuis (perdue, donnée…) y compte encore,
   le bilan d'une édition passée ne bouge donc pas ; une boîte retirée avant
@@ -257,8 +257,9 @@ Cette feuille donne, pour chaque jeu, de quoi **retrouver la boîte** et
 décider de la garder : **Jeu**, **Référence**, **Boîtes**, **Catégories**,
 **Date d'achat**, **Emplacement au local**, **Emplacement à l'événement**
 (plusieurs emplacements séparés par « / » quand le jeu a plusieurs
-boîtes), et **Sorti en tournoi seulement** (« oui » pour un jeu sorti
-uniquement pour un tournoi : il compte parmi les jamais sortis au public).
+boîtes), **Sorti en tournoi seulement** et **Sorti en démo seulement**
+(« oui » pour un jeu sorti uniquement pour un tournoi, ou pour une démo :
+il compte parmi les jamais sortis au public).
 
 Le chiffre dépend beaucoup de la période : sur **Toute la période**,
 presque tout est déjà sorti une fois ; sur une édition qui n'a pas encore
@@ -395,7 +396,10 @@ Trois volets, fermés au départ ; un appui sur le titre les ouvre :
 - **Tournois et programme** : le nombre de tournois de la période par état
   (**Brouillon**, **Inscriptions ouvertes**, **En cours**, **Terminé**),
   le nombre de joueurs et d'équipes inscrits, le nombre de **sorties
-  « tournoi »** du prêt, et le nombre d'animations publiées au programme.
+  « tournoi »** du prêt, puis celui des **sorties « démo »** (une phrase
+  chacune, même à 0), et le nombre d'animations publiées au programme.
+  Les sorties « démo » ne sont montrées que lorsque les sorties
+  « tournoi » le sont, c'est-à-dire module Tournois visible.
   Un tournoi compte à la date où il a lieu ; un tournoi **sans date** n'est
   pas compté, et la page le dit (« 2 tournois sans date ne sont pas
   comptés. »). **Aucun pseudo, aucun nom d'équipe** n'apparaît : des nombres

@@ -66,7 +66,7 @@ image n'a ni cadre vide ni message.
 **Les boîtes de ce jeu (bénévoles).** Sur un téléphone où l'accès bénévole
 est activé, la fiche liste, sous le bouton **📷 Prêter / rendre ce jeu**,
 chaque boîte du jeu avec son code et son état : « disponible », « sortie
-depuis 1 h 15 (à 14:03) », ou « en tournoi depuis… ». La boîte dont on
+depuis 1 h 15 (à 14:03) », « en tournoi depuis… » ou « en démo depuis… ». La boîte dont on
 vient d'ouvrir la fiche est marquée « (cette boîte) ». Pratique pour
 retrouver un exemplaire qui n'est pas revenu depuis longtemps. Le numéro
 de pochette n'y figure jamais : la fiche est la page que l'on montre au
@@ -149,13 +149,14 @@ automatiquement le plus petit numéro de pochette libre et l'affiche en
 grand à l'écran (« Pochette n°7 »). Le bénévole glisse la pièce d'identité
 de l'emprunteur dans la pochette portant ce numéro. Un seul geste suffit.
 
-Deux actions secondaires suivent, en blanc :
+Trois actions secondaires suivent, en blanc :
 
 - **Échanger contre un jeu rendu** (sous-titré « sa pièce d'identité reste
   dans sa pochette ») — le visiteur rapporte aussi un jeu : voir « Le
   visiteur vous tend d'abord le jeu qu'il veut », plus bas. Le presser par
   erreur ne coûte rien : il ouvre un écran de scan et n'enregistre rien.
-- **Sortir pour un tournoi** — voir « Sortir un jeu pour un tournoi ».
+- **Sortir pour un tournoi**, puis **Sortir pour une démo** — voir
+  « Sortir un jeu pour un tournoi ou une démo ».
 
 **Prendre une autre pochette que celle proposée.** Si la pochette annoncée
 est introuvable ou abîmée, ou si vous en avez déjà une autre en main :
@@ -335,14 +336,29 @@ Le résultat est exactement celui de **Rendre et prêter un nouveau jeu sans
 retour PI** : les deux chemins mènent au même enregistrement. Choisissez
 celui qui suit l'ordre dans lequel le visiteur vous tend les boîtes.
 
-### Sortir un jeu pour un tournoi
-Sur un jeu disponible, un bouton secondaire « Sortir pour un tournoi »
-permet de prélever un jeu sans déposer de pièce d'identité ni attribuer de
-numéro de pochette — utile quand un jeu est utilisé sur une table de
-tournoi plutôt que prêté au public. Ce type de sortie n'apparaît **jamais**
-dans les statistiques de prêt (ce n'est pas un prêt au public), mais le jeu
-apparaît bien comme « sorti » ailleurs dans l'application, pour ne pas le
-proposer par erreur à quelqu'un d'autre.
+### Sortir un jeu pour un tournoi ou une démo
+Sur un jeu disponible, deux boutons secondaires permettent de prélever un
+jeu sans déposer de pièce d'identité ni attribuer de numéro de pochette :
+
+- **Sortir pour un tournoi** — le jeu sert sur une table de tournoi ;
+- **Sortir pour une démo** — un bénévole montre le jeu à une table
+  (explication des règles, partie de découverte).
+
+Ces sorties n'apparaissent **jamais** dans les statistiques de prêt (ce ne
+sont pas des prêts au public), mais le jeu apparaît bien comme « sorti »
+ailleurs dans l'application, pour ne pas le proposer par erreur à quelqu'un
+d'autre. L'écran confirme « Sorti pour une démo (sans pochette). Ce jeu
+n'est pas comptabilisé dans les statistiques. » (ou « pour un tournoi »).
+
+Une boîte ainsi sortie affiche **Sorti — démo** (ou **Sorti — tournoi**) et
+un seul bouton, **Rendre** (« retour de démo », « retour de tournoi ») :
+pas de pochette à libérer, ni de transfert possible. Au retour, l'écran dit
+« Retour de démo enregistré. » et, si le bureau l'a renseigné, où ranger le
+jeu.
+
+Choisir le bon bouton compte : les statistiques comptent à part les sorties
+« tournoi » et les sorties « démo ». Une démo passée par « tournoi » fausse
+les comptes des tournois.
 
 ### La boîte est retirée du catalogue
 
@@ -351,7 +367,7 @@ Une boîte perdue, abîmée, donnée ou vendue est **retirée** par le bureau
 catalogue »). Son QR code reste peut-être collé. La scanner, ou taper son
 code, ouvre un écran **Boîte retirée** : « Cette boîte ne fait plus partie du
 catalogue depuis le … : elle ne peut plus être prêtée ni sortie pour un
-tournoi. Si vous l'avez en main, remettez-la au bureau. » Il n'y a aucun
+tournoi ou une démo. Si vous l'avez en main, remettez-la au bureau. » Il n'y a aucun
 bouton de prêt, seulement **Voir le catalogue**.
 
 Un visiteur qui ouvre son QR code lit « Cette boîte ne fait plus partie du
@@ -455,6 +471,20 @@ n'a été dupliqué. Si la boîte est devant vous et qu'elle repart avec une
 autre personne, utiliser **Le re-prêter** : l'ancien prêt est clos et un
 nouveau numéro est attribué.
 
+**« Cet exemplaire était déjà sorti (pochette n°0). Rien n'a été
+modifié. »**
+Le numéro 0 veut dire que la boîte est déjà sortie **pour un tournoi ou
+une démo**, sans pochette : un autre bénévole l'a fait juste avant, ou vous
+avez appuyé deux fois. Rien n'a été dupliqué. Rescanner la boîte : l'écran
+dit laquelle (**Sorti — tournoi** ou **Sorti — démo**).
+
+**J'ai pressé « Sortir pour un tournoi » au lieu de « Sortir pour une
+démo » (ou l'inverse).**
+Presser aussitôt **Rendre**, puis le bon bouton. La première sortie reste
+comptée une fois à part dans les statistiques (« Sorties « tournoi » du
+prêt ») : aucun écran ne permet de la corriger. Elle ne compte jamais
+parmi les prêts au public.
+
 **« La pochette n°… est déjà prise par … Rien n'a été modifié. »**
 Vous avez demandé, avec **Utiliser une autre pochette**, un numéro qu'un
 autre prêt en cours occupe déjà : l'application refuse de mettre deux
@@ -529,7 +559,8 @@ affichés dans le message.
   jeu de départ avant que le transfert ne soit lancé. La pochette a déjà
   été libérée normalement ; utiliser **Prêter** pour la suite.
 - **« Cette sortie est un prêt de tournoi : il n'y a pas de pièce
-  d'identité à transférer. »** — le bouton de transfert ne devrait pas
+  d'identité à transférer. »** (ou **« Cette sortie est une démo : … »**)
+  — le bouton de transfert ne devrait pas
   s'afficher dans ce cas ; si ce message apparaît malgré tout (lien ouvert
   depuis un ancien onglet, par exemple), utiliser **Rendre**.
 - **« Aucune boîte ne porte le code « … ». Vérifiez et réessayez. »** — le
@@ -553,8 +584,9 @@ affichés dans le message.
   déjà récupéré sa pièce d'identité, ou ne l'a jamais déposée. Presser
   **Prêter …** pour un prêt ordinaire, avec une nouvelle pochette, ou viser
   un autre jeu rapporté avec la caméra.
-- **« … est sorti pour un tournoi : il n'a pas de pièce d'identité. »** —
-  le jeu rapporté revient d'une table de tournoi. Presser **Ouvrir … pour le
+- **« … est sorti pour un tournoi : il n'a pas de pièce d'identité. »**
+  (ou **« … est sorti pour une démo : … »**) — le jeu rapporté revient
+  d'une table de tournoi ou de démo. Presser **Ouvrir … pour le
   rendre** pour enregistrer son retour, puis **Prêter …** sur le jeu voulu ;
   ou presser directement **Prêter …** sur cet écran.
 - **« Aucune boîte ne porte le code « … ». Vérifiez et réessayez. »** — le
@@ -625,13 +657,13 @@ emprunte n'est enregistrée. Voir [RGPD](Rgpd) pour le détail complet.
 
 ## Suivi dans le journal d'activité
 
-Chaque prêt, retour, re-prêt, sortie pour un tournoi et transfert de
+Chaque prêt, retour, re-prêt, sortie pour un tournoi ou pour une démo, et transfert de
 pochette laisse une ligne dans le [journal d'activité](Journal-Activite),
 avec le **nom du jeu** (jamais le numéro de pochette) — un transfert porte
 les **deux** noms de jeux (« Catan → Dixit »). Les **échecs** aussi :
 « déjà sorti », « déjà disponible », une boîte retirée du catalogue, un
 transfert refusé (boîte déjà rendue, boîte déjà prêtée, boîte retirée,
-sortie de tournoi), ou un conflit d'accès
+sortie de tournoi ou de démo), ou un conflit d'accès
 simultané (« occupé », si deux bénévoles scannent la même boîte au même
 instant) — c'est justement le genre d'incident qu'on cherche à comprendre
 après coup. Ce journal

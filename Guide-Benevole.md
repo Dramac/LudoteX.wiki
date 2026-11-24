@@ -18,6 +18,7 @@ flowchart TD
     C --> X["Ou : ÉCHANGER CONTRE UN JEU RENDU<br/>(la personne rapporte aussi un jeu)"]
     X --> X1["Scanner le jeu rapporté<br/>la pochette ne bouge pas"]
     C --> E["Ou : SORTIR POUR UN TOURNOI<br/>(pas de pièce d'identité,<br/>hors statistiques)"]
+    C --> M["Ou : SORTIR POUR UNE DÉMO<br/>(montrer le jeu à une table,<br/>même règle que le tournoi)"]
 
     D -->|"La personne rapporte le jeu"| F["RENDRE"]
     D -->|"Elle repart aussitôt<br/>avec un autre jeu"| T["RENDRE ET PRÊTER<br/>SANS RETOUR PI"]
@@ -185,12 +186,29 @@ pochette concernée, puis propose deux boutons :
 Détail des deux cas : [Module Prêt](Module-Pret), « Une pochette annoncée
 vide ne l'est pas ».
 
-## 6. Sortir un jeu pour un tournoi
+## 6. Sortir un jeu pour un tournoi ou une démo
 
 Si un jeu est prélevé pour être utilisé sur une table de tournoi plutôt que
 prêté à quelqu'un, utiliser le bouton **« Sortir pour un tournoi »** sur
 l'écran du jeu disponible. Aucune pièce d'identité n'est nécessaire dans ce
 cas, et ce mouvement n'apparaît pas dans les statistiques de prêt.
+
+Pour **montrer un jeu à une table** (expliquer les règles, animer une
+partie de découverte), utiliser de même **« Sortir pour une démo »**, juste
+en dessous. Même règle que le tournoi : pas de pièce d'identité, pas de
+pochette, hors statistiques. Ne passez plus par « tournoi » pour une démo :
+les comptes des tournois en seraient faussés.
+
+Au retour, dans les deux cas, scanner le jeu et presser **Rendre**.
+
+### Si ça ne marche pas
+
+- **Vous avez pressé le mauvais des deux boutons** : presser aussitôt
+  **Rendre**, puis le bon. La première sortie reste comptée une fois à part
+  dans les statistiques, jamais parmi les prêts.
+- **« Cet exemplaire était déjà sorti (pochette n°0) »** : la boîte est déjà
+  sortie pour un tournoi ou une démo, par un autre bénévole ou par un
+  double appui. Rien n'a été dupliqué.
 
 ## 7. Signaler qu'une boîte a un problème
 

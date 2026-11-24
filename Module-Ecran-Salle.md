@@ -34,7 +34,8 @@ Dans le détail :
   l'attendent, mieux vaut l'annoncer que la faire disparaître sans
   explication.
 - Un **flux des derniers mouvements** (prêts et retours), avec le nom du
-  jeu, l'heure, et une pastille de couleur : orange pour une sortie, vert
+  jeu, l'heure, le mot qui dit le geste — **prêt**, **tournoi**, **démo**
+  ou **retour** — et une pastille de couleur : orange pour une sortie, vert
   pour un retour.
 - Les **numéros gagnants de la tombola** dont le lot n'a pas encore été
   remis, un tirage à la fois, en très grand (« Tirage de 15:02 »), avec un
