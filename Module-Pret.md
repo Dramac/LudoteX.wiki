@@ -169,10 +169,18 @@ pochette**, taper
 le numéro de la pochette choisie, puis presser **Changer**. Le grand numéro
 affiche alors la pochette choisie. Celle d'abord proposée **n'est plus
 proposée jusqu'à la fin de l'événement** : si vous l'avez écartée, c'est
-sans doute qu'elle manque ou qu'elle est abîmée. Pour la reprendre malgré
-tout, il suffit de la choisir à la main de la même façon lors d'un prochain
-prêt ; elle redevient alors normale. La clôture de fin d'événement remet
-toutes les pochettes en service. Ce bouton n'apparaît qu'aussitôt après le
+sans doute qu'elle manque ou qu'elle est abîmée.
+
+**Remettre en service une pochette écartée à tort.** Si la pochette
+d'abord proposée est en fait dans la pile, en bon état (vous avez
+simplement pris celle du dessus), presser **Remettre le n°… en service**,
+juste sous la phrase qui annonce le changement. Le grand numéro ne bouge
+pas : le prêt garde la pochette que vous avez choisie. La phrase « La
+pochette n°… sera de nouveau proposée. » confirme. Plus tard, les pochettes
+écartées se retrouvent en bas de la page [Jeux sortis](Jeux-Sortis), chacune
+avec son bouton **Remettre en service**. On peut aussi la reprendre en la
+choisissant à la main lors d'un prochain prêt. La clôture de fin
+d'événement remet toutes les pochettes en service. Ce bouton n'apparaît qu'aussitôt après le
 prêt ou après **Le re-prêter** ; jamais après un transfert ni un échange,
 où la pochette ne change pas.
 
@@ -551,6 +559,11 @@ autre prêt en cours occupe déjà : l'application refuse de mettre deux
 pièces d'identité dans la même pochette. Le prêt reste sur le numéro
 indiqué juste dessous. Choisir un autre numéro dans le champ resté ouvert,
 ou garder celui-là.
+
+**Une pochette en bon état n'est plus jamais proposée**
+Elle a été écartée par **Utiliser une autre pochette**. La remettre en
+service depuis le bloc **Pochettes écartées**, en bas de la page
+[Jeux sortis](Jeux-Sortis).
 
 **« Boîte retirée » au scan d'une boîte que vous avez en main**
 Le bureau l'a retirée du catalogue. Ne la prêtez pas : remettez-la au

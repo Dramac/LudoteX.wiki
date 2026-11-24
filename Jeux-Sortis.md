@@ -67,6 +67,30 @@ Les trois blocs ne gardent que les boîtes qui correspondent, et une ligne
 indique combien ont été trouvées sur le total des sorties. **Tout afficher**
 revient à la liste complète.
 
+## Les pochettes écartées
+
+Quand un bénévole presse **Utiliser une autre pochette** après un prêt, la
+pochette d'abord proposée est **écartée** : l'application ne la propose
+plus jusqu'à la fin de l'événement, parce qu'elle manque ou qu'elle est
+abîmée le plus souvent. Mais il arrive qu'on prenne simplement la pochette
+du dessus de la pile, et que celle proposée y soit restée, en bon état.
+
+S'il y en a, un bloc **Pochettes écartées** apparaît en bas de la page,
+avec leur numéro (« n°3 ») et un bouton **Remettre en service** pour
+chacune :
+
+1. Vérifier que la pochette est bien dans la pile, vide et en bon état.
+2. Presser **Remettre en service** sur sa ligne.
+
+La page se recharge sur le même bloc, la phrase « La pochette n°3 sera de
+nouveau proposée. » confirme, et le numéro quitte la liste : le prochain
+prêt pourra le recevoir. Une pochette qui manque vraiment, ou abîmée, reste
+dans la liste : il n'y a pas de bouton pour tout remettre d'un coup, à
+dessein.
+
+La recherche **Chercher un jeu sorti** ne touche pas à ce bloc : il ne
+porte que des numéros de pochette, pas des jeux.
+
 ## En fin d'événement
 
 C'est la page à consulter pour relancer les retours manquants avant de tout
@@ -92,3 +116,11 @@ clôturer : les jeux encore dehors y sont tous, les plus anciens en tête.
 - **Un ancien favori ouvre la page Statistiques** : cette liste se trouvait
   autrefois en bas de la page **Statistiques**. Un lien **Jeux sortis**, en
   haut de celle-ci, mène à la nouvelle page ; mettre à jour le favori.
+- **Le bloc « Pochettes écartées » n'apparaît pas** : aucune pochette n'est
+  écartée en ce moment (personne n'a pressé **Utiliser une autre pochette**,
+  ou toutes ont été remises en service, ou l'événement a été clôturé).
+- **« Aucune pochette n°… n'est écartée : rien n'a été modifié. »** : la page
+  était ouverte depuis longtemps et l'événement a été clôturé entre-temps.
+  Rien à faire : la pochette est déjà proposée normalement.
+- **« Un autre bénévole enregistrait une opération au même moment »** : rien
+  n'a été modifié ; presser de nouveau **Remettre en service**.

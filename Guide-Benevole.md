@@ -128,7 +128,10 @@ tenez déjà une en main) : presser le bouton **Utiliser une autre pochette**,
 juste sous le grand numéro, taper son numéro et presser **Changer**. Si ce numéro
 est déjà pris par un autre prêt, l'application le dit et ne change rien.
 La pochette d'abord proposée ne sera plus proposée jusqu'à la fin de
-l'événement ; pour la reprendre, la choisir à la main de la même façon.
+l'événement. Si elle est en fait dans la pile, en bon état, presser
+**Remettre le n°… en service**, juste sous la phrase qui le dit : votre
+prêt garde la pochette choisie, et l'autre sera de nouveau proposée. Les
+pochettes écartées se retrouvent aussi en bas de la page **Jeux sortis**.
 
 **La personne rapporte aussi un jeu ?** Si elle vous tend d'abord celui
 qu'elle veut emporter, inutile de revenir en arrière : presser **Échanger
