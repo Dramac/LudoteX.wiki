@@ -353,6 +353,13 @@ Elle commence par trois chiffres :
 - **prêts encore ouverts** : les prêts de la période qui n'ont pas été
   rendus.
 
+Juste en dessous, une phrase donne le nombre de **sorties « démo »** du
+prêt (« Sorties « démo » du prêt : 3. »), même à 0 : les boîtes qu'un
+bénévole a sorties pour les montrer à une table. Elles sont comptées à
+part et n'entrent dans aucun autre chiffre de la page. Cette phrase
+s'affiche **toujours**, que le module Tournois soit visible ou non : une
+démo ne dépend pas des tournois.
+
 ### Ce que veut dire « prêts encore ouverts »
 
 Pendant l'événement, ce sont simplement les jeux dehors. **Après
@@ -396,10 +403,9 @@ Trois volets, fermés au départ ; un appui sur le titre les ouvre :
 - **Tournois et programme** : le nombre de tournois de la période par état
   (**Brouillon**, **Inscriptions ouvertes**, **En cours**, **Terminé**),
   le nombre de joueurs et d'équipes inscrits, le nombre de **sorties
-  « tournoi »** du prêt, puis celui des **sorties « démo »** (une phrase
-  chacune, même à 0), et le nombre d'animations publiées au programme.
-  Les sorties « démo » ne sont montrées que lorsque les sorties
-  « tournoi » le sont, c'est-à-dire module Tournois visible.
+  « tournoi »** du prêt (module Tournois visible seulement), et le nombre
+  d'animations publiées au programme. Les sorties « démo » ne sont pas
+  ici, mais avec les prêts encore ouverts, plus haut.
   Un tournoi compte à la date où il a lieu ; un tournoi **sans date** n'est
   pas compté, et la page le dit (« 2 tournois sans date ne sont pas
   comptés. »). **Aucun pseudo, aucun nom d'équipe** n'apparaît : des nombres
