@@ -797,8 +797,50 @@ corrige sur l'**écran de prêt** de la boîte (la scanner, ou ouvrir le QR
 la boîte prêtée, il n'est plus offert qu'à l'administrateur connecté. La
 boîte rejoint le bon jeu avec ses prêts. Ne pas passer par **Rattacher les
 boîtes de ce jeu à…** : ce bouton déplace toutes les boîtes du jeu, celles
-du catalogue comprises. Libérer les QR en fin
-d'événement, pour les réutiliser, n'est pas encore possible.
+du catalogue comprises. En fin d'événement, libérer les QR pour qu'ils
+resservent : voir ci-dessous.
+
+### Libérer les QR éphémères en fin d'événement
+
+Quand l'événement est fini et que les jeux de passage sont repartis, les
+libérer : chaque boîte quitte le catalogue **en gardant ses prêts**, et son
+QR éphémère redevient vierge — la même feuille resservira l'an prochain, pour
+d'autres jeux. À faire **après** la clôture des prêts (voir « Clôture de fin
+d'événement »).
+
+1. Ouvrir l'écran « Étiquettes », bloc **QR éphémères**, et presser
+   **Libérer les QR éphémères** (le lien n'apparaît que si au moins un QR est
+   nommé). Après la clôture, le tableau de bord propose le même lien.
+2. L'écran **Libérer les QR éphémères** liste chaque QR nommé : son code, le
+   nom du jeu, et le code que la boîte prendra — par exemple « X01 Azul
+   deviendra X01-2026 ». Une boîte encore dehors porte « sortie : ne sera
+   pas libérée ». Rien n'est encore modifié.
+3. Presser **Libérer ces QR éphémères**. Le résultat s'affiche sur le même
+   écran : combien de QR sont libérés, et lesquels ; une boîte encore
+   sortie est nommée, avec ce qu'il reste à faire.
+
+Ce que la libération fait, et ne fait pas :
+
+- la boîte prend un nouveau code (l'ancien, suivi de l'année : `X01-2026`),
+  sous lequel elle est **retirée** du catalogue, avec le motif « Jeu de
+  passage, reparti » ;
+- ses prêts la suivent : les **statistiques de l'édition ne changent pas**,
+  le bilan peut se télécharger avant comme après ;
+- un signalement ouvert la suit aussi, au carnet de maintenance, sous son
+  nouveau code ;
+- le **nom du jeu n'est pas effacé** : sa fiche reste en administration ;
+- le QR `X01` redevient **vierge** : le prochain bénévole qui le scanne nomme
+  un nouveau jeu, sans toucher à l'ancien ;
+- une boîte **encore sortie n'est pas libérée**, et n'empêche pas les autres.
+
+Un jeu de passage finalement donné à l'association : ouvrir sa fiche (écran
+« Jeux »), et presser **Remettre en service** sur sa boîte `X01-2026`. Elle
+redevient une boîte du catalogue sous ce code, dans l'export et les
+étiquettes en lot : lui imprimer une étiquette à son nouveau code, à coller
+à la place du QR éphémère.
+
+Rien n'oblige à libérer : un jeu de passage qui reviendra l'an prochain peut
+garder son QR d'une édition à l'autre.
 
 ### Le code de la boîte sur l'étiquette
 
@@ -883,6 +925,21 @@ long pour sa case, il s'imprime un peu plus petit, jamais coupé.
   **« Le premier numéro doit être plus petit que le dernier. »** : la feuille
   de QR éphémères n'est pas partie. Corriger les deux numéros et presser à
   nouveau **Imprimer une feuille de QR éphémères**.
+- **« 1 boîte est encore sortie : elle n'a pas été libérée (…). »** Elle
+  est dehors : le message donne son code et le nom du jeu. Si elle est
+  revenue, presser **Ouvrir sa page de prêt**, sous le message, et
+  enregistrer son retour ; si elle n'est jamais revenue, faire la clôture de
+  fin d'événement (lien **clôturez les prêts**). Puis revenir sur l'écran
+  **Libérer les QR éphémères** et presser à nouveau **Libérer ces QR
+  éphémères**. Les autres QR, eux, sont déjà libérés.
+- **« Ces QR éphémères étaient déjà libérés : rien n'a changé. »** Le bouton
+  a été pressé deux fois, ou la page renvoyée : la première fois a suffi,
+  rien n'a été fait en double.
+- **« Un autre geste s'enregistrait au même moment »** : un bénévole
+  enregistrait un prêt au même instant. Rien n'a été fait pour les QR nommés
+  dans le message : presser à nouveau **Libérer ces QR éphémères**.
+- **Le lien Libérer les QR éphémères n'apparaît pas.** Aucun QR éphémère
+  n'est nommé : il n'y a rien à libérer.
 - **Une feuille de QR éphémères est égarée.** En réimprimer une : les codes
   non nommés restent vierges, ceux déjà nommés mènent toujours à leur jeu.
   Pour ne pas coller deux fois le même code sur deux boîtes, choisir des
@@ -1573,6 +1630,10 @@ fenêtre de confirmation ne la mentionne que s'il est activé. **L'historique
 n'est jamais supprimé** : les statistiques restent consultables, y compris
 rétrospectivement par période. Les panneaux choisis pour l'écran de salle
 restent tels quels.
+
+La clôture **ne libère pas** les QR éphémères. S'il en reste de nommés, le
+message de clôture le dit, avec le lien **Libérer les QR éphémères** (voir
+« Libérer les QR éphémères en fin d'événement »).
 
 > Conseil : une fois la clôture faite, télécharger le bilan de l'édition
 > (page des statistiques, section **Bilan et exports** : voir

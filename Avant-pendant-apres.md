@@ -25,7 +25,8 @@ flowchart TD
     end
     PE --> AP
     subgraph AP["APRÈS — les jours suivants"]
-        C1["Clôturer tous les prêts"] --> C2["Télécharger le bilan<br/>de l'édition"]
+        C1["Clôturer tous les prêts"] --> C1b["Libérer les QR éphémères<br/>si des jeux de passage sont partis"]
+        C1b --> C2["Télécharger le bilan<br/>de l'édition"]
         C2 --> C3["Télécharger une sauvegarde"]
         C3 --> C4["Purger les données du planning<br/>RGPD"]
     end
@@ -168,7 +169,14 @@ flowchart TD
    Une fois la clôture faite, elle affiche « Aucun prêt de la période n'est
    encore ouvert. » (voir
    [Module Statistiques](Module-Statistiques#ce-que-veut-dire-prêts-encore-ouverts)).
-2. **Télécharger le bilan de l'édition** (`/stats`, en bas de la page,
+2. **Libérer les QR éphémères**, si des jeux de passage ont reçu un QR
+   éphémère et sont repartis (écran « Étiquettes », bloc **QR éphémères** ;
+   après la clôture, le tableau de bord le propose aussi) : chaque jeu de
+   passage quitte le catalogue en gardant ses prêts, et la feuille de QR
+   resservira l'an prochain. Les chiffres de l'édition ne changent pas : le
+   bilan peut se télécharger avant ou après. Voir
+   [Guide Admin](Guide-Admin#libérer-les-qr-éphémères-en-fin-dévénement).
+3. **Télécharger le bilan de l'édition** (`/stats`, en bas de la page,
    section **Bilan et exports**) : vérifier que le menu **Période** montre
    bien l'édition qui vient de se terminer, puis appuyer sur **Télécharger
    le bilan de l'édition (PDF)**. C'est le document à joindre au compte
@@ -180,18 +188,18 @@ flowchart TD
    n'est pas trop tard : la créer maintenant dans **Gestion de
    l'événement**, ses prêts y apparaissent aussitôt. Voir
    [Module Statistiques](Module-Statistiques#bilan-et-exports).
-3. **Télécharger une sauvegarde complète** (`/admin/donnees`) et la mettre à
+4. **Télécharger une sauvegarde complète** (`/admin/donnees`) et la mettre à
    l'abri ailleurs que sur le serveur (ordinateur du bureau, disque externe,
    stockage en ligne).
-4. **Purger les données du planning** (RGPD), depuis l'écran de gestion de
+5. **Purger les données du planning** (RGPD), depuis l'écran de gestion de
    l'édition concernée : supprime définitivement bénévoles, souhaits et
    affectations de cette édition. Sans effet sur le catalogue, les prêts ou
    les tournois. À faire une fois qu'on a tiré du planning tout ce dont on a
    besoin — voir [RGPD](Rgpd).
-   La sauvegarde mise à l'abri à l'étape 3 contient encore le planning :
+   La sauvegarde mise à l'abri à l'étape 4 contient encore le planning :
    une fois la purge faite, refaire une sauvegarde, la mettre à l'abri à sa
    place et supprimer l'ancienne.
-5. **Préparer la prochaine édition avec le comptoir heure par heure**
+6. **Préparer la prochaine édition avec le comptoir heure par heure**
    (`/stats`, section **Le comptoir heure par heure**, l'édition qui vient
    de se terminer choisie dans **Période**) :
    - les heures où la barre **hachurée** des retours dépasse nettement la
@@ -203,7 +211,7 @@ flowchart TD
      heure par heure** et la feuille **Heure par heure** de l'export Excel
      donnent les chiffres exacts.
    Voir [Module Statistiques](Module-Statistiques#le-comptoir-heure-par-heure).
-6. **Préparer les achats et trier le catalogue** (`/stats`, section **Pour
+7. **Préparer les achats et trier le catalogue** (`/stats`, section **Pour
    les achats**, la même édition choisie dans **Période**) :
    - les jeux en tête de **Jeux à plusieurs boîtes, toutes dehors en même
      temps**, puis de **Jeux à une seule boîte, souvent prêtés**, sont les
@@ -213,7 +221,7 @@ flowchart TD
      **mettre en avant** à la prochaine édition, ou les **retirer** du
      catalogue.
    Voir [Module Statistiques](Module-Statistiques#pour-les-achats).
-7. **Compléter les catégories manquantes** (`/stats`, section **Ce qui
+8. **Compléter les catégories manquantes** (`/stats`, section **Ce qui
    plaît**) : la phrase sous **Par catégorie** dit combien de prêts portent
    sur des jeux sans catégorie, et échappent donc au tableau.
    **Télécharger l'Excel**, feuille **Sans catégorie** : c'est la liste de
@@ -225,12 +233,12 @@ flowchart TD
    tableaux **Par nombre de joueurs** et **Par âge conseillé** disent ensuite
    quels publics viennent emprunter.
    Voir [Module Statistiques](Module-Statistiques#ce-qui-plaît).
-8. **Relire l'organisation** (`/stats`, section **Organisation**, réservée
+9. **Relire l'organisation** (`/stats`, section **Organisation**, réservée
    aux bénévoles) : le nombre d'**erreurs de prêt** et de **retours non
    scannés** dit où la formation des bénévoles peut porter ; le tableau
    **Signalements du carnet** dit ce qui reste **À traiter** avant la
    prochaine édition (lien **Ouvrir le carnet de maintenance**).
-9. **Faire remettre en route les mises à jour automatiques du serveur**,
+10. **Faire remettre en route les mises à jour automatiques du serveur**,
    suspendues la veille de l'événement (voir [Déploiement](Deploiement)).
    Tant qu'elles restent en pause, le serveur ne reçoit plus aucun
    correctif de sécurité.

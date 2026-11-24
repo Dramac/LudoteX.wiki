@@ -400,6 +400,13 @@ Une fois la boîte prêtée, seul le bureau, connecté en administrateur, voit
 encore **Corriger le nom** : signalez-lui l'erreur avec **Signaler un
 problème**.
 
+**Après l'événement**, le bureau **libère** les QR éphémères : les jeux de
+passage quittent le catalogue en gardant leurs prêts, et chaque QR redevient
+vierge. La même feuille resservira l'année suivante : un QR `X01` scanné
+après la libération propose de nouveau **Nommer ce jeu**, pour un autre jeu.
+Ne décollez donc pas les QR éphémères des boîtes avant leur départ : ils
+servent jusqu'au bout de l'événement.
+
 ```mermaid
 flowchart TD
     A[Jeu sans étiquette] --> B[Coller un QR éphémère, nom au crayon]
@@ -666,6 +673,11 @@ enregistré ».**
 C'est un QR éphémère que personne n'a encore nommé. Le scanner avec votre
 téléphone de bénévole et nommer le jeu (voir « Un QR éphémère pas encore
 nommé »).
+
+**Un QR éphémère déjà nommé propose de nouveau « Nommer ce jeu ».**
+Le bureau a libéré les QR éphémères : ce QR est redevenu vierge. Si le jeu
+est encore là et doit être prêté, le nommer à nouveau : il redevient une
+boîte prêtable, l'ancienne garde ses prêts passés.
 
 **En nommant un QR éphémère : « Écrivez le nom du jeu avant
 d'enregistrer. » ou « Ce nom est trop long… ».**

@@ -42,7 +42,7 @@ les autres pages du guide y renvoient.
 |---|---|---|---|---|
 | **Détail d'un signalement** (carnet de maintenance) | les bénévoles ayant activé leur accès | les bénévoles ayant activé leur accès, le bureau ; exports réservés au bureau | **sans limite** | rien, aujourd'hui : un signalement ne se supprime pas |
 | **Libellé d'un appareil** (Accès et jeton) | le bureau | le bureau | tant que l'appareil figure au registre | le bureau, en vidant le champ ; la clôture de fin d'événement, pour un appareil inactif depuis plus d'un an |
-| **Nom d'un jeu éphémère** (QR éphémère nommé au comptoir) | les bénévoles ayant activé leur accès | **tout le monde** (catalogue, fiche du jeu) ; le journal d'activité, pour le bureau | tant que le jeu existe | **Corriger le nom**, sur l'écran de prêt de la boîte : par un bénévole tant que la boîte n'a jamais été prêtée, ensuite par le bureau connecté en administrateur |
+| **Nom d'un jeu éphémère** (QR éphémère nommé au comptoir) | les bénévoles ayant activé leur accès | **tout le monde** (catalogue, fiche du jeu) ; le journal d'activité, pour le bureau | tant que le jeu existe : **la libération du QR en fin d'événement ne l'efface pas** | **Corriger le nom**, sur l'écran de prêt de la boîte : par un bénévole tant que la boîte n'a jamais été prêtée, ensuite par le bureau connecté en administrateur ; après la libération du QR, le bureau, sur la fiche du jeu en administration |
 | **Annonces de l'écran de salle** | le bureau et, si le bureau l'a permis, les bénévoles ayant activé leur accès | **tout le monde** (écran de salle) | chacune 30 minutes par défaut, **12 heures au plus** | la fin de sa durée, son bouton **Effacer**, la clôture, la réinitialisation du site de formation |
 | **Pseudo ou nom d'équipe, et pseudos des membres** (tournois) | le public ou un bénévole, à l'inscription | **tout le monde** pour le pseudo ou le nom d'équipe, une fois le tournoi lancé ; les bénévoles pour les membres | jusqu'à la suppression du tournoi | la personne, avec son code de désinscription ; la suppression du tournoi |
 | **Nom, contact, note** (questionnaire du planning) | chaque bénévole, pour lui-même | le bureau ; **tout le monde** pour le nom, une fois le planning publié | jusqu'à la purge | la purge de l'édition par le bureau |
@@ -286,6 +286,14 @@ les noms de jeux, et le journal d'activité le garde, comme pour tout prêt.
 Un nom refusé (vide, trop long) n'y entre jamais. Si un nom de personne a
 été tapé, le bureau le corrige avec **Corriger le nom**, sur l'écran de prêt
 de la boîte ; le journal, lui, le garde jusqu'à sa rotation.
+
+**Libérer le QR en fin d'événement n'efface pas ce nom.** La boîte quitte
+le catalogue public, mais le jeu reste en base avec son nom, attaché à ses
+prêts et aux statistiques ; la page de la boîte sous son nouveau code
+(`X01-2026`, qu'aucun QR ne porte) le montre encore à qui en tape
+l'adresse. Un nom de personne se corrige donc **avant** la libération
+(**Corriger le nom**), ou après, sur la fiche du jeu en administration
+(champ **Nom du jeu**).
 
 ## Le journal d'activité : l'action, jamais la personne
 
