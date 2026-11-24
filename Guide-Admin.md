@@ -759,6 +759,41 @@ Elles restent toujours en **noir et blanc**, y compris le logo : la couleur du
 site ne s'y applique pas. L'écran « Étiquettes » rappelle si aucun logo n'est
 déposé, avant que vous ne lanciez une impression.
 
+### Une feuille de QR éphémères
+
+Pour les jeux qui arrivent **sans étiquette** pendant l'événement — jeux
+apportés par des bénévoles, jeux achetés trop tard —, imprimer d'avance une
+feuille de **QR éphémères** : des étiquettes vierges, numérotées `X01` à
+`X99`, avec une ligne **Nom du jeu** à remplir au crayon et le mot
+« éphémère » à la place du code de classement. Le premier bénévole qui
+scanne l'une d'elles nomme le jeu, puis le prête (voir
+[Module Prêt](Module-Pret), « Un QR éphémère pas encore nommé »).
+
+1. Ouvrir l'écran « Étiquettes », bloc **QR éphémères**, en bas.
+2. Régler si besoin la mise en page (la même que pour les étiquettes du
+   catalogue).
+3. Remplir **Du numéro** et **au numéro** (par exemple 1 et 16 pour une
+   planche de 8 lignes sur 2 colonnes).
+4. Presser **Imprimer une feuille de QR éphémères** : le PDF se télécharge.
+
+L'écran liste les codes **déjà nommés**, pour choisir les numéros d'une
+nouvelle feuille. Réimprimer un code déjà nommé (étiquette perdue) donne la
+même étiquette vierge : le nom s'écrit au crayon. Imprimer ne crée rien dans
+l'application : un code n'existe qu'une fois nommé au comptoir.
+
+Les boîtes éphémères comptent dans les statistiques et se voient au
+catalogue, mais **ne vont ni dans l'export du catalogue ni dans les
+étiquettes en lot** : le fichier du catalogue reste celui du parc
+permanent. À l'import, une ligne dont le code est celui d'un QR éphémère est
+laissée de côté, et un message le dit. Un nom mal tapé par un bénévole se
+corrige sur l'**écran de prêt** de la boîte (la scanner, ou ouvrir le QR
+`X…` depuis la saisie manuelle), lien **Corriger le nom** en bas : une fois
+la boîte prêtée, il n'est plus offert qu'à l'administrateur connecté. La
+boîte rejoint le bon jeu avec ses prêts. Ne pas passer par **Rattacher les
+boîtes de ce jeu à…** : ce bouton déplace toutes les boîtes du jeu, celles
+du catalogue comprises. Libérer les QR en fin
+d'événement, pour les réutiliser, n'est pas encore possible.
+
 ### Le code de la boîte sur l'étiquette
 
 Chaque étiquette porte le **code de la boîte** — le même que celui du QR code —
@@ -838,6 +873,14 @@ long pour sa case, il s'imprime un peu plus petit, jamais coupé.
   classification automatique qui les remplira n'est pas encore en service.
   Taper des lettres dans la colonne **Lettres classement** du catalogue n'y
   change rien aujourd'hui.
+- **« Indiquez le premier et le dernier numéro, entre 1 et 99. »** ou
+  **« Le premier numéro doit être plus petit que le dernier. »** : la feuille
+  de QR éphémères n'est pas partie. Corriger les deux numéros et presser à
+  nouveau **Imprimer une feuille de QR éphémères**.
+- **Une feuille de QR éphémères est égarée.** En réimprimer une : les codes
+  non nommés restent vierges, ceux déjà nommés mènent toujours à leur jeu.
+  Pour ne pas coller deux fois le même code sur deux boîtes, choisir des
+  numéros au-delà des codes **déjà nommés** affichés par l'écran.
 - **Le QR ne se lit toujours pas alors que le code est bien là.** Le code se
   tape à la main dans **Saisie manuelle**, sous la caméra du scanner : c'est
   précisément à cela qu'il sert. Inutile d'insister auprès des bénévoles sur

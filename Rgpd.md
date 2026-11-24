@@ -42,6 +42,7 @@ les autres pages du guide y renvoient.
 |---|---|---|---|---|
 | **Détail d'un signalement** (carnet de maintenance) | les bénévoles ayant activé leur accès | les bénévoles ayant activé leur accès, le bureau ; exports réservés au bureau | **sans limite** | rien, aujourd'hui : un signalement ne se supprime pas |
 | **Libellé d'un appareil** (Accès et jeton) | le bureau | le bureau | tant que l'appareil figure au registre | le bureau, en vidant le champ ; la clôture de fin d'événement, pour un appareil inactif depuis plus d'un an |
+| **Nom d'un jeu éphémère** (QR éphémère nommé au comptoir) | les bénévoles ayant activé leur accès | **tout le monde** (catalogue, fiche du jeu) ; le journal d'activité, pour le bureau | tant que le jeu existe | **Corriger le nom**, sur l'écran de prêt de la boîte : par un bénévole tant que la boîte n'a jamais été prêtée, ensuite par le bureau connecté en administrateur |
 | **Annonces de l'écran de salle** | le bureau et, si le bureau l'a permis, les bénévoles ayant activé leur accès | **tout le monde** (écran de salle) | chacune 30 minutes par défaut, **12 heures au plus** | la fin de sa durée, son bouton **Effacer**, la clôture, la réinitialisation du site de formation |
 | **Pseudo ou nom d'équipe, et pseudos des membres** (tournois) | le public ou un bénévole, à l'inscription | **tout le monde** pour le pseudo ou le nom d'équipe, une fois le tournoi lancé ; les bénévoles pour les membres | jusqu'à la suppression du tournoi | la personne, avec son code de désinscription ; la suppression du tournoi |
 | **Nom, contact, note** (questionnaire du planning) | chaque bénévole, pour lui-même | le bureau ; **tout le monde** pour le nom, une fois le planning publié | jusqu'à la purge | la purge de l'édition par le bureau |
@@ -271,6 +272,21 @@ est faite pendant l'événement, les numéros de pochette des prêts en cours.
   sorti du serveur.
 - Aucune annonce de l'écran de salle n'entre dans une sauvegarde.
 
+## Les jeux éphémères : le nom du jeu, jamais celui de son propriétaire
+
+Un jeu arrivé sans étiquette reçoit un QR éphémère, et le premier bénévole
+qui le scanne **tape le nom du jeu** (voir [Module Prêt](Module-Pret), « Un
+QR éphémère pas encore nommé »). C'est un champ libre, tapé par n'importe
+quel bénévole : quelqu'un pourrait y écrire « Le jeu de Paul ». La consigne,
+sous le champ, le dit : « Le nom du jeu seulement — jamais le nom de la
+personne qui l'a apporté. » Il n'existe aucun champ « apporté par ».
+
+Ce nom devient celui d'un jeu du catalogue : il est **public**, comme tous
+les noms de jeux, et le journal d'activité le garde, comme pour tout prêt.
+Un nom refusé (vide, trop long) n'y entre jamais. Si un nom de personne a
+été tapé, le bureau le corrige avec **Corriger le nom**, sur l'écran de prêt
+de la boîte ; le journal, lui, le garde jusqu'à sa rotation.
+
 ## Le journal d'activité : l'action, jamais la personne
 
 Le [journal d'activité](Journal-Activite) enregistre, côté serveur, les
@@ -317,7 +333,7 @@ qui administre le serveur.
 
 | Module | Donnée personnelle stockée ? |
 |---|---|
-| [Prêt](Module-Pret) (catalogue, scan, prêt/retour) | **Aucune dans le modèle de données** — un numéro de pochette, effacé au retour |
+| [Prêt](Module-Pret) (catalogue, scan, prêt/retour) | **Aucune dans le modèle de données** — un numéro de pochette, effacé au retour ; le nom d'un jeu éphémère est une porte, publique |
 | Carnet de maintenance | Aucune **si la consigne est suivie** — le détail libre est une porte, lisible des bénévoles et du bureau, conservé sans limite |
 | Appareils bénévoles ([Accès et jeton](Acces-et-Token)) | Aucune — six caractères tirés au hasard ; le libellé est une porte ; purgés au bout d'un an |
 | [Écran de salle](Module-Ecran-Salle) | Aucune **si la consigne est suivie** — les annonces sont une porte, publique, plusieurs à la fois, 12 heures au plus chacune, jamais archivées |

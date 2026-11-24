@@ -360,6 +360,45 @@ Choisir le bon bouton compte : les statistiques comptent à part les sorties
 « tournoi » et les sorties « démo ». Une démo passée par « tournoi » fausse
 les comptes des tournois.
 
+### Un QR éphémère pas encore nommé
+
+Un jeu arrivé **sans étiquette** — apporté pendant l'événement, ou trop
+récent pour avoir été étiqueté — reçoit un **QR éphémère** : une étiquette
+vierge, imprimée d'avance par le bureau, qui porte un code `X01`, `X02`… et
+une ligne **Nom du jeu** où l'on écrit le nom au crayon.
+
+1. Coller le QR éphémère sur la boîte et écrire le nom du jeu au crayon.
+2. Scanner le QR (ou taper son code dans la saisie manuelle : `x1` suffit
+   pour `X01`). L'écran **QR éphémère X01** dit « Ce QR éphémère n'est
+   rattaché à aucun jeu ».
+3. Taper le nom dans **Nom du jeu**. Le téléphone propose les noms du
+   catalogue : en choisir un rattache la boîte à ce jeu ; sinon, un nouveau
+   jeu est créé, avec son nom seulement. Écrire **le nom du jeu seulement,
+   jamais celui de la personne qui l'a apporté**.
+4. Presser **Nommer ce jeu**. L'écran de prêt s'ouvre (« QR X01 : « … »
+   enregistré. ») : presser **Prêter**, comme d'habitude.
+
+Ensuite, la boîte se prête, se rend, s'échange et sort pour un tournoi ou
+une démo comme toutes les autres, et elle compte dans les statistiques. Un
+visiteur qui scanne un QR éphémère pas encore nommé lit « Ce jeu n'est pas
+encore enregistré. Demandez à un bénévole. ».
+
+**Une faute de frappe dans le nom ?** Tant que la boîte n'a jamais été
+prêtée, l'écran de prêt propose **Corriger le nom**, en bas, à côté de
+**Signaler un problème** : retaper le nom, puis presser **Corriger le nom**.
+Une fois la boîte prêtée, seul le bureau, connecté en administrateur, voit
+encore **Corriger le nom** : signalez-lui l'erreur avec **Signaler un
+problème**.
+
+```mermaid
+flowchart TD
+    A[Jeu sans étiquette] --> B[Coller un QR éphémère, nom au crayon]
+    B --> C[Scanner le QR]
+    C --> D[Taper le nom du jeu]
+    D --> E[Nommer ce jeu]
+    E --> F[Prêter]
+```
+
 ### La boîte est retirée du catalogue
 
 Une boîte perdue, abîmée, donnée ou vendue est **retirée** par le bureau
@@ -612,6 +651,30 @@ Le bureau a retiré cette catégorie de la liste entre le moment où l'écran
 s'est affiché et l'envoi. Là encore, le détail tapé est conservé : choisir
 une autre catégorie suffit.
 
+**Un visiteur dit que son QR affiche « Ce jeu n'est pas encore
+enregistré ».**
+C'est un QR éphémère que personne n'a encore nommé. Le scanner avec votre
+téléphone de bénévole et nommer le jeu (voir « Un QR éphémère pas encore
+nommé »).
+
+**En nommant un QR éphémère : « Écrivez le nom du jeu avant
+d'enregistrer. » ou « Ce nom est trop long… ».**
+Le formulaire revient avec ce que vous avez tapé : compléter ou raccourcir
+le nom (le nom du jeu seulement), puis presser à nouveau **Nommer ce jeu**.
+
+**« Un autre bénévole vient de nommer ce QR « … ». Rien n'a été
+modifié. »**
+Quelqu'un a nommé ce QR juste avant vous. Vérifier que le nom affiché est
+bien celui du jeu en main ; sinon, presser **Corriger le nom** en bas de
+l'écran.
+
+**« Le nom ne se corrige plus ici : cette boîte a déjà été sortie. »**
+La boîte a déjà été prêtée : son nom se corrige au bureau. Le prévenir avec
+**Signaler un problème**.
+
+**Le QR éphémère ne se lit pas.** Taper son code dans la saisie manuelle du
+scanner : `X03`, ou simplement `x3`.
+
 **Deux bénévoles voient le même numéro de pochette.**
 Cela ne doit plus se produire. Si vous le constatez malgré tout : ne pas
 mettre les deux pièces d'identité dans la même pochette, en placer une
@@ -669,6 +732,9 @@ instant) — c'est justement le genre d'incident qu'on cherche à comprendre
 après coup. Ce journal
 complète les statistiques (qui gardent tout l'historique des prêts), il ne
 les remplace pas.
+
+Nommer un **QR éphémère**, ou corriger son nom, laisse une ligne avec le
+code et le nom du jeu. Un nom refusé (vide, trop long) n'y figure jamais.
 
 Les **signalements** y laissent également une ligne — à leur création comme
 à leur clôture par le bureau —, avec le nom du jeu et la catégorie choisie.
