@@ -379,7 +379,66 @@ n'y remet aucun lot : pour cela, et pour corriger un numéro, appuyer sur
 - **L'annonce doit rester plus de 2 heures** : la reposer à la fin, ou
   demander au bureau, qui peut l'afficher jusqu'à 12 heures.
 
-## 10. En cas de problème
+## 10. Noter un jeu demandé
+
+Un visiteur demande un jeu que nous n'avons pas, ou dont toutes les boîtes
+sont dehors ? Notez-le : le bureau s'en sert pour choisir ses prochains
+achats.
+
+```mermaid
+flowchart TD
+    A["Chercher le jeu<br/>dans le Catalogue"] --> B{"La recherche trouve-t-elle<br/>une boîte disponible ?"}
+    B -->|"Oui"| C["Prêter le jeu<br/>comme d'habitude"]
+    B -->|"Non : aucun jeu,<br/>ou tout est sorti"| D["Noter ce jeu<br/>comme demandé"]
+    D --> E["Vérifier le Nom du jeu,<br/>puis Noter la demande"]
+```
+
+1. Chercher le jeu dans le **Catalogue**, comme pour le prêter.
+2. Si la recherche ne trouve rien (« Aucun jeu ne correspond à ces
+   critères. »), ou si chaque jeu trouvé est **tout sorti**, appuyer sur
+   **Noter ce jeu comme demandé**, sous la liste.
+3. La page **Jeux demandés** s'ouvre, le champ **Nom du jeu** déjà rempli
+   avec votre recherche. Corriger le nom s'il le faut. Pendant la frappe, le
+   téléphone propose les jeux **déjà demandés** : choisir la bonne
+   proposition plutôt que de retaper le nom, pour que les demandes d'un même
+   jeu se comptent ensemble.
+4. Appuyer sur **Noter la demande**. Le message « Demande notée : Catan,
+   2 fois en tout. » le confirme, et le champ se vide pour la demande
+   suivante.
+
+Sous le formulaire, **Demandés aujourd'hui** montre les jeux notés depuis ce
+matin, avec leur nombre.
+
+**Le nom du jeu seulement.** La consigne est sous le champ : « Le nom du jeu
+seulement — jamais celui de la personne qui le demande. » Ni prénom, ni
+« pour la dame en rouge » : le bureau n'a besoin que du jeu.
+
+Si le jeu est au catalogue, la page le dit (« Ce jeu est au catalogue
+(2 boîtes, 2 dehors) ») et note la demande quand même : une demande pour un
+jeu tout sorti intéresse aussi le bureau (faut-il une boîte de plus ?).
+
+Personne d'autre que les bénévoles et le bureau ne voit ces demandes : ni le
+catalogue public, ni les statistiques, ni l'écran de salle. Le journal
+d'activité garde qu'une demande a été notée, jamais le nom du jeu.
+
+### Si ça ne marche pas
+
+- **Pas de bouton « Noter ce jeu comme demandé » sous la recherche** : une
+  boîte au moins est disponible (prêtez-la), ou votre téléphone n'est pas
+  activé (voir le §1).
+- **« Écrivez le nom du jeu avant d'enregistrer. »** : le champ était vide.
+  Taper le nom, puis appuyer de nouveau sur **Noter la demande**.
+- **« Ce nom est trop long : 80 caractères au plus. Gardez le nom du jeu
+  seulement. »** : le texte est resté dans le champ ; ne garder que le nom du
+  jeu.
+- **« Cette demande était déjà notée… Rien n'a été ajouté. »** : le bouton a
+  été pressé deux fois (ou le wifi a renvoyé la page). La demande n'a compté
+  qu'une fois. Si un second visiteur demande le même jeu, appuyer de nouveau
+  sur **Noter la demande** : cette fois elle compte.
+- **J'ai mal tapé un nom** : pas de souci, le bureau regroupe les graphies
+  d'un même jeu après l'événement.
+
+## 11. En cas de problème
 
 L'application est conçue pour ne **jamais bloquer** : si quelque chose ne
 correspond pas exactement (par exemple un jeu marqué disponible qui est en

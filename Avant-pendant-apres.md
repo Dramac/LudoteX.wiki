@@ -219,7 +219,11 @@ flowchart TD
    - **Télécharger l'Excel**, feuille **Jamais sortis** : la liste des jeux
      que personne n'a empruntés, avec leur emplacement au local, pour les
      **mettre en avant** à la prochaine édition, ou les **retirer** du
-     catalogue.
+     catalogue ;
+   - dans l'administration, **Jeux demandés** : les jeux que les visiteurs
+     ont réclamés au comptoir. Fusionner les graphies d'un même jeu,
+     **Télécharger la liste (Excel)**, puis **Tout purger** une fois la liste
+     exploitée. Voir [Guide Admin](Guide-Admin#jeux-demandés).
    Voir [Module Statistiques](Module-Statistiques#pour-les-achats).
 8. **Compléter les catégories manquantes** (`/stats`, section **Ce qui
    plaît**) : la phrase sous **Par catégorie** dit combien de prêts portent

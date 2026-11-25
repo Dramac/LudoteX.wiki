@@ -1038,6 +1038,60 @@ les flèches, **Supprimer**.
   signalera moins. La consigne est rappelée sur l'écran, à l'endroit où l'on
   ajoute une entrée.
 
+## Jeux demandés
+
+Les jeux que des visiteurs ont demandés au comptoir, notés par les bénévoles
+(voir [Guide bénévole](Guide-Benevole), « Noter un jeu demandé ») : de quoi
+choisir les prochains achats. Depuis **Jeux demandés**, dans le groupe « Jeux
+& étiquettes » du tableau de bord.
+
+Une ligne par jeu : son nom, le **nombre de demandes**, la première et la
+dernière, et s'il est **au catalogue** (le lien mène à sa fiche). Les plus
+demandés en tête. Si vous avez déclaré des éditions (voir « Les éditions »),
+le menu **Période** montre les demandes d'une seule édition ; **Toutes les
+demandes** est choisi d'office.
+
+```mermaid
+flowchart LR
+    A["Relire la liste"] --> B["Fusionner les graphies<br/>d'un même jeu"]
+    B --> C["Télécharger la liste<br/>(Excel)"]
+    C --> D["Tout purger"]
+```
+
+- **Fusionner** : un même jeu écrit de deux façons (« Catane » et « Catan »)
+  occupe deux lignes. Sur la ligne à faire disparaître, choisir dans la liste
+  le nom à garder, puis appuyer sur **Fusionner**. Une page résume ce qui va
+  se passer ; cocher **Je confirme la fusion.** et appuyer sur **Fusionner**.
+  Aucune demande n'est perdue : elles rejoignent la ligne choisie, sous son
+  nom. C'est aussi ainsi qu'on corrige une faute de frappe.
+- **Supprimer** une ligne : une demande qui n'a rien à faire là (un essai, un
+  texte qui n'est pas un nom de jeu). Cocher **Je confirme la suppression.**
+  puis **Supprimer**. C'est définitif.
+- **Télécharger la liste (Excel)** : les jeux, leur nombre de demandes, les
+  dates, et s'ils sont au catalogue — la période choisie seulement. Le
+  téléchargement est inscrit au journal d'activité.
+- **Tout purger** (sous la liste, section « Après l'événement ») : efface
+  toutes les demandes. Cocher **Je confirme vouloir tout effacer.** puis
+  **Tout purger**. C'est définitif : téléchargez la liste avant si vous en
+  avez encore besoin.
+
+La clôture de fin d'événement **ne touche pas** aux demandes : elles restent
+jusqu'à ce que vous les purgiez. Les sauvegardes les contiennent, comme le
+planning (voir [RGPD](Rgpd), « Les jeux demandés »).
+
+### Si ça ne marche pas
+
+- **« Rien n'a changé : ces demandes ont sans doute déjà été fusionnées ou
+  supprimées depuis une autre page. »** : la ligne avait déjà disparu (page
+  restée ouverte, bouton pressé deux fois). Relire la liste affichée.
+- **Pas de bouton « Fusionner »** : il n'y a qu'un seul jeu demandé, rien à
+  fusionner.
+- **« Cochez la case pour confirmer. »** : la case de la page de
+  confirmation n'était pas cochée. Rien n'a été modifié.
+- **Un jeu demandé contient un nom de personne** : le supprimer (bouton
+  **Supprimer** de sa ligne), ou le fusionner dans le bon nom de jeu — le nom
+  tapé disparaît alors aussi.
+
 ## Le jeton bénévole
 
 Depuis « Accès bénévole » (`/admin/jeton`) :
@@ -1630,6 +1684,9 @@ fenêtre de confirmation ne la mentionne que s'il est activé. **L'historique
 n'est jamais supprimé** : les statistiques restent consultables, y compris
 rétrospectivement par période. Les panneaux choisis pour l'écran de salle
 restent tels quels.
+
+Elle garde les **jeux demandés** : le bureau s'en sert après l'événement,
+puis les purge (voir « Jeux demandés »).
 
 La clôture **ne libère pas** les QR éphémères. S'il en reste de nommés, le
 message de clôture le dit, avec le lien **Libérer les QR éphémères** (voir

@@ -43,6 +43,7 @@ les autres pages du guide y renvoient.
 | **Détail d'un signalement** (carnet de maintenance) | les bénévoles ayant activé leur accès | les bénévoles ayant activé leur accès, le bureau ; exports réservés au bureau | **sans limite** | rien, aujourd'hui : un signalement ne se supprime pas |
 | **Libellé d'un appareil** (Accès et jeton) | le bureau | le bureau | tant que l'appareil figure au registre | le bureau, en vidant le champ ; la clôture de fin d'événement, pour un appareil inactif depuis plus d'un an |
 | **Nom d'un jeu éphémère** (QR éphémère nommé au comptoir) | les bénévoles ayant activé leur accès | **tout le monde** (catalogue, fiche du jeu) ; le journal d'activité, pour le bureau | tant que le jeu existe : **la libération du QR en fin d'événement ne l'efface pas** | **Corriger le nom**, sur l'écran de prêt de la boîte : par un bénévole tant que la boîte n'a jamais été prêtée, ensuite par le bureau connecté en administrateur ; après la libération du QR, le bureau, sur la fiche du jeu en administration |
+| **Nom d'un jeu demandé** (jeux demandés au comptoir) | les bénévoles ayant activé leur accès | les bénévoles ayant activé leur accès, le bureau ; export réservé au bureau ; **jamais public**, jamais au journal d'activité | jusqu'à la purge par le bureau ; la clôture de fin d'événement ne les efface pas | **Tout purger** ou **Supprimer** (bureau), **Fusionner** pour le nom tapé ; la réinitialisation du site de formation ; les sauvegardes antérieures, à leur rotation |
 | **Annonces de l'écran de salle** | le bureau et, si le bureau l'a permis, les bénévoles ayant activé leur accès | **tout le monde** (écran de salle) | chacune 30 minutes par défaut, **12 heures au plus** | la fin de sa durée, son bouton **Effacer**, la clôture, la réinitialisation du site de formation |
 | **Pseudo ou nom d'équipe, et pseudos des membres** (tournois) | le public ou un bénévole, à l'inscription | **tout le monde** pour le pseudo ou le nom d'équipe, une fois le tournoi lancé ; les bénévoles pour les membres | jusqu'à la suppression du tournoi | la personne, avec son code de désinscription ; la suppression du tournoi |
 | **Nom, contact, note** (questionnaire du planning) | chaque bénévole, pour lui-même | le bureau ; **tout le monde** pour le nom, une fois le planning publié | jusqu'à la purge | la purge de l'édition par le bureau |
@@ -271,6 +272,9 @@ est faite pendant l'événement, les numéros de pochette des prêts en cours.
   et la sauvegarde concernée : c'est la seule trace possible d'un fichier
   sorti du serveur.
 - Aucune annonce de l'écran de salle n'entre dans une sauvegarde.
+- **Les jeux demandés** y entrent, comme le planning : une restauration les
+  ramène. Les purger ne les retire que des sauvegardes faites **après** ;
+  celles d'avant les gardent jusqu'à leur effacement automatique.
 
 ## Les jeux éphémères : le nom du jeu, jamais celui de son propriétaire
 
@@ -294,6 +298,38 @@ prêts et aux statistiques ; la page de la boîte sous son nouveau code
 l'adresse. Un nom de personne se corrige donc **avant** la libération
 (**Corriger le nom**), ou après, sur la fiche du jeu en administration
 (champ **Nom du jeu**).
+
+## Les jeux demandés : le jeu, jamais la personne qui le demande
+
+Quand un visiteur demande un jeu que nous n'avons pas, ou dont toutes les
+boîtes sont dehors, un bénévole **tape le nom du jeu** (voir
+[Guide bénévole](Guide-Benevole), « Noter un jeu demandé »). C'est un champ
+libre : quelqu'un pourrait y écrire « Catan pour Mme Untel ». Cinq
+protections :
+
+1. La consigne **« Le nom du jeu seulement — jamais celui de la personne qui
+   le demande. »** est affichée sous le champ, qui ne prend que 80
+   caractères. Il n'existe aucun champ « pour qui », et l'application ne
+   garde ni le bénévole ni le téléphone qui a noté la demande : seulement le
+   nom tapé et l'heure.
+2. **Jamais public** : seuls les bénévoles ayant activé leur accès et le
+   bureau les voient. Ni le catalogue, ni les statistiques, ni l'écran de
+   salle n'en montrent rien, pas même un nombre ; un visiteur ne voit pas le
+   bouton **Noter ce jeu comme demandé**.
+3. **Jamais au journal d'activité** : il garde qu'une demande a été notée,
+   fusionnée ou purgée, et combien, jamais le nom.
+4. **Le bureau relit, fusionne et purge.** **Fusionner** remplace le nom
+   tapé par le nom choisi ; **Supprimer** et **Tout purger** effacent pour de
+   bon, jusque dans le fichier de la base.
+5. Le nom ne passe jamais par l'adresse d'une page : il n'entre donc pas
+   non plus dans le journal technique du serveur web (la recherche faite au
+   catalogue avant, elle, y est, comme toute recherche).
+
+**Combien de temps.** Jusqu'à la purge par le bureau : la clôture de fin
+d'événement ne les efface pas, car c'est après l'événement qu'elles servent.
+Les sauvegardes les contiennent, comme le planning (voir
+[Les sauvegardes](#les-sauvegardes--tout-pendant-un-mois)). La
+réinitialisation du site de formation les efface.
 
 ## Le journal d'activité : l'action, jamais la personne
 
@@ -342,6 +378,7 @@ qui administre le serveur.
 | Module | Donnée personnelle stockée ? |
 |---|---|
 | [Prêt](Module-Pret) (catalogue, scan, prêt/retour) | **Aucune dans le modèle de données** — un numéro de pochette, effacé au retour ; le nom d'un jeu éphémère est une porte, publique |
+| Jeux demandés | Aucune **si la consigne est suivie** — le nom tapé est une porte, lisible des bénévoles et du bureau, jamais public, jamais au journal, jusqu'à la purge par le bureau |
 | Carnet de maintenance | Aucune **si la consigne est suivie** — le détail libre est une porte, lisible des bénévoles et du bureau, conservé sans limite |
 | Appareils bénévoles ([Accès et jeton](Acces-et-Token)) | Aucune — six caractères tirés au hasard ; le libellé est une porte ; purgés au bout d'un an |
 | [Écran de salle](Module-Ecran-Salle) | Aucune **si la consigne est suivie** — les annonces sont une porte, publique, plusieurs à la fois, 12 heures au plus chacune, jamais archivées |
