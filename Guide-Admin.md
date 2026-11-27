@@ -1562,7 +1562,9 @@ pendant qu'il est affiché — la page le dit, avec l'heure de reprise. Voir
 
 Depuis « Fonctionnalités », régler pour chaque module (Tournois,
 Programme, Statistiques, Planning, Écran de salle, À propos, Carnet de
-maintenance, Tombola) l'un des quatre états de visibilité. La **Tombola**
+maintenance, Tombola, Nos rendez-vous) l'un des quatre états de visibilité.
+**Nos rendez-vous** part lui aussi **Désactivé** (voir
+[Module Rendez-vous](Module-Rendez-vous)). La **Tombola**
 part **Désactivée** : la régler sur **Visible par tous** pour afficher les
 numéros gagnants sur l'accueil (voir [Module Tombola](Module-Tombola), qui dit
 ce que montre chaque état). Les **Statistiques** partent en **Bénévoles
@@ -1696,6 +1698,19 @@ message de clôture le dit, avec le lien **Libérer les QR éphémères** (voir
 > (page des statistiques, section **Bilan et exports** : voir
 > [Module Statistiques](Module-Statistiques#bilan-et-exports)). Après la
 > clôture, il est complet : plus aucun prêt ouvert, et la tombola terminée.
+
+## Nos rendez-vous (hors événement)
+
+Le groupe **Hors événement** du tableau de bord mène à **Nos rendez-vous** :
+les lieux, les rendez-vous réguliers (« chaque mardi », « le 1er jeudi du
+mois »), et les rendez-vous des trois prochains mois, créés tout seuls, à
+**Gérer** un par un — déplacer, **Annuler le rendez-vous**, **Rétablir le
+rendez-vous**, ou **Ajouter un rendez-vous** ponctuel. Seule
+l'administration y écrit. Si la connexion a expiré, le mot de passe vous
+ramène sur la page que vous aviez ouverte.
+
+Tout est décrit pas à pas, avec la section « Si ça ne marche pas », dans
+[Module Rendez-vous](Module-Rendez-vous).
 
 ## Modules Tournois et Planning
 

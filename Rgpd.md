@@ -59,7 +59,10 @@ D'autres champs acceptent du texte libre, mais pour une autre raison :
   de l'association, nom de l'événement, fiches des jeux (auteur, éditeur,
   descriptif — et la copie des données BoardGameGeek, qui ne garde que le
   nom du jeu, ses nombres et ses auteurs, imprimés sur la boîte), programme (intitulé, description, lieu ; le public visé se choisit dans une liste),
-  tournois (titre, emplacement), message du rappel avant un tournoi. Ils
+  tournois (titre, emplacement), message du rappel avant un tournoi, et les
+  rendez-vous hors événement (nom et adresse d'un lieu, nom d'un rendez-vous
+  régulier, intitulé, motif d'une annulation — la consigne sous ce champ
+  rappelle de ne jamais y nommer quelqu'un). Ils
   sont faits pour être lus du public ; y écrire un nom — celui d'un
   animateur, une adresse de contact personnelle — est une **publication**
   que le bureau décide en connaissance de cause. L'adresse de contact n'entre

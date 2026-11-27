@@ -139,13 +139,16 @@ Voir aussi : [Journal d'activité](Journal-Activite).
 
 ### Lieu
 
-L'endroit **où se tient un tournoi** (la table, le stand). Le champ à l'écran
-s'appelle **Lieu / table**.
+L'endroit **où se tient un tournoi** (la table, le stand) — le champ à
+l'écran s'appelle **Lieu / table** —, ou **où se tient un rendez-vous** hors
+événement (un bar, une médiathèque, une école). Le sens est le même ; les deux
+ne se croisent sur aucun écran.
 
-*Ne pas confondre avec* l'**emplacement** d'une boîte ni la **pochette** : le
-mot « lieu » ne sert qu'aux tournois.
+*Ne pas confondre avec* l'**emplacement** d'une boîte ni la **pochette**. Un
+lieu de rendez-vous peut être **relié** à un emplacement : celui où sont
+rangés ses jeux sur place.
 
-Voir aussi : [Module Tournois](Module-Tournois).
+Voir aussi : [Module Tournois](Module-Tournois), [Module Rendez-vous](Module-Rendez-vous).
 
 ### Migration
 
@@ -189,6 +192,19 @@ d'association partenaire — bref, tout ce qui se passe pendant l'événement
 états brouillon/publié, mais peut en plus être **annulé** puis réinstauré.
 
 Voir aussi : [Module Programme](Module-Programme).
+
+### Rendez-vous, rendez-vous régulier
+
+Un **rendez-vous** est une date précise où l'association se retrouve hors de
+l'événement annuel ; son type est **Soirée**, **Intervention** ou
+**Événement extérieur**. Un **rendez-vous régulier** est ce qui revient
+(« chaque mardi », « le 1er jeudi du mois ») : il crée ses rendez-vous trois
+mois à l'avance, que le bureau retouche un à un.
+
+*Ne pas dire* « événement » pour un rendez-vous : le mot désigne l'événement
+annuel.
+
+Voir aussi : [Module Rendez-vous](Module-Rendez-vous).
 
 ### Signalement
 

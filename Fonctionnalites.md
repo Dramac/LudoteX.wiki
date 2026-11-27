@@ -3,8 +3,8 @@
 En plus du système d'accès décrit dans [Accès et jeton](Acces-et-Token),
 l'application permet de régler, module par module, **qui peut voir et
 utiliser** chaque grande fonctionnalité : Tournois, Programme, Statistiques,
-Planning bénévole, Écran de salle, À propos, Carnet de maintenance et
-Tombola.
+Planning bénévole, Écran de salle, À propos, Carnet de maintenance, Tombola
+et Nos rendez-vous.
 
 C'est utile par exemple pour masquer le module Tournois en dehors des
 périodes d'événement, ou pour cacher le lien vers l'écran de salle du menu
@@ -30,6 +30,12 @@ monde. C'est le réglage par défaut.
 > voir changer : tant que le bureau ne l'a pas activée, son réglage est
 > **Désactivé**. Pour l'utiliser, choisir **Visible par tous** — voir
 > [Module Tombola](Module-Tombola) et le tableau plus bas.
+
+> **Nos rendez-vous part désactivé**, comme la tombola : une association
+> sans rendez-vous hors événement ne voit rien changer. Le bureau prépare ses
+> lieux et ses rendez-vous, puis choisit **Visible par tous** — voir
+> [Module Rendez-vous](Module-Rendez-vous). Ce réglage ne concerne que la
+> page publique : les écrans du bureau restent ouverts à l'administration.
 
 > **Les statistiques partent réservées aux bénévoles.** Elles servent
 > d'abord au bilan du bureau : leur réglage de départ est **Bénévoles
@@ -70,7 +76,8 @@ la nouvelle édition.
 1. Se connecter à `/admin` avec le mot de passe administrateur.
 2. Ouvrir « Fonctionnalités ».
 3. Pour chaque module (Tournois, Programme, Statistiques, Planning bénévoles,
-   Écran de salle, À propos, Carnet de maintenance, Tombola), cocher l'un des quatre
+   Écran de salle, À propos, Carnet de maintenance, Tombola, Nos rendez-vous),
+   cocher l'un des quatre
    états.
 4. Enregistrer.
 
@@ -89,6 +96,7 @@ Le changement est immédiat pour tous les visiteurs.
 | À propos | Oui |
 | Carnet de maintenance (`/maintenance`) | Oui, sauf « Visible par tous » |
 | [Tombola](Module-Tombola) | Oui — désactivée au départ |
+| [Nos rendez-vous](Module-Rendez-vous) | Oui — désactivé au départ |
 
 ### Ce que chaque état montre de la tombola
 

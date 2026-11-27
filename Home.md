@@ -65,6 +65,7 @@ Cherchez ce que vous voulez faire, pas le nom du module qui le fait :
 | retrouver un jeu sorti et son numéro de pochette | [Jeux sortis](Jeux-Sortis) |
 | savoir où ranger les boîtes | [Module Rangement](Module-Rangement) |
 | saisir les numéros gagnants de la tombola et remettre les lots | [Module Tombola](Module-Tombola) |
+| annoncer nos soirées et rendez-vous réguliers hors événement | [Module Rendez-vous](Module-Rendez-vous) |
 | projeter un tableau de bord dans la salle | [Module Écran de salle](Module-Ecran-Salle) |
 | consulter et exporter les statistiques | [Module Statistiques](Module-Statistiques) |
 | m'entraîner sans toucher aux vraies données | [Mode formation](Mode-Formation) |
@@ -103,6 +104,9 @@ Cherchez ce que vous voulez faire, pas le nom du module qui le fait :
 - [Module Tombola](Module-Tombola) — numéros gagnants en attente, sur
   l'écran de salle, la page de la tombola et l'accueil ; remise des lots,
   tirage de secours, statistiques.
+- [Module Rendez-vous](Module-Rendez-vous) — les soirées et rendez-vous
+  réguliers hors événement : lieux, dates créées à l'avance, déplacer,
+  annuler, page publique et agenda.
 
 ### Accès et réglages
 - [Accès et jeton](Acces-et-Token) — la page à lire pour comprendre qui
