@@ -3,9 +3,9 @@
 En dehors de l'événement, beaucoup d'associations se retrouvent
 régulièrement pour jouer : une soirée chaque mardi dans un bar, un rendez-vous
 le premier jeudi du mois à la médiathèque, une intervention dans une école.
-Ce module permet au bureau de **préparer et d'annoncer** ces rendez-vous, et
-au public de les retrouver sur la page **Nos rendez-vous**, ou dans son
-propre agenda.
+Ce module permet au bureau de **préparer et d'annoncer** ces rendez-vous, de
+**compter qui vient** et d'en tirer un **bilan**, et au public de les
+retrouver sur la page **Nos rendez-vous**, ou dans son propre agenda.
 
 **Aucun jeu n'y est prêté** : les jeux rangés sur place sont joués sur place.
 **Aucune donnée personnelle** n'y est gardée.
@@ -128,7 +128,87 @@ soirée en plus :
 4. Appuyer sur **Ajouter le rendez-vous**.
 
 Les rendez-vous d'avant aujourd'hui restent consultables : **Rendez-vous
-passés**.
+passés**. Chacun y dit combien de présents il a eus, ou **Pas encore
+compté**.
+
+## Compter qui vient (bureau)
+
+On compte **des personnes, jamais des noms** : deux chiffres par
+rendez-vous, **Présents** et **Dont première venue** (les personnes qui
+viennent pour la première fois — une idée de la fidélité, sans rien savoir
+de personne). Une première venue compte aussi comme présent.
+
+Un rendez-vous jamais compté reste **Pas encore compté** : ce n'est pas
+« 0 présent », et le bilan ne le prend jamais pour 0.
+
+### Pendant le rendez-vous : le compteur
+
+1. Ouvrir **Nos rendez-vous** sur le téléphone. Le rendez-vous en cours est
+   tout en haut, sous **En ce moment**, avec son compteur.
+2. À chaque arrivée, appuyer sur **+ 1 présent** ; pour quelqu'un qui vient
+   pour la première fois, sur **+ 1 première venue** (il compte aussi comme
+   présent).
+3. Un appui de trop ? **− 1 présent** ou **− 1 première venue** défait le
+   « + » de sa ligne.
+
+Après chaque appui, la page revient au même endroit, et une phrase sous les
+boutons redit le chiffre (« Un présent de plus. 7 présents, dont 2 premières
+venues. »). Les boutons ne bougent pas : on peut compter les arrivées à la
+suite, sans regarder. À plusieurs, sur plusieurs téléphones, chacun compte :
+rien ne s'écrase.
+
+Un rendez-vous paraît **En ce moment** d'**une heure avant** son début à
+**trois heures après** sa fin. En dehors, son compteur reste sur sa fiche
+(**Gérer**, bloc **Fréquentation**), à partir du jour du rendez-vous.
+
+### Après le rendez-vous : saisir le total
+
+Pour un groupe arrivé d'un coup, une soirée comptée sur papier, le
+lendemain ou pour corriger :
+
+1. Ouvrir le rendez-vous (**Gérer**, ou **Saisir le total** sous le
+   compteur).
+2. Dans **Saisir le total**, remplir **Présents** et **Dont première
+   venue** (vide : aucune première venue).
+3. Appuyer sur **Enregistrer**.
+
+Le total **remplace** ce que le compteur avait atteint. Pour revenir à
+« pas encore compté » (un comptage fait sur le mauvais rendez-vous), **vider
+les deux champs** puis **Enregistrer**.
+
+```mermaid
+flowchart LR
+    N["Pas encore compté"] -->|"+ 1 présent<br/>ou total saisi"| C["Compté<br/>7 présents, dont 2 premières venues"]
+    C -->|"+ / − ou nouveau total"| C
+    C -->|"les deux champs vidés"| N
+```
+
+## Le bilan de fréquentation (bureau)
+
+Sur **Nos rendez-vous**, lien **Bilan de fréquentation** (aussi dans le
+tableau de bord, groupe **Hors événement** : **Bilan des rendez-vous**). Il
+est séparé des **Statistiques**, qui restent celles de l'événement.
+
+1. Choisir la **Période** : un raccourci (**12 derniers mois**, **Année**
+   en cours ou précédente, **Saison** de septembre à août), ou deux dates
+   **Du** et **Au** puis **Afficher**.
+2. Lire la **Synthèse** : les présents, les rendez-vous comptés, la moyenne
+   par rendez-vous compté, les premières venues et leur part.
+3. Plus bas : **Présents par mois** (la tendance, en graphique puis en
+   tableau), **Par lieu**, **Par rendez-vous régulier** et **Par type**.
+
+Ce qu'il faut savoir pour un dossier :
+
+- seuls les rendez-vous **comptés** entrent dans les totaux et les
+  moyennes. Ceux qui ne le sont pas encore sont listés en tête, avec
+  **Compter** : complétez-les avant d'exporter ;
+- les rendez-vous **annulés** sont à part, hors bilan ;
+- un rendez-vous **déplacé** compte pour le lieu où il s'est réellement
+  tenu, et pour son rendez-vous régulier.
+
+**Télécharger le bilan (PDF)** donne une page à joindre à un dossier ;
+**Tout en Excel** donne tous les tableaux et la liste des rendez-vous de la
+période.
 
 ## Ce que voit le public
 
@@ -141,6 +221,9 @@ heures, le lieu et son adresse. Un rendez-vous non annoncé n'y paraît pas.
   déplacé change de date ; un rendez-vous annulé y est retiré ou marqué
   annulé, selon l'agenda.
 - **Ajouter à mon agenda**, sous chaque rendez-vous : ajoute celui-là seul.
+
+Le public ne voit **aucun chiffre de fréquentation**, ni sur la page ni dans
+l'agenda.
 
 ## Si ça ne marche pas
 
@@ -159,7 +242,27 @@ heures, le lieu et son adresse. Un rendez-vous non annoncé n'y paraît pas.
   l'administration dure 8 heures et se perd quand le serveur redémarre.
   Après le mot de passe, vous revenez sur la page que vous aviez ouverte.
 - **Un rendez-vous supprimé par erreur** : il n'y a pas de corbeille. Le
-  recréer avec **Ajouter un rendez-vous**.
+  recréer avec **Ajouter un rendez-vous**. S'il était compté, son total part
+  avec lui (la confirmation le dit) : le ressaisir dans **Saisir le total**.
+- **Le rendez-vous de ce soir n'apparaît pas sous « En ce moment »** : il
+  n'y paraît qu'à partir d'une heure avant son début, et pas s'il est
+  annulé. Vérifiez sa date et ses heures (**Gérer**) ; vous pouvez aussi
+  compter depuis sa fiche, bloc **Fréquentation**.
+- **« Le compteur s'ouvre le jour du rendez-vous »** : le rendez-vous est à
+  venir. Si sa date est fausse, corrigez-la dans **Déplacer ou modifier**.
+- **Un chiffre est faux** : **− 1 présent** ou **− 1 première venue**
+  défait un appui ; pour tout reprendre, **Saisir le total** (le total
+  remplace le compteur). « Rien à retirer » veut dire que le chiffre est déjà
+  à 0.
+- **« Les premières venues font partie des présents »** : il y a plus de
+  premières venues que de présents. Corrigez l'un des deux nombres ; ce que
+  vous aviez tapé est resté dans le formulaire.
+- **Un rendez-vous annulé a eu lieu finalement** : sur sa fiche, bloc
+  **Fréquentation**, appuyer sur **Rétablir le rendez-vous**, puis compter.
+  Tant qu'il est annulé, il n'entre pas dans le bilan.
+- **Le bilan annonce des rendez-vous « pas encore comptés »** : ouvrez-les
+  avec **Compter** et saisissez leur total. Un rendez-vous où personne n'est
+  venu se saisit **0**, pas en laissant vide.
 
 ## Voir aussi
 

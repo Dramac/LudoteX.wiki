@@ -67,6 +67,11 @@ D'autres champs acceptent du texte libre, mais pour une autre raison :
   animateur, une adresse de contact personnelle — est une **publication**
   que le bureau décide en connaissance de cause. L'adresse de contact n'entre
   pas dans le journal d'activité.
+- **La fréquentation des rendez-vous** hors événement n'a aucun champ de
+  texte : deux nombres par rendez-vous, les présents et les premières
+  venues. Aucune liste de présents, aucune carte de fidélité : on sait
+  combien de personnes sont venues, jamais qui. Voir
+  [Module Rendez-vous](Module-Rendez-vous).
 - **La tombola** n'a aucun champ de texte : on y tape des numéros de
   billet, de 1 à 9999, et l'application ne garde que ces numéros et des
   heures (tirage, remise). Elle ne sait pas qui détient quel billet, ne note

@@ -1709,6 +1709,14 @@ rendez-vous**, ou **Ajouter un rendez-vous** ponctuel. Seule
 l'administration y écrit. Si la connexion a expiré, le mot de passe vous
 ramène sur la page que vous aviez ouverte.
 
+Pendant un rendez-vous, son compteur est en tête de **Nos rendez-vous**,
+sous **En ce moment** : **+ 1 présent**, **+ 1 première venue** et leurs
+« − 1 ». Après coup, **Saisir le total** sur la fiche du rendez-vous. Des
+totaux, jamais des noms. Le **Bilan de fréquentation** (aussi **Bilan des
+rendez-vous** dans le groupe **Hors événement**) les rassemble par période,
+par mois, par lieu, par rendez-vous régulier et par type, avec
+**Télécharger le bilan (PDF)** et **Tout en Excel**.
+
 Tout est décrit pas à pas, avec la section « Si ça ne marche pas », dans
 [Module Rendez-vous](Module-Rendez-vous).
 
