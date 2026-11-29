@@ -1736,6 +1736,14 @@ retour, **Contrôler le retour** scanne chaque boîte, puis **Terminer le
 retour** note les manquants, à marquer **Retrouvé** ou à **Signaler** au
 carnet de maintenance. Ces jeux ne sont jamais « sortis » au comptoir.
 
+Pour annoncer un rendez-vous, la section **Publier** de sa fiche prépare une
+image à vos couleurs et à votre logo, le texte de la publication et son texte
+alternatif : **Copier le texte**, **Partager l'image** (ou **Télécharger
+l'image** sur un ordinateur), puis coller le texte dans la publication. Le
+**Programme du mois** fait de même pour tout un mois, avec une section
+**Pour la lettre** (le programme, le lien de la page et celui de l'agenda).
+LudoteX ne publie rien et n'envoie aucun e-mail.
+
 Tout est décrit pas à pas, avec la section « Si ça ne marche pas », dans
 [Module Rendez-vous](Module-Rendez-vous).
 

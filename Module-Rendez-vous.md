@@ -5,8 +5,10 @@ régulièrement pour jouer : une soirée chaque mardi dans un bar, un rendez-vou
 le premier jeudi du mois à la médiathèque, une intervention dans une école.
 Ce module permet au bureau de **préparer et d'annoncer** ces rendez-vous, de
 **compter qui vient**, de **noter les jeux qui ont servi**, de **suivre une
-valise** de son départ à son retour et d'en tirer un **bilan**, et au public de les retrouver sur la page **Nos rendez-vous**, ou
-dans son propre agenda.
+valise** de son départ à son retour, d'en tirer un **bilan**, et de
+**préparer ses publications** (une image et un texte à partager), et au
+public de les retrouver sur la page **Nos rendez-vous**, ou dans son propre
+agenda.
 
 **Aucun jeu n'y est prêté** : les jeux rangés sur place sont joués sur place.
 **Aucune donnée personnelle** n'y est gardée.
@@ -330,6 +332,65 @@ issues :
 - **Toujours manquant** : rien à faire, il reste noté manquant, ici et au
   bilan.
 
+## Annoncer un rendez-vous (bureau)
+
+LudoteX **prépare** de quoi annoncer vos rendez-vous sur un réseau social et
+dans votre lettre d'information : une image à vos couleurs et à votre logo,
+et le texte qui va avec. **Il ne publie rien et n'envoie aucun e-mail** :
+c'est vous qui publiez, avec votre téléphone ou votre outil habituel.
+
+### Un rendez-vous
+
+Sur la fiche d'un rendez-vous, section **Publier** :
+
+1. **Copier le texte** : le texte de la publication (le rendez-vous, sa date
+   en toutes lettres, ses heures, son lieu et l'adresse de la page **Nos
+   rendez-vous**). Vous pouvez le retoucher dans la zone avant de copier ;
+   rien de ce que vous y tapez n'est enregistré.
+2. **Partager l'image** : choisir le format, **Carré (publication)** ou
+   **Vertical (story)**, puis toucher **Partager l'image**. Le téléphone
+   propose ses applications ; choisissez celle du réseau social. Sur un
+   ordinateur, le bouton s'appelle **Télécharger l'image** : l'image arrive
+   dans vos téléchargements.
+3. **Coller le texte** dans la publication.
+
+Le texte ne part pas avec l'image : les réseaux sociaux l'ignorent. C'est
+pourquoi on le copie d'abord.
+
+Sous l'image, le **Texte alternatif de l'image** décrit l'image aux
+personnes qui ne la voient pas : copiez-le dans le champ « Texte
+alternatif » de la publication si le réseau social en propose un.
+
+Selon le rendez-vous, la section change :
+
+- **pas annoncé publiquement** : pas d'image ni de texte. Le bouton
+  **Annoncer publiquement** l'annonce en un geste, puis le kit apparaît ;
+- **annulé** : pas d'image (elle se lirait comme une annonce), mais un
+  **Texte de l'annulation** à copier, pour prévenir celles et ceux qui
+  comptaient venir ;
+- **passé** : rien à annoncer.
+
+### Le programme du mois
+
+Sur **Nos rendez-vous**, lien **Programme du mois** (aussi en bas de la
+section **Publier** d'une fiche). Choisir le mois (le mois en cours ou le
+suivant) : la page reprend les mêmes trois gestes pour tous les rendez-vous
+annoncés publiquement du mois, à partir d'aujourd'hui. Les rendez-vous
+annulés ou non annoncés n'y sont pas, et la page dit combien.
+
+Quand le mois est chargé, le programme se découpe en **plusieurs images**
+(au-delà de quatre rendez-vous en carré, de sept en vertical), pour rester
+lisible sur un téléphone : publiez-les ensemble.
+
+### Pour la lettre
+
+En bas du **Programme du mois**, la section **Pour la lettre** donne, à
+copier : le programme du mois avec ses liens, le **Lien de la page « Nos
+rendez-vous »** et le **Lien d'abonnement à l'agenda** (ajouté à l'agenda
+d'un téléphone, il garde tous vos rendez-vous publics à jour). L'image du
+programme se télécharge au-dessus et s'insère dans la lettre comme une
+autre.
+
 ## Le bilan de fréquentation (bureau)
 
 Sur **Nos rendez-vous**, lien **Bilan de fréquentation** (aussi dans le
@@ -464,6 +525,26 @@ sur la page ni dans l'agenda.
   les rendez-vous dans **Corriger**.
 - **« Un manquant a déjà été signalé au carnet : le contrôle ne se rouvre
   plus. »** : notez **Retrouvé** les jeux revenus depuis.
+
+- **« Partager l'image » ne propose pas le réseau social** : son
+  application n'est pas installée sur le téléphone, ou elle n'accepte pas
+  les images partagées. Touchez **Télécharger l'image** (ou, si le bouton
+  dit **Partager l'image**, choisissez « Enregistrer l'image »), puis
+  publiez-la depuis l'application, en choisissant l'image dans vos photos.
+- **Le texte n'apparaît pas dans la publication** : c'est normal, le réseau
+  social ne reprend pas le texte d'un partage. Touchez d'abord **Copier le
+  texte**, puis collez-le dans la publication (appui long, « Coller »).
+- **« Copier le texte » ne copie pas** : le navigateur a refusé ; la phrase
+  le dit et le texte est déjà sélectionné. Appuyez longuement dessus, puis
+  choisissez « Copier ».
+- **Un nom long est coupé sur l'image** (points de suspension) : l'image
+  garde une taille de texte lisible et coupe ce qui dépasse. Raccourcissez
+  l'intitulé ou le nom du lieu, ou essayez le format **Vertical (story)**,
+  plus haut. Le texte à copier, lui, est toujours complet.
+- **Un émoji de l'intitulé n'est pas sur l'image** : l'image ne sait pas
+  les dessiner et les retire ; le texte à copier les garde.
+- **L'image ne porte pas de logo** : aucun logo n'est déposé. Déposez-le
+  dans **Identité** (voir le [Guide administrateur](Guide-Admin)).
 
 ## Voir aussi
 
