@@ -42,20 +42,46 @@ chaque ligne : **Modifier**, changer d'état, **Dupliquer**, **Supprimer**, et
 **Page publique** pour vérifier ce que voit le public (un brouillon y affiche
 volontairement une page « introuvable »).
 
-Pour créer un élément, seul l'**intitulé** est obligatoire. Le **type**, la
-**description**, le **lieu**, le **public visé** et la **jauge** (indicative,
-sans réservation ni liste d'inscrits) sont facultatifs.
+Pour créer un élément, toucher **+ Nouvel élément** : la fiche s'ouvre,
+titrée **Nouvel élément du programme**. C'est la même fiche que celle d'un
+tournoi (voir [Module Tournois](Module-Tournois)), case **C'est un tournoi**
+décochée. Seul un **Titre** est obligatoire (ou le **Jeu**, pour une
+initiation à un jeu précis : sans titre, le nom du jeu sert de titre). Le
+reste est facultatif :
 
-Le **public visé** se coche : cochez **tous** les publics qui conviennent
+- **Quoi** : **Type**, **Format**, **Description** ;
+- **Quand, où** : **Jour et heure de début**, **Fin** (une heure ; plus tôt
+  que le début, c'est le lendemain), **Lieu** (la liste des lieux de la salle
+  est proposée, un autre texte est accepté) ;
+- **Pour qui, combien** : **Joueurs max** (indicatif, sans réservation ni
+  liste d'inscrits), **Boîtes** (exemplaires du jeu à prévoir), **Âge**,
+  **Publics**.
+
+Toucher **Créer l'élément** : la fiche se rouvre avec un message vert qui
+donne le début et la fin réels, et les liens **Retour au programme** et
+**Dupliquer**. Sur la liste de gestion, **Modifier** rouvre la même fiche.
+
+Les **Publics** se cochent : cochez **tous** les publics qui conviennent
 (par exemple « Enfants 8 ans et plus », « Ados » et « Familles » pour un
 atelier ouvert à tous à partir de 8 ans). Le visiteur qui filtre la page
 Programme sur un public voit tous les éléments où ce public est coché : un
-élément tout public doit donc avoir toutes ses cases cochées. Renseigner un
-**début** et une **fin** : la durée en est déduite automatiquement — pas
+élément tout public doit donc avoir toutes ses cases cochées. Renseigner le
+**début** et la **fin** : la durée en est déduite automatiquement — pas
 besoin de la calculer soi-même.
 
 L'élément est toujours créé en **brouillon** : il faut le **publier**
 explicitement pour qu'il apparaisse au public.
+
+### En faire un tournoi
+
+Une animation devient un tournoi (inscriptions, scores) en cochant **C'est
+un tournoi** sur sa fiche, puis **Enregistrer**. Un élément **publié** qui
+devient tournoi **quitte le programme public** jusqu'à l'ouverture de ses
+inscriptions : la fiche le dit sous la case avant d'enregistrer, puis
+propose le bouton **Ouvrir les inscriptions** dans son message vert.
+
+Dans l'autre sens, décocher la case refait du tournoi un élément du
+programme, à condition qu'il n'ait aucun inscrit.
 
 ## Lier des jeux à un élément
 
@@ -106,9 +132,13 @@ toucher au reste du programme.
 
 ## Dupliquer un élément
 
-Une animation se rejoue souvent à un autre horaire. Le bouton **Dupliquer**
-crée une copie en brouillon, **sans date**, et ouvre directement son
-édition — il ne reste qu'à fixer le nouvel horaire.
+Une animation se rejoue souvent à un autre horaire. Sur la liste de
+gestion, **Dupliquer** ouvre une page qui ne demande que le **Nouveau
+début**, déjà rempli avec l'heure qui suit la séance (début + durée).
+Toucher **Dupliquer** : la copie est créée en **brouillon** (la fin suit,
+même durée ; publics et jeux liés sont repris), et la page se rouvre avec le
+début suivant déjà rempli et un lien **Ouvrir la copie**. Trois séances à la
+suite : trois fois **Dupliquer**.
 
 ## Les types, les publics et les lieux (administration)
 
@@ -183,11 +213,22 @@ N'ajoutez que ceux qui désignent bien une zone de la salle.
 
 ## Si ça ne marche pas
 
+- **La fiche ne s'enregistre pas** : un message orange dit « Rien n'est
+  enregistré », et un autre, sous le champ en cause (le curseur y est déjà),
+  dit quoi faire ; ce que vous aviez tapé est resté. La liste des messages
+  est dans [Module Tournois](Module-Tournois), « Si ça ne marche pas ».
+- **Un élément a disparu du programme après avoir coché « C'est un
+  tournoi »** : c'est voulu ; il réapparaît une fois ses inscriptions
+  ouvertes (**Ouvrir les inscriptions**, dans le message vert de la fiche ou
+  sur l'écran de gestion du tournoi).
+- **« C'est un tournoi » ne se décoche pas** : le tournoi a des inscrits ;
+  les retirer d'abord depuis **Gérer le tournoi**.
+
 - **Un élément publié n'apparaît pas sur `/programme`** : vérifier qu'une
   **date de l'événement** est bien réglée (`/admin` → « Gestion de
   l'événement ») et que l'élément a bien un **début** renseigné — un
   élément sans date n'apparaît sur aucune des surfaces publiques.
-- **Le type choisi n'apparaît plus dans le formulaire** : il a probablement
+- **Le type choisi n'apparaît plus dans la fiche** : il a probablement
   été archivé depuis l'administration ; les éléments qui l'utilisent déjà
   le conservent, il suffit de le **réactiver** si besoin d'en recréer
   d'autres. Même chose pour un public qui n'apparaît plus dans les cases.

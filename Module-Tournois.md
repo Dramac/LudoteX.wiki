@@ -53,7 +53,85 @@ un.
 
 Un tournoi peut être **dupliqué** pour reprogrammer le même jeu à un autre
 horaire (nouvelle session repartant en brouillon, sans les inscrits ni les
-résultats précédents).
+résultats précédents) : voir plus bas.
+
+## Créer, modifier, dupliquer un tournoi
+
+Tournois et éléments du programme se saisissent sur **une seule fiche**,
+courte. Ce qui fait un tournoi, c'est la case **C'est un tournoi**.
+
+```mermaid
+flowchart TD
+    N["+ Nouveau tournoi<br/>(liste des tournois)"] --> F["La fiche<br/>case « C'est un tournoi » cochée"]
+    F -->|"Créer le tournoi"| B["Tournoi en brouillon<br/>la fiche dit début et fin réels"]
+    B -->|"Gérer le tournoi"| G["Écran de gestion"]
+    G -->|"Modifier les infos"| F2["La même fiche, pré-remplie"]
+    G -->|"Dupliquer à un autre horaire"| D["Nouveau début<br/>(déjà proposé)"]
+    D -->|"Dupliquer"| D
+    G -->|"Ouvrir les inscriptions"| I["Visible du public"]
+```
+
+### Créer
+
+1. Ouvrir **Tournois**, puis toucher **+ Nouveau tournoi**. La fiche
+   s'ouvre, titrée **Nouveau tournoi**, case **C'est un tournoi** cochée.
+2. Remplir au moins le **Jeu**. Le **Titre** est facultatif : sans lui, le
+   nom du jeu sert de titre partout (utile pour « Coupe des familles »,
+   « Grand défi du dimanche » ou un tournoi qui mêle plusieurs jeux). Inutile
+   d'écrire « Tournoi » ni le mode de scoring dans le titre.
+3. Le reste est facultatif, groupé dans l'ordre d'un téléphone :
+   - **Quoi** : **Type**, **Format** (**1 contre 1**, **Équipes**,
+     **Chacun pour soi**, **Initiation**), **Description** ;
+   - **Quand, où** : **Jour et heure de début**, **Fin** (une heure ; plus
+     tôt que le début, c'est le lendemain : 22:00 → 01:30), **Lieu** (la
+     liste des lieux de la salle est proposée, un autre texte est accepté) ;
+   - **Pour qui, combien** : **Joueurs max** (vide = illimité ; c'est aussi
+     la limite des inscriptions), **Boîtes** (exemplaires du jeu à prévoir),
+     **Âge**, **Publics** ;
+   - **Tournoi** : sous **Options du tournoi**, **Inscription en ligne** et
+     **Membres par équipe**.
+4. Toucher **Créer le tournoi**. La fiche se rouvre avec un message vert qui
+   donne le début et la fin réels (« Du samedi 28 novembre à 22:00 au
+   dimanche 29 novembre à 01:30 »), un lien **Gérer le tournoi** et un lien
+   **Dupliquer**.
+
+Le tournoi est créé en **brouillon** : il n'apparaît au public qu'une fois
+ses inscriptions ouvertes (**Ouvrir les inscriptions**, sur l'écran de
+gestion).
+
+La **Fin** ne sert pas qu'à l'affichage : la durée qu'elle donne décide du
+moment où l'écran de salle demande aux visiteurs de rapporter les boîtes du
+jeu (deux fois la durée avant le début — voir
+[Module Écran de salle](Module-Ecran-Salle)). Un tournoi sans fin renseignée
+déclenche ce rappel au dernier moment seulement.
+
+### Modifier
+
+Sur l'écran de gestion du tournoi, toucher **Modifier les infos** : la même
+fiche s'ouvre, pré-remplie, titrée **Modifier le tournoi**. Changer ce qu'il
+faut, puis **Enregistrer**. Sous **Fin**, la fiche rappelle la fin
+enregistrée, avec son jour.
+
+Décocher **C'est un tournoi** en fait un élément du programme — seulement
+s'il n'a **aucun inscrit** (voir « Si ça ne marche pas »). Un élément du
+programme devient tournoi en cochant la case sur sa propre fiche (voir
+[Module Programme](Module-Programme)).
+
+### Dupliquer : plusieurs séances à la suite
+
+Pour un jeu proposé quatre fois dans la journée :
+
+1. Sur l'écran de gestion, toucher **Dupliquer à un autre horaire**.
+2. La page ne demande que le **Nouveau début**, déjà rempli avec l'heure qui
+   suit la séance (début + durée). Le corriger si besoin, puis toucher
+   **Dupliquer**.
+3. La copie est créée en **brouillon**, sans inscrit ; la page se rouvre
+   aussitôt avec le début suivant déjà rempli et un lien **Ouvrir la copie**.
+   Toucher encore **Dupliquer** pour la séance d'après.
+
+Tout est repris (jeu, titre, durée, lieu, boîtes, joueurs max, options),
+sauf les inscrits, les résultats et le mode de scoring, qui se choisit au
+lancement de chaque séance.
 
 ## Qui peut inscrire : les visiteurs, ou les bénévoles
 
@@ -91,8 +169,8 @@ retirer une inscription à la main depuis l'écran de gestion, ce qui permet
 
 ## Tournois par équipes
 
-À la création, une case **Tournoi par équipes** permet d'indiquer un
-**nombre de membres par équipe**. Le formulaire d'inscription demande alors
+Sur la fiche du tournoi, choisir le **Format** **Équipes**, puis indiquer,
+sous **Options du tournoi**, les **Membres par équipe**. Le formulaire d'inscription demande alors
 un **nom d'équipe** et la liste de ses membres — il faut les renseigner tous
 pour que l'inscription soit acceptée.
 
@@ -169,22 +247,8 @@ exemple « 2-1 ») apparaît sur la page de suivi public.
 
 ## Écrans bénévole
 
-- **Créer / éditer un tournoi** : **Nom du jeu** (seul champ obligatoire),
-  **Titre spécifique du tournoi** (facultatif), date et heure, durée
-  approximative, nombre de places, lieu, indication d'âge libre (ex. « 10+ »,
-  « tout public »), et si l'inscription en ligne est ouverte.
-
-  La **durée approximative** ne sert pas qu'à l'affichage : c'est elle qui
-  détermine à quel moment l'écran de salle demande aux visiteurs de rapporter
-  les boîtes du jeu (deux fois la durée avant le début — voir
-  [Module Écran de salle](Module-Ecran-Salle)). Un tournoi sans durée
-  renseignée déclenche ce rappel au dernier moment seulement.
-
-  Le titre affiché partout est le **nom du jeu**, sauf si un titre spécifique
-  est saisi — utile pour « Coupe des familles », « Grand défi du dimanche » ou
-  un tournoi qui mêle plusieurs jeux. Inutile d'écrire « Tournoi » ni le mode
-  de scoring dans ce titre : les écrans indiquent déjà qu'il s'agit d'un
-  tournoi, dans quel état il se trouve et comment il est compté.
+- **Créer, modifier, dupliquer un tournoi** : la fiche courte, décrite
+  plus haut (**Modifier les infos**, **Dupliquer à un autre horaire**).
 
 ![Liste des inscrits d'un tournoi, sur son écran de gestion](images/module-tournois-gerer-inscriptions.png)
 
@@ -216,9 +280,10 @@ exemple « 2-1 ») apparaît sur la page de suivi public.
 
 ## Tournoi ou élément de programme ?
 
-Les deux se saisissent dans l'application et apparaissent côte à côte sur la
-page d'accueil et sur l'écran de salle. Le choix se fait sur une seule
-question : **y a-t-il des inscriptions et un classement ?**
+Les deux se saisissent sur la même fiche et apparaissent côte à côte sur la
+page d'accueil et sur l'écran de salle. Le choix tient à une case, **C'est
+un tournoi**, et à une seule question : **y a-t-il des inscriptions et un
+classement ?**
 
 - **Oui** → c'est un **tournoi** : inscription publique, participants,
   modes de scoring, résultats.
@@ -240,6 +305,35 @@ du tournoi. **Jamais un pseudo ni un nom d'équipe** : cette information ne
 vit que dans le module tournois lui-même.
 
 ## Si ça ne marche pas
+
+- **La fiche ne s'enregistre pas** : un message orange en haut dit « Rien
+  n'est enregistré », et un autre, sous le champ en cause (le curseur y est
+  déjà), dit quoi faire. Ce que vous aviez tapé est resté. Les messages
+  possibles :
+  - « Indiquez au moins le nom du jeu. Pour une animation sans jeu, un titre
+    est obligatoire. » : remplir **Jeu** ou **Titre** ;
+  - « La fin est à la même heure que le début » : corriger la **Fin**, ou la
+    vider ;
+  - « Début illisible » ou « Fin illisible » : choisir le jour et l'heure dans
+    le calendrier du téléphone ;
+  - « Indiquez d'abord le jour et l'heure de début, puis la fin » ;
+  - « Joueurs max », « Boîtes » ou « Membres par équipe » : « un nombre
+    entier, 1 ou plus » ; vider la case si vous ne savez pas ;
+  - « Des membres par équipe sont indiqués, mais le format n'est pas
+    Équipes » : choisir le **Format** **Équipes**, ou vider **Membres par
+    équipe**.
+- **La fin affichée tombe le lendemain** : une **Fin** plus tôt que le début
+  se comprend le lendemain (22:00 → 01:30). Si c'était une erreur de saisie,
+  corriger la **Fin** et **Enregistrer**.
+- **« C'est un tournoi » ne se décoche pas** : le message « Ce tournoi a
+  1 inscrit : il reste un tournoi, la case est recochée » apparaît. Un
+  tournoi qui a des inscrits (ou des rencontres) reste un tournoi. Toucher
+  **Gérer le tournoi**, retirer les inscrits, puis revenir décocher la case.
+  Pour garder seulement vos autres changements, toucher **Enregistrer**.
+- **Un élément du programme devenu tournoi a disparu du programme public** :
+  c'est voulu, la fiche l'annonce avant d'enregistrer. Un tournoi n'apparaît
+  au public qu'une fois ses inscriptions ouvertes : toucher **Ouvrir les
+  inscriptions** dans le message vert de la fiche, ou sur l'écran de gestion.
 
 - **Presser Lancer ne lance pas le tournoi** : la page de gestion se recharge
   avec un **message orange** en haut qui dit pourquoi, par exemple « Une ronde

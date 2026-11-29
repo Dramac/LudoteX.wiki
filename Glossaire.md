@@ -139,8 +139,8 @@ Voir aussi : [Journal d'activité](Journal-Activite).
 
 ### Lieu
 
-L'endroit **où se tient un tournoi** (la table, le stand) — le champ à
-l'écran s'appelle **Lieu / table** —, ou **où se tient un rendez-vous** hors
+L'endroit **où se tient un tournoi ou un élément du programme** (la table, le
+stand) — le champ **Lieu** de la fiche —, ou **où se tient un rendez-vous** hors
 événement (un bar, une médiathèque, une école). Le sens est le même ; les deux
 ne se croisent sur aucun écran.
 
