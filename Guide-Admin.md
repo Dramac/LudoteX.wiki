@@ -1717,6 +1717,13 @@ rendez-vous** dans le groupe **Hors événement**) les rassemble par période,
 par mois, par lieu, par rendez-vous régulier et par type, avec
 **Télécharger le bilan (PDF)** et **Tout en Excel**.
 
+Les jeux d'un rendez-vous sont ceux de ses emplacements (**Jeux
+disponibles** sur sa fiche : celui du lieu, plus une valise qu'on ajoute).
+Pendant le rendez-vous, scanner une boîte propose **Joué ce soir** ; après,
+la liste **Jeux joués** se coche sur la fiche. La section **Jeux** du bilan
+dit les plus joués et ceux qui ne le sont jamais ; la fiche d'un jeu montre
+**Prêts et rendez-vous** côte à côte.
+
 Tout est décrit pas à pas, avec la section « Si ça ne marche pas », dans
 [Module Rendez-vous](Module-Rendez-vous).
 

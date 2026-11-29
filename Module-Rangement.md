@@ -73,6 +73,17 @@ déroulant des emplacements actifs en contexte Local. Une fois validé :
 Pour sortir du mode et reprendre le scan normal (prêts/retours) : le bouton
 **Quitter** du bandeau, accessible depuis n'importe quelle page.
 
+### Pendant un rendez-vous hors événement
+
+Pendant un rendez-vous en cours (voir [Module Rendez-vous](Module-Rendez-vous)),
+le mode rangement range au **local**, même si le contexte actif est
+Événement : le menu propose les emplacements du local, ceux du rendez-vous
+en tête (« Ce rendez-vous »), par exemple « Armoire du bar ».
+
+Si le mode avait été activé avant le rendez-vous (avec un texte libre), ou
+pendant le rendez-vous puis gardé après, le bandeau dit **Mode rangement en
+pause** et rien n'est rangé : **choisir un emplacement**, ou **Quitter**.
+
 ## Au retour d'un prêt
 
 Quand un jeu est rendu, un second bloc **« 🗄️ Où ranger le jeu »** apparaît
@@ -142,6 +153,10 @@ catalogue et peuvent être remplies dans le fichier avant réimport :
 
 - **Le bandeau du mode rangement reste affiché alors que je veux prêter** :
   appuyer sur **Quitter** dans le bandeau, depuis n'importe quelle page.
+- **« Mode rangement en pause »** : un rendez-vous a commencé ou s'est
+  terminé depuis que vous avez choisi l'emplacement. Appuyer sur **choisir
+  un emplacement** dans le bandeau et en choisir un dans le menu, ou
+  **Quitter**.
 - **Un scan en mode rangement ne fait rien de visible** : vérifier
   l'emplacement affiché dans le bandeau — s'il est vide ou incorrect,
   ouvrir **Scanner** et utiliser **Changer d'emplacement** avant de

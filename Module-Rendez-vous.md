@@ -4,14 +4,15 @@ En dehors de l'événement, beaucoup d'associations se retrouvent
 régulièrement pour jouer : une soirée chaque mardi dans un bar, un rendez-vous
 le premier jeudi du mois à la médiathèque, une intervention dans une école.
 Ce module permet au bureau de **préparer et d'annoncer** ces rendez-vous, de
-**compter qui vient** et d'en tirer un **bilan**, et au public de les
-retrouver sur la page **Nos rendez-vous**, ou dans son propre agenda.
+**compter qui vient**, de **noter les jeux qui ont servi** et d'en tirer un
+**bilan**, et au public de les retrouver sur la page **Nos rendez-vous**, ou
+dans son propre agenda.
 
 **Aucun jeu n'y est prêté** : les jeux rangés sur place sont joués sur place.
 **Aucune donnée personnelle** n'y est gardée.
 
 Les exemples de cette page sont fictifs : « Le Bar du Coin », « La
-Médiathèque ».
+Médiathèque », « Armoire du bar ».
 
 ## Les mots du module
 
@@ -183,6 +184,75 @@ flowchart LR
     C -->|"les deux champs vidés"| N
 ```
 
+## Les jeux d'un rendez-vous (bureau)
+
+Chaque lieu a ses jeux sur place : sur l'écran **Lieux**, le lieu est relié à
+un **emplacement de rangement** (par exemple « Armoire du bar »). Les jeux
+d'un rendez-vous sont ceux de **ses emplacements** : celui du lieu, plus
+ceux que vous ajoutez (une valise qu'on apporte ce soir-là).
+
+```mermaid
+flowchart LR
+    L["Emplacement du lieu<br/>« Armoire du bar »"] --> J["Jeux disponibles<br/>au rendez-vous"]
+    V["Emplacement ajouté<br/>« Valise 1 »"] --> J
+    J --> S["Au scan :<br/>« Joué ce soir »"]
+    J --> F["En fin de rendez-vous :<br/>la liste à cocher"]
+    S --> B["Bilan des jeux"]
+    F --> B
+```
+
+### Les jeux disponibles
+
+Sur la fiche d'un rendez-vous (**Gérer**), bloc **Jeux disponibles** :
+
+- l'emplacement du lieu est rappelé (« l'emplacement du lieu ») ; il se
+  change sur l'écran **Lieux** et vaut alors pour tous les rendez-vous de ce
+  lieu ;
+- **Ajouter un emplacement** : choisir dans le menu, puis **Ajouter** ;
+- **Retirer** enlève un emplacement ajouté (les jeux déjà notés restent).
+
+### Pendant le rendez-vous : « Joué ce soir »
+
+Connecté à l'administration, scannez une boîte avec le **Scanner** de
+LudoteX. Pendant un rendez-vous en cours (d'une heure avant le début à trois
+heures après la fin), l'écran du jeu propose **Joué ce soir** à la place des
+boutons de prêt — **Joué aujourd'hui** pour un rendez-vous qui commence
+avant 17 h.
+
+1. Appuyer sur **Joué ce soir**.
+2. Vous revenez au scanner, prêt pour la boîte suivante, avec la phrase
+   « « Catan » noté comme joué ce soir. »
+3. Une erreur ? **Annuler cette note**, juste sous la phrase.
+
+Bon à savoir :
+
+- scanner deux fois la même boîte ne la compte qu'une fois : on note
+  **quels** jeux ont servi, pas le nombre de parties ;
+- une boîte rangée ailleurs est notée quand même. La phrase ajoute « Ce jeu
+  n'est pas rangé à ce lieu. » et propose **Le ranger à « Armoire du
+  bar »** si elle doit y rester ;
+- deux rendez-vous en même temps : un bouton par rendez-vous, choisissez le
+  vôtre ;
+- pour prêter quand même, **Prêt et retour** ouvre l'écran habituel ;
+- avec l'appareil photo du téléphone, le QR ouvre la fiche du jeu : le même
+  bouton **Joué ce soir** y est, en haut.
+
+Un bénévole qui n'a que l'accès bénévole ne voit **rien** de tout cela : son
+écran de prêt reste le même.
+
+### En fin de rendez-vous : la liste à cocher
+
+Sur la fiche du rendez-vous, bloc **Jeux joués** : les jeux de chaque
+emplacement, une case par boîte, déjà cochée si elle a été notée au scan ;
+puis les jeux **Notés hors de ses emplacements**.
+
+1. Cocher les jeux qui ont servi, décocher une erreur.
+2. **Enregistrer**. La phrase dit combien de jeux ont été ajoutés ou
+   retirés.
+
+La liste se remplit le jour même ou plus tard, pas avant le rendez-vous. Une
+boîte retirée du catalogue n'y paraît plus ; ses notes passées restent.
+
 ## Le bilan de fréquentation (bureau)
 
 Sur **Nos rendez-vous**, lien **Bilan de fréquentation** (aussi dans le
@@ -210,6 +280,17 @@ Ce qu'il faut savoir pour un dossier :
 **Tout en Excel** donne tous les tableaux et la liste des rendez-vous de la
 période.
 
+En bas du bilan, la section **Jeux** : **Les plus joués** (le nombre de
+rendez-vous où chaque jeu a servi, et la dernière fois) et, par emplacement,
+les jeux **Jamais joués** sur la période. Elle ne compte que les
+rendez-vous où au moins un jeu a été noté : un rendez-vous où personne n'a
+rien noté ne dit pas qu'aucun jeu n'a servi. L'Excel en porte deux feuilles,
+**Jeux les plus joués** et **Jeux jamais joués** ; le PDF n'en parle pas.
+
+Sur la fiche d'un jeu (administration, **Jeux**), le bloc **Prêts et
+rendez-vous** met côte à côte ses prêts à l'événement et le nombre de
+rendez-vous où il a été joué.
+
 ## Ce que voit le public
 
 La page **Nos rendez-vous** (`/rendez-vous`) montre les rendez-vous à venir
@@ -222,8 +303,8 @@ heures, le lieu et son adresse. Un rendez-vous non annoncé n'y paraît pas.
   annulé, selon l'agenda.
 - **Ajouter à mon agenda**, sous chaque rendez-vous : ajoute celui-là seul.
 
-Le public ne voit **aucun chiffre de fréquentation**, ni sur la page ni dans
-l'agenda.
+Le public ne voit **aucun chiffre de fréquentation**, ni les jeux joués, ni
+sur la page ni dans l'agenda.
 
 ## Si ça ne marche pas
 
@@ -263,10 +344,26 @@ l'agenda.
 - **Le bilan annonce des rendez-vous « pas encore comptés »** : ouvrez-les
   avec **Compter** et saisissez leur total. Un rendez-vous où personne n'est
   venu se saisit **0**, pas en laissant vide.
+- **Le bouton « Joué ce soir » n'apparaît pas** : il faut être connecté à
+  l'administration **sur ce téléphone**, et qu'un rendez-vous soit en cours
+  (d'une heure avant son début à trois heures après sa fin, et pas annulé).
+  Vérifiez la date et les heures du rendez-vous (**Gérer**). Après coup,
+  cochez le jeu dans la liste **Jeux joués** de sa fiche.
+- **Un jeu manque à la liste à cocher** : il n'est rangé dans aucun
+  emplacement du rendez-vous. Ajoutez son emplacement dans **Jeux
+  disponibles**, ou scannez la boîte pendant le rendez-vous puis **Le ranger
+  à …**. Une boîte retirée du catalogue n'y paraît plus.
+- **Le scan range la boîte au lieu de la noter** : le mode rangement est
+  actif sur ce téléphone (bandeau bleu en haut). Appuyer sur **Quitter**,
+  puis scanner de nouveau.
+- **« Ce rendez-vous n'a pas encore eu lieu : la liste s'ouvre le jour
+  même. »** : le rendez-vous est à venir. Si sa date est fausse, corrigez-la
+  dans **Déplacer ou modifier**.
 
 ## Voir aussi
 
 - [Guide administrateur](Guide-Admin)
 - [Fonctionnalités](Fonctionnalites)
-- [Module Rangement](Module-Rangement) — les emplacements reliés aux lieux.
+- [Module Rangement](Module-Rangement) — les emplacements reliés aux lieux,
+  et le mode rangement pendant un rendez-vous.
 - [RGPD](Rgpd)
