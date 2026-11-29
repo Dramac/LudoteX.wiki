@@ -973,6 +973,12 @@ sortie — scanner la boîte et presser **Rendre** indique laquelle —, ou au
 bureau. Il ne dépend d'aucune catégorie : supprimer ou archiver les vôtres ne
 l'empêche pas d'arriver.
 
+Un signalement dont le détail commence par « Manquant au retour de » vient du
+bureau lui-même : un jeu noté manquant au retour d'une valise, signalé depuis
+la fiche de sa sortie (voir [Module Rendez-vous](Module-Rendez-vous), « Les
+valises »). Si le jeu revient, marquez-le **Retrouvé** sur la sortie et
+**Marquer traité** ici.
+
 - **Les deux emplacements sont affichés** — celui de l'événement et celui du
   local —, et non le seul contexte actif. Une boîte signalée en salle se
   traite souvent des semaines plus tard, quand le rangement est repassé en
@@ -1723,6 +1729,12 @@ Pendant le rendez-vous, scanner une boîte propose **Joué ce soir** ; après,
 la liste **Jeux joués** se coche sur la fiche. La section **Jeux** du bilan
 dit les plus joués et ceux qui ne le sont jamais ; la fiche d'un jeu montre
 **Prêts et rendez-vous** côte à côte.
+
+Une valise part pour une intervention : **Valises**, **Faire partir une
+valise** (son contenu est figé), **Imprimer la liste** à glisser dedans ; au
+retour, **Contrôler le retour** scanne chaque boîte, puis **Terminer le
+retour** note les manquants, à marquer **Retrouvé** ou à **Signaler** au
+carnet de maintenance. Ces jeux ne sont jamais « sortis » au comptoir.
 
 Tout est décrit pas à pas, avec la section « Si ça ne marche pas », dans
 [Module Rendez-vous](Module-Rendez-vous).

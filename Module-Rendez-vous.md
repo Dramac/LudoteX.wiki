@@ -4,15 +4,15 @@ En dehors de l'événement, beaucoup d'associations se retrouvent
 régulièrement pour jouer : une soirée chaque mardi dans un bar, un rendez-vous
 le premier jeudi du mois à la médiathèque, une intervention dans une école.
 Ce module permet au bureau de **préparer et d'annoncer** ces rendez-vous, de
-**compter qui vient**, de **noter les jeux qui ont servi** et d'en tirer un
-**bilan**, et au public de les retrouver sur la page **Nos rendez-vous**, ou
+**compter qui vient**, de **noter les jeux qui ont servi**, de **suivre une
+valise** de son départ à son retour et d'en tirer un **bilan**, et au public de les retrouver sur la page **Nos rendez-vous**, ou
 dans son propre agenda.
 
 **Aucun jeu n'y est prêté** : les jeux rangés sur place sont joués sur place.
 **Aucune donnée personnelle** n'y est gardée.
 
 Les exemples de cette page sont fictifs : « Le Bar du Coin », « La
-Médiathèque », « Armoire du bar ».
+Médiathèque », « école des Tilleuls », « Armoire du bar », « valise 2 ».
 
 ## Les mots du module
 
@@ -253,6 +253,83 @@ puis les jeux **Notés hors de ses emplacements**.
 La liste se remplit le jour même ou plus tard, pas avant le rendez-vous. Une
 boîte retirée du catalogue n'y paraît plus ; ses notes passées restent.
 
+## Les valises (bureau)
+
+Pour une intervention ou un événement extérieur, une valise part avec ses
+jeux. Une valise, c'est un **emplacement de rangement** comme un autre
+(« valise 2 ») : ses jeux y sont rangés par le **Rangement**. Ce ne sont
+**pas des prêts** : au comptoir, ces jeux ne sont pas « sortis ».
+
+Sur **Nos rendez-vous**, lien **Valises** : les sorties **En cours**, puis
+les **Passées**.
+
+```mermaid
+flowchart LR
+    R["Ranger les jeux<br/>dans « valise 2 »"] --> P["Faire partir une valise<br/>(contenu figé)"]
+    P --> I["Imprimer la liste<br/>(dans la valise)"]
+    P --> C["Contrôler le retour<br/>(scanner chaque boîte)"]
+    C --> T["Terminer le retour"]
+    T --> M["Manquants :<br/>Retrouvé ou Signaler"]
+```
+
+### Faire partir une valise
+
+1. Ranger d'abord les jeux dans la valise (mode rangement du scanner, ou
+   **Ranger les jeux** dans **Rangement**).
+2. Dans **Valises**, bloc **Faire partir une valise** : choisir la
+   **Valise** (le menu dit combien de jeux elle porte), la **Date de
+   départ** (la veille, si elle part la veille) et les **Rendez-vous
+   concernés** — un ou plusieurs, ou aucun. Depuis la fiche d'un rendez-vous,
+   **Faire partir une valise pour ce rendez-vous** le coche d'avance.
+3. Appuyer sur **Faire partir une valise**. La phrase dit combien de jeux
+   partent.
+
+Le contenu est **figé** : la liste dit ce qui était dans la valise ce
+jour-là, même si vous rangez autrement ensuite. La valise s'ajoute aussi aux
+**Jeux disponibles** de chaque rendez-vous coché.
+
+**Imprimer la liste** donne une page à glisser dans la valise : à l'école,
+il n'y a souvent ni wifi ni réseau. Une case par jeu, à cocher au retour à
+la main.
+
+Une erreur au départ ? **Corriger** change la date et les rendez-vous. Pour
+reprendre le contenu, **Annuler la sortie** (cocher la case de confirmation)
+tant qu'aucun jeu n'a été contrôlé, puis la refaire partir.
+
+### Contrôler le retour
+
+Sur la fiche de la sortie, **Contrôler le retour** ouvre un écran avec son
+propre scanner.
+
+1. Scanner chaque boîte qui sort de la valise : elle est notée **Revenu**,
+   et la caméra attend la suivante. L'écran dit où vous en êtes (« 6 sur 8
+   revenus ») et ce qui reste.
+2. Quand tout est passé, **Terminer le retour**. Ce qui n'a pas été scanné
+   est noté **Manquant** ; la phrase au-dessus du bouton le rappelle avant.
+
+Bon à savoir :
+
+- une boîte scannée deux fois ne compte qu'une fois ;
+- une boîte qui n'était pas dans la valise au départ est signalée, rien
+  n'est noté ; **La ranger dans la valise** l'y range si elle doit y rester ;
+- sans caméra : taper le code de la boîte puis **Noter revenu**, ou cocher
+  les jeux dans **Sans caméra : cocher les jeux revenus** puis
+  **Enregistrer** ;
+- un retour terminé par erreur : **Rouvrir le contrôle**, tant qu'aucun
+  manquant n'a été signalé.
+
+### Les manquants
+
+Sur la fiche de la sortie, bloc **Manquants**, chaque jeu manquant a ses
+issues :
+
+- **Retrouvé** : il est revenu après coup, même des jours plus tard ;
+- **Signaler** : choisir une catégorie, puis **Signaler**. Une entrée part
+  dans le carnet de maintenance, avec une phrase écrite par l'application
+  (« Manquant au retour de « valise 2 », sortie du 29 novembre 2026. ») ;
+- **Toujours manquant** : rien à faire, il reste noté manquant, ici et au
+  bilan.
+
 ## Le bilan de fréquentation (bureau)
 
 Sur **Nos rendez-vous**, lien **Bilan de fréquentation** (aussi dans le
@@ -286,6 +363,11 @@ les jeux **Jamais joués** sur la période. Elle ne compte que les
 rendez-vous où au moins un jeu a été noté : un rendez-vous où personne n'a
 rien noté ne dit pas qu'aucun jeu n'a servi. L'Excel en porte deux feuilles,
 **Jeux les plus joués** et **Jeux jamais joués** ; le PDF n'en parle pas.
+
+Encore en dessous, la section **Valises** : sur la période (jour de
+départ), les sorties, les jeux partis, revenus, manquants et retrouvés après
+coup, puis les **Manquants non retrouvés**. L'Excel en porte une feuille,
+**Valises** ; le PDF n'en parle pas.
 
 Sur la fiche d'un jeu (administration, **Jeux**), le bloc **Prêts et
 rendez-vous** met côte à côte ses prêts à l'événement et le nombre de
@@ -360,10 +442,33 @@ sur la page ni dans l'agenda.
   même. »** : le rendez-vous est à venir. Si sa date est fausse, corrigez-la
   dans **Déplacer ou modifier**.
 
+- **La valise n'apparaît pas dans le menu « Valise »** : elle est déjà
+  partie (sa sortie est **En cours** : contrôlez son retour), ou son
+  emplacement est archivé (le réactiver dans **Rangement**). Une valise
+  marquée « vide » n'a aucun jeu rangé : rangez-les d'abord.
+- **« … est vide : aucune boîte du parc n'y est rangée »** : aucun jeu
+  n'est rangé dans cette valise. Rangez-les (mode rangement du scanner),
+  puis faites-la partir.
+- **Un jeu en trop au retour** (« n'était pas dans la valise au départ ») :
+  rien n'est noté. S'il doit rester dans la valise, **La ranger dans la
+  valise** ; sinon, rangez-le à sa place habituelle.
+- **Le scan n'avance pas** : la caméra est refusée ou le QR est illisible.
+  Tapez le code de la boîte puis **Noter revenu**, ou cochez les jeux dans
+  **Sans caméra : cocher les jeux revenus**. L'appareil photo du téléphone
+  ne sert pas ici : il ouvre la fiche du jeu, pas le contrôle.
+- **Un manquant retrouvé après coup** : sur la fiche de la sortie, bloc
+  **Manquants**, **Retrouvé**. S'il a déjà été signalé, refermez aussi son
+  entrée du carnet (**Marquer traité**).
+- **« Le contrôle du retour est commencé : la sortie ne s'annule plus. »** :
+  un jeu a déjà été noté revenu. Terminez le retour ; corrigez la date ou
+  les rendez-vous dans **Corriger**.
+- **« Un manquant a déjà été signalé au carnet : le contrôle ne se rouvre
+  plus. »** : notez **Retrouvé** les jeux revenus depuis.
+
 ## Voir aussi
 
 - [Guide administrateur](Guide-Admin)
 - [Fonctionnalités](Fonctionnalites)
 - [Module Rangement](Module-Rangement) — les emplacements reliés aux lieux,
-  et le mode rangement pendant un rendez-vous.
+  le mode rangement pendant un rendez-vous, et ranger les jeux d'une valise.
 - [RGPD](Rgpd)

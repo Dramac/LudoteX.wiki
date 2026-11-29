@@ -238,6 +238,18 @@ d'identité et une pochette.
 
 Voir aussi : [Module Prêt](Module-Pret), [Pochette](#pochette).
 
+### Sortie de valise
+
+Le départ d'une **valise** (un emplacement de rangement) avec ses jeux, pour
+un ou plusieurs rendez-vous hors événement, jusqu'à son retour contrôlé. Son
+contenu est figé au départ ; au retour, chaque jeu est **Revenu**,
+**Manquant** ou **Retrouvé**.
+
+*Ne pas confondre avec* un jeu **sorti** au comptoir : une boîte partie en
+valise n'a ni prêt ni pochette, et l'écran de prêt l'ignore.
+
+Voir aussi : [Module Rendez-vous](Module-Rendez-vous).
+
 ### Titre
 
 Le **jeu en général**, indépendamment du nombre de boîtes possédées (« Catan »
