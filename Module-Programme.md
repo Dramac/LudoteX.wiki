@@ -138,13 +138,21 @@ savez pas. Pour ajouter un lieu, remplir **Ajouter un lieu** et, si vous le
 connaissez, le **Nombre de tables**, puis toucher **Ajouter**. Pour corriger
 un lieu, changer son nom ou son nombre de tables sur sa ligne et toucher
 **Enregistrer**. **Archiver**, **Réactiver** et **Supprimer** fonctionnent
-comme pour les types.
+comme pour les types. La colonne **Utilisé par** dit combien de tournois et
+d'éléments du programme se tiennent dans chaque lieu : **Supprimer** n'est
+proposé que pour un lieu que plus rien n'utilise.
+
+Quand un tournoi ou un élément est saisi avec un lieu qui porte le nom d'un
+lieu de la liste (les majuscules et les espaces en trop ne comptent pas), il
+est rattaché à ce lieu : renommer le lieu se répercute sur lui. Un lieu
+écrit autrement reste tel qu'il a été tapé.
 
 Sous la liste, la page montre les lieux déjà écrits à la main dans les
 tournois et les éléments du programme qui ne figurent pas encore dans la
 liste, chacun avec un bouton **Ajouter comme lieu**. Toucher ce bouton crée
 le lieu avec ce nom, sans nombre de tables (à compléter ensuite sur sa
-ligne). N'ajoutez que ceux qui désignent bien une zone de la salle.
+ligne), et y rattache les tournois et les éléments qui portaient ce nom.
+N'ajoutez que ceux qui désignent bien une zone de la salle.
 
 ## Consulter le programme
 
@@ -183,6 +191,10 @@ ligne). N'ajoutez que ceux qui désignent bien une zone de la salle.
   été archivé depuis l'administration ; les éléments qui l'utilisent déjà
   le conservent, il suffit de le **réactiver** si besoin d'en recréer
   d'autres. Même chose pour un public qui n'apparaît plus dans les cases.
+- **Le bouton Supprimer n'apparaît pas sur un lieu** : la colonne **Utilisé
+  par** indique qu'un tournoi ou un élément s'y tient encore. Changer leur
+  lieu, ou **Archiver** le lieu pour le retirer des nouvelles saisies sans
+  toucher à ce qui existe.
 - **Un élément tout public n'apparaît pas quand on filtre sur « Familles »**
   : la case « Familles » n'est pas cochée sur cet élément. Ouvrir
   **Modifier** et cocher tous les publics qui conviennent.
