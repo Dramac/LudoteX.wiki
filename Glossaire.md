@@ -144,6 +144,10 @@ l'écran s'appelle **Lieu / table** —, ou **où se tient un rendez-vous** hors
 événement (un bar, une médiathèque, une école). Le sens est le même ; les deux
 ne se croisent sur aucun écran.
 
+En administration, la liste **Lieux du programme** nomme les zones de la
+salle où se tiennent tournois et activités du programme, chacune avec son
+**Nombre de tables** : combien de jeux peuvent s'y jouer en même temps.
+
 *Ne pas confondre avec* l'**emplacement** d'une boîte ni la **pochette**. Un
 lieu de rendez-vous peut être **relié** à un emplacement : celui où sont
 rangés ses jeux sur place.

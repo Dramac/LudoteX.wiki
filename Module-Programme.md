@@ -110,7 +110,7 @@ Une animation se rejoue souvent à un autre horaire. Le bouton **Dupliquer**
 crée une copie en brouillon, **sans date**, et ouvre directement son
 édition — il ne reste qu'à fixer le nouvel horaire.
 
-## Les types et les publics (administration)
+## Les types, les publics et les lieux (administration)
 
 La liste des types (Animation, Atelier, Initiation, Temps fort, Intervention
 partenaire, par défaut) se gère depuis `/admin` → **Types de programme**,
@@ -128,6 +128,23 @@ vous aviez écrits à la main avant cette liste ont été repris
 automatiquement : « tout public » est devenu « tous les publics cochés »,
 les autres écritures sont devenues des publics de la liste, à renommer ou
 archiver si besoin.
+
+La liste des lieux se gère depuis `/admin` → **Lieux du programme**, juste
+après les publics. Un lieu est une zone de la salle (une scène, une salle
+annexe, un coin enfants…). La liste est vide au départ : vous y saisissez
+les lieux de votre salle. Pour chacun, le champ **Nombre de tables** dit
+combien de jeux peuvent s'y jouer en même temps ; laissez-le vide si vous ne
+savez pas. Pour ajouter un lieu, remplir **Ajouter un lieu** et, si vous le
+connaissez, le **Nombre de tables**, puis toucher **Ajouter**. Pour corriger
+un lieu, changer son nom ou son nombre de tables sur sa ligne et toucher
+**Enregistrer**. **Archiver**, **Réactiver** et **Supprimer** fonctionnent
+comme pour les types.
+
+Sous la liste, la page montre les lieux déjà écrits à la main dans les
+tournois et les éléments du programme qui ne figurent pas encore dans la
+liste, chacun avec un bouton **Ajouter comme lieu**. Toucher ce bouton crée
+le lieu avec ce nom, sans nombre de tables (à compléter ensuite sur sa
+ligne). N'ajoutez que ceux qui désignent bien une zone de la salle.
 
 ## Consulter le programme
 
@@ -184,6 +201,11 @@ archiver si besoin.
 - **Je veux supprimer un type mais le bouton n'apparaît pas** : la
   suppression définitive n'est proposée que si plus aucun élément n'y est
   rattaché — archiver le type en attendant.
+- **« Le nombre de tables doit être un nombre entier, 1 ou plus »** : le
+  nombre saisi pour un lieu est 0, négatif ou contient autre chose que des
+  chiffres. Rien n'a été enregistré, mais ce que vous aviez tapé est resté
+  dans le formulaire : corriger le nombre, ou vider la case si vous ne savez
+  pas, puis toucher à nouveau **Ajouter** ou **Enregistrer**.
 - Pour toute autre question, la page **`/programme/aide`**, accessible
   depuis la liste de gestion, reprend ce mode d'emploi directement dans
   l'application.
@@ -192,9 +214,10 @@ archiver si besoin.
 
 Création, modification, suppression et changement d'état d'un élément (une
 ligne par élément, y compris avec **Tout publier** et **Tout dépublier**), ainsi
-que la création/modification/suppression d'un type, laissent une ligne dans
-le [journal d'activité](Journal-Activite), avec l'intitulé de l'élément (ou
-le nom du type) concerné.
+que la création/modification/suppression d'un type, d'un public ou d'un
+lieu, laissent une ligne dans le [journal d'activité](Journal-Activite), avec
+l'intitulé de l'élément (ou le nom du type, du public ou du lieu) concerné.
+Le nombre de tables d'un lieu n'y figure pas.
 
 ## Voir aussi
 
