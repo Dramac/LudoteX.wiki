@@ -76,9 +76,9 @@ explicitement pour qu'il apparaisse au public.
 
 Une animation devient un tournoi (inscriptions, scores) en cochant **C'est
 un tournoi** sur sa fiche, puis **Enregistrer**. Un élément **publié** qui
-devient tournoi **quitte le programme public** jusqu'à l'ouverture de ses
-inscriptions : la fiche le dit sous la case avant d'enregistrer, puis
-propose le bouton **Ouvrir les inscriptions** dans son message vert.
+devient tournoi **reste public** : il est annoncé et passe de la page Programme
+à la page Tournois, inscriptions fermées. La fiche le dit sous la case avant
+d'enregistrer.
 
 Dans l'autre sens, décocher la case refait du tournoi un élément du
 programme, à condition qu'il n'ait aucun inscrit.
@@ -126,9 +126,28 @@ Deux boutons agissent sur **les éléments affichés**, filtres compris :
 Le chiffre entre parenthèses indique combien d'éléments sont concernés. Une
 page de confirmation en donne la liste avant de rien changer. Les éléments
 **annulés** ne sont jamais concernés : on ne republie pas par mégarde un
-atelier qui n'aura pas lieu. Exemple : filtrer sur le type « Tournoi » puis
-toucher **Tout publier** met en ligne tous les tournois d'un coup, sans
-toucher au reste du programme.
+atelier qui n'aura pas lieu.
+
+Ces deux boutons **ne touchent pas aux tournois** (une activité dont la case
+**C'est un tournoi** est cochée), quel que soit le **Type** filtré : le type
+n'est qu'une étiquette.
+
+## Publier le programme, tournois compris
+
+Le bouton **Publier le programme** (liste des tournois, et message vert après un
+import ; un lien du même nom est sur la liste de gestion) ouvre une page qui
+montre tous les brouillons de l'édition en cours :
+
+1. Relire la liste, éléments d'abord, tournois ensuite.
+2. Toucher **Publier … séances**. Les éléments sont publiés ; les tournois sont
+   **annoncés** : visibles, inscriptions fermées tant que vous ne les ouvrez pas
+   (voir [Module Tournois](Module-Tournois)).
+
+Une séance **annulée** n'est jamais concernée, ni une séance d'une **édition
+passée** : l'édition en cours commence 30 jours avant l'événement (ou 30 jours
+avant aujourd'hui si la date de l'événement manque ou est dépassée depuis plus de
+30 jours). Pour revenir en arrière, une par une : **Repasser en brouillon** pour
+un élément, **Retirer de l'annonce** pour un tournoi.
 
 ## Dupliquer un élément
 
@@ -155,7 +174,7 @@ flowchart TD
     D -->|lignes à corriger| E[Corriger sur place,<br>ou laisser la ligne de côté]
     E --> D
     D -->|tout est bon| F[Importer]
-    F --> G[Publier les animations,<br>ouvrir les inscriptions des tournois]
+    F --> G[Publier le programme :<br>éléments publiés, tournois annoncés]
 ```
 
 1. Régler d'abord la **date de l'événement** (`/admin` → **Gestion de
@@ -206,9 +225,8 @@ flowchart TD
      quand même.
 6. Toucher **Importer**. Un message vert dit ce qui a été créé, modifié et
    annulé.
-7. Les séances nouvelles sont en **brouillon**. Publier les animations avec
-   **Tout publier** ; un tournoi devient public quand vous ouvrez ses
-   inscriptions (voir [Module Tournois](Module-Tournois)).
+7. Les séances nouvelles sont en **brouillon**. Toucher **Publier le
+   programme** dans le message vert : éléments et tournois d'un coup.
 
 Pour corriger le programme plus tard, recommencer : télécharger la trame (elle
 est à jour), la modifier, la redéposer. Seul ce qui change est modifié, et une
@@ -307,10 +325,15 @@ N'ajoutez que ceux qui désignent bien une zone de la salle.
   enregistré », et un autre, sous le champ en cause (le curseur y est déjà),
   dit quoi faire ; ce que vous aviez tapé est resté. La liste des messages
   est dans [Module Tournois](Module-Tournois), « Si ça ne marche pas ».
-- **Un élément a disparu du programme après avoir coché « C'est un
-  tournoi »** : c'est voulu ; il réapparaît une fois ses inscriptions
-  ouvertes (**Ouvrir les inscriptions**, dans le message vert de la fiche ou
-  sur l'écran de gestion du tournoi).
+- **Un élément a quitté la page Programme après avoir coché « C'est un
+  tournoi »** : il est sur la page **Tournois**, annoncé.
+- **« Rien n'est publié : le programme a changé depuis l'affichage »** : une
+  séance de la liste a été annulée, déplacée ou déjà publiée entre-temps. La
+  liste est à jour : la relire, puis toucher **Publier … séances**.
+- **« La base était occupée, rien n'est publié »** : toucher à nouveau
+  **Publier … séances**.
+- **Une séance manque sur « Publier le programme »** : elle est déjà publiée,
+  annulée, ou trop ancienne. Vérifier son jour et la **date de l'événement**.
 - **« C'est un tournoi » ne se décoche pas** : le tournoi a des inscrits ;
   les retirer d'abord depuis **Gérer le tournoi**.
 

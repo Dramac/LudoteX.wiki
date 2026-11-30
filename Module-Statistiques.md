@@ -403,7 +403,7 @@ Trois volets, fermés au départ ; un appui sur le titre les ouvre :
 
 - **Tombola** : voir [plus bas](#la-tombola).
 - **Tournois et programme** : le nombre de tournois de la période par état
-  (**Brouillon**, **Inscriptions ouvertes**, **En cours**, **Terminé**),
+  (**Brouillon**, **Annoncé** s'il y en a, **Inscriptions ouvertes**, **En cours**, **Terminé**),
   le nombre de joueurs et d'équipes inscrits, le nombre de **sorties
   « tournoi »** du prêt (module Tournois visible seulement), et le nombre
   d'animations publiées au programme. Les sorties « démo » ne sont pas

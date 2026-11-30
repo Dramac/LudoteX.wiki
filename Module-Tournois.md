@@ -14,40 +14,68 @@ stateDiagram-v2
     [*] --> Brouillon
     Brouillon: Brouillon
     Brouillon: Invisible du public, on prépare
+    Annonce: Annoncé
+    Annonce: Visible, pas d'inscription en ligne
     Inscriptions: Inscriptions ouvertes
     Inscriptions: Visible, les joueurs s'inscrivent
-    Lance: Lancé
+    Lance: En cours
     Lance: Mode de scoring choisi, on saisit les résultats
     Termine: Terminé
     Termine: Classement figé, consultable
 
+    Brouillon --> Annonce: Annoncer au public
+    Annonce --> Brouillon: Retirer de l'annonce
     Brouillon --> Inscriptions: Ouvrir les inscriptions
-    Inscriptions --> Brouillon: Refermer
+    Annonce --> Inscriptions: Ouvrir les inscriptions
+    Inscriptions --> Annonce: Fermer les inscriptions (rester annoncé)
+    Inscriptions --> Brouillon: Fermer les inscriptions (brouillon)
+    Annonce --> Lance: Lancer (choix du mode)
     Inscriptions --> Lance: Lancer (choix du mode)
-    Lance --> Termine: Clore le tournoi
-    Inscriptions --> Termine: Clore sans lancer
+    Lance --> Termine: Terminer le tournoi
+    Annonce --> Termine: Terminer sans lancer
+    Inscriptions --> Termine: Terminer sans lancer
     Termine --> [*]
 ```
 
 Le choix du mode de scoring se fait **au lancement**, pas à la création — et
 il ne se change plus après. C'est le seul point de non-retour du module.
 
-Un tournoi passe par quatre états, dans cet ordre :
+Un tournoi a cinq états :
 
 1. **Brouillon** — le tournoi est créé mais pas encore visible pour
    s'inscrire ; on peut encore tout modifier tranquillement.
-2. **Inscriptions ouvertes** — le public peut s'inscrire en ligne (si cette
+2. **Annoncé** — le public voit le tournoi (liste, page, accueil, écran de
+   salle, agenda), mais personne ne s'inscrit en ligne. Un bénévole peut y
+   reporter les inscrits d'une liste papier : leurs noms ne se voient pas sur
+   la page publique, seul leur nombre y figure.
+3. **Inscriptions ouvertes** — le public peut s'inscrire en ligne (si cette
    option a été activée) et le tournoi apparaît sur la page publique.
-3. **Lancé** — un bénévole a choisi le mode de scoring (voir plus bas) et
+4. **En cours** — un bénévole a choisi le mode de scoring (voir plus bas) et
    démarré le tournoi ; les appariements ou premiers scores sont générés.
-4. **Terminé** — le tournoi est clos.
+5. **Terminé** — le tournoi est clos.
 
 Le **mode de scoring se choisit au lancement**, pas à la création : cela
 laisse la liberté de décider comment se déroulera le tournoi une fois qu'on
 sait combien de personnes se sont inscrites.
 
-Un bénévole peut aussi **ouvrir en un clic** tous les tournois programmés le
-jour même (bouton « Ouvrir tous les tournois du jour » sur la liste des
+### Annoncer sans ouvrir les inscriptions
+
+Quand vous inscrivez les joueurs sur une feuille :
+
+1. Sur l'écran de gestion du tournoi, toucher **Annoncer au public**. Pour tout
+   le week-end d'un coup, toucher **Publier le programme** sur la liste des
+   tournois (voir [Module Programme](Module-Programme)).
+2. Le jour venu, ajouter les joueurs de la feuille dans **Participants**.
+3. Choisir le mode de scoring et toucher **Lancer** : il n'est pas nécessaire
+   d'ouvrir les inscriptions.
+
+Un tournoi joué entièrement sur papier se clôt avec **Terminer le tournoi** : les
+noms reportés restent masqués. **Retirer de l'annonce** le rend au brouillon, et
+**Fermer les inscriptions (rester annoncé)** referme les inscriptions en ligne ;
+dans les deux cas, les inscrits sont gardés.
+
+Un bénévole peut aussi **ouvrir en un clic** tous les tournois, en brouillon ou
+annoncés, programmés le jour même (bouton « Ouvrir tous les tournois du jour » sur la liste des
 tournois) — pratique le matin de l'événement plutôt que de les ouvrir un par
 un.
 
@@ -68,7 +96,8 @@ flowchart TD
     G -->|"Modifier les infos"| F2["La même fiche, pré-remplie"]
     G -->|"Dupliquer à un autre horaire"| D["Nouveau début<br/>(déjà proposé)"]
     D -->|"Dupliquer"| D
-    G -->|"Ouvrir les inscriptions"| I["Visible du public"]
+    G -->|"Annoncer au public"| A["Visible du public,<br/>pas d'inscription en ligne"]
+    G -->|"Ouvrir les inscriptions"| I["Visible du public,<br/>inscriptions ouvertes"]
 ```
 
 ### Créer
@@ -96,8 +125,8 @@ flowchart TD
    **Dupliquer**.
 
 Le tournoi est créé en **brouillon** : il n'apparaît au public qu'une fois
-ses inscriptions ouvertes (**Ouvrir les inscriptions**, sur l'écran de
-gestion).
+annoncé (**Annoncer au public**) ou ses inscriptions ouvertes (**Ouvrir les
+inscriptions**), sur l'écran de gestion.
 
 La **Fin** ne sert pas qu'à l'affichage : la durée qu'elle donne décide du
 moment où l'écran de salle demande aux visiteurs de rapporter les boîtes du
@@ -268,9 +297,11 @@ exemple « 2-1 ») apparaît sur la page de suivi public.
 ![Page publique d'un tournoi en cours, avec son classement](images/module-tournois-public-classement.png)
 
 - **Liste des tournois** (`/tournois`) : à venir, en cours, terminés.
-- **Page d'un tournoi** : informations pratiques, liste des participants (ou
-  classement une fois le tournoi lancé), bouton d'inscription si des places
-  restent disponibles.
+- **Page d'un tournoi** : informations pratiques, nombre d'inscrits, liste des
+  participants quand les inscriptions sont ouvertes (ou classement une fois le
+  tournoi lancé), bouton d'inscription si des places restent disponibles. Un
+  tournoi annoncé y dit si une inscription en ligne est prévue ; aucun nom n'y
+  figure.
 - **Ajouter à mon agenda** : un bouton permet de télécharger l'événement au
   format standard (`.ics`), compatible avec la plupart des applications de
   calendrier, sans transmettre aucune donnée personnelle.
@@ -297,7 +328,7 @@ exemple), le tournoi est le seul des deux à savoir gérer des inscriptions.
 
 ## Suivi dans le journal d'activité
 
-Création, modification, suppression, changements d'état, lancement (avec le
+Création, modification, suppression, changements d'état (annonce comprise), lancement (avec le
 mode choisi), saisie de résultats, ajout et retrait manuel d'un participant,
 ouverture groupée des tournois du jour : chacun de ces gestes bénévole
 laisse une ligne dans le [journal d'activité](Journal-Activite), avec le nom
@@ -330,10 +361,10 @@ vit que dans le module tournois lui-même.
   tournoi qui a des inscrits (ou des rencontres) reste un tournoi. Toucher
   **Gérer le tournoi**, retirer les inscrits, puis revenir décocher la case.
   Pour garder seulement vos autres changements, toucher **Enregistrer**.
-- **Un élément du programme devenu tournoi a disparu du programme public** :
-  c'est voulu, la fiche l'annonce avant d'enregistrer. Un tournoi n'apparaît
-  au public qu'une fois ses inscriptions ouvertes : toucher **Ouvrir les
-  inscriptions** dans le message vert de la fiche, ou sur l'écran de gestion.
+- **Un élément du programme devenu tournoi n'est plus sur la page Programme** :
+  il est sur la page **Tournois**, annoncé, et sur l'accueil.
+- **Un visiteur ne peut pas s'inscrire à un tournoi annoncé** : c'est voulu.
+  Toucher **Ouvrir les inscriptions**, ou l'ajouter dans **Participants**.
 
 - **Presser Lancer ne lance pas le tournoi** : la page de gestion se recharge
   avec un **message orange** en haut qui dit pourquoi, par exemple « Une ronde
@@ -348,7 +379,7 @@ vit que dans le module tournois lui-même.
   - « Aucun participant : ajoutez-en au moins un avant de lancer le tournoi. »
   - « Choisissez un mode de scoring dans la liste, puis pressez Lancer. »
   - « Ce tournoi ne peut pas être lancé dans son état actuel : il l'est
-    peut-être déjà, ou ses inscriptions ne sont pas ouvertes. Vérifiez son état
+    peut-être déjà, ou il est encore en brouillon. Vérifiez son état
     en haut de la page. »
 
   Pour les participants qui manquent, les ajouter (section **Participants**, ou
@@ -356,16 +387,15 @@ vit que dans le module tournois lui-même.
   un seul participant).
 - **Le formulaire de lancement est absent** : sans aucun participant, la page
   écrit seulement « Ajoutez au moins un participant pour pouvoir lancer. » ;
-  et le bloc **Lancer le tournoi** n'existe que tant que le tournoi est en
-  **inscriptions** — un tournoi en brouillon doit d'abord passer par
-  **Ouvrir les inscriptions**.
+  et le bloc **Lancer le tournoi** n'existe que tant que le tournoi est
+  **annoncé** ou en **inscriptions ouvertes** — un tournoi en brouillon doit
+  d'abord passer par **Annoncer au public** ou **Ouvrir les inscriptions**.
 - **Le mauvais mode a été choisi** : le mode se choisit au lancement, **une
   seule fois**, et aucun bouton ne le change ensuite. Le tournoi lancé reste
   tel quel ; pour repartir proprement, le **dupliquer** (voir plus haut) puis
   lancer la copie avec le bon mode.
-- **Un tournoi n'apparaît pas sur le site public** : il est en brouillon ou
-  les inscriptions ne sont pas ouvertes — vérifier l'état dans **État du
-  tournoi** — ou le module Tournois est réglé sur « Bénévoles uniquement »
+- **Un tournoi n'apparaît pas sur le site public** : il est en
+  brouillon — toucher **Annoncer au public** sur l'écran de gestion — ou le module Tournois est réglé sur « Bénévoles uniquement »
   (voir [Fonctionnalités](Fonctionnalites)).
 
 ## Voir aussi

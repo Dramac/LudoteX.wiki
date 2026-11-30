@@ -49,7 +49,7 @@ il affiche « Aucun jeton n'est requis sur cette installation ».
 À chaque réinitialisation, le site de formation se repeuple avec des
 données fictives réalistes : des jeux, des prêts déjà en
 cours et déjà terminés, plusieurs tournois à différents stades (brouillon,
-inscriptions ouvertes, en cours, terminé), un programme du week-end
+annoncé, inscriptions ouvertes, en cours, terminé), un programme du week-end
 (animations publiées, un brouillon, une animation annulée) et un planning
 bénévole prérempli. La date de l'événement est réglée sur **aujourd'hui**,
 pour que la frise de l'accueil et l'écran de salle affichent tout de suite

@@ -27,7 +27,8 @@ Dans le détail :
 - Les **tournois à venir** dans les deux prochaines heures : l'horaire en
   gros à gauche, puis le nom, le lieu et les places — par exemple
   « 4 places libres / 12 », ou **complet**, ou **inscriptions ouvertes**
-  pour un tournoi sans nombre de places fixé. Le prochain est mis en avant
+  pour un tournoi sans nombre de places fixé, ou **annoncé** quand ses
+  inscriptions ne sont pas ouvertes. Le prochain est mis en avant
   et porte le délai (« dans 12 min »).
 - Les **animations à venir** dans les deux prochaines heures (voir
   [Module Programme](Module-Programme)) : ateliers, initiations, temps
@@ -311,7 +312,7 @@ interrupteur : pas de message, pas d'alerte.
 
 ### Quels tournois déclenchent une alerte
 
-Seuls les tournois **ouverts aux inscriptions**. Un tournoi encore en
+Seuls les tournois **annoncés** ou **ouverts aux inscriptions**. Un tournoi encore en
 brouillon, déjà lancé ou terminé n'en déclenche pas — plus personne n'a de
 boîte à rapporter pour un tournoi qui a commencé.
 

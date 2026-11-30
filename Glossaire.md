@@ -266,9 +266,11 @@ Voir aussi : [Module Prêt](Module-Pret), [Module Statistiques](Module-Statistiq
 
 ### Tournoi (ses états)
 
-Un tournoi passe par quatre états, dans cet ordre :
+Un tournoi a cinq états :
 
 - **Brouillon** — en préparation, invisible du public.
+- **Annoncé** — visible, sans inscription en ligne ; les noms des inscrits
+  reportés d'une liste papier ne se voient pas.
 - **Inscriptions ouvertes** — visible, les joueurs peuvent s'inscrire.
 - **En cours** — le tournoi est lancé, on saisit les résultats. Le mode de
   scoring est choisi à ce moment et ne change plus.

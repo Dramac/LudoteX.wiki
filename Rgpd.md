@@ -45,7 +45,7 @@ les autres pages du guide y renvoient.
 | **Nom d'un jeu éphémère** (QR éphémère nommé au comptoir) | les bénévoles ayant activé leur accès | **tout le monde** (catalogue, fiche du jeu) ; le journal d'activité, pour le bureau | tant que le jeu existe : **la libération du QR en fin d'événement ne l'efface pas** | **Corriger le nom**, sur l'écran de prêt de la boîte : par un bénévole tant que la boîte n'a jamais été prêtée, ensuite par le bureau connecté en administrateur ; après la libération du QR, le bureau, sur la fiche du jeu en administration |
 | **Nom d'un jeu demandé** (jeux demandés au comptoir) | les bénévoles ayant activé leur accès | les bénévoles ayant activé leur accès, le bureau ; export réservé au bureau ; **jamais public**, jamais au journal d'activité | jusqu'à la purge par le bureau ; la clôture de fin d'événement ne les efface pas | **Tout purger** ou **Supprimer** (bureau), **Fusionner** pour le nom tapé ; la réinitialisation du site de formation ; les sauvegardes antérieures, à leur rotation |
 | **Annonces de l'écran de salle** | le bureau et, si le bureau l'a permis, les bénévoles ayant activé leur accès | **tout le monde** (écran de salle) | chacune 30 minutes par défaut, **12 heures au plus** | la fin de sa durée, son bouton **Effacer**, la clôture, la réinitialisation du site de formation |
-| **Pseudo ou nom d'équipe, et pseudos des membres** (tournois) | le public ou un bénévole, à l'inscription | **tout le monde** pour le pseudo ou le nom d'équipe, une fois le tournoi lancé ; les bénévoles pour les membres | jusqu'à la suppression du tournoi | la personne, avec son code de désinscription ; la suppression du tournoi |
+| **Pseudo ou nom d'équipe, et pseudos des membres** (tournois) | le public ou un bénévole, à l'inscription | **tout le monde** pour le pseudo ou le nom d'équipe, dès que les inscriptions sont ouvertes, puis une fois le tournoi lancé, jamais tant qu'il est en brouillon ou annoncé ; les bénévoles pour les membres | jusqu'à la suppression du tournoi | la personne, avec son code de désinscription ; la suppression du tournoi |
 | **Nom, contact, note** (questionnaire du planning) | chaque bénévole, pour lui-même | le bureau ; **tout le monde** pour le nom, une fois le planning publié | jusqu'à la purge | la purge de l'édition par le bureau |
 
 Chaque ligne est détaillée plus bas. Pour toutes, **les sauvegardes
@@ -212,9 +212,12 @@ aucun numéro de pochette.
 e-mail n'est demandée.** Un **code de désinscription** tiré au hasard est
 affiché une seule fois, à l'écran.
 
-- Le pseudo, ou le nom d'équipe, est **public** : une fois le tournoi lancé,
-  il s'affiche sur la page du tournoi (rencontres, classement). Avant, la
-  page n'affiche que le nombre d'inscrits. Les pseudos des membres d'une
+- Le pseudo, ou le nom d'équipe, est **public** : il s'affiche sur la page du
+  tournoi dès que les **inscriptions sont ouvertes** (liste des participants),
+  puis une fois le tournoi lancé (rencontres, classement). Tant que le tournoi
+  est en **brouillon** ou **annoncé**, ou s'il est terminé sans avoir été lancé,
+  la page n'affiche que le **nombre** d'inscrits : les noms d'une liste papier
+  reportés par un bénévole ne s'y lisent pas. Les pseudos des membres d'une
   équipe ne sont lisibles que des bénévoles, sur l'écran de gestion.
 - Ils restent **jusqu'à la suppression du tournoi** ; la clôture de fin
   d'événement n'y touche pas. Une personne peut retirer son inscription

@@ -12,7 +12,7 @@ flowchart TD
         A1["Mettre à jour le catalogue<br/>import CSV"] --> A2["Imprimer les étiquettes<br/>des jeux nouveaux"]
         A2 --> A3["Ranger les boîtes<br/>contexte LOCAL"]
         A3 --> A4["Ouvrir la collecte<br/>du planning"]
-        A4 --> A5["Créer les tournois<br/>et ouvrir les inscriptions"]
+        A4 --> A5["Créer les tournois,<br/>les annoncer ou ouvrir<br/>les inscriptions"]
         A5 --> A6["Régler le nom et la date de l'événement<br/>et créer l'édition"]
         A6 --> A7["Générer le jeton bénévole<br/>et le diffuser"]
     end
@@ -77,7 +77,7 @@ flowchart TD
 4. **Ouvrir la collecte du planning** : créer l'édition, la trame de
    postes/créneaux, et partager le lien de collecte aux bénévoles — voir
    [Module Planning bénévole](Module-Planning).
-5. **Créer les tournois et ouvrir les inscriptions** — voir
+5. **Créer les tournois, les annoncer ou ouvrir les inscriptions** — voir
    [Module Tournois](Module-Tournois).
 6. **Saisir le programme hors tournois** (animations, ateliers, initiations,
    temps forts, interventions de partenaires) depuis **Programme** →
@@ -122,7 +122,8 @@ flowchart TD
 1. **Basculer le rangement en contexte Événement** (`/admin/rangement`) : à
    partir de maintenant, le scanner et l'écran de retour lisent et écrivent
    l'emplacement « texte libre » de la salle, pas la liste du local.
-2. **Ouvrir tous les tournois du jour** en un clic, depuis `/tournois` — plus
+2. Si l'inscription se fait en ligne, **ouvrir tous les tournois du jour**
+   (brouillons et annoncés) en un clic, depuis `/tournois` — plus
    rapide que de les ouvrir un par un le matin même.
 3. **Projeter l'écran de salle** (`/live`) : une fois ouvert, il se met à
    jour tout seul, aucune manipulation nécessaire. Des annonces ponctuelles
