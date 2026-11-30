@@ -422,7 +422,8 @@ vit que dans le module tournois lui-même.
   déjà annulé ou terminé.
 - **Un tournoi annulé par erreur lors d'un import** : il est sous **Annulés**, dans
   la liste des tournois. Toucher **Gérer**, puis **Rétablir le tournoi** (ou
-  **Rétablir en brouillon**).
+  **Rétablir en brouillon**). S'il était en brouillon, le public ne l'a pas vu
+  annulé, et il redevient un brouillon.
 - **Un visiteur ne peut pas s'inscrire à un tournoi annoncé** : c'est voulu.
   Toucher **Ouvrir les inscriptions**, ou l'ajouter dans **Participants**.
 
