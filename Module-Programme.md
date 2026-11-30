@@ -30,8 +30,10 @@ stateDiagram-v2
     Annule --> Publie: Publier
 ```
 
-Contrairement aux tournois, un élément annulé n'est pas perdu : sur sa ligne,
+Un élément annulé n'est pas perdu : sur sa ligne,
 **Repasser en brouillon** ou **Publier** le remet en jeu à tout moment.
+Un tournoi s'annule et se rétablit aussi, sur son écran de gestion (voir
+[Module Tournois](Module-Tournois)).
 
 ## Créer et gérer un élément
 
@@ -438,7 +440,8 @@ pour une affiche, imprimer depuis un appareil **sans** accès bénévole.
 - **Import : une séance est absente du fichier** : elle n'est pas supprimée.
   Si elle ne doit plus avoir lieu, cocher **Annuler ce créneau**. Pas de case ?
   Le motif est écrit sous la séance : elle a des inscrits ou des rencontres
-  (un import ne l'annule pas), elle est déjà annulée, ou son module est
+  (un import ne l'annule pas ; pour un tournoi, la phrase dit alors où toucher
+  **Annuler le tournoi**, s'il peut l'être), elle est déjà annulée, ou son module est
   désactivé. Aucune case nulle part : la date de l'événement n'est pas réglée.
 - **Import : « Ce jour est avant l'édition en cours »** : c'est souvent une
   faute d'année. Corriger le **Jour** et toucher **Vérifier à nouveau**, ou

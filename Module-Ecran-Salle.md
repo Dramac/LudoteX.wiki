@@ -28,7 +28,9 @@ Dans le détail :
   gros à gauche, puis le nom, le lieu et les places — par exemple
   « 4 places libres / 12 », ou **complet**, ou **inscriptions ouvertes**
   pour un tournoi sans nombre de places fixé, ou **annoncé** quand ses
-  inscriptions ne sont pas ouvertes. Le prochain est mis en avant
+  inscriptions ne sont pas ouvertes. Un tournoi **annulé** reste affiché,
+  barré et marqué « annulé », jusqu'à son heure de début ; il ne figure jamais
+  parmi les tournois en cours et ne déclenche aucun rappel. Le prochain est mis en avant
   et porte le délai (« dans 12 min »).
 - Les **animations à venir** dans les deux prochaines heures (voir
   [Module Programme](Module-Programme)) : ateliers, initiations, temps

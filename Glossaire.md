@@ -266,7 +266,7 @@ Voir aussi : [Module Prêt](Module-Pret), [Module Statistiques](Module-Statistiq
 
 ### Tournoi (ses états)
 
-Un tournoi a cinq états :
+Un tournoi a six états :
 
 - **Brouillon** — en préparation, invisible du public.
 - **Annoncé** — visible, sans inscription en ligne ; les noms des inscrits
@@ -275,6 +275,8 @@ Un tournoi a cinq états :
 - **En cours** — le tournoi est lancé, on saisit les résultats. Le mode de
   scoring est choisi à ce moment et ne change plus.
 - **Terminé** — le classement est figé, consultable par tous.
+- **Annulé** — il ne se tiendra pas : sa page le dit, sans les noms des inscrits.
+  Rien n'est effacé, et il peut être rétabli.
 
 Voir aussi : [Module Tournois](Module-Tournois).
 

@@ -22,6 +22,8 @@ stateDiagram-v2
     Lance: Mode de scoring choisi, on saisit les résultats
     Termine: Terminé
     Termine: Classement figé, consultable
+    Annule: Annulé
+    Annule: Page lisible avec un bandeau, inscrits et scores gardés
 
     Brouillon --> Annonce: Annoncer au public
     Annonce --> Brouillon: Retirer de l'annonce
@@ -34,13 +36,19 @@ stateDiagram-v2
     Lance --> Termine: Terminer le tournoi
     Annonce --> Termine: Terminer sans lancer
     Inscriptions --> Termine: Terminer sans lancer
+    Annonce --> Annule: Annuler le tournoi
+    Inscriptions --> Annule: Annuler le tournoi
+    Lance --> Annule: Annuler le tournoi
+    Annule --> Annonce: Rétablir (pas encore lancé)
+    Annule --> Brouillon: Rétablir en brouillon (pas encore lancé)
+    Annule --> Lance: Rétablir (déjà lancé)
     Termine --> [*]
 ```
 
 Le choix du mode de scoring se fait **au lancement**, pas à la création — et
 il ne se change plus après. C'est le seul point de non-retour du module.
 
-Un tournoi a cinq états :
+Un tournoi a six états :
 
 1. **Brouillon** — le tournoi est créé mais pas encore visible pour
    s'inscrire ; on peut encore tout modifier tranquillement.
@@ -53,10 +61,44 @@ Un tournoi a cinq états :
 4. **En cours** — un bénévole a choisi le mode de scoring (voir plus bas) et
    démarré le tournoi ; les appariements ou premiers scores sont générés.
 5. **Terminé** — le tournoi est clos.
+6. **Annulé** — le tournoi ne se tiendra pas. Sa page le dit, plus rien ne s'y
+   enregistre, et il peut être rétabli.
 
 Le **mode de scoring se choisit au lancement**, pas à la création : cela
 laisse la liberté de décider comment se déroulera le tournoi une fois qu'on
 sait combien de personnes se sont inscrites.
+
+### Annuler un tournoi, et le rétablir
+
+Un tournoi **annoncé**, **inscriptions ouvertes** ou **en cours** peut être
+annulé. Un brouillon n'en a pas besoin (le public ne le voit pas), un tournoi
+terminé a eu lieu.
+
+1. Sur l'écran de gestion, toucher **Annuler le tournoi**.
+2. La page de confirmation dit combien de personnes sont inscrites. **LudoteX ne
+   les prévient pas** : il n'a aucune adresse. C'est à vous de le faire.
+3. Toucher **Oui, annuler le tournoi**, ou **Non, ne rien changer**.
+
+Ce que cela change :
+
+- **Pour le public** : la page du tournoi reste lisible à son adresse, avec le
+  bandeau « **Annulé** — ce tournoi ne se tiendra pas ». Les noms des inscrits et
+  le classement n'y sont plus. Le tournoi quitte la liste des tournois, l'accueil,
+  le programme et la grille par lieu ; l'écran de salle le montre barré et marqué
+  « annulé » dans les deux heures qui précèdent son début.
+- **Pour un inscrit** : il peut toujours se désinscrire avec son code.
+- **Pour les bénévoles** : le tournoi est rangé sous **Annulés**, barré, dans la
+  liste des tournois. On peut le modifier, le dupliquer, retirer un inscrit ou le
+  supprimer. Ni les inscriptions, ni le lancement, ni les scores ne s'enregistrent.
+
+**Rien n'est effacé** : les inscrits, les scores et les rondes sont gardés. Pour
+reprendre, toucher **Rétablir le tournoi** :
+
+- s'il n'était pas lancé, il redevient **Annoncé**, inscriptions fermées même si
+  elles étaient ouvertes. **Rétablir en brouillon** le rend plutôt invisible du
+  public ;
+- s'il était lancé, il redevient **En cours** avec ses scores, et les noms des
+  inscrits redeviennent visibles sur sa page.
 
 ### Annoncer sans ouvrir les inscriptions
 
@@ -369,6 +411,18 @@ vit que dans le module tournois lui-même.
 - **Un élément du programme devenu tournoi n'est plus sur la page Programme** :
   le module Tournois est réservé aux bénévoles, masqué ou désactivé. Sinon, il y
   est toujours, annoncé, comme sur la page **Tournois** et l'accueil.
+- **Le message « Ce tournoi est annulé : rien n'a été enregistré »** : un autre
+  bénévole l'a annulé. Si c'est une erreur, toucher **Rétablir le tournoi**.
+- **Les scores ne s'enregistrent plus, le tournoi vient d'être annulé** : votre
+  saisie est restée à l'écran. Toucher **Rétablir le tournoi et enregistrer**, ou
+  **Laisser le tournoi annulé**.
+- **Après l'avoir rétabli, les inscriptions ne sont plus ouvertes** : c'est voulu.
+  Toucher **Ouvrir les inscriptions**.
+- **Il n'y a pas de bouton « Annuler le tournoi »** : le tournoi est en brouillon,
+  déjà annulé ou terminé.
+- **Un tournoi annulé par erreur lors d'un import** : il est sous **Annulés**, dans
+  la liste des tournois. Toucher **Gérer**, puis **Rétablir le tournoi** (ou
+  **Rétablir en brouillon**).
 - **Un visiteur ne peut pas s'inscrire à un tournoi annoncé** : c'est voulu.
   Toucher **Ouvrir les inscriptions**, ou l'ajouter dans **Participants**.
 
