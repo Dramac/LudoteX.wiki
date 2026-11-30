@@ -140,6 +140,77 @@ même durée ; publics et jeux liés sont repris), et la page se rouvre avec le
 début suivant déjà rempli et un lien **Ouvrir la copie**. Trois séances à la
 suite : trois fois **Dupliquer**.
 
+## Importer le programme depuis un tableur
+
+Le bureau peut préparer tout le week-end (tournois compris) dans un tableur,
+puis l'importer d'un coup. C'est réservé à l'administration : `/admin` →
+**Importer le programme**, groupe « Événement ». Les retouches se font ensuite
+à la main, par les bénévoles, comme d'habitude.
+
+```mermaid
+flowchart TD
+    A[Télécharger la trame] --> B[La remplir ou la corriger<br>dans le tableur]
+    B --> C[Déposer le fichier<br>ou coller les lignes]
+    C --> D[Lire l'aperçu<br>rien n'est encore importé]
+    D -->|lignes à corriger| E[Corriger sur place,<br>ou laisser la ligne de côté]
+    E --> D
+    D -->|tout est bon| F[Importer]
+    F --> G[Publier les animations,<br>ouvrir les inscriptions des tournois]
+```
+
+1. Régler d'abord la **date de l'événement** (`/admin` → **Gestion de
+   l'événement**) : la trame proposera les bons jours.
+2. Toucher **Télécharger la trame**. Le fichier contient déjà les séances
+   enregistrées dans LudoteX, une par ligne, et une feuille **Mode d'emploi**.
+3. Le compléter dans votre tableur :
+   - **une ligne par séance** : trois séances du même jeu font trois lignes ;
+   - ne pas toucher à la colonne **Réf**. Pour une séance nouvelle, la laisser
+     vide ; si vous recopiez une ligne entière, effacer la **Réf** de la copie ;
+   - indiquer au moins un **Jeu** ou un **Titre** ;
+   - une séance qui commence **après minuit et avant 6 heures** se note sous
+     le jour qui précède : **samedi**, **00:30**, c'est dans la nuit de samedi
+     à dimanche. Une **Fin** plus tôt que le **Début**, c'est le lendemain ;
+   - **Tournoi** : oui ou non. Case vide : les formats **1 contre 1**,
+     **Équipes** et **Chacun pour soi** en font un tournoi, **Initiation** non.
+     Pour le **Format**, « 1v1 », « 2v2 » ou « FFA » sont compris aussi ;
+   - **Inscription en ligne** : pour un tournoi, une case vide veut dire oui ;
+   - **Boîtes** : le nombre d'exemplaires, donc de tables occupées ;
+   - **Publics** : les noms de la liste, séparés par des virgules.
+4. Enregistrer au format **.xlsx**, puis, sur la même page, choisir le fichier
+   et toucher **Voir l'aperçu du fichier**. Autre possibilité : copier les
+   lignes dans le tableur, **ligne d'en-têtes comprise**, les coller dans
+   **Lignes copiées depuis le tableur** et toucher **Voir l'aperçu des lignes**.
+5. Lire l'aperçu, de haut en bas. Rien n'est encore importé.
+   - **Lignes à corriger** : le champ en cause est là, avec un message.
+     Corriger sur place et toucher **Vérifier à nouveau**, ou cocher **Ne pas
+     importer cette ligne**.
+   - **Nouveaux** : les séances qui seront créées, avec leur jour réel.
+   - **Modifiés** : pour chaque séance, l'ancienne et la nouvelle valeur.
+   - **Réf en double** : des lignes recopiées avec leur Réf. La première met à
+     jour la séance, les suivantes en créent de nouvelles.
+   - **Absents du fichier** : les séances de LudoteX qui ne sont plus dans le
+     fichier. Elles ne changent pas, sauf si vous cochez **Annuler ce
+     créneau**. Un import ne supprime jamais rien.
+   - **Inchangés** : leur nombre ; toucher **Voir les séances inchangées** pour
+     la liste.
+   - **Lieux, types et publics inconnus** : un lieu ou un type nouveau est créé
+     si vous laissez sa case cochée. Un public inconnu est ignoré.
+   - **Lieux trop pleins** : les moments où un lieu a plus de tables occupées
+     que son **Nombre de tables**. C'est une information, vous pouvez importer
+     quand même.
+6. Toucher **Importer**. Un message vert dit ce qui a été créé, modifié et
+   annulé.
+7. Les séances nouvelles sont en **brouillon**. Publier les animations avec
+   **Tout publier** ; un tournoi devient public quand vous ouvrez ses
+   inscriptions (voir [Module Tournois](Module-Tournois)).
+
+Pour corriger le programme plus tard, recommencer : télécharger la trame (elle
+est à jour), la modifier, la redéposer. Seul ce qui change est modifié, et une
+séance déjà publiée le reste. Les jeux liés ne sont jamais touchés.
+
+Quand un bénévole enregistre une séance dans un lieu trop plein, le message
+vert de la fiche le dit aussi (**Lieu trop plein**).
+
 ## Les types, les publics et les lieux (administration)
 
 La liste des types (Animation, Atelier, Initiation, Temps fort, Intervention
@@ -259,6 +330,36 @@ N'ajoutez que ceux qui désignent bien une zone de la salle.
   chiffres. Rien n'a été enregistré, mais ce que vous aviez tapé est resté
   dans le formulaire : corriger le nombre, ou vider la case si vous ne savez
   pas, puis toucher à nouveau **Ajouter** ou **Enregistrer**.
+- **Import : le fichier est refusé** : il n'est pas au format **.xlsx** (un
+  ancien **.xls**, un **.ods**, un **.csv**, ou un fichier protégé par un mot
+  de passe), ou il est trop volumineux. L'ouvrir dans le tableur et
+  l'enregistrer au format Excel (.xlsx), ou copier les lignes et les coller.
+- **Import : « La première ligne doit porter les en-têtes de la trame »** : il
+  manque la colonne nommée dans le message. Repartir de la trame téléchargée,
+  ou coller aussi la ligne d'en-têtes.
+- **Import : une ligne est à corriger** : le message sous le champ dit quoi
+  faire (jour ou heure illisible, format inconnu, nombre, fin égale au début…).
+  Corriger et toucher **Vérifier à nouveau**. Pour avancer sans ces lignes,
+  toucher **Importer sans les lignes à corriger** : vous les reprendrez dans le
+  fichier.
+- **Import : une séance tombe le mauvais jour** : avant 6 heures du matin, elle
+  se note sous le jour qui précède. L'aperçu montre toujours le jour réel.
+- **Import : un lieu est trop plein** : déplacer une séance, changer son lieu,
+  ou corriger le **Nombre de tables** du lieu. Ce n'est pas bloquant.
+- **Import : une séance est absente du fichier** : elle n'est pas supprimée.
+  Si elle ne doit plus avoir lieu, cocher **Annuler ce créneau**. Pas de case ?
+  Elle a des inscrits : l'annuler depuis sa page.
+- **Import : « Réf déjà utilisée plus haut »** : la ligne a été recopiée avec
+  sa Réf ; elle sera créée comme une séance nouvelle. Si ce n'est pas voulu,
+  supprimer la ligne dans le fichier et recommencer.
+- **Import : « Réf inconnue »** : la Réf a été changée, ou la séance a été
+  supprimée de LudoteX. La ligne sera créée comme une séance nouvelle.
+- **Import : « Le programme a changé depuis l'aperçu »** : quelqu'un a modifié
+  une séance pendant que vous lisiez. Rien n'est importé : relire l'aperçu mis
+  à jour, puis toucher **Importer**.
+- **Import : « L'import n'a pas pu s'écrire »** : rien n'est importé et vos
+  lignes sont toujours à l'écran. Attendre un instant, puis toucher
+  **Importer**.
 - Pour toute autre question, la page **`/programme/aide`**, accessible
   depuis la liste de gestion, reprend ce mode d'emploi directement dans
   l'application.
@@ -270,7 +371,9 @@ ligne par élément, y compris avec **Tout publier** et **Tout dépublier**), ai
 que la création/modification/suppression d'un type, d'un public ou d'un
 lieu, laissent une ligne dans le [journal d'activité](Journal-Activite), avec
 l'intitulé de l'élément (ou le nom du type, du public ou du lieu) concerné.
-Le nombre de tables d'un lieu n'y figure pas.
+Le nombre de tables d'un lieu n'y figure pas. Un import depuis un tableur
+laisse une seule ligne, avec des nombres (séances créées, modifiées, annulées,
+lieux et types ajoutés) : ni titre, ni lieu, ni nom de fichier.
 
 ## Voir aussi
 
