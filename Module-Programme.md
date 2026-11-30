@@ -379,6 +379,12 @@ N'ajoutez que ceux qui désignent bien une zone de la salle.
 - **Import : « Cette séance est déplacée de plus de 30 jours »** : vérifier que
   c'est voulu. Si la ligne vient du fichier de l'an dernier, régler la date de
   l'événement et recommencer, ou effacer sa **Réf** dans le fichier.
+- **Import : « Cette séance a des inscrits ou des rencontres… »** : la ligne
+  déplacerait un tournoi de plus de 30 jours avec ses inscrits et ses scores.
+  Si elle vient du fichier de l'an dernier, effacer sa **Réf** dans l'aperçu et
+  toucher **Vérifier à nouveau** : une séance nouvelle sera créée, l'ancienne
+  ne bouge pas. Sinon, corriger le **Jour**. Si le déplacement est voulu,
+  changer la date depuis la fiche du tournoi.
 - **Import : « la date réglée pour l'événement est passée »** : c'est peut-être
   celle de l'édition précédente. Toucher **Régler la date de l'événement**.
 - **Import : « Réf déjà utilisée plus haut »** : la ligne a été recopiée avec
