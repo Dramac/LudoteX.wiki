@@ -76,8 +76,8 @@ explicitement pour qu'il apparaisse au public.
 
 Une animation devient un tournoi (inscriptions, scores) en cochant **C'est
 un tournoi** sur sa fiche, puis **Enregistrer**. Un élément **publié** qui
-devient tournoi **reste public** : il est annoncé et passe de la page Programme
-à la page Tournois, inscriptions fermées. La fiche le dit sous la case avant
+devient tournoi **reste public** : il est annoncé, inscriptions fermées, et se
+voit sur la page Programme comme sur la page Tournois. La fiche le dit sous la case avant
 d'enregistrer.
 
 Dans l'autre sens, décocher la case refait du tournoi un élément du
@@ -296,10 +296,17 @@ N'ajoutez que ceux qui désignent bien une zone de la salle.
 
 ![Programme du week-end sur téléphone, avec ses filtres](images/module-programme-grille-publique.png)
 
-- **Page `/programme`** : la grille horaire du week-end (éléments publiés
-  uniquement), filtrable par **jour**, par **type** et par **public**, avec des puces pour
-  retirer un filtre en un tap. Chaque case de la grille est un lien vers la
-  page de l'élément.
+- **Page `/programme`** : le calendrier du week-end, animations publiées **et
+  tournois** annoncés, ouverts, en cours ou terminés. Filtrable par **jour**, par
+  **type** et par **public**, avec des puces pour retirer un filtre en un tap.
+  Chaque case est un lien vers la page de l'élément ou du tournoi. Une séance
+  qui commence **après minuit et avant 6 heures** est rangée sous la veille :
+  celle de 0 h 30 dans la nuit de samedi à dimanche se lit sous samedi.
+  - En tête, **En ce moment** montre ce qui a lieu, et **Ensuite** ce qui
+    commence dans les deux heures, quels que soient les filtres. Rien ne
+    s'affiche quand il ne se passe rien. Recharger la page pour mettre à jour.
+- **Grille par lieu** (`/grille`, lien **Voir la grille par lieu** sur la page
+  Programme, la page Tournois et l'accueil) : voir ci-dessous.
 - **Page d'accueil** : les prochaines animations et tournois qui commencent
   dans l'heure apparaissent ensemble, sans distinction de nature, et sont
   cliquables au même titre.
@@ -317,6 +324,32 @@ N'ajoutez que ceux qui désignent bien une zone de la salle.
   personnel au format standard (`.ics`), sans aucune donnée personnelle
   transmise.
 
+### La grille par lieu
+
+Une partie par jour, une ligne par lieu, les heures de gauche à droite. Toucher
+une séance ouvre sa page. Sur téléphone, faire glisser la grille de côté : la
+colonne des lieux reste en place. Les boutons du haut mènent à chaque jour.
+
+- Un **tournoi** est plein, une **autre activité** est claire, entourée de
+  tirets. C'est aussi écrit sur chaque séance.
+- Là où une séance est courte, les heures sont dessinées plus larges pour qu'elle
+  reste lisible : se fier aux heures écrites.
+- Une séance sans lieu est sous **Lieu à préciser** ; un lieu tapé à la main, hors
+  de la liste, sous **Autre lieu**. Une séance de plus de douze heures continue
+  sur le jour suivant (« Suite »).
+- Tous les jours de l'édition en cours qui ont une séance y sont (un montage la
+  veille, par exemple), pas seulement les deux jours de l'événement.
+
+**Les bénévoles voient en plus** : les brouillons (« Brouillon ») et les séances
+annulées (barrées, « Annulé »), le nombre de boîtes, les tables occupées sous
+chaque lieu (« 3/2 » : trois tables prises pour deux), les **Lieux trop pleins**
+et, en bas, les séances **Sans date**. Le public ne voit rien de tout cela.
+
+**Imprimer** : depuis le navigateur, **Imprimer**. Le format A4 paysage est déjà
+choisi, un jour par page, sans le menu ; l'impression reste lisible en noir et
+blanc. Une impression faite par un bénévole porte les brouillons et les boîtes :
+pour une affiche, imprimer depuis un appareil **sans** accès bénévole.
+
 ![Bloc Ça commence bientôt de la page d'accueil : les prochains tournois et animations](images/module-programme-accueil-ca-commence-bientot.png)
 
 ## Si ça ne marche pas
@@ -326,7 +359,21 @@ N'ajoutez que ceux qui désignent bien une zone de la salle.
   dit quoi faire ; ce que vous aviez tapé est resté. La liste des messages
   est dans [Module Tournois](Module-Tournois), « Si ça ne marche pas ».
 - **Un élément a quitté la page Programme après avoir coché « C'est un
-  tournoi »** : il est sur la page **Tournois**, annoncé.
+  tournoi »** : le module Tournois est réservé aux bénévoles, masqué ou désactivé
+  (voir [Fonctionnalités](Fonctionnalites)). Sinon, il y est toujours, annoncé.
+- **Une séance manque sur la grille par lieu** : elle est en brouillon ou annulée
+  (seuls les bénévoles la voient), sans date (en bas de page pour les bénévoles),
+  ou plus de 30 jours avant l'événement.
+- **Une séance n'est pas sous le bon jour** : avant 6 heures du matin, elle est
+  rangée sous la veille.
+- **La grille par lieu est vide ou dit « Aucune date d'événement »** : régler la
+  **date de l'événement** (`/admin` → « Gestion de l'événement »).
+- **Une séance est sous « Autre lieu »** : son lieu n'est pas dans la liste.
+  Corriger le **Lieu** sur sa fiche, ou **Ajouter comme lieu** (`/admin` →
+  **Lieux du programme**).
+- **La grille imprimée est coupée ou en hauteur** : dans la fenêtre d'impression,
+  choisir **Paysage** et le papier **A4** (certains navigateurs ignorent le format
+  demandé par la page).
 - **« Rien n'est publié : le programme a changé depuis l'affichage »** : une
   séance de la liste a été annulée, déplacée ou déjà publiée entre-temps. La
   liste est à jour : la relire, puis toucher **Publier … séances**.

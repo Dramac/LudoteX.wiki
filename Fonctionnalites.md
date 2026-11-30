@@ -98,6 +98,15 @@ Le changement est immédiat pour tous les visiteurs.
 | [Tombola](Module-Tombola) | Oui — désactivée au départ |
 | [Nos rendez-vous](Module-Rendez-vous) | Oui — désactivé au départ |
 
+### La grille par lieu, partagée par Tournois et Programme
+
+La [grille par lieu](Module-Programme) (`/grille`) sert les deux modules. Elle
+répond si l'un des deux au moins est ouvert au visiteur, et un module
+**désactivé**, ou réservé aux bénévoles pour un visiteur, n'y montre rien. Un
+module en **Accessible, lien masqué** n'y apparaît aux visiteurs que si l'autre
+n'est pas **Visible par tous**. La page **Programme** montre les tournois
+seulement s'ils sont visibles de ce visiteur.
+
 ### Ce que chaque état montre de la tombola
 
 Les numéros gagnants s'affichent à trois endroits, qui ne suivent pas tous

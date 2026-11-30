@@ -294,6 +294,11 @@ exemple « 2-1 ») apparaît sur la page de suivi public.
 
 ## Écrans publics
 
+- La page d'un tournoi montre aussi son **type**, son **format**, les **publics**
+  visés et sa **description**, quand ils sont remplis ; jamais le nombre de boîtes.
+- Les tournois sont aussi sur la page **Programme** et sur la **Grille par lieu**
+  (voir [Module Programme](Module-Programme)).
+
 ![Page publique d'un tournoi en cours, avec son classement](images/module-tournois-public-classement.png)
 
 - **Liste des tournois** (`/tournois`) : à venir, en cours, terminés.
@@ -362,7 +367,8 @@ vit que dans le module tournois lui-même.
   **Gérer le tournoi**, retirer les inscrits, puis revenir décocher la case.
   Pour garder seulement vos autres changements, toucher **Enregistrer**.
 - **Un élément du programme devenu tournoi n'est plus sur la page Programme** :
-  il est sur la page **Tournois**, annoncé, et sur l'accueil.
+  le module Tournois est réservé aux bénévoles, masqué ou désactivé. Sinon, il y
+  est toujours, annoncé, comme sur la page **Tournois** et l'accueil.
 - **Un visiteur ne peut pas s'inscrire à un tournoi annoncé** : c'est voulu.
   Toucher **Ouvrir les inscriptions**, ou l'ajouter dans **Participants**.
 
