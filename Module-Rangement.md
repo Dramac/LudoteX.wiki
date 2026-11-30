@@ -157,6 +157,9 @@ catalogue et peuvent être remplies dans le fichier avant réimport :
   terminé depuis que vous avez choisi l'emplacement. Appuyer sur **choisir
   un emplacement** dans le bandeau et en choisir un dans le menu, ou
   **Quitter**.
+- **« Choix non reçu : rien n'a été modifié »** : le bouton choisi n'est pas
+  arrivé jusqu'au site. Cocher à nouveau les jeux si besoin, saisir
+  l'emplacement et toucher le bouton voulu.
 - **Un scan en mode rangement ne fait rien de visible** : vérifier
   l'emplacement affiché dans le bandeau — s'il est vide ou incorrect,
   ouvrir **Scanner** et utiliser **Changer d'emplacement** avant de
