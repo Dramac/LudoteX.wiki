@@ -159,9 +159,13 @@ flowchart TD
 ```
 
 1. Régler d'abord la **date de l'événement** (`/admin` → **Gestion de
-   l'événement**) : la trame proposera les bons jours.
-2. Toucher **Télécharger la trame**. Le fichier contient déjà les séances
-   enregistrées dans LudoteX, une par ligne, et une feuille **Mode d'emploi**.
+   l'événement**). C'est elle qui dit à LudoteX quelle est l'édition en cours,
+   et la trame proposera les bons jours.
+2. Toucher **Télécharger la trame**. Le fichier contient déjà les séances de
+   l'édition en cours enregistrées dans LudoteX, une par ligne, et une feuille
+   **Mode d'emploi**. L'édition en cours commence 30 jours avant l'événement
+   (pour garder un montage ou une avant-première) ; une séance sans date en
+   fait partie. Les éditions passées n'y sont pas.
 3. Le compléter dans votre tableur :
    - **une ligne par séance** : trois séances du même jeu font trois lignes ;
    - ne pas toucher à la colonne **Réf**. Pour une séance nouvelle, la laisser
@@ -185,11 +189,13 @@ flowchart TD
      Corriger sur place et toucher **Vérifier à nouveau**, ou cocher **Ne pas
      importer cette ligne**.
    - **Nouveaux** : les séances qui seront créées, avec leur jour réel.
+   - **Lignes d'une édition passée** : des lignes d'un ancien fichier dont le
+     Jour n'a pas été changé. Elles sont laissées de côté.
    - **Modifiés** : pour chaque séance, l'ancienne et la nouvelle valeur.
    - **Réf en double** : des lignes recopiées avec leur Réf. La première met à
      jour la séance, les suivantes en créent de nouvelles.
-   - **Absents du fichier** : les séances de LudoteX qui ne sont plus dans le
-     fichier. Elles ne changent pas, sauf si vous cochez **Annuler ce
+   - **Absents du fichier** : les séances de l'édition en cours qui ne sont
+     plus dans le fichier. Elles ne changent pas, sauf si vous cochez **Annuler ce
      créneau**. Un import ne supprime jamais rien.
    - **Inchangés** : leur nombre ; toucher **Voir les séances inchangées** pour
      la liste.
@@ -207,6 +213,19 @@ flowchart TD
 Pour corriger le programme plus tard, recommencer : télécharger la trame (elle
 est à jour), la modifier, la redéposer. Seul ce qui change est modifié, et une
 séance déjà publiée le reste. Les jeux liés ne sont jamais touchés.
+
+**Réutiliser le fichier de l'an dernier.** Régler d'abord la date du nouvel
+événement, puis changer les jours dans le fichier et le déposer. Chaque ligne
+devient une séance nouvelle (« Réf d'une édition passée : la séance sera créée,
+l'ancienne reste intacte. ») ; les séances de l'an dernier gardent leur date,
+leurs inscrits et leurs scores. Une fois l'import fait, **télécharger la trame à
+jour** pour la suite : redéposer l'ancien fichier créerait les séances une
+seconde fois (l'aperçu le signale).
+
+Si la date de l'événement n'est pas réglée, ou si elle est passée depuis plus de
+30 jours, la page et l'aperçu le disent, sans bloquer : une **Réf** de l'an
+dernier modifierait alors la séance de l'an dernier. Toucher **Régler la date de
+l'événement** avant d'importer.
 
 Quand un bénévole enregistre une séance dans un lieu trop plein, le message
 vert de la fiche le dit aussi (**Lieu trop plein**).
@@ -348,7 +367,20 @@ N'ajoutez que ceux qui désignent bien une zone de la salle.
   ou corriger le **Nombre de tables** du lieu. Ce n'est pas bloquant.
 - **Import : une séance est absente du fichier** : elle n'est pas supprimée.
   Si elle ne doit plus avoir lieu, cocher **Annuler ce créneau**. Pas de case ?
-  Elle a des inscrits : l'annuler depuis sa page.
+  Le motif est écrit sous la séance : elle a des inscrits ou des rencontres
+  (un import ne l'annule pas), elle est déjà annulée, ou son module est
+  désactivé. Aucune case nulle part : la date de l'événement n'est pas réglée.
+- **Import : « Ce jour est avant l'édition en cours »** : c'est souvent une
+  faute d'année. Corriger le **Jour** et toucher **Vérifier à nouveau**, ou
+  cocher **Ne pas importer cette ligne**.
+- **Import : « ligne d'une édition passée, laissée de côté »** : la ligne vient
+  d'un ancien fichier. Pour en faire une séance nouvelle, changer son **Jour**
+  dans le fichier et le déposer à nouveau.
+- **Import : « Cette séance est déplacée de plus de 30 jours »** : vérifier que
+  c'est voulu. Si la ligne vient du fichier de l'an dernier, régler la date de
+  l'événement et recommencer, ou effacer sa **Réf** dans le fichier.
+- **Import : « la date réglée pour l'événement est passée »** : c'est peut-être
+  celle de l'édition précédente. Toucher **Régler la date de l'événement**.
 - **Import : « Réf déjà utilisée plus haut »** : la ligne a été recopiée avec
   sa Réf ; elle sera créée comme une séance nouvelle. Si ce n'est pas voulu,
   supprimer la ligne dans le fichier et recommencer.
