@@ -31,8 +31,8 @@ l'ordre des heures.
 
 - Ce qui a lieu est **en tête**, marqué **en cours** : une séance commencée d'après son
   heure et sa durée (une heure si elle n'en a pas), ou un tournoi **lancé**, même en
-  avance ou en retard. Un tournoi lancé reste « en cours » tant que personne ne le
-  **termine**.
+  avance ou en retard. Un tournoi lancé que personne ne **termine** quitte l'écran **une
+  heure après sa fin prévue**.
 - Ce qui commence dans les **deux heures** montre aussi son lieu et, pour un tournoi, ses
   places : « 4 places », **complet**, **annoncé** (inscriptions pas ouvertes) ou
   **inscriptions ouvertes** (sans nombre de places fixé). La prochaine séance est mise en
@@ -397,8 +397,11 @@ dans la barre du navigateur.
 - **Un nom effacé est encore à l'écran.** Attendre une dizaine de secondes. Si la mention
   **hors ligne** est affichée, l'écran ne reçoit plus rien et garde ce qu'il montrait :
   rétablir le réseau, ou fermer la page.
-- **Un tournoi reste « en cours » alors qu'il est fini.** Il a été lancé et pas terminé :
-  le terminer depuis sa page de gestion.
+- **Un tournoi reste « en cours » alors qu'il est fini.** Il a été lancé et pas terminé : il
+  quitte l'écran une heure après sa fin prévue. Pour ne pas attendre, le terminer depuis sa
+  page de gestion. Sans date, il n'a pas de fin prévue : il faut le terminer.
+- **Un tournoi qui se joue encore n'est plus à l'écran.** Il a dépassé sa fin prévue de plus
+  d'une heure. Allonger sa durée sur sa fiche : il revient.
 - **La colonne « Aujourd'hui » n'est pas là.** Rien n'est prévu d'ici la fin de la journée,
   les deux cases sont décochées, ou les deux modules sont désactivés.
 
