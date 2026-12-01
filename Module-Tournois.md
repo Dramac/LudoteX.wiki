@@ -142,6 +142,51 @@ Le gagnant d'un tournoi **annulé** ou redevenu **brouillon** n'est plus montré
 Le bureau efface tous les gagnants d'un coup depuis l'administration (voir
 [Guide administrateur](Guide-Admin#le-palmarès)).
 
+### Inscrire les joueurs au comptoir
+
+Un écran pensé pour un téléphone : un nom, **Inscrire**, le nom suivant. Il s'ouvre par
+**Inscrits**, à côté de chaque tournoi de la liste, ou par **Inscrire, corriger, retirer**
+sur l'écran de gestion.
+
+```mermaid
+flowchart TD
+    L["Liste des tournois<br/>Inscrits"] --> E["Taper le pseudo<br/>Inscrire"]
+    E -->|"Enregistré"| F["Le nom s'affiche,<br/>le champ est prêt"]
+    F --> E
+    E -->|"Complet ou<br/>déjà inscrit"| Q["Inscrire quand même<br/>ou corriger le nom"]
+    Q --> F
+```
+
+1. Lire, sous le titre, les **places restantes** (ou « Sans limite »), puis la phrase qui
+   dit si ces noms sont publics.
+2. Taper le **Pseudo** (ou le **Nom de l'équipe**). La consigne est sous le champ : « Un
+   pseudo, pas de nom complet. » Pour une équipe, ouvrir **Membres (facultatif)** si on les
+   connaît : une équipe incomplète est acceptée, et signalée.
+3. Toucher **Inscrire**. Le message vert nomme la personne, et le champ attend la suivante.
+   La liste, en dessous, commence par le dernier inscrit.
+
+Un brouillon accepte des inscrits : c'est la liste préparée à l'avance, invisible du public.
+Une fois le tournoi **en cours** :
+
+| Mode | Ajouter quelqu'un |
+| --- | --- |
+| High score | possible, la personne rejoint la saisie des scores |
+| Ronde suisse | possible tant qu'il reste une ronde à tirer ; la personne joue à partir de la suivante, avec 0 point |
+| Round robin, élimination directe | refusé : toutes les rencontres sont tirées, elle n'en jouerait aucune |
+
+**Corriger** un nom mal tapé ne change ni le code de désinscription, ni les rencontres, ni
+le gagnant, et efface l'ancien nom. Pour une équipe, **Corriger** complète aussi les membres.
+
+**Retirer** demande une confirmation, qui dit ce qui en dépend. Si la personne **abandonne**
+un tournoi en cours, ne la retirez pas : ses rencontres resteraient sans nom, et son
+adversaire pourrait s'y voir compter une victoire, même s'il avait perdu.
+
+Un tournoi passé d'**Équipes** à individuel garde les membres déjà saisis : l'écran les
+montre, et **Effacer les membres** les supprime en un geste, sans toucher à l'inscription.
+
+Une personne inscrite au comptoir ne reçoit pas de code de désinscription : pour se
+désister, elle s'adresse à un bénévole.
+
 ### Annoncer sans ouvrir les inscriptions
 
 Quand vous inscrivez les joueurs sur une feuille :
@@ -149,7 +194,7 @@ Quand vous inscrivez les joueurs sur une feuille :
 1. Sur l'écran de gestion du tournoi, toucher **Annoncer au public**. Pour tout
    le week-end d'un coup, toucher **Publier le programme** sur la liste des
    tournois (voir [Module Programme](Module-Programme)).
-2. Le jour venu, ajouter les joueurs de la feuille dans **Participants**.
+2. Le jour venu, ajouter les joueurs de la feuille (**Inscrire, corriger, retirer**).
 3. Choisir le mode de scoring et toucher **Lancer** : il n'est pas nécessaire
    d'ouvrir les inscriptions.
 
@@ -260,7 +305,7 @@ agenda** sont toujours là. Seul le bouton **S'inscrire** cède la place à
 voit le formulaire comme d'habitude et inscrit les gens à leur place.
 
 La **désinscription par code** reste ouverte à tout le monde dans les deux
-cas : quelqu'un inscrit au comptoir peut se désister seul.
+cas, pour qui a reçu un code en s'inscrivant sur la page du tournoi.
 
 ## Inscription publique et vie privée
 
@@ -277,7 +322,7 @@ code — aucun compte, aucun mot de passe à retenir.
 Conséquence assumée de ce choix minimal : le code n'étant montré qu'une
 seule fois, il n'est pas possible de le renvoyer en cas de perte, ni
 d'envoyer un rappel avant le début du tournoi. Un bénévole peut toujours
-retirer une inscription à la main depuis l'écran de gestion, ce qui permet
+retirer une inscription à la main depuis l'écran des inscrits, ce qui permet
 à la personne de se réinscrire. Voir [RGPD](Rgpd) pour le détail complet.
 
 ## Tournois par équipes
@@ -293,8 +338,8 @@ donc exactement de la même façon que pour un tournoi individuel. Un seul
 code de désinscription est remis, et il vaut pour toute l'équipe.
 
 Côté public, seul le **nom d'équipe** apparaît (matchs, classement) : la
-liste des membres n'est visible que des bénévoles, depuis l'écran de
-gestion.
+liste des membres n'est visible que des bénévoles, sur l'écran des
+inscrits.
 
 ## Les quatre modes de scoring
 
@@ -363,10 +408,9 @@ exemple « 2-1 ») apparaît sur la page de suivi public.
 - **Créer, modifier, dupliquer un tournoi** : la fiche courte, décrite
   plus haut (**Modifier les infos**, **Dupliquer à un autre horaire**).
 
-![Liste des inscrits d'un tournoi, sur son écran de gestion](images/module-tournois-gerer-inscriptions.png)
+![Écran des inscrits d'un tournoi, sur un téléphone](images/module-tournois-gerer-inscriptions.png)
 
-- **Participants** (ou **Équipes**, pour un tournoi par équipes) : ajout
-  ou retrait manuel, en plus des
+- **Inscrits** (ou **Équipes inscrites**) : inscrire, corriger, retirer, en plus des
   inscriptions faites par le public lui-même.
 - **Lancer le tournoi** : choix du mode de scoring (et de l'option BO3).
 - **Saisir les résultats**, sur l'écran correspondant au mode : la grille
@@ -423,7 +467,7 @@ exemple), le tournoi est le seul des deux à savoir gérer des inscriptions.
 ## Suivi dans le journal d'activité
 
 Création, modification, suppression, changements d'état (annonce comprise), lancement (avec le
-mode choisi), saisie de résultats, gagnant enregistré ou effacé, ajout et retrait manuel d'un participant,
+mode choisi), saisie de résultats, gagnant enregistré ou effacé, ajout, correction et retrait d'un inscrit par un bénévole (réussi ou refusé),
 ouverture groupée des tournois du jour : chacun de ces gestes bénévole
 laisse une ligne dans le [journal d'activité](Journal-Activite), avec le nom
 du tournoi. **Jamais un pseudo ni un nom d'équipe** : cette information ne
@@ -469,6 +513,23 @@ vit que dans le module tournois lui-même.
   choisir une autre, ou écrire un nom.
 - **« Rien n'a changé : aucun nom n'était indiqué »** : choisir un inscrit ou écrire un nom.
 - **« Le nom est trop long »** : 40 caractères au plus.
+- **« Ce tournoi est complet » ou « Ce nom est déjà inscrit »** : rien n'est enregistré
+  pour l'instant, la saisie est gardée. **Inscrire quand même** passe outre ; sinon, corriger
+  le nom. Majuscules et espaces ne comptent pas : « ada » et « Ada » sont le même nom.
+- **Le wifi a traîné, je ne sais pas si l'inscription est passée** : toucher encore
+  **Inscrire**, ou recharger la page et regarder la liste. Le même envoi n'inscrit pas deux fois.
+- **« Ce formulaire a déjà servi à inscrire quelqu'un, sous un autre nom »** : vous êtes
+  revenu en arrière. Si c'est une autre personne, toucher **Inscrire quand même**.
+- **« Aucun nom n'est écrit » ou « Le nom est trop long »** : 40 caractères au plus.
+- **« Ce tournoi est annulé » en inscrivant** : toucher **Rétablir le tournoi et inscrire**,
+  ou **Rétablir le tournoi**. L'écran dit ce qui redevient public.
+- **« L'arbre de ce tournoi est déjà tiré », « Toutes les rencontres… », « La dernière
+  ronde… »** : la personne ne jouerait pas. Lui proposer une autre séance.
+- **« Ce tournoi est terminé »** : on n'y inscrit plus ; **Corriger** et **Retirer** restent
+  possibles.
+- **« Cette inscription n'existe plus »** : un autre bénévole l'a retirée, ou la personne
+  s'est désinscrite.
+- **Le clavier du téléphone ne s'ouvre pas tout seul** : toucher le champ.
 - **Le gagnant a disparu** : la personne s'est désinscrite, a été retirée, ou le bureau a
   purgé les gagnants.
 - **Un tournoi manque au palmarès** : il n'a pas de gagnant, il est annulé ou en brouillon,
@@ -491,7 +552,7 @@ vit que dans le module tournois lui-même.
   **Rétablir en brouillon**). S'il était en brouillon, le public ne l'a pas vu
   annulé, et il redevient un brouillon.
 - **Un visiteur ne peut pas s'inscrire à un tournoi annoncé** : c'est voulu.
-  Toucher **Ouvrir les inscriptions**, ou l'ajouter dans **Participants**.
+  Toucher **Ouvrir les inscriptions**, ou l'inscrire par **Inscrits**.
 
 - **Presser Lancer ne lance pas le tournoi** : la page de gestion se recharge
   avec un **message orange** en haut qui dit pourquoi, par exemple « Une ronde
@@ -509,8 +570,8 @@ vit que dans le module tournois lui-même.
     peut-être déjà, ou il est encore en brouillon. Vérifiez son état
     en haut de la page. »
 
-  Pour les participants qui manquent, les ajouter (section **Participants**, ou
-  **Équipes**), puis relancer — ou choisir un autre mode (le high score accepte
+  Pour les participants qui manquent, les ajouter (**Inscrire, corriger,
+  retirer**), puis relancer — ou choisir un autre mode (le high score accepte
   un seul participant).
 - **Le formulaire de lancement est absent** : sans aucun participant, la page
   écrit seulement « Ajoutez au moins un participant pour pouvoir lancer. » ;

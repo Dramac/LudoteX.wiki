@@ -45,7 +45,7 @@ les autres pages du guide y renvoient.
 | **Nom d'un jeu éphémère** (QR éphémère nommé au comptoir) | les bénévoles ayant activé leur accès | **tout le monde** (catalogue, fiche du jeu) ; le journal d'activité, pour le bureau | tant que le jeu existe : **la libération du QR en fin d'événement ne l'efface pas** | **Corriger le nom**, sur l'écran de prêt de la boîte : par un bénévole tant que la boîte n'a jamais été prêtée, ensuite par le bureau connecté en administrateur ; après la libération du QR, le bureau, sur la fiche du jeu en administration |
 | **Nom d'un jeu demandé** (jeux demandés au comptoir) | les bénévoles ayant activé leur accès | les bénévoles ayant activé leur accès, le bureau ; export réservé au bureau ; **jamais public**, jamais au journal d'activité | jusqu'à la purge par le bureau ; la clôture de fin d'événement ne les efface pas | **Tout purger** ou **Supprimer** (bureau), **Fusionner** pour le nom tapé ; la réinitialisation du site de formation ; les sauvegardes antérieures, à leur rotation |
 | **Annonces de l'écran de salle** | le bureau et, si le bureau l'a permis, les bénévoles ayant activé leur accès | **tout le monde** (écran de salle) | chacune 30 minutes par défaut, **12 heures au plus** | la fin de sa durée, son bouton **Effacer**, la clôture, la réinitialisation du site de formation |
-| **Pseudo ou nom d'équipe, et pseudos des membres** (tournois) | le public ou un bénévole, à l'inscription | **tout le monde** pour le pseudo ou le nom d'équipe, dès que les inscriptions sont ouvertes, puis une fois le tournoi lancé, jamais tant qu'il est en brouillon, annoncé ou annulé ; les bénévoles pour les membres | jusqu'à la suppression du tournoi | la personne, avec son code de désinscription ; la suppression du tournoi |
+| **Pseudo ou nom d'équipe, et pseudos des membres** (tournois) | le public ou un bénévole, à l'inscription | **tout le monde** pour le pseudo ou le nom d'équipe, dès que les inscriptions sont ouvertes, puis une fois le tournoi lancé, jamais tant qu'il est en brouillon, annoncé ou annulé ; les bénévoles pour les membres | jusqu'à la suppression du tournoi | la personne, avec son code de désinscription (celle qu'un bénévole a inscrite n'en reçoit pas : elle s'adresse à lui) ; un bénévole (**Corriger**, **Retirer**, **Effacer les membres**) ; la suppression du tournoi |
 | **Gagnant d'un tournoi** (pseudo ou nom d'équipe) | les bénévoles ayant activé leur accès, même pour une personne qui ne s'est pas inscrite | **tout le monde** : page du tournoi et palmarès, jamais tant qu'il est en brouillon ou annulé ; jamais au journal d'activité | **sans limite**, jusqu'à ce que quelqu'un l'efface ; la clôture de fin d'événement ne l'efface pas | un bénévole (**Effacer le gagnant**, ou corriger), la purge par le bureau (**Palmarès**), la suppression du tournoi, la réinitialisation du site de formation ; **s'il a été choisi dans la liste des inscrits**, aussi sa désinscription ou son retrait ; les sauvegardes antérieures, à leur rotation |
 | **Nom, contact, note** (questionnaire du planning) | chaque bénévole, pour lui-même | le bureau ; **tout le monde** pour le nom, une fois le planning publié | jusqu'à la purge | la purge de l'édition par le bureau |
 
@@ -219,9 +219,9 @@ affiché une seule fois, à l'écran.
   est en **brouillon**, **annoncé** ou **annulé**, ou s'il est terminé sans avoir été lancé,
   la page n'affiche que le **nombre** d'inscrits : les noms d'une liste papier
   reportés par un bénévole ne s'y lisent pas. Les pseudos des membres d'une
-  équipe ne sont lisibles que des bénévoles, sur l'écran de gestion.
+  équipe ne sont lisibles que des bénévoles, sur l'écran des inscrits.
 - **Annuler** un tournoi n'efface aucune inscription : les noms quittent la page
-  publique et restent sur l'écran de gestion. Chacun peut toujours retirer la
+  publique et restent sur l'écran des inscrits. Chacun peut toujours retirer la
   sienne avec son code. **Rétablir** un tournoi déjà lancé remet les noms en
   public ; un tournoi pas encore lancé revient annoncé, noms masqués.
 - Une exception : **le gagnant**, public dès qu'il est enregistré (voir plus bas).

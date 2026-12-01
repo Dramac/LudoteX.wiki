@@ -460,7 +460,9 @@ secours, puis la rattraper quand le site revient : voir
   [Jeux sortis](Jeux-Sortis).
 - Consulter son [planning](Module-Planning) (« Mon planning ») pour
   savoir sur quel poste et quel créneau on est attendu.
-- Consulter les [tournois](Module-Tournois) en cours ou à venir.
+- Consulter les [tournois](Module-Tournois) en cours ou à venir, et y
+  inscrire les joueurs : **Inscrits**, taper le pseudo, **Inscrire**. Voir
+  [Inscrire les joueurs au comptoir](Module-Tournois#inscrire-les-joueurs-au-comptoir).
 - Consulter le [programme](Module-Programme) : animations, ateliers et
   temps forts hors tournoi.
 - Saisir les numéros gagnants de la tombola et remettre les lots, depuis
