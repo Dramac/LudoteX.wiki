@@ -37,7 +37,7 @@ l'ordre des heures.
   places : « 4 places », **complet**, **annoncé** (inscriptions pas ouvertes) ou
   **inscriptions ouvertes** (sans nombre de places fixé). La prochaine séance est mise en
   avant, avec son délai (« dans 12 min »).
-- Une séance **finie**, ou un tournoi **terminé**, quitte la liste.
+- Une séance **finie**, un tournoi **terminé** ou dont le **gagnant** est saisi quitte la liste.
 - Une séance **annulée** reste affichée, barrée et marquée « annulé », dans les deux heures
   qui précèdent son début : des visiteurs l'attendent.
 - Une séance d'après minuit appartient à la soirée : à une heure du matin, l'écran montre
@@ -398,10 +398,11 @@ dans la barre du navigateur.
   **hors ligne** est affichée, l'écran ne reçoit plus rien et garde ce qu'il montrait :
   rétablir le réseau, ou fermer la page.
 - **Un tournoi reste « en cours » alors qu'il est fini.** Il a été lancé et pas terminé : il
-  quitte l'écran une heure après sa fin prévue. Pour ne pas attendre, le terminer depuis sa
-  page de gestion. Sans date, il n'a pas de fin prévue : il faut le terminer.
+  quitte l'écran une heure après sa fin prévue. Pour ne pas attendre, le terminer ou
+  saisir son gagnant depuis sa page de gestion. Sans date, il n'a pas de fin prévue : il
+  faut l'un des deux.
 - **Un tournoi qui se joue encore n'est plus à l'écran.** Il a dépassé sa fin prévue de plus
-  d'une heure. Allonger sa durée sur sa fiche : il revient.
+  d'une heure. Allonger sa durée sur sa fiche : il revient. Si son gagnant est déjà saisi, l'effacer.
 - **La colonne « Aujourd'hui » n'est pas là.** Rien n'est prévu d'ici la fin de la journée,
   les deux cases sont décochées, ou les deux modules sont désactivés.
 
