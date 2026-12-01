@@ -303,6 +303,8 @@ Ce qu'il faut savoir :
   fait.
 - **La purge ne touche pas les sauvegardes déjà faites** : voir la section
   suivante.
+- **Si quelqu'un lit la base à l'instant de la purge**, une trace peut rester
+  dans son fichier de travail jusqu'à ce que plus rien ne tienne la base ouverte.
 
 ## Les sauvegardes : tout, pendant un mois
 
