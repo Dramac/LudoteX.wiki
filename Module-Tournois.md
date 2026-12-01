@@ -177,9 +177,10 @@ Une fois le tournoi **en cours** :
 **Corriger** un nom mal tapé ne change ni le code de désinscription, ni les rencontres, ni
 le gagnant, et efface l'ancien nom. Pour une équipe, **Corriger** complète aussi les membres.
 
-**Retirer** demande une confirmation, qui dit ce qui en dépend. Si la personne **abandonne**
-un tournoi en cours, ne la retirez pas : ses rencontres resteraient sans nom, et son
-adversaire pourrait s'y voir compter une victoire, même s'il avait perdu.
+**Retirer** demande une confirmation, qui dit ce qui en dépend. Dans un
+tournoi en cours, ses rencontres restent, sans son nom : un résultat déjà saisi ne change
+pas, et une rencontre sans résultat est **gagnée par forfait** par son adversaire. Une
+désinscription avec le code fait de même.
 
 Un tournoi passé d'**Équipes** à individuel garde les membres déjà saisis : l'écran les
 montre, et **Effacer les membres** les supprime en un geste, sans toucher à l'inscription.
