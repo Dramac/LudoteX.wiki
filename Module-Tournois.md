@@ -104,7 +104,8 @@ reprendre, toucher **Rétablir le tournoi** :
 ### Enregistrer le gagnant
 
 Un seul gagnant par tournoi : un pseudo ou un nom d'équipe, sans ses membres. **Il est
-public** : il s'affiche sur la page du tournoi et au **palmarès**. La saisie tient en un
+public** : il s'affiche sur la page du tournoi, au **palmarès**, et le jour même sur
+l'**[écran de salle](Module-Ecran-Salle)**, où il est projeté en grand. La saisie tient en un
 écran, sans mode de score ni ronde, dès que le tournoi est **annoncé**.
 
 ```mermaid
@@ -114,7 +115,7 @@ flowchart TD
     Q -->|"Non, liste papier"| N["Écrire son pseudo<br/>ou le nom d'équipe"]
     I --> E["Enregistrer le gagnant"]
     N --> E
-    E --> P["Page du tournoi<br/>et palmarès"]
+    E --> P["Page du tournoi,<br/>palmarès, écran de salle"]
 ```
 
 1. Sur l'écran de gestion, dans **Gagnant**, choisir un **Inscrit** (ou une **Équipe
@@ -434,8 +435,10 @@ exemple « 2-1 ») apparaît sur la page de suivi public.
 - **Palmarès** (`/palmares`, lien **Voir le palmarès** sur la liste des tournois et sur la
   page d'un tournoi qui a un gagnant) : les gagnants de l'édition en cours, par jour et par
   heure (une heure avant 6 h compte avec la veille). Il suit la visibilité du module
-  Tournois. Ni l'accueil, ni le programme, ni la grille par lieu, ni l'écran de salle, ni
+  Tournois. Ni l'accueil, ni le programme, ni la grille par lieu, ni
   les agendas ne montrent de gagnant.
+- **[Écran de salle](Module-Ecran-Salle)** : les gagnants enregistrés dans la journée, et une
+  bande verte pendant 15 minutes pour chaque nouveau.
 - **Page d'un tournoi** : informations pratiques, nombre d'inscrits, liste des
   participants quand les inscriptions sont ouvertes (ou classement une fois le
   tournoi lancé), bouton d'inscription si des places restent disponibles. Un

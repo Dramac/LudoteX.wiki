@@ -1573,7 +1573,8 @@ flowchart LR
 ## L'écran de salle
 
 Depuis « Écran de salle », gérer les **annonces** du moment et les
-**panneaux** affichés sur le [tableau de bord `/live`](Module-Ecran-Salle). Le titre, lui,
+**panneaux** affichés sur le [tableau de bord `/live`](Module-Ecran-Salle), dont les
+**gagnants des tournois du jour** : leur nom y est projeté, et annoncé 15 minutes. Le titre, lui,
 ne se règle pas ici : c'est le nom de l'événement (la page le rappelle et
 renvoie vers « Gestion de l'événement »).
 

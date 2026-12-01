@@ -107,7 +107,9 @@ module en **Accessible, lien masqué** n'y apparaît aux visiteurs que si l'autr
 n'est pas **Visible par tous**. La page **Programme** montre les tournois
 seulement s'ils sont visibles de ce visiteur.
 
-Le [palmarès](Module-Tournois) (`/palmares`) suit l'état du module **Tournois** seul.
+Le [palmarès](Module-Tournois) (`/palmares`) suit l'état du module **Tournois** seul. Les
+gagnants projetés sur l'[écran de salle](Module-Ecran-Salle) aussi : en **Bénévoles
+uniquement** ou **Désactivé**, aucun nom n'y figure.
 
 ### Ce que chaque état montre de la tombola
 

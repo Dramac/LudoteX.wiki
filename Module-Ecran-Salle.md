@@ -9,62 +9,94 @@ de ce qui se passe, sans qu'aucune action n'y soit possible : c'est un
 
 ![Écran de salle avec une annonce dans le bandeau](images/module-ecran-salle-annonce.png)
 
-L'écran est organisé en deux bandes, pensées pour un téléviseur 16/9 ou
-16/10 lu à distance :
+L'écran est pensé pour un téléviseur 16/9 ou 16/10 lu à distance. Sous le titre et
+l'heure, une **bande** porte les annonces ; dessous, **trois colonnes** :
 
-- **en haut**, le bandeau des annonces et les chiffres à gauche, le flux des
-  prêts et retours à droite ;
-- **en bas**, qui occupe les deux tiers de la hauteur, les tournois à gauche
-  et les animations à droite — et, s'il reste des numéros de tombola à
-  retirer, un troisième panneau **Tombola** à droite.
+```mermaid
+flowchart LR
+    subgraph G["À gauche"]
+        A["Aujourd'hui"]
+    end
+    subgraph M["Au milieu"]
+        B["Tombola"] --- C["Derniers gagnants"]
+    end
+    subgraph D["À droite"]
+        E["Chiffres"] --- F["Prêts & retours"]
+    end
+    G ~~~ M ~~~ D
+```
 
-Dans le détail :
+**Aujourd'hui** — le programme de la journée, tournois (🏆) et animations mêlés, dans
+l'ordre des heures.
 
-- Le nombre de jeux **sortis** / **disponibles** / au total, et le nombre de
-  **tournois en cours**.
-- Les **tournois en cours**, avec leur nom, leur lieu et le nombre de
-  joueurs.
-- Les **tournois à venir** dans les deux prochaines heures : l'horaire en
-  gros à gauche, puis le nom, le lieu et les places — par exemple
-  « 4 places libres / 12 », ou **complet**, ou **inscriptions ouvertes**
-  pour un tournoi sans nombre de places fixé, ou **annoncé** quand ses
-  inscriptions ne sont pas ouvertes. Un tournoi **annulé** reste affiché,
-  barré et marqué « annulé », jusqu'à son heure de début ; il ne figure jamais
-  parmi les tournois en cours et ne déclenche aucun rappel. Le prochain est mis en avant
-  et porte le délai (« dans 12 min »).
-- Les **animations à venir** dans les deux prochaines heures (voir
-  [Module Programme](Module-Programme)) : ateliers, initiations, temps
-  forts, présentés de la même façon. Une animation **annulée** reste
-  affichée pendant son créneau, barrée et marquée « annulé » — des visiteurs
-  l'attendent, mieux vaut l'annoncer que la faire disparaître sans
-  explication.
-- Un **flux des derniers mouvements** (prêts et retours), avec le nom du
-  jeu, l'heure, le mot qui dit le geste — **prêt**, **tournoi**, **démo**
-  ou **retour** — et une pastille de couleur : orange pour une sortie, vert
-  pour un retour.
-- Les **numéros gagnants de la tombola** dont le lot n'a pas encore été
-  remis, un tirage à la fois, en très grand (« Tirage de 15:02 »), avec un
-  repère « 2/3 » quand il y a plusieurs tirages : ils défilent toutes les
-  douze secondes. Un nouveau tirage passe devant tout de suite, marqué
-  **Nouveau** pendant 5 minutes. Pendant que ce panneau est affiché, les
-  tournois et les animations sont plus étroits : leurs places (« 4 places
-  libres / 12 ») passent sous le nom. Voir [Module Tombola](Module-Tombola).
+- Ce qui a lieu est **en tête**, marqué **en cours** : une séance commencée d'après son
+  heure et sa durée (une heure si elle n'en a pas), ou un tournoi **lancé**, même en
+  avance ou en retard. Un tournoi lancé reste « en cours » tant que personne ne le
+  **termine**.
+- Ce qui commence dans les **deux heures** montre aussi son lieu et, pour un tournoi, ses
+  places : « 4 places », **complet**, **annoncé** (inscriptions pas ouvertes) ou
+  **inscriptions ouvertes** (sans nombre de places fixé). La prochaine séance est mise en
+  avant, avec son délai (« dans 12 min »).
+- Une séance **finie**, ou un tournoi **terminé**, quitte la liste.
+- Une séance **annulée** reste affichée, barrée et marquée « annulé », dans les deux heures
+  qui précèdent son début : des visiteurs l'attendent.
+- Une séance d'après minuit appartient à la soirée : à une heure du matin, l'écran montre
+  encore la veille, jusqu'à 6 h.
+- Quand tout ne tient pas, la liste se coupe en **pages** qui se suivent toutes les dix
+  secondes ; « page 1/2 » dit où l'on en est, et ce qui a lieu reste en tête de chaque page.
 
-Les panneaux s'adaptent d'eux-mêmes : un panneau sans rien à montrer laisse
-sa place aux autres, plutôt que d'afficher un cadre vide.
+**Tombola** — les numéros gagnants dont le lot n'a pas encore été remis, un tirage à la
+fois, en très grand (« tirage de 15:02 »), avec un repère « 2/3 » quand il y a plusieurs
+tirages : ils défilent toutes les douze secondes. Un nouveau tirage passe devant tout de
+suite, marqué **Nouveau** pendant 5 minutes. Moins il reste de numéros, plus ils sont
+grands. Voir [Module Tombola](Module-Tombola).
 
-Quand une liste est plus longue que la place disponible, elle se termine par
-**« et 3 autres… »** : l'écran ne fait jamais disparaître des éléments sans
-le dire. Si cette mention apparaît souvent sur les tournois ou les
-animations, c'est le signe qu'il y a beaucoup à annoncer — vous pouvez
-libérer de la place en décochant un panneau dont vous n'avez pas besoin
-(voir « Choisir les panneaux affichés » plus bas).
+**Derniers gagnants** — les gagnants des tournois **enregistrés dans la journée**, le plus
+récent d'abord : le tournoi et le pseudo ou le nom d'équipe. Voir « Les gagnants en salle »,
+plus bas.
+
+**Les chiffres** — le nombre de jeux **sortis** et **disponibles**.
+
+**Prêts & retours** — les derniers mouvements, autant que la colonne en tient : le mot qui
+dit le geste (**prêt**, **tournoi**, **démo** en orange, **retour** en vert), le nom du jeu
+et l'heure.
+
+Les colonnes s'adaptent d'elles-mêmes : un panneau sans rien à montrer laisse
+sa place aux autres, plutôt que d'afficher un cadre vide. Seule exception : tant que la
+tombola est affichée, **Derniers gagnants** reste dessous, même vide.
+
+Quand la liste des gagnants est plus longue que la place disponible, elle se termine par
+**« et 3 autres… »** : l'écran ne fait jamais disparaître des éléments sans le dire.
 
 La page se rafraîchit toute seule environ toutes les 10 secondes, sans
 jamais recharger entièrement l'écran (pas de clignotement gênant sur un
 projecteur).
 
-## Accès public, sans donnée personnelle
+## Les gagnants en salle
+
+Quand un bénévole enregistre le gagnant d'un tournoi (voir
+[Module Tournois](Module-Tournois#enregistrer-le-gagnant)), il n'a **rien de plus à faire**
+pour l'écran de salle :
+
+- le nom rejoint le panneau **Derniers gagnants** jusqu'à 6 h le lendemain matin ;
+- pendant **15 minutes**, une **bande verte** l'annonce (« 🏆 Azul : victoire pour Les
+  Wagonnets. Bravo ! »). Elle passe à son tour, après les annonces, 8 secondes à chaque
+  fois. Plusieurs gagnants passent l'un après l'autre. Le rappel de tournoi passe devant.
+
+**Corriger** une faute dans le nom ne relance pas la bande ; choisir un **autre inscrit** la
+relance. Pour annoncer une autre personne écrite à la main : **Effacer le gagnant**, puis le
+saisir de nouveau.
+
+**C'est un nom, projeté en grand devant tout le monde** : demander à la personne si elle est
+d'accord avant de l'enregistrer. Pour le retirer de l'écran : **Effacer le gagnant**, annuler
+le tournoi ou le remettre en brouillon, ou retirer l'inscrit. Le nom disparaît au
+rafraîchissement suivant, en une dizaine de secondes. Voir [RGPD](Rgpd).
+
+Aucun nom n'est projeté quand le module **Tournois** est réglé sur **Bénévoles uniquement**
+ou **Désactivé** : le palmarès n'est alors pas public, l'écran de salle non plus. En
+**Accessible, lien masqué**, le palmarès se lit à son adresse, et l'écran montre les noms.
+
+## Accès public
 
 Cette page est **accessible à tous**, sans jeton bénévole, mais elle est
 pensée pour un affichage en salle plutôt que pour une consultation
@@ -99,15 +131,18 @@ salle, mais aussi sur la page d'accueil, le programme et les tournois.
 
 ## Choisir les panneaux affichés
 
-Toujours depuis `/admin` → « Écran de salle », cinq cases décident de ce
+Toujours depuis `/admin` → « Écran de salle », six cases décident de ce
 que montre l'écran projeté :
 
-- **Barre de chiffres** (jeux sortis, disponibles, total) ;
-- **Panneau Tournois** (en cours et prochains) ;
-- **Panneau Animations** (programme du week-end) ;
-- **Panneau Derniers prêts & retours** ;
+- **Barre de chiffres (jeux sortis, disponibles)** ;
+- **Tournois du jour (dans le panneau Aujourd'hui)** et **Animations du jour (dans le
+  panneau Aujourd'hui)** : ces deux cases choisissent ce que la colonne **Aujourd'hui**
+  mêle. Les deux décochées, la colonne disparaît ;
+- **Panneau Prêts & retours** ;
 - **Panneau Tombola (numéros à retirer, seulement s'il y en a)**. Cochée,
-  elle n'affiche rien tant qu'il n'y a pas de numéro en attente.
+  elle n'affiche rien tant qu'il n'y a pas de numéro en attente ;
+- **Gagnants des tournois du jour (panneau, et annonce de 15 minutes)**. Décochée, aucun nom
+  n'est projeté, ni dans le panneau, ni dans la bande.
 
 Cocher ou décocher les cases, puis appuyer sur **Enregistrer les panneaux**.
 Décocher une case retire le panneau de l'écran ; les autres s'élargissent
@@ -119,11 +154,11 @@ Deux points à connaître :
 - Ce réglage ne concerne **que l'écran de salle**. Pour retirer une
   fonctionnalité de toute l'application, passez par `/admin` →
   « Fonctionnalités » (voir [Fonctionnalités](Fonctionnalites)).
-- Si un module est désactivé dans « Fonctionnalités », son panneau ne
-  s'affiche pas en salle **même si la case est cochée**. L'écran de réglage
-  vous le signale.
+- Si un module est désactivé dans « Fonctionnalités », ce qu'il montre ne
+  s'affiche pas en salle **même si la case est cochée**. Pour les gagnants, il suffit que le
+  module Tournois soit réservé aux bénévoles. L'écran de réglage vous le signale.
 
-Vous pouvez décocher les cinq cases : l'écran se réduit alors au titre, à
+Vous pouvez décocher les six cases : l'écran se réduit alors au titre, à
 l'horloge et aux annonces. C'est possible, et parfois voulu (un écran
 d'annonces à l'entrée), mais l'application vous prévient pour éviter que ce
 soit un oubli.
@@ -347,6 +382,25 @@ l'affichage. Pour revenir au reste de l'application, taper l'adresse du site
 dans la barre du navigateur.
 
 ## Si ça ne marche pas
+
+- **Après une mise à jour de l'application, l'écran de salle n'a pas changé.** Un téléviseur
+  garde la page ouverte avant la mise à jour. La **recharger** (touche F5). En attendant, il
+  continue d'afficher les prêts, la tombola et les tournois proches, sans les gagnants ni le
+  programme de la journée.
+- **Un gagnant ne s'affiche pas.** La case **Gagnants des tournois du jour** est décochée, le
+  module Tournois n'est pas ouvert au public, le tournoi est annulé ou en brouillon, il
+  appartient à une édition passée, ou le gagnant a été enregistré un autre jour (avant 6 h
+  compte avec la veille). L'écran de réglage dit les deux premiers cas.
+- **La bande verte ne passe pas.** Elle dure 15 minutes après l'enregistrement, passe à son
+  tour parmi les annonces, et laisse la place au rappel de tournoi. Corriger un nom ne la
+  relance pas.
+- **Un nom effacé est encore à l'écran.** Attendre une dizaine de secondes. Si la mention
+  **hors ligne** est affichée, l'écran ne reçoit plus rien et garde ce qu'il montrait :
+  rétablir le réseau, ou fermer la page.
+- **Un tournoi reste « en cours » alors qu'il est fini.** Il a été lancé et pas terminé :
+  le terminer depuis sa page de gestion.
+- **La colonne « Aujourd'hui » n'est pas là.** Rien n'est prévu d'ici la fin de la journée,
+  les deux cases sont décochées, ou les deux modules sont désactivés.
 
 - **Le panneau Tombola n'apparaît pas.** Il n'y a aucun numéro en attente,
   la case **Panneau Tombola** est décochée, ou le module Tombola est

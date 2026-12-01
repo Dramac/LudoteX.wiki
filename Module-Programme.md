@@ -314,9 +314,9 @@ N'ajoutez que ceux qui désignent bien une zone de la salle.
 - **Page d'accueil** : les prochaines animations et tournois qui commencent
   dans l'heure apparaissent ensemble, sans distinction de nature, et sont
   cliquables au même titre.
-- **Écran de salle** : une colonne dédiée aux animations, en plus de celle
-  des tournois (lecture seule, rien n'y est cliquable — c'est un écran
-  projeté).
+- **Écran de salle** : le panneau **Aujourd'hui**, qui montre toute la journée,
+  animations et tournois mêlés (lecture seule, rien n'y est cliquable — c'est un
+  écran projeté).
 - **Page d'un élément** (`/programme/<id>`) : intitulé, type, horaire, lieu,
   public visé, jeux liés, jauge indicative et description, avec le bouton **« Ajouter à
   mon agenda »**. Un élément **annulé** reste accessible avec un bandeau

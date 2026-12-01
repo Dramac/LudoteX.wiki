@@ -46,7 +46,7 @@ les autres pages du guide y renvoient.
 | **Nom d'un jeu demandé** (jeux demandés au comptoir) | les bénévoles ayant activé leur accès | les bénévoles ayant activé leur accès, le bureau ; export réservé au bureau ; **jamais public**, jamais au journal d'activité | jusqu'à la purge par le bureau ; la clôture de fin d'événement ne les efface pas | **Tout purger** ou **Supprimer** (bureau), **Fusionner** pour le nom tapé ; la réinitialisation du site de formation ; les sauvegardes antérieures, à leur rotation |
 | **Annonces de l'écran de salle** | le bureau et, si le bureau l'a permis, les bénévoles ayant activé leur accès | **tout le monde** (écran de salle) | chacune 30 minutes par défaut, **12 heures au plus** | la fin de sa durée, son bouton **Effacer**, la clôture, la réinitialisation du site de formation |
 | **Pseudo ou nom d'équipe, et pseudos des membres** (tournois) | le public ou un bénévole, à l'inscription | **tout le monde** pour le pseudo ou le nom d'équipe, dès que les inscriptions sont ouvertes, puis une fois le tournoi lancé, jamais tant qu'il est en brouillon, annoncé ou annulé ; les bénévoles pour les membres | jusqu'à la suppression du tournoi | la personne, avec son code de désinscription (celle qu'un bénévole a inscrite n'en reçoit pas : elle s'adresse à lui) ; un bénévole (**Corriger**, **Retirer**, **Effacer les membres**) ; la suppression du tournoi |
-| **Gagnant d'un tournoi** (pseudo ou nom d'équipe) | les bénévoles ayant activé leur accès, même pour une personne qui ne s'est pas inscrite | **tout le monde** : page du tournoi et palmarès, jamais tant qu'il est en brouillon ou annulé ; jamais au journal d'activité | **sans limite**, jusqu'à ce que quelqu'un l'efface ; la clôture de fin d'événement ne l'efface pas | un bénévole (**Effacer le gagnant**, ou corriger), la purge par le bureau (**Palmarès**), la suppression du tournoi, la réinitialisation du site de formation ; **s'il a été choisi dans la liste des inscrits**, aussi sa désinscription ou son retrait ; les sauvegardes antérieures, à leur rotation |
+| **Gagnant d'un tournoi** (pseudo ou nom d'équipe) | les bénévoles ayant activé leur accès, même pour une personne qui ne s'est pas inscrite | **tout le monde** : page du tournoi, palmarès et, le jour de son enregistrement, **écran de salle** (projeté en grand), jamais tant qu'il est en brouillon ou annulé ; jamais au journal d'activité | **sans limite**, jusqu'à ce que quelqu'un l'efface ; la clôture de fin d'événement ne l'efface pas | un bénévole (**Effacer le gagnant**, ou corriger), la purge par le bureau (**Palmarès**), la suppression du tournoi, la réinitialisation du site de formation ; **s'il a été choisi dans la liste des inscrits**, aussi sa désinscription ou son retrait ; les sauvegardes antérieures, à leur rotation |
 | **Nom, contact, note** (questionnaire du planning) | chaque bénévole, pour lui-même | le bureau ; **tout le monde** pour le nom, une fois le planning publié | jusqu'à la purge | la purge de l'édition par le bureau |
 
 Chaque ligne est détaillée plus bas. Pour toutes, **les sauvegardes
@@ -202,8 +202,9 @@ Pendant sa durée d'affichage, une annonce est servie à quiconque ouvre
 l'écran de salle : c'est sa raison d'être. Détail dans
 [Écran de salle](Module-Ecran-Salle).
 
-Le reste de l'écran de salle (jeux sortis, tournois, programme) n'affiche
-aucun numéro de pochette.
+L'écran de salle projette aussi **le nom des gagnants des tournois du jour** (voir plus
+bas). Le reste (jeux sortis, programme, tombola, prêts) n'affiche ni nom de personne ni
+numéro de pochette.
 
 ## Le module Tournois : un pseudo
 
@@ -241,6 +242,21 @@ d'équipe, pas de nom complet : il sera public. » **LudoteX ne peut pas empêch
 tape un vrai nom**, ni vérifier que la personne est d'accord : c'est au bénévole de le lui
 demander.
 
+**Il est aussi projeté en salle**, sur l'[écran de salle](Module-Ecran-Salle) :
+
+- dans une bande verte, **15 minutes** après son enregistrement, à son tour parmi les
+  annonces ;
+- dans le panneau **Derniers gagnants**, **jusqu'à 6 h le lendemain matin**. Seuls ceux
+  enregistrés dans la journée y sont, jamais ceux d'une édition passée ;
+- **jamais** si le module Tournois est réservé aux bénévoles ou désactivé, si le bureau a
+  décoché **Gagnants des tournois du jour**, ou si le tournoi est annulé ou en brouillon ;
+- tout ce qui l'efface, et tout ce qui masque le tournoi, le retire de l'écran **au
+  rafraîchissement suivant**, en une dizaine de secondes. Un écran **hors ligne** garde ce
+  qu'il montrait jusqu'à ce qu'il retrouve le réseau ou qu'on ferme la page.
+
+LudoteX garde l'heure de l'enregistrement du gagnant, pour savoir quand l'annoncer : elle ne
+désigne personne.
+
 Deux façons de l'enregistrer, qui ne s'effacent pas pareil :
 
 - **choisi dans la liste des inscrits** : son nom n'est pas recopié. Se désinscrire avec
@@ -266,7 +282,7 @@ geste suivant du même genre, ou jusqu'à ce que plus rien ne tienne la base ouv
 - **Les sauvegardes** faites avant l'effacement le gardent jusqu'à leur rotation, et une
   sauvegarde **téléchargée** tant que vous la gardez. Restaurer l'une d'elles le ramène.
   Celles faites après ne le contiennent plus.
-- **Les copies** : le palmarès, et la page d'un tournoi qui a un gagnant, demandent aux
+- **Les copies** : le palmarès, l'écran de salle, et la page d'un tournoi qui a un gagnant, demandent aux
   moteurs de recherche de ne pas les indexer et aux navigateurs de ne pas les garder. Ce
   n'est qu'une demande : une photo, une copie ou un moteur qui l'ignore échappent à
   LudoteX.
@@ -442,7 +458,7 @@ qui administre le serveur.
 | Jeux demandés | Aucune **si la consigne est suivie** — le nom tapé est une porte, lisible des bénévoles et du bureau, jamais public, jamais au journal, jusqu'à la purge par le bureau |
 | Carnet de maintenance | Aucune **si la consigne est suivie** — le détail libre est une porte, lisible des bénévoles et du bureau, conservé sans limite |
 | Appareils bénévoles ([Accès et jeton](Acces-et-Token)) | Aucune — six caractères tirés au hasard ; le libellé est une porte ; purgés au bout d'un an |
-| [Écran de salle](Module-Ecran-Salle) | Aucune **si la consigne est suivie** — les annonces sont une porte, publique, plusieurs à la fois, 12 heures au plus chacune, jamais archivées |
+| [Écran de salle](Module-Ecran-Salle) | Le nom des gagnants du jour, projeté si le palmarès est public. Rien d'autre **si la consigne est suivie** — les annonces sont une porte, publique, plusieurs à la fois, 12 heures au plus chacune, jamais archivées |
 | [Tournois](Module-Tournois) | Un pseudo, public, au choix du participant ; aucun e-mail. Le gagnant est une porte, **publique**, tapée par un bénévole, jusqu'à ce qu'on l'efface |
 | [Planning bénévole](Module-Planning) | **Oui** — nom, contact, disponibilités, affectations, dans une base séparée, jusqu'à la purge |
 | [Statistiques](Module-Statistiques) | Aucune — agrégats calculés sur l'historique des prêts ; réservées aux bénévoles, sauf si le bureau les montre à tous. La section Organisation, toujours réservée aux bénévoles, compte les signalements et les inscrits aux tournois sans jamais montrer un texte de signalement ni un pseudo |

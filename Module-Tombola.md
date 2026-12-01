@@ -174,16 +174,17 @@ tirage, dans **Saisir un tirage**.
 
 ### Sur l'écran de salle
 
-Tant qu'il reste des numéros à retirer, un panneau **Tombola** s'ajoute à
-droite des tournois et des animations. Il montre **un tirage à la fois**
-(« Tirage de 15:02 ») avec ses numéros en très grand, et passe au suivant
-toutes les douze secondes ; un repère « 2/3 » dit combien il y en a.
+Tant qu'il reste des numéros à retirer, un panneau **Tombola** occupe le
+milieu de l'écran, au-dessus des derniers gagnants. Il montre **un tirage à la fois**
+(« tirage de 15:02 ») avec ses numéros en très grand, et passe au suivant
+toutes les douze secondes ; un repère « 2/3 » dit combien il y en a. Moins il
+reste de numéros dans un tirage, plus ils sont grands.
 
 - Un **nouveau tirage** s'affiche **tout de suite**, marqué **Nouveau**
   pendant 5 minutes.
 - Un tirage dont tous les lots sont remis disparaît.
-- Sans numéro en attente, le panneau n'apparaît pas : l'écran reste celui de
-  d'habitude.
+- Sans numéro en attente, le panneau n'apparaît pas : les gagnants des tournois,
+  s'il y en a, prennent toute la colonne.
 
 Le bureau peut retirer ce panneau de l'écran, sans toucher au reste de la
 tombola : case **Panneau Tombola** dans **Écran de salle** (voir

@@ -126,7 +126,8 @@ flowchart TD
    (brouillons et annoncés) en un clic, depuis `/tournois` — plus
    rapide que de les ouvrir un par un le matin même.
 3. **Projeter l'écran de salle** (`/live`) : une fois ouvert, il se met à
-   jour tout seul, aucune manipulation nécessaire. Des annonces ponctuelles
+   jour tout seul, aucune manipulation nécessaire. S'il était déjà ouvert
+   avant une mise à jour de l'application, le recharger. Des annonces ponctuelles
    peuvent y être affichées depuis `/admin/ecran-salle`, chacune pour une
    durée limitée (30 minutes proposées, 12 heures au plus) — elles décrivent
    une situation, jamais une personne. Plusieurs annonces défilent l'une
