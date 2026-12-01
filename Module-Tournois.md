@@ -159,7 +159,7 @@ noms reportés restent masqués. **Retirer de l'annonce** le rend au brouillon, 
 dans les deux cas, les inscrits sont gardés.
 
 Un bénévole peut aussi **ouvrir en un clic** tous les tournois, en brouillon ou
-annoncés, programmés le jour même (bouton « Ouvrir tous les tournois du jour » sur la liste des
+annoncés, programmés le jour même, la séance de 0 h 30 comptant pour la veille (bouton « Ouvrir tous les tournois du jour » sur la liste des
 tournois) — pratique le matin de l'événement plutôt que de les ouvrir un par
 un.
 

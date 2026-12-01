@@ -121,7 +121,9 @@ publiques : corrigez l'élément si vous voulez une seule écriture.
 
 Deux boutons agissent sur **les éléments affichés**, filtres compris :
 
-- **Tout publier** rend visibles du public tous les brouillons affichés ;
+- **Tout publier** rend visibles du public tous les brouillons affichés de
+  l'**édition en cours** ; ceux d'une édition passée restent à publier un par
+  un, et l'écran dit combien il en laisse ;
 - **Tout dépublier** repasse en brouillon tous les éléments publiés
   affichés.
 
