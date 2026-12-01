@@ -83,7 +83,7 @@ Ce que cela change :
 
 - **Pour le public** : la page du tournoi reste lisible à son adresse, avec le
   bandeau « **Annulé** — ce tournoi ne se tiendra pas ». Les noms des inscrits et
-  le classement n'y sont plus. Le tournoi quitte la liste des tournois, l'accueil,
+  le classement n'y sont plus, ni le gagnant. Le tournoi quitte la liste des tournois, l'accueil,
   le programme et la grille par lieu ; l'écran de salle le montre barré et marqué
   « annulé » dans les deux heures qui précèdent son début.
 - **Pour un inscrit** : il peut toujours se désinscrire avec son code.
@@ -98,7 +98,49 @@ reprendre, toucher **Rétablir le tournoi** :
   elles étaient ouvertes. **Rétablir en brouillon** le rend plutôt invisible du
   public ;
 - s'il était lancé, il redevient **En cours** avec ses scores, et les noms des
-  inscrits redeviennent visibles sur sa page.
+  inscrits redeviennent visibles sur sa page ;
+- s'il avait un gagnant, celui-ci redevient public.
+
+### Enregistrer le gagnant
+
+Un seul gagnant par tournoi : un pseudo ou un nom d'équipe, sans ses membres. **Il est
+public** : il s'affiche sur la page du tournoi et au **palmarès**. La saisie tient en un
+écran, sans mode de score ni ronde, dès que le tournoi est **annoncé**.
+
+```mermaid
+flowchart TD
+    G["Écran de gestion<br/>bloc Gagnant"] --> Q{"Le gagnant est-il<br/>dans la liste<br/>des inscrits ?"}
+    Q -->|"Oui"| I["Le choisir dans la liste"]
+    Q -->|"Non, liste papier"| N["Écrire son pseudo<br/>ou le nom d'équipe"]
+    I --> E["Enregistrer le gagnant"]
+    N --> E
+    E --> P["Page du tournoi<br/>et palmarès"]
+```
+
+1. Sur l'écran de gestion, dans **Gagnant**, choisir un **Inscrit** (ou une **Équipe
+   inscrite**), **ou** écrire un nom dans **Ou un nom (liste papier)** (**Nom du gagnant**
+   quand personne n'est inscrit). La consigne est sous le champ : « Un pseudo ou un nom
+   d'équipe, pas de nom complet : il sera public. »
+2. Laisser cochée **Terminer aussi le tournoi**, ou la décocher. Terminer un tournoi
+   annoncé ne publie pas ses inscrits : seul le gagnant se voit.
+3. Toucher **Enregistrer le gagnant**.
+
+- **Tournoi joué dans l'application** : une fois tous les résultats saisis, le premier du
+  classement est proposé dans la liste. Rien n'est enregistré tant que vous ne touchez pas
+  **Enregistrer le gagnant**. En cas d'ex aequo, rien n'est choisi d'avance.
+- **Corriger** : changer le choix ou le nom, puis **Enregistrer le gagnant**. Enregistrer
+  sans nom ni inscrit choisi efface le gagnant.
+- **Effacer** : toucher **Effacer le gagnant**. Possible même si le tournoi est annulé ou
+  redevenu un brouillon.
+- **Se désinscrire efface le gagnant choisi dans la liste**, comme être retiré par un
+  bénévole. Un nom **écrit** à la main n'est lié à aucune inscription : seul un bénévole
+  ou le bureau l'efface.
+- **Corriger un score ensuite ne change pas le gagnant** : la page de gestion le signale
+  s'ils ne disent plus la même chose.
+
+Le gagnant d'un tournoi **annulé** ou redevenu **brouillon** n'est plus montré au public.
+Le bureau efface tous les gagnants d'un coup depuis l'administration (voir
+[Guide administrateur](Guide-Admin#le-palmarès)).
 
 ### Annoncer sans ouvrir les inscriptions
 
@@ -184,7 +226,7 @@ faut, puis **Enregistrer**. Sous **Fin**, la fiche rappelle la fin
 enregistrée, avec son jour.
 
 Décocher **C'est un tournoi** en fait un élément du programme — seulement
-s'il n'a **aucun inscrit** (voir « Si ça ne marche pas »). Un élément du
+s'il n'a **aucun inscrit** ni gagnant (voir « Si ça ne marche pas »). Un élément du
 programme devient tournoi en cochant la case sur sa propre fiche (voir
 [Module Programme](Module-Programme)).
 
@@ -344,6 +386,11 @@ exemple « 2-1 ») apparaît sur la page de suivi public.
 ![Page publique d'un tournoi en cours, avec son classement](images/module-tournois-public-classement.png)
 
 - **Liste des tournois** (`/tournois`) : à venir, en cours, terminés.
+- **Palmarès** (`/palmares`, lien **Voir le palmarès** sur la liste des tournois et sur la
+  page d'un tournoi qui a un gagnant) : les gagnants de l'édition en cours, par jour et par
+  heure (une heure avant 6 h compte avec la veille). Il suit la visibilité du module
+  Tournois. Ni l'accueil, ni le programme, ni la grille par lieu, ni l'écran de salle, ni
+  les agendas ne montrent de gagnant.
 - **Page d'un tournoi** : informations pratiques, nombre d'inscrits, liste des
   participants quand les inscriptions sont ouvertes (ou classement une fois le
   tournoi lancé), bouton d'inscription si des places restent disponibles. Un
@@ -376,7 +423,7 @@ exemple), le tournoi est le seul des deux à savoir gérer des inscriptions.
 ## Suivi dans le journal d'activité
 
 Création, modification, suppression, changements d'état (annonce comprise), lancement (avec le
-mode choisi), saisie de résultats, ajout et retrait manuel d'un participant,
+mode choisi), saisie de résultats, gagnant enregistré ou effacé, ajout et retrait manuel d'un participant,
 ouverture groupée des tournois du jour : chacun de ces gestes bénévole
 laisse une ligne dans le [journal d'activité](Journal-Activite), avec le nom
 du tournoi. **Jamais un pseudo ni un nom d'équipe** : cette information ne
@@ -408,6 +455,25 @@ vit que dans le module tournois lui-même.
   tournoi qui a des inscrits (ou des rencontres) reste un tournoi. Toucher
   **Gérer le tournoi**, retirer les inscrits, puis revenir décocher la case.
   Pour garder seulement vos autres changements, toucher **Enregistrer**.
+  S'il a un gagnant, le message est « Ce tournoi a un gagnant enregistré » : toucher
+  **Gérer le tournoi**, puis **Effacer le gagnant**, et revenir décocher la case.
+- **« Le gagnant se saisit une fois le tournoi annoncé » (ou « rétabli »)** : toucher
+  **Annoncer au public** ou **Rétablir le tournoi**, juste en dessous.
+- **« Ce tournoi est annulé » ou « en brouillon » au moment d'enregistrer le gagnant** : un
+  autre bénévole vient de changer son état. La saisie est gardée : toucher **Rétablir le
+  tournoi et enregistrer** ou **Annoncer au public et enregistrer**. Attention : le tournoi
+  redevient public.
+- **« Un inscrit est choisi ET un nom est écrit »** : toucher **Garder l'inscrit** ou
+  **Garder le nom écrit**.
+- **« Cette personne ou cette équipe n'est plus inscrite »** : elle s'est désinscrite entre-temps. En
+  choisir une autre, ou écrire un nom.
+- **« Rien n'a changé : aucun nom n'était indiqué »** : choisir un inscrit ou écrire un nom.
+- **« Le nom est trop long »** : 40 caractères au plus.
+- **Le gagnant a disparu** : la personne s'est désinscrite, a été retirée, ou le bureau a
+  purgé les gagnants.
+- **Un tournoi manque au palmarès** : il n'a pas de gagnant, il est annulé ou en brouillon,
+  ou sa date est d'une édition passée.
+- **Le vrai nom de quelqu'un est affiché comme gagnant** : toucher **Effacer le gagnant**.
 - **Un élément du programme devenu tournoi n'est plus sur la page Programme** :
   le module Tournois est réservé aux bénévoles, masqué ou désactivé. Sinon, il y
   est toujours, annoncé, comme sur la page **Tournois** et l'accueil.

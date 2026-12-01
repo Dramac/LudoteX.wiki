@@ -171,6 +171,14 @@ sans aucun effet sur les vraies données. Un bandeau orange et un filigrane
 
 Voir aussi : [Mode formation](Mode-Formation).
 
+### Palmarès
+
+La page publique (`/palmares`) des **gagnants** de tournoi de l'édition en cours : un
+pseudo ou un nom d'équipe par tournoi, enregistré par un bénévole, effacé par un bénévole
+ou purgé par le bureau.
+
+Voir aussi : [Module Tournois](Module-Tournois), [RGPD](Rgpd).
+
 ### Pochette
 
 Le **casier numéroté** dans lequel on glisse la pièce d'identité de l'emprunteur

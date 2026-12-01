@@ -1098,6 +1098,46 @@ planning (voir [RGPD](Rgpd), « Les jeux demandés »).
   **Supprimer** de sa ligne), ou le fusionner dans le bon nom de jeu — le nom
   tapé disparaît alors aussi.
 
+## Le palmarès
+
+Le gagnant d'un tournoi est un pseudo ou un nom d'équipe, **public** : il est sur la page
+du tournoi et sur le palmarès (`/palmares`). Les bénévoles l'enregistrent (voir
+[Module Tournois](Module-Tournois#enregistrer-le-gagnant)) ; le bureau efface.
+
+**Palmarès** (groupe **Événement** du tableau de bord) dit **combien** de gagnants sont
+enregistrés, jamais leurs noms :
+
+- **Édition en cours** : les tournois à partir de trente jours avant la date de
+  l'événement, et ceux sans date. C'est ce que montre le palmarès ;
+- **Éditions passées** : sortis du palmarès, mais **pas effacés**. La page de chaque
+  tournoi les montre encore, tant qu'il est public.
+
+Régler la date de la prochaine édition fait sortir du palmarès les gagnants de la
+précédente. Sans date d'événement, le palmarès ne montre que les trente derniers jours,
+les tournois à venir et ceux sans date.
+
+Pour effacer : **Purger les éditions passées**, **Purger l'édition en cours** ou **Tout
+purger**. La page suivante dit combien. Cocher **Je confirme vouloir effacer ces
+gagnants.**, puis **Purger**. C'est définitif. **Les inscriptions et les scores restent** :
+pour retirer aussi un pseudo inscrit, retirer l'inscription ou supprimer le tournoi.
+
+La clôture de fin d'événement **n'efface aucun gagnant** ; son message rappelle combien il
+en reste. Ce que gardent les sauvegardes est dit dans [RGPD](Rgpd).
+
+### Si ça ne marche pas
+
+- **« Cochez la case pour confirmer la purge. »** : la case n'était pas cochée, rien n'est
+  effacé.
+- **« Il n'y avait aucun gagnant à effacer. »** : ils l'étaient déjà (bouton pressé deux
+  fois, ou une autre personne).
+- **Les boutons de purge sont absents** : il n'y a aucun gagnant de cette sorte.
+- **Le module Tournois est désactivé** : la page **Palmarès** de l'administration reste
+  ouverte, la purge aussi.
+- **Un nom purgé apparaît encore dans un moteur de recherche** : la page demande à ne pas
+  être indexée, mais une copie déjà faite ailleurs ne dépend pas de LudoteX.
+- **Des gagnants purgés sont revenus** : une sauvegarde d'avant la purge a été restaurée.
+  Purger de nouveau.
+
 ## Le jeton bénévole
 
 Depuis « Accès bénévole » (`/admin/jeton`) :
@@ -1694,7 +1734,8 @@ rétrospectivement par période. Les panneaux choisis pour l'écran de salle
 restent tels quels.
 
 Elle garde les **jeux demandés** : le bureau s'en sert après l'événement,
-puis les purge (voir « Jeux demandés »).
+puis les purge (voir « Jeux demandés »). Elle garde aussi les **gagnants** des tournois :
+s'il y en a, son message dit combien (voir « Le palmarès »).
 
 La clôture **ne libère pas** les QR éphémères. S'il en reste de nommés, le
 message de clôture le dit, avec le lien **Libérer les QR éphémères** (voir

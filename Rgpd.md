@@ -46,6 +46,7 @@ les autres pages du guide y renvoient.
 | **Nom d'un jeu demandé** (jeux demandés au comptoir) | les bénévoles ayant activé leur accès | les bénévoles ayant activé leur accès, le bureau ; export réservé au bureau ; **jamais public**, jamais au journal d'activité | jusqu'à la purge par le bureau ; la clôture de fin d'événement ne les efface pas | **Tout purger** ou **Supprimer** (bureau), **Fusionner** pour le nom tapé ; la réinitialisation du site de formation ; les sauvegardes antérieures, à leur rotation |
 | **Annonces de l'écran de salle** | le bureau et, si le bureau l'a permis, les bénévoles ayant activé leur accès | **tout le monde** (écran de salle) | chacune 30 minutes par défaut, **12 heures au plus** | la fin de sa durée, son bouton **Effacer**, la clôture, la réinitialisation du site de formation |
 | **Pseudo ou nom d'équipe, et pseudos des membres** (tournois) | le public ou un bénévole, à l'inscription | **tout le monde** pour le pseudo ou le nom d'équipe, dès que les inscriptions sont ouvertes, puis une fois le tournoi lancé, jamais tant qu'il est en brouillon, annoncé ou annulé ; les bénévoles pour les membres | jusqu'à la suppression du tournoi | la personne, avec son code de désinscription ; la suppression du tournoi |
+| **Gagnant d'un tournoi** (pseudo ou nom d'équipe) | les bénévoles ayant activé leur accès, même pour une personne qui ne s'est pas inscrite | **tout le monde** : page du tournoi et palmarès, jamais tant qu'il est en brouillon ou annulé ; jamais au journal d'activité | **sans limite**, jusqu'à ce que quelqu'un l'efface ; la clôture de fin d'événement ne l'efface pas | un bénévole (**Effacer le gagnant**, ou corriger), la purge par le bureau (**Palmarès**), la suppression du tournoi, la réinitialisation du site de formation ; **s'il a été choisi dans la liste des inscrits**, aussi sa désinscription ou son retrait ; les sauvegardes antérieures, à leur rotation |
 | **Nom, contact, note** (questionnaire du planning) | chaque bénévole, pour lui-même | le bureau ; **tout le monde** pour le nom, une fois le planning publié | jusqu'à la purge | la purge de l'édition par le bureau |
 
 Chaque ligne est détaillée plus bas. Pour toutes, **les sauvegardes
@@ -223,11 +224,52 @@ affiché une seule fois, à l'écran.
   publique et restent sur l'écran de gestion. Chacun peut toujours retirer la
   sienne avec son code. **Rétablir** un tournoi déjà lancé remet les noms en
   public ; un tournoi pas encore lancé revient annoncé, noms masqués.
+- Une exception : **le gagnant**, public dès qu'il est enregistré (voir plus bas).
 - Ils restent **jusqu'à la suppression du tournoi** ; la clôture de fin
   d'événement n'y touche pas. Une personne peut retirer son inscription
   avec son code.
 - Si quelqu'un choisit son vrai nom comme pseudo, l'information redevient
   nominative de fait, par son propre choix.
+
+### Le gagnant : un nom publié, même sans inscription
+
+Un bénévole peut enregistrer **un seul** gagnant par tournoi, sans les membres d'une
+équipe. Ce nom est **public**, sur la page du tournoi et sur le **palmarès**
+(`/palmares`), y compris quand la liste des inscrits ne l'est pas (tournoi annoncé, ou
+terminé sans avoir été lancé). La consigne est sous le champ : « Un pseudo ou un nom
+d'équipe, pas de nom complet : il sera public. » **LudoteX ne peut pas empêcher qu'on y
+tape un vrai nom**, ni vérifier que la personne est d'accord : c'est au bénévole de le lui
+demander.
+
+Deux façons de l'enregistrer, qui ne s'effacent pas pareil :
+
+- **choisi dans la liste des inscrits** : son nom n'est pas recopié. Se désinscrire avec
+  son code, ou être retiré par un bénévole, retire aussi le gagnant. Une autre personne du
+  même pseudo qui se désinscrit n'y change rien ;
+- **écrit à la main** (liste papier) : aucun code ne l'efface, même si la personne est
+  aussi inscrite. Il faut demander à un bénévole ou au bureau.
+
+Ce qui l'efface pour de bon, jusque dans le fichier de la base : **Effacer le gagnant** ou
+le corriger, la désinscription ou le retrait (gagnant choisi dans la liste), la suppression
+du tournoi, la purge par le bureau, la réinitialisation du site de formation. Si quelqu'un
+lit la base au même instant, une trace peut rester dans son fichier de travail jusqu'au
+geste suivant du même genre, ou jusqu'à ce que plus rien ne tienne la base ouverte.
+
+**Les limites, à connaître :**
+
+- **Purger les gagnants n'efface ni les inscriptions ni les scores** : un pseudo inscrit
+  reste là où la liste des participants ou le classement se lit.
+- **Sortir du palmarès n'est pas être effacé** : les gagnants des éditions passées n'y sont
+  plus, mais la page de chaque tournoi public les montre jusqu'à la purge.
+- **Annuler le tournoi, ou le rendre au brouillon, masque le gagnant sans l'effacer** : le
+  rétablir ou l'annoncer de nouveau le remet en public.
+- **Les sauvegardes** faites avant l'effacement le gardent jusqu'à leur rotation, et une
+  sauvegarde **téléchargée** tant que vous la gardez. Restaurer l'une d'elles le ramène.
+  Celles faites après ne le contiennent plus.
+- **Les copies** : le palmarès, et la page d'un tournoi qui a un gagnant, demandent aux
+  moteurs de recherche de ne pas les indexer et aux navigateurs de ne pas les garder. Ce
+  n'est qu'une demande : une photo, une copie ou un moteur qui l'ignore échappent à
+  LudoteX.
 
 ## Le module Planning bénévole : des données personnelles, assumées
 
@@ -290,6 +332,8 @@ est faite pendant l'événement, les numéros de pochette des prêts en cours.
 - **Les jeux demandés** y entrent, comme le planning : une restauration les
   ramène. Les purger ne les retire que des sauvegardes faites **après** ;
   celles d'avant les gardent jusqu'à leur effacement automatique.
+- **Les pseudos des tournois et les gagnants** y entrent aussi, et une restauration les
+  ramène de la même façon.
 
 ## Les jeux éphémères : le nom du jeu, jamais celui de son propriétaire
 
@@ -352,7 +396,7 @@ Le [journal d'activité](Journal-Activite) enregistre, côté serveur, les
 gestes d'administration et les actions sur les prêts, les tournois, le
 programme et le planning — **ce qui a été fait**, jamais **qui l'a fait
 nominativement** ni **quel secret y était attaché**. Il ne contient jamais :
-le numéro de pochette, un pseudo de tournoi, un nom d'équipe, un nom de
+le numéro de pochette, un pseudo de tournoi, le nom d'un gagnant, un nom d'équipe, un nom de
 bénévole du planning, le texte d'un signalement ou d'une annonce, un code
 personnel, le jeton bénévole, le mot de passe administrateur, ni aucune
 adresse internet. Seul l'identifiant d'appareil distingue deux appareils,
@@ -397,7 +441,7 @@ qui administre le serveur.
 | Carnet de maintenance | Aucune **si la consigne est suivie** — le détail libre est une porte, lisible des bénévoles et du bureau, conservé sans limite |
 | Appareils bénévoles ([Accès et jeton](Acces-et-Token)) | Aucune — six caractères tirés au hasard ; le libellé est une porte ; purgés au bout d'un an |
 | [Écran de salle](Module-Ecran-Salle) | Aucune **si la consigne est suivie** — les annonces sont une porte, publique, plusieurs à la fois, 12 heures au plus chacune, jamais archivées |
-| [Tournois](Module-Tournois) | Un pseudo, public, au choix du participant ; aucun e-mail |
+| [Tournois](Module-Tournois) | Un pseudo, public, au choix du participant ; aucun e-mail. Le gagnant est une porte, **publique**, tapée par un bénévole, jusqu'à ce qu'on l'efface |
 | [Planning bénévole](Module-Planning) | **Oui** — nom, contact, disponibilités, affectations, dans une base séparée, jusqu'à la purge |
 | [Statistiques](Module-Statistiques) | Aucune — agrégats calculés sur l'historique des prêts ; réservées aux bénévoles, sauf si le bureau les montre à tous. La section Organisation, toujours réservée aux bénévoles, compte les signalements et les inscrits aux tournois sans jamais montrer un texte de signalement ni un pseudo |
 | [Journal d'activité](Journal-Activite) | Aucune — l'action et son objet (nom de jeu, de tournoi…), jamais un pseudo, un nom de bénévole ou un secret |

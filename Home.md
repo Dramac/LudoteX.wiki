@@ -20,7 +20,7 @@ personne qui emprunte est glissée dans une **pochette numérotée**, et
 c'est ce numéro — pas son nom — qui relie le prêt à une personne.
 Le prêt ne prévoit donc **aucune donnée personnelle** : ni nom, ni
 téléphone, ni e-mail. Les exceptions — le planning des bénévoles, les
-pseudos de tournoi, et quelques champs libres où l'on pourrait taper un nom —
+pseudos et gagnants de tournoi, et quelques champs libres où l'on pourrait taper un nom —
 sont détaillées dans la page [RGPD](Rgpd).
 
 Autour de ce cœur, plusieurs modules complémentaires ont été ajoutés :
