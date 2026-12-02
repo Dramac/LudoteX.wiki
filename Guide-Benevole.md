@@ -479,7 +479,7 @@ secours, puis la rattraper quand le site revient : voir
   inscrire les joueurs : **Inscrits**, taper le pseudo, **Inscrire**. Voir
   [Inscrire les joueurs au comptoir](Module-Tournois#inscrire-les-joueurs-au-comptoir).
 - Consulter le [programme](Module-Programme) : animations, ateliers et
-  temps forts hors tournoi.
+  temps forts, tournois compris.
 - Saisir les numéros gagnants de la tombola et remettre les lots, depuis
   l'entrée **Tombola** du menu, si le bureau a activé ce module : voir
   [Module Tombola](Module-Tombola). Taper le numéro présenté, puis

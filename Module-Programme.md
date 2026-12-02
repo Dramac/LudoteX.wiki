@@ -1,8 +1,8 @@
 # Module Programme
 
-Ce module recense tout ce qui se passe pendant l'événement **en dehors des
-tournois** : animations, ateliers, initiations, temps forts et interventions
-d'associations partenaires. Il répond à une question simple, celle d'un
+Ce module recense tout ce qui se passe pendant l'événement : animations,
+ateliers, initiations, temps forts et interventions d'associations
+partenaires, et, sur ses pages publiques, les tournois aussi. Il répond à une question simple, celle d'un
 visiteur planté au milieu de la salle : **« qu'est-ce qui commence
 maintenant ? »** — sans qu'il ait à savoir si la réponse est un tournoi ou
 une animation.

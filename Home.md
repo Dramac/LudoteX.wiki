@@ -92,7 +92,8 @@ Cherchez ce que vous voulez faire, pas le nom du module qui le fait :
 - [Module Tournois](Module-Tournois) — créer un tournoi, inscription
   publique, les quatre modes de scoring, saisie des résultats.
 - [Module Programme](Module-Programme) — animations, ateliers, initiations
-  et temps forts hors tournoi, avec leur propre page publique.
+  et temps forts, et sur sa page publique les tournois aussi ; import depuis
+  un tableur, grille par lieu.
 - [Module Planning bénévole](Module-Planning) — collecte des
   disponibilités, préremplissage automatique, publication.
 - [Module Rangement](Module-Rangement) — où ranger chaque boîte, à
