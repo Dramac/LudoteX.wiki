@@ -249,7 +249,10 @@ flowchart TD
      la limite des inscriptions), **Boîtes** (exemplaires du jeu à prévoir),
      **Âge**, **Publics** ;
    - **Tournoi** : sous **Options du tournoi**, **Inscription en ligne** et
-     **Membres par équipe**.
+     **Membres par équipe** ;
+   - **Organisation interne** : sous **Responsables et consigne**, replié,
+     **Responsable(s)** (qui s'en occupe) et **Consigne interne** (« rallonge dans la
+     réserve »). Voir [Responsables et consigne interne](#responsables-et-consigne-interne).
 4. Toucher **Créer le tournoi**. La fiche se rouvre avec un message vert qui
    donne le début et la fin réels (« Du samedi 28 novembre à 22:00 au
    dimanche 29 novembre à 01:30 »), un lien **Gérer le tournoi** et un lien
@@ -291,7 +294,28 @@ Pour un jeu proposé quatre fois dans la journée :
 
 Tout est repris (jeu, titre, durée, lieu, boîtes, joueurs max, options),
 sauf les inscrits, les résultats et le mode de scoring, qui se choisit au
-lancement de chaque séance.
+lancement de chaque séance, le gagnant, et les **responsables** et la **consigne
+interne** : l'organisation d'une séance ne vaut pas pour la suivante.
+
+### Responsables et consigne interne
+
+Pour noter **qui s'occupe** d'une séance et **ce qu'il faut savoir** (« clés auprès
+du bar », « rallonge dans la réserve »). Réservé aux bénévoles : **le public ne le voit
+jamais**, ni sur la page du tournoi, ni sur la grille, ni sur l'écran de salle, ni dans
+un agenda.
+
+1. Sur la fiche, ouvrir **Responsables et consigne** (en bas, replié).
+2. Remplir **Responsable(s)** : prénoms seulement. La consigne est sous le champ :
+   « Prénoms seulement, pour l'organisation. Lu par les bénévoles, jamais affiché au
+   public. »
+3. Remplir **Consigne interne** : « Lue par les bénévoles, jamais par le public : pas
+   de nom complet, pas de numéro de téléphone. »
+4. **Enregistrer**. Pour effacer, vider le champ et enregistrer.
+
+Ils se relisent sur l'écran de gestion du tournoi (marqués **(interne)**) et sur la
+fiche. Toute personne qui a l'accès bénévole peut les lire : n'y écrivez rien qu'un
+autre bénévole ne doive pas savoir. Ce qui les garde et ce qui les efface : voir
+[RGPD](Rgpd).
 
 ## Qui peut inscrire : les visiteurs, ou les bénévoles
 
@@ -589,6 +613,13 @@ vit que dans le module tournois lui-même.
 - **Un tournoi n'apparaît pas sur le site public** : il est en
   brouillon — toucher **Annoncer au public** sur l'écran de gestion — ou le module Tournois est réglé sur « Bénévoles uniquement »
   (voir [Fonctionnalités](Fonctionnalites)).
+- **« Responsable(s) : 200 caractères au plus » ou « Consigne interne : 500
+  caractères au plus »** : raccourcir. Rien n'est enregistré, la saisie est gardée.
+- **Les responsables ont disparu d'une copie** : c'est voulu, une copie ne les reprend
+  pas. Les remplir sur la fiche de la copie.
+- **Les responsables ont disparu d'une séance** : le bureau a purgé (page
+  **Responsables et consignes** de l'administration), ou un import les a vidés (case
+  vide dans la trame).
 
 ## Voir aussi
 

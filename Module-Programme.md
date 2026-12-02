@@ -57,7 +57,11 @@ reste est facultatif :
   est proposée, un autre texte est accepté) ;
 - **Pour qui, combien** : **Joueurs max** (indicatif, sans réservation ni
   liste d'inscrits), **Boîtes** (exemplaires du jeu à prévoir), **Âge**,
-  **Publics**.
+  **Publics** ;
+- **Organisation interne** : sous **Responsables et consigne**, replié,
+  **Responsable(s)** et **Consigne interne**, pour les bénévoles seulement (voir
+  [Module Tournois](Module-Tournois#responsables-et-consigne-interne)). La liste de
+  gestion les rappelle sous le titre de l'élément ; le public ne les voit jamais.
 
 Toucher **Créer l'élément** : la fiche se rouvre avec un message vert qui
 donne le début et la fin réels, et les liens **Retour au programme** et
@@ -161,7 +165,8 @@ début**, déjà rempli avec l'heure qui suit la séance (début + durée).
 Toucher **Dupliquer** : la copie est créée en **brouillon** (la fin suit,
 même durée ; publics et jeux liés sont repris), et la page se rouvre avec le
 début suivant déjà rempli et un lien **Ouvrir la copie**. Trois séances à la
-suite : trois fois **Dupliquer**.
+suite : trois fois **Dupliquer**. Les **responsables** et la **consigne interne** ne
+sont pas repris.
 
 ## Importer le programme depuis un tableur
 
@@ -202,7 +207,14 @@ flowchart TD
      Pour le **Format**, « 1v1 », « 2v2 » ou « FFA » sont compris aussi ;
    - **Inscription en ligne** : pour un tournoi, une case vide veut dire oui ;
    - **Boîtes** : le nombre d'exemplaires, donc de tables occupées ;
-   - **Publics** : les noms de la liste, séparés par des virgules.
+   - **Publics** : les noms de la liste, séparés par des virgules ;
+   - **Responsable(s)** et **Consigne interne**, les deux dernières colonnes : pour les
+     bénévoles, jamais montrés au public. Prénoms seulement. **Une case vidée efface**
+     ce qui était enregistré (comme pour la **Description**) ; si vous supprimez la
+     colonne entière, rien ne change.
+
+   **Le fichier contient ces prénoms** : ne le faites pas circuler, et supprimez-le une
+   fois l'import fait. Les effacer dans LudoteX n'efface pas ce fichier.
 4. Enregistrer au format **.xlsx**, puis, sur la même page, choisir le fichier
    et toucher **Voir l'aperçu du fichier**. Autre possibilité : copier les
    lignes dans le tableur, **ligne d'en-têtes comprise**, les coller dans
@@ -214,7 +226,9 @@ flowchart TD
    - **Nouveaux** : les séances qui seront créées, avec leur jour réel.
    - **Lignes d'une édition passée** : des lignes d'un ancien fichier dont le
      Jour n'a pas été changé. Elles sont laissées de côté.
-   - **Modifiés** : pour chaque séance, l'ancienne et la nouvelle valeur.
+   - **Modifiés** : pour chaque séance, l'ancienne et la nouvelle valeur. Pour les
+     responsables et la consigne interne, l'aperçu dit seulement **ajouté**,
+     **modifié** ou **effacé**, jamais le texte.
    - **Réf en double** : des lignes recopiées avec leur Réf. La première met à
      jour la séance, les suivantes en créent de nouvelles.
    - **Absents du fichier** : les séances de l'édition en cours qui ne sont
@@ -476,6 +490,10 @@ pour une affiche, imprimer depuis un appareil **sans** accès bénévole.
 - Pour toute autre question, la page **`/programme/aide`**, accessible
   depuis la liste de gestion, reprend ce mode d'emploi directement dans
   l'application.
+- **Une ligne à corriger dit « Responsable(s) : 200 caractères au plus »** : raccourcir
+  la case sur place, puis **Vérifier à nouveau**.
+- **Des responsables ont été effacés par un import** : leur case était vide dans le
+  fichier. Les remettre dans la trame, ou sur la fiche.
 
 ## Suivi dans le journal d'activité
 

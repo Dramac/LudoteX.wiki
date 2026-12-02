@@ -51,7 +51,8 @@ données fictives réalistes : des jeux, des prêts déjà en
 cours et déjà terminés, plusieurs tournois à différents stades (brouillon,
 annoncé, inscriptions ouvertes, en cours, terminé avec un gagnant fictif, annulé), un programme du week-end
 (animations publiées, un brouillon, une animation annulée) et un planning
-bénévole prérempli. La date de l'événement est réglée sur **aujourd'hui**,
+bénévole prérempli. Un tournoi et une animation portent des responsables et une
+consigne interne, avec des prénoms fictifs, pour voir où les bénévoles les lisent. La date de l'événement est réglée sur **aujourd'hui**,
 pour que la frise de l'accueil et l'écran de salle affichent tout de suite
 quelque chose. De quoi s'entraîner sur des écrans qui ressemblent vraiment à
 ceux du jour de l'événement.

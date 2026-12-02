@@ -1138,6 +1138,48 @@ en reste. Ce que gardent les sauvegardes est dit dans [RGPD](Rgpd).
 - **Des gagnants purgés sont revenus** : une sauvegarde d'avant la purge a été restaurée.
   Purger de nouveau.
 
+## Responsables et consignes
+
+Chaque tournoi et chaque élément du programme peut porter un **Responsable(s)** (qui s'en
+occupe) et une **Consigne interne** (ce qu'il faut savoir). Les bénévoles les remplissent
+sur la fiche (voir [Module Tournois](Module-Tournois#responsables-et-consigne-interne)) ;
+le bureau peut aussi les remplir dans la trame de l'import (les deux dernières colonnes,
+voir [Module Programme](Module-Programme#importer-le-programme-depuis-un-tableur)). Le
+public ne les voit jamais ; ce sont souvent des prénoms : effacez-les quand l'édition est
+finie.
+
+**Responsables et consignes** (groupe **Événement** du tableau de bord) dit **combien** de
+séances en portent, jamais leurs textes :
+
+- **Édition en cours** : les séances à partir de trente jours avant la date de
+  l'événement, et celles sans date ;
+- **Éditions passées** : les plus anciennes.
+
+Pour effacer : **Purger les éditions passées**, **Purger l'édition en cours** ou **Tout
+purger**. La page suivante dit combien de séances. Cocher **Je confirme vouloir effacer
+ces responsables et consignes.**, puis **Purger**. C'est définitif. Seuls ces deux textes
+sont effacés : les séances, leurs inscrits et leurs gagnants restent.
+
+**Ce que la purge n'atteint pas** : une **trame téléchargée** (elle contient ces textes :
+supprimez-la une fois l'import fait), une sauvegarde téléchargée, et les sauvegardes du
+serveur faites avant, jusqu'à leur effacement automatique. Voir [RGPD](Rgpd).
+
+La clôture de fin d'événement **n'efface rien** ; son message rappelle combien de séances
+en portent encore.
+
+### Si ça ne marche pas
+
+- **« Cochez la case pour confirmer la purge. »** : la case n'était pas cochée, rien n'est
+  effacé.
+- **« Il n'y avait rien à effacer. »** : c'était déjà fait (bouton pressé deux fois, ou
+  une autre personne).
+- **Les boutons de purge sont absents** : aucune séance de cette sorte n'en porte.
+- **Le module Tournois ou Programme est désactivé** : la page reste ouverte, la purge
+  aussi.
+- **Des responsables purgés sont revenus** : une sauvegarde d'avant la purge a été
+  restaurée, ou une ancienne trame a été réimportée. Purger de nouveau, et supprimer
+  l'ancienne trame.
+
 ## Le jeton bénévole
 
 Depuis « Accès bénévole » (`/admin/jeton`) :

@@ -47,6 +47,8 @@ les autres pages du guide y renvoient.
 | **Annonces de l'écran de salle** | le bureau et, si le bureau l'a permis, les bénévoles ayant activé leur accès | **tout le monde** (écran de salle) | chacune 30 minutes par défaut, **12 heures au plus** | la fin de sa durée, son bouton **Effacer**, la clôture, la réinitialisation du site de formation |
 | **Pseudo ou nom d'équipe, et pseudos des membres** (tournois) | le public ou un bénévole, à l'inscription | **tout le monde** pour le pseudo ou le nom d'équipe, dès que les inscriptions sont ouvertes, puis une fois le tournoi lancé, jamais tant qu'il est en brouillon, annoncé ou annulé ; les bénévoles pour les membres | jusqu'à la suppression du tournoi | la personne, avec son code de désinscription (celle qu'un bénévole a inscrite n'en reçoit pas : elle s'adresse à lui) ; un bénévole (**Corriger**, **Retirer**, **Effacer les membres**) ; la suppression du tournoi |
 | **Gagnant d'un tournoi** (pseudo ou nom d'équipe) | les bénévoles ayant activé leur accès, même pour une personne qui ne s'est pas inscrite | **tout le monde** : page du tournoi, palmarès et, le jour de son enregistrement, **écran de salle** (projeté en grand), jamais tant qu'il est en brouillon ou annulé ; jamais au journal d'activité | **sans limite**, jusqu'à ce que quelqu'un l'efface ; la clôture de fin d'événement ne l'efface pas | un bénévole (**Effacer le gagnant**, ou corriger), la purge par le bureau (**Palmarès**), la suppression du tournoi, la réinitialisation du site de formation ; **s'il a été choisi dans la liste des inscrits**, aussi sa désinscription ou son retrait ; les sauvegardes antérieures, à leur rotation |
+| **Responsable(s) d'une séance** (tournoi ou élément du programme) | les bénévoles ayant activé leur accès (fiche), le bureau (trame de l'import) | les bénévoles ayant activé leur accès (fiche, gestion du tournoi, gestion du programme), le bureau ; **jamais public**, jamais sur l'écran de salle, la grille ni dans un agenda ; jamais au journal d'activité | jusqu'à ce que quelqu'un l'efface ; la clôture de fin d'événement ne l'efface pas | un bénévole (vider le champ), un import (case vide), la purge par le bureau (**Responsables et consignes**), la suppression de la séance, la réinitialisation du site de formation ; **pas** une trame déjà téléchargée ; les sauvegardes antérieures, à leur rotation |
+| **Consigne interne d'une séance** | idem | idem | idem | idem |
 | **Nom, contact, note** (questionnaire du planning) | chaque bénévole, pour lui-même | le bureau ; **tout le monde** pour le nom, une fois le planning publié | jusqu'à la purge | la purge de l'édition par le bureau |
 
 Chaque ligne est détaillée plus bas. Pour toutes, **les sauvegardes
@@ -287,6 +289,41 @@ geste suivant du même genre, ou jusqu'à ce que plus rien ne tienne la base ouv
   n'est qu'une demande : une photo, une copie ou un moteur qui l'ignore échappent à
   LudoteX.
 
+### Les responsables et la consigne interne d'une séance : des prénoms, entre bénévoles
+
+Chaque tournoi et chaque élément du programme peut porter un **Responsable(s)** (qui s'en
+occupe) et une **Consigne interne** (« clés auprès du bar »). Ce sont des **noms de
+bénévoles**, une seconde liste à côté du [planning](Module-Planning), **sans aucun lien**
+avec lui : rien n'est proposé dans le champ, aucune liste de bénévoles, aucune
+autocomplétion. Ce choix a été fait par l'association en connaissance de ses limites.
+
+Sous chaque champ, la consigne : « Prénoms seulement, pour l'organisation. Lu par les
+bénévoles, jamais affiché au public. » et « Lue par les bénévoles, jamais par le public :
+pas de nom complet, pas de numéro de téléphone. »
+
+**Qui les lit** : les bénévoles ayant activé leur accès, sur la fiche de la séance, l'écran
+de gestion du tournoi et la liste de gestion du programme ; le bureau, dans la trame qu'il
+télécharge. **Jamais** le public : ni la page d'un tournoi ou d'un élément, ni le programme,
+ni la grille par lieu (même pour un bénévole : elle se projette et s'imprime), ni l'écran
+de salle, ni un agenda, ni le palmarès, ni les statistiques. Jamais le journal d'activité.
+
+**Ce qui les efface** pour de bon, jusque dans le fichier de la base : un bénévole qui vide
+le champ, un import dont la case est vide, la **purge** par le bureau (page **Responsables
+et consignes** de l'administration, par édition), la suppression de la séance, la
+réinitialisation du site de formation. **Dupliquer** une séance ne les recopie pas.
+
+**Les limites, à connaître :**
+
+- **Toute personne qui a l'accès bénévole les lit.** Le lien bénévole circule : n'y écrivez
+  rien qu'un autre bénévole ne doive pas savoir.
+- **La trame téléchargée les contient.** La purge ne l'atteint pas : supprimez-la une fois
+  l'import fait, et ne la faites pas circuler.
+- **Les sauvegardes** faites avant l'effacement les gardent jusqu'à leur rotation, une
+  sauvegarde **téléchargée** tant que vous la gardez ; restaurer l'une d'elles les ramène.
+  Celles faites après ne les contiennent plus.
+- **La clôture de fin d'événement ne les efface pas** : elle rappelle combien de séances en
+  portent encore.
+
 ## Le module Planning bénévole : des données personnelles, assumées
 
 C'est le module qui **stocke réellement des données personnelles** : nom (ou
@@ -351,7 +388,8 @@ est faite pendant l'événement, les numéros de pochette des prêts en cours.
   ramène. Les purger ne les retire que des sauvegardes faites **après** ;
   celles d'avant les gardent jusqu'à leur effacement automatique.
 - **Les pseudos des tournois et les gagnants** y entrent aussi, et une restauration les
-  ramène de la même façon.
+  ramène de la même façon. De même pour les **responsables et consignes internes** des
+  séances.
 
 ## Les jeux éphémères : le nom du jeu, jamais celui de son propriétaire
 
@@ -415,7 +453,7 @@ gestes d'administration et les actions sur les prêts, les tournois, le
 programme et le planning — **ce qui a été fait**, jamais **qui l'a fait
 nominativement** ni **quel secret y était attaché**. Il ne contient jamais :
 le numéro de pochette, un pseudo de tournoi, le nom d'un gagnant, un nom d'équipe, un nom de
-bénévole du planning, le texte d'un signalement ou d'une annonce, un code
+bénévole du planning, le responsable ou la consigne interne d'une séance, le texte d'un signalement ou d'une annonce, un code
 personnel, le jeton bénévole, le mot de passe administrateur, ni aucune
 adresse internet. Seul l'identifiant d'appareil distingue deux appareils,
 sans les nommer.
@@ -459,7 +497,8 @@ qui administre le serveur.
 | Carnet de maintenance | Aucune **si la consigne est suivie** — le détail libre est une porte, lisible des bénévoles et du bureau, conservé sans limite |
 | Appareils bénévoles ([Accès et jeton](Acces-et-Token)) | Aucune — six caractères tirés au hasard ; le libellé est une porte ; purgés au bout d'un an |
 | [Écran de salle](Module-Ecran-Salle) | Le nom des gagnants du jour, projeté si le palmarès est public. Rien d'autre **si la consigne est suivie** — les annonces sont une porte, publique, plusieurs à la fois, 12 heures au plus chacune, jamais archivées |
-| [Tournois](Module-Tournois) | Un pseudo, public, au choix du participant ; aucun e-mail. Le gagnant est une porte, **publique**, tapée par un bénévole, jusqu'à ce qu'on l'efface |
+| [Tournois](Module-Tournois) | Un pseudo, public, au choix du participant ; aucun e-mail. Le gagnant est une porte, **publique**, tapée par un bénévole, jusqu'à ce qu'on l'efface. Les responsables et la consigne interne d'une séance sont deux portes, lues des seuls bénévoles et du bureau, jusqu'à la purge |
+| [Programme](Module-Programme) | Les responsables et la consigne interne d'une séance : deux portes, lues des seuls bénévoles et du bureau, présentes dans la trame téléchargée, jusqu'à la purge. Le reste est publié par le bureau |
 | [Planning bénévole](Module-Planning) | **Oui** — nom, contact, disponibilités, affectations, dans une base séparée, jusqu'à la purge |
 | [Statistiques](Module-Statistiques) | Aucune — agrégats calculés sur l'historique des prêts ; réservées aux bénévoles, sauf si le bureau les montre à tous. La section Organisation, toujours réservée aux bénévoles, compte les signalements et les inscrits aux tournois sans jamais montrer un texte de signalement ni un pseudo |
 | [Journal d'activité](Journal-Activite) | Aucune — l'action et son objet (nom de jeu, de tournoi…), jamais un pseudo, un nom de bénévole ou un secret |
