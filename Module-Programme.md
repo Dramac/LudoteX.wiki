@@ -106,6 +106,18 @@ l'élément, les jeux liés apparaissent sous « Jeux » ; chacun mène au
 catalogue, où le visiteur voit les boîtes et si elles sont disponibles.
 Renommer un jeu dans le catalogue ne casse rien : le lien suit.
 
+Un **tournoi** a ses jeux liés de la même façon, depuis son écran de gestion :
+voir [Sortir les boîtes avant la séance](Module-Tournois#sortir-les-boîtes-avant-la-séance).
+
+### Sortir les boîtes d'une animation
+
+Si l'élément a un nombre de **Boîtes** et un jeu lié, le scanner propose de les
+sortir dans les deux heures avant le début, comme pour un tournoi ; elles
+sortent alors **pour une démo**. Sur la page **Choisir les jeux liés**, le bloc
+**Sortir les boîtes** permet aussi de **Préparer la sortie des boîtes** à
+toute heure. Le geste est décrit dans
+[Module Tournois](Module-Tournois#préparer-la-sortie).
+
 ## Filtrer la liste et tout publier d'un coup
 
 ![Liste de gestion du programme, avec ses filtres et les boutons Tout publier et Tout dépublier](images/module-programme-gestion.png)

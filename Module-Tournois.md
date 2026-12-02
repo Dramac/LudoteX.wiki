@@ -317,6 +317,64 @@ fiche. Toute personne qui a l'accès bénévole peut les lire : n'y écrivez rie
 autre bénévole ne doive pas savoir. Ce qui les garde et ce qui les efface : voir
 [RGPD](Rgpd).
 
+## Sortir les boîtes avant la séance
+
+Avant un tournoi de quatre tables, il faut aller chercher quatre boîtes du jeu
+et les sortir « pour un tournoi ». LudoteX vous le **propose** ; vous pouvez
+l'ignorer.
+
+### Dire quel jeu, et combien de boîtes
+
+1. Sur la fiche du tournoi, remplir **Boîtes** (le nombre de boîtes, qui est
+   aussi le nombre de tables occupées).
+2. Sur l'écran de gestion du tournoi, dans **Sortir les boîtes**, toucher
+   **Choisir les jeux liés**.
+3. Si aucun jeu n'est encore lié, la page montre les jeux du catalogue au nom
+   proche du jeu du tournoi. **Rien n'est lié tant que vous ne touchez pas
+   Lier.** Sinon, taper le nom et toucher **Chercher**.
+4. Toucher **Lier** en face du bon jeu. Un jeu lié par erreur se retire avec
+   **Retirer**.
+
+Le jeu lié s'affiche aussi sur la page publique du tournoi, et mène au catalogue.
+
+### Préparer la sortie
+
+Dans les **deux heures** qui précèdent le début, le **scanner** montre en haut
+**Boîtes à sortir bientôt** : « Azul, 14 h 30, Mezzanine : 4 boîtes à sortir —
+3 disponibles », et où elles sont rangées si le rangement le sait. Le public ne
+le voit jamais, ni l'écran de salle.
+
+```mermaid
+flowchart TD
+    A["Scanner : « Boîtes à sortir bientôt »"] --> B{"Besoin de sortir les boîtes ?"}
+    B -->|"Non"| C["Pas besoin : plus proposé sur ce téléphone"]
+    B -->|"Oui"| D["Préparer : le scanner passe en préparation"]
+    D --> E["Scanner chaque boîte : 1 / 4, 2 / 4…"]
+    E --> F{"Toutes sorties ?"}
+    F -->|"Oui"| G["Préparation terminée"]
+    F -->|"Pas encore"| E
+    E --> H["Arrêter à tout moment"]
+```
+
+1. Toucher **Préparer**. Le scanner affiche **Préparation : Azul** et le
+   compteur « 0 / 4 boîtes sorties ».
+2. Scanner chaque boîte (ou taper son code dans la saisie manuelle et toucher
+   **Sortir cette boîte**). Chacune sort **pour un tournoi**, sans pièce
+   d'identité ni pochette, hors statistiques. Le compteur avance.
+3. À la dernière, l'écran dit « préparation terminée » et le scanner redevient
+   normal.
+
+On peut aussi préparer à toute heure depuis l'écran de gestion du tournoi :
+**Préparer la sortie des boîtes**.
+
+- **Arrêter** interrompt la préparation ; les boîtes déjà sorties le restent.
+  **Préparer** de nouveau reprend au bon compte.
+- **Pas besoin** masque la proposition sur **ce téléphone** seulement.
+  **Les montrer à nouveau** la fait revenir.
+- À deux bénévoles sur la même séance, le compteur est le même pour les deux,
+  et une boîte n'est jamais sortie deux fois.
+- Au retour, rien ne change : scanner la boîte et toucher **Rendre**.
+
 ## Qui peut inscrire : les visiteurs, ou les bénévoles
 
 Par défaut, un visiteur s'inscrit lui-même en ligne depuis la page d'un
@@ -433,6 +491,8 @@ exemple « 2-1 ») apparaît sur la page de suivi public.
 
 - **Créer, modifier, dupliquer un tournoi** : la fiche courte, décrite
   plus haut (**Modifier les infos**, **Dupliquer à un autre horaire**).
+- **Sortir les boîtes** : les jeux liés et la préparation de la sortie des
+  boîtes, décrits plus haut.
 
 ![Écran des inscrits d'un tournoi, sur un téléphone](images/module-tournois-gerer-inscriptions.png)
 
@@ -495,13 +555,31 @@ exemple), le tournoi est le seul des deux à savoir gérer des inscriptions.
 ## Suivi dans le journal d'activité
 
 Création, modification, suppression, changements d'état (annonce comprise), lancement (avec le
-mode choisi), saisie de résultats, gagnant enregistré ou effacé, ajout, correction et retrait d'un inscrit par un bénévole (réussi ou refusé),
+mode choisi), saisie de résultats, gagnant enregistré ou effacé, jeu lié ou retiré, ajout, correction et retrait d'un inscrit par un bénévole (réussi ou refusé),
 ouverture groupée des tournois du jour : chacun de ces gestes bénévole
 laisse une ligne dans le [journal d'activité](Journal-Activite), avec le nom
 du tournoi. **Jamais un pseudo ni un nom d'équipe** : cette information ne
 vit que dans le module tournois lui-même.
 
 ## Si ça ne marche pas
+
+- **Le scanner ne propose pas de sortir les boîtes** : la proposition ne vient
+  que dans les deux heures avant le début, pour un tournoi annoncé ou aux
+  inscriptions ouvertes, qui a un nombre de **Boîtes** et un jeu lié. Vérifier
+  aussi que personne n'a touché **Pas besoin** sur ce téléphone (« 1 séance
+  masquée » : **Les montrer à nouveau**). Sinon, préparer depuis l'écran de
+  gestion du tournoi.
+- **« … n'est pas un jeu de la séance »** : la boîte scannée est d'un autre jeu.
+  **Ne rien faire, scanner la suivante**, ou **La sortir quand même** si vous
+  voulez vraiment cette boîte sur la table (elle ne compte pas dans le compteur).
+- **« Les 4 boîtes … sont déjà sorties »** : un autre bénévole a fini avant
+  vous. **Ne rien faire**, ou **La sortir quand même** pour une table de plus.
+- **« … est déjà sorti »** : la boîte est prêtée ou déjà sortie ; rien n'a
+  changé. **Ouvrir sa fiche de prêt** si elle aurait dû être rendue.
+- **« La préparation s'est arrêtée »** : le tournoi a été annulé ou supprimé
+  entre-temps. Rien n'a été sorti de plus.
+- **« Pas assez de boîtes libres »** : sortez celles qui sont là ; il en manque
+  au catalogue ou elles sont prêtées.
 
 - **La fiche ne s'enregistre pas** : un message orange en haut dit « Rien
   n'est enregistré », et un autre, sous le champ en cause (le curseur y est

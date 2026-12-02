@@ -73,6 +73,10 @@ déroulant des emplacements actifs en contexte Local. Une fois validé :
 Pour sortir du mode et reprendre le scan normal (prêts/retours) : le bouton
 **Quitter** du bandeau, accessible depuis n'importe quelle page.
 
+Un seul mode à la fois : activer le mode rangement arrête une **préparation de
+la sortie des boîtes** en cours, et **Préparer** arrête le mode rangement (voir
+[Sortir les boîtes avant la séance](Module-Tournois#sortir-les-boîtes-avant-la-séance)).
+
 ### Pendant un rendez-vous hors événement
 
 Pendant un rendez-vous en cours (voir [Module Rendez-vous](Module-Rendez-vous)),

@@ -217,7 +217,22 @@ les comptes des tournois en seraient faussés.
 
 Au retour, dans les deux cas, scanner le jeu et presser **Rendre**.
 
+**Plusieurs boîtes pour une même séance** (quatre tables d'Azul) : dans les
+deux heures avant le début, le scanner propose **Boîtes à sortir bientôt**.
+Toucher **Préparer**, puis scanner les boîtes une à une : chacune sort sans
+ouvrir sa fiche, et le compteur avance (« 2 / 4 »). **Arrêter** à tout moment ;
+**Pas besoin** si la séance n'en a pas besoin. Détails :
+[Sortir les boîtes avant la séance](Module-Tournois#sortir-les-boîtes-avant-la-séance).
+
+Pendant une préparation, un bandeau « 📦 Préparation des boîtes en cours » le
+rappelle sur toutes les pages : un scan **ne prête pas**, il sort la boîte pour
+la séance. Toucher **Arrêter** avant de reprendre les prêts.
+
 ### Si ça ne marche pas
+
+- **Le scanner sort les boîtes au lieu d'ouvrir l'écran de prêt** : une
+  préparation est en cours sur ce téléphone. Toucher **Arrêter**, puis rendre
+  la boîte sortie par erreur (scanner la boîte, **Rendre**).
 
 - **Vous avez pressé le mauvais des deux boutons** : presser aussitôt
   **Rendre**, puis le bon. La première sortie reste comptée une fois à part

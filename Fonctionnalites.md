@@ -111,6 +111,10 @@ Le [palmarès](Module-Tournois) (`/palmares`) suit l'état du module **Tournois*
 gagnants projetés sur l'[écran de salle](Module-Ecran-Salle) aussi : en **Bénévoles
 uniquement** ou **Désactivé**, aucun nom n'y figure.
 
+La proposition de [sortir les boîtes](Module-Tournois#sortir-les-boîtes-avant-la-séance)
+au scanner suit le module de la séance : un tournoi quand **Tournois** n'est pas
+**Désactivé**, une animation quand **Programme** ne l'est pas.
+
 ### Ce que chaque état montre de la tombola
 
 Les numéros gagnants s'affichent à trois endroits, qui ne suivent pas tous

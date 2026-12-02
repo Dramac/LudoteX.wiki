@@ -85,6 +85,11 @@ automatiquement sur l'écran de prêt/retour du jeu correspondant. Un bouton
 « Scanner le jeu suivant » permet d'enchaîner les scans sans revenir en
 arrière.
 
+Avant une séance qui a besoin de plusieurs boîtes, le scanner propose en haut
+de les sortir d'un coup (**Boîtes à sortir bientôt**, **Préparer**,
+**Pas besoin**) : voir
+[Sortir les boîtes avant la séance](Module-Tournois#sortir-les-boîtes-avant-la-séance).
+
 Si la caméra ne fonctionne pas sur un téléphone particulier, l'appareil
 photo natif du téléphone (qui sait aussi lire les QR codes) reste une
 solution de secours : il suffit d'ouvrir le lien obtenu.
