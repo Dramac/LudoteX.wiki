@@ -9,7 +9,7 @@ tous : voir [Qui voit cette page](#qui-voit-cette-page).
 
 Par défaut, seuls les **bénévoles** (accès activé sur le téléphone) et les
 personnes **connectées à l'administration** voient la page, ses exports et
-l'entrée **Statistiques** du menu et du bas de page. Un visiteur qui tape
+l'entrée **Statistiques** du menu. Un visiteur qui tape
 l'adresse arrive sur une page « Accès réservé aux bénévoles ».
 
 Les statistiques ne contiennent aucune donnée personnelle. Le bureau peut

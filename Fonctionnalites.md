@@ -93,7 +93,7 @@ Le changement est immédiat pour tous les visiteurs.
 | [Statistiques](Module-Statistiques) | Oui — bénévoles uniquement au départ |
 | [Planning bénévole](Module-Planning) | Oui |
 | [Écran de salle](Module-Ecran-Salle) | Oui |
-| À propos | Oui |
+| À propos | Oui — son seul lien est au pied de page |
 | Carnet de maintenance (`/maintenance`) | Oui, sauf « Visible par tous » |
 | [Tombola](Module-Tombola) | Oui — désactivée au départ |
 | [Nos rendez-vous](Module-Rendez-vous) | Oui — désactivé au départ |
