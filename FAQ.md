@@ -152,7 +152,8 @@ faut faire quand le numéro affiché diffère de celui de la feuille :
 
 ## Où trouver de l'aide sans quitter l'application ?
 
-Le lien **Aide** du menu, en haut de chaque page, ouvre `/aide` : un sommaire
+L'entrée **Aide** du menu ouvre `/aide` (sur téléphone : **Plus**, en bas
+de l'écran, puis **Aide** ; sur ordinateur, en haut de la page) : un sommaire
 qui mène à l'explication qui vous concerne — prêter et rendre un jeu,
 s'inscrire à un tournoi, déclarer ses disponibilités, ranger les boîtes.
 

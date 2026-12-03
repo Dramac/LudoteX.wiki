@@ -10,8 +10,9 @@ Ouvrir `/admin` et entrer le mot de passe administrateur. Ce mot de passe
 est différent du jeton bénévole (voir
 [Accès et jeton](Acces-et-Token) pour la différence entre les deux). Une
 fois connecté, le tableau de bord regroupe tous les outils d'administration
-ainsi que les mêmes raccourcis que le menu bénévole (catalogue, scanner,
-statistiques…).
+ainsi que, dans la carte **Aller aux modules**, les mêmes entrées que le menu
+bénévole, rangées par thème (**Au comptoir**, **L'événement**, **L'équipe**,
+**Infos**).
 
 ![Tableau de bord de l'administration : les liens vers chaque réglage, rangés par thème](images/guide-admin-tableau-de-bord.png)
 

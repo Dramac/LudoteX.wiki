@@ -8,7 +8,8 @@ longtemps.
 
 Elle est **réservée aux bénévoles et aux administrateurs** : le numéro de
 pochette indique où se trouve une pièce d'identité. On l'ouvre par l'entrée
-**Jeux sortis** du menu bénévole, juste après **Scanner**.
+**Jeux sortis** du menu bénévole : sur téléphone, **Plus**, en bas de
+l'écran, puis **Jeux sortis** (groupe **Au comptoir**).
 
 Elle fait partie du prêt, pas des statistiques : même si le bureau masque ou
 désactive la page **Statistiques**, la page **Jeux sortis** reste ouverte

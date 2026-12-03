@@ -24,7 +24,9 @@ association sans tombola ne voit rien changer.
    **Bénévoles uniquement** pour essayer d'abord la saisie entre bénévoles.
 3. **Enregistrer**.
 
-L'entrée **Tombola** apparaît alors dans le menu des bénévoles. Ce que le
+L'entrée **Tombola** apparaît alors dans le menu des bénévoles (elle mène à la
+saisie des tirages) ; en **Visible par tous**, le public la trouve aussi dans
+son menu, groupe **L'événement** (elle mène à la page publique). Ce que le
 public voit dépend de l'état choisi :
 
 | État | Écran de salle | Page de la tombola | Page d'accueil |

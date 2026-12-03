@@ -516,8 +516,9 @@ exemple « 2-1 ») apparaît sur la page de suivi public.
 ![Page publique d'un tournoi en cours, avec son classement](images/module-tournois-public-classement.png)
 
 - **Liste des tournois** (`/tournois`) : à venir, en cours, terminés.
-- **Palmarès** (`/palmares`, lien **Voir le palmarès** sur la liste des tournois et sur la
-  page d'un tournoi qui a un gagnant) : les gagnants de l'édition en cours, par jour et par
+- **Palmarès** (`/palmares`, entrée **Palmarès** du menu, groupe **L'événement**, et lien
+  **Voir le palmarès** sur la liste des tournois et sur la page d'un tournoi qui a un
+  gagnant) : les gagnants de l'édition en cours, par jour et par
   heure (une heure avant 6 h compte avec la veille). Il suit la visibilité du module
   Tournois. Ni l'accueil, ni le programme, ni la grille par lieu, ni
   les agendas ne montrent de gagnant.

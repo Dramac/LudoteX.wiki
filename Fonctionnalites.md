@@ -107,6 +107,11 @@ module en **Accessible, lien masqué** n'y apparaît aux visiteurs que si l'autr
 n'est pas **Visible par tous**. La page **Programme** montre les tournois
 seulement s'ils sont visibles de ce visiteur.
 
+L'entrée **Grille par lieu** du menu suit la même règle, vue du menu : elle
+apparaît si **Programme** ou **Tournois** apparaît. Quand un module de la barre
+du bas disparaît (par exemple **Programme** désactivé), sa case s'en va et les
+autres s'élargissent ; rien ne la remplace.
+
 Le [palmarès](Module-Tournois) (`/palmares`) suit l'état du module **Tournois** seul. Les
 gagnants projetés sur l'[écran de salle](Module-Ecran-Salle) aussi : en **Bénévoles
 uniquement** ou **Désactivé**, aucun nom n'y figure.

@@ -37,8 +37,9 @@ Un tournoi s'annule et se rétablit aussi, sur son écran de gestion (voir
 
 ## Créer et gérer un élément
 
-Depuis le menu (visible une fois l'accès bénévole activé), ouvrir
-**Programme**, puis **Gérer le programme**. La liste de gestion regroupe
+Appuyer sur **Programme** dans la barre en bas de l'écran (sur ordinateur,
+dans le menu en haut de la page), puis sur **Gérer le programme** (visible
+une fois l'accès bénévole activé). La liste de gestion regroupe
 tous les éléments, brouillons compris, avec leurs actions directement sur
 chaque ligne : **Modifier**, changer d'état, **Dupliquer**, **Supprimer**, et
 **Page publique** pour vérifier ce que voit le public (un brouillon y affiche
@@ -335,8 +336,10 @@ N'ajoutez que ceux qui désignent bien une zone de la salle.
   - En tête, **En ce moment** montre ce qui a lieu, et **Ensuite** ce qui
     commence dans les deux heures, quels que soient les filtres. Rien ne
     s'affiche quand il ne se passe rien. Recharger la page pour mettre à jour.
-- **Grille par lieu** (`/grille`, lien **Voir la grille par lieu** sur la page
-  Programme, la page Tournois et l'accueil) : voir ci-dessous.
+- **Grille par lieu** (`/grille`) : entrée **Grille par lieu** du menu — pour
+  le public, troisième case de la barre en bas de l'écran — et lien **Voir la
+  grille par lieu** sur la page Programme, la page Tournois et l'accueil.
+  Voir ci-dessous.
 - **Page d'accueil** : les prochaines animations et tournois qui commencent
   dans l'heure apparaissent ensemble, sans distinction de nature, et sont
   cliquables au même titre.

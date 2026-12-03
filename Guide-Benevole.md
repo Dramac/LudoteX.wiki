@@ -37,10 +37,48 @@ flowchart TD
 ```
 
 Une version courte est aussi disponible **directement dans l'application**,
-sur `/aide` — accessible par le lien **Aide** du menu, en haut de chaque
-page. Cette page sert de sommaire : elle mène en un clic à l'aide du prêt,
+sur `/aide` — accessible par l'entrée **Aide** du menu (sur téléphone :
+**Plus**, en bas de l'écran, puis **Aide**). Cette page sert de sommaire : elle mène en un clic à l'aide du prêt,
 des tournois, du programme, du planning ou du rangement, selon ce que vous
 cherchez.
+
+## Se déplacer : le menu
+
+Sur téléphone, le menu est une **barre en bas de l'écran**, toujours visible :
+
+- **Scanner**, **Catalogue** et **Programme**, les gestes les plus
+  fréquents, en un appui ;
+- **Plus** ouvre toutes les autres entrées, rangées par thème : **Au
+  comptoir** (Jeux sortis, Carnet), **L'événement** (Grille par lieu,
+  Tournois, Palmarès, Écran de salle, Annonce en salle, Tombola),
+  **L'équipe** (Planning, Statistiques) et **Infos** (Nos rendez-vous,
+  Aide). Le même bouton, devenu **Fermer**, les replie.
+
+La page où vous êtes est marquée d'un trait et d'un fond teinté. Pendant que
+vous tapez dans un champ (code d'une boîte, recherche), la barre s'efface
+pour laisser la place au clavier ; elle revient dès que vous touchez ailleurs.
+
+Sur ordinateur ou tablette, il n'y a pas de barre : toutes les entrées sont
+en haut de la page, rangées par thème. **À propos** est au pied de chaque
+page.
+
+```mermaid
+flowchart LR
+    B["Barre du bas"] --> S["Scanner"]
+    B --> C["Catalogue"]
+    B --> P["Programme"]
+    B --> Plus["Plus"]
+    Plus --> T["Les autres entrées,<br/>rangées par thème"]
+```
+
+### Si ça ne marche pas
+
+- **Pas de barre en bas de l'écran** : la fenêtre est large (ordinateur,
+  tablette en paysage) — le menu est alors en haut de la page. Ou un champ
+  de saisie est actif : toucher en dehors du champ.
+- **Pas de case Scanner** : votre téléphone n'est pas activé (voir le §1).
+- **Une entrée manque dans Plus** : le bureau a masqué ou désactivé ce
+  module (voir [Fonctionnalités](Fonctionnalites)).
 
 ## 1. Activer son accès (une seule fois par édition)
 
@@ -71,7 +109,8 @@ l'événement. Pas besoin de le refaire à chaque prêt.
 
 ## 2. Scanner un jeu
 
-Depuis le menu (visible une fois l'accès activé), ouvrir **Scanner**.
+Appuyer sur **Scanner**, première case de la barre en bas de l'écran
+(visible une fois l'accès activé ; sur ordinateur, en haut de la page).
 Autoriser l'accès à la caméra si le navigateur le demande (une seule fois
 par session). Viser le QR code collé sur la boîte du jeu : la page s'ouvre
 alors automatiquement sur l'écran de prêt/retour de ce jeu précis.
@@ -279,7 +318,7 @@ ce qui est réparé, racheté ou retiré.
 
 Le bandeau ne montre que la boîte que vous tenez. Pour voir **toutes** les
 boîtes signalées — ce qu'il y a à réparer, avant même d'aller les chercher —
-ouvrir **Carnet** dans le menu, en haut de chaque page.
+appuyer sur **Plus**, en bas de l'écran, puis sur **Carnet**.
 
 ![Carnet de maintenance sur téléphone : les boîtes signalées, en cartes](images/guide-benevole-carnet-maintenance.png)
 
@@ -308,7 +347,7 @@ libre, en faire un fichier qui circule est une décision du bureau.
 
 ### Si ça ne marche pas
 
-- **Pas d'entrée « Carnet » dans le menu** : soit votre téléphone n'est pas
+- **Pas d'entrée « Carnet » sous Plus** : soit votre téléphone n'est pas
   activé (voir le §1), soit le bureau a masqué ou désactivé le module. Le
   demander au bureau.
 - **« Module indisponible »** : le bureau a désactivé le carnet pour cette
@@ -327,7 +366,7 @@ Une information urgente pour tout le public — « Tournoi déplacé en salle B 
 « Un enfant attend ses parents à l'accueil » — peut passer en bandeau sur
 l'écran de la salle, si le bureau l'a permis.
 
-1. Ouvrir **Annonce en salle** dans le menu, en haut de chaque page.
+1. Appuyer sur **Plus**, en bas de l'écran, puis sur **Annonce en salle**.
 2. Taper le texte dans **Texte de l'annonce** (200 caractères au plus).
 3. Choisir la **Durée d'affichage** : **15 min**, **30 min** (choisi
    d'office), **1 h** ou **2 h**. Passé ce délai, l'annonce disparaît d'elle-même.
@@ -364,7 +403,7 @@ n'y remet aucun lot : pour cela, et pour corriger un numéro, appuyer sur
 
 ### Si ça ne marche pas
 
-- **Pas d'entrée « Annonce en salle » dans le menu** : le bureau n'a pas
+- **Pas d'entrée « Annonce en salle » sous Plus** : le bureau n'a pas
   ouvert l'annonce aux bénévoles (c'est son choix, la case est décochée tant
   qu'il ne l'a pas cochée), ou votre téléphone n'est pas activé (voir le §1).
   Le demander au bureau.
