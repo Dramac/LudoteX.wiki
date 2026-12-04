@@ -137,12 +137,17 @@ quel que soit ce réglage.
 
 ## Gérer la liste des emplacements locaux
 
-Toujours depuis `/admin` → **Rangement** : ajouter un emplacement, le
-renommer (répercuté automatiquement sur toutes les boîtes qui le
-pointent), le réordonner, l'**archiver** (il disparaît des menus de saisie
-mais les boîtes qui le pointent gardent leur valeur, marquée « archivé »,
-et peuvent être réaffectées), ou le **supprimer définitivement** — possible
-uniquement si plus aucune boîte ne le pointe.
+Toujours depuis `/admin` → **Rangement**, cartes **Ajouter un emplacement**
+et **Emplacements locaux** : ajouter un emplacement, le renommer (répercuté
+automatiquement sur toutes les boîtes qui le pointent), le réordonner avec
+▲ ▼, l'**archiver** (il disparaît des menus de saisie mais les boîtes qui le
+pointent gardent leur valeur, marquée « archivé », et peuvent être
+réaffectées), ou le **supprimer définitivement** — proposé uniquement si
+plus aucune boîte ne le pointe, et refusé s'il porte encore un lieu de
+rendez-vous ou une valise. Renommer, archiver et supprimer passent par
+**Modifier** sur la ligne ; la suppression demande de cocher une case sur
+une page de confirmation. Le détail est dans le guide administrateur,
+[Les listes réglables](Guide-Admin#les-listes-réglables).
 
 ## Import et export CSV
 
@@ -178,6 +183,9 @@ catalogue et peuvent être remplies dans le fichier avant réimport :
   qu'un import l'a retirée de tous les jeux. Rien n'a été rangé, et surtout
   pas tout le catalogue. Choisir de nouveau la catégorie dans le menu,
   **Filtrer**, puis appliquer.
+- **« Suppression refusée : des boîtes y sont rangées, ou un lieu, un
+  rendez-vous ou une sortie de valise le porte encore. Archivez-le
+  plutôt. »** : toucher **Modifier** sur sa ligne, puis **Archiver**.
 - **Un emplacement ne s'affiche pas au retour d'un prêt** : c'est normal si
   aucune valeur n'a encore été saisie pour cette boîte — direction la page
   **Ranger les jeux** ou la fiche admin pour la compléter.

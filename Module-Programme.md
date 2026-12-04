@@ -282,34 +282,35 @@ vert de la fiche le dit aussi (**Lieu trop plein**).
 ## Les types, les publics et les lieux (administration)
 
 La liste des types (Animation, Atelier, Initiation, Temps fort, Intervention
-partenaire, par défaut) se gère depuis `/admin` → **Types de séance** (la
-page s'intitule « Types de programme »), thème « L'événement ». Elle fonctionne comme la liste des emplacements de
-rangement : **renommer** se répercute automatiquement sur les éléments
+partenaire, par défaut) se gère depuis `/admin` → **Types de séance**, thème « L'événement ». Elle
+fonctionne comme toutes les [listes réglables](Guide-Admin#les-listes-réglables)
+(même geste pour les emplacements du local) : **renommer** se répercute automatiquement sur les éléments
 concernés, **archiver** retire un type des nouveaux formulaires sans toucher
 aux éléments déjà saisis, et la **suppression définitive** n'est proposée
 que si plus aucun élément n'y est rattaché.
 
 La liste des publics (Enfants moins de 8 ans, Enfants 8 ans et plus, Ados,
 Adultes, Familles, Joueurs confirmés, par défaut) se gère de la même façon,
-depuis `/admin` → **Publics** (page « Publics du programme »), avec les mêmes boutons
-**Renommer**, **Archiver**, **Réactiver** et **Supprimer**. Les publics que
+depuis `/admin` → **Publics**, avec les mêmes gestes : **Modifier** sur la
+ligne, puis **Renommer**, **Archiver**, **Réactiver** ou **Supprimer…**. Les publics que
 vous aviez écrits à la main avant cette liste ont été repris
 automatiquement : « tout public » est devenu « tous les publics cochés »,
 les autres écritures sont devenues des publics de la liste, à renommer ou
 archiver si besoin.
 
-La liste des lieux se gère depuis `/admin` → **Lieux et tables** (page
-« Lieux du programme »), juste après les publics. Un lieu est une zone de la salle (une scène, une salle
+La liste des lieux se gère depuis `/admin` → **Lieux et tables**, juste après
+les publics. Un lieu est une zone de la salle (une scène, une salle
 annexe, un coin enfants…). La liste est vide au départ : vous y saisissez
 les lieux de votre salle. Pour chacun, le champ **Nombre de tables** dit
 combien de jeux peuvent s'y jouer en même temps ; laissez-le vide si vous ne
-savez pas. Pour ajouter un lieu, remplir **Ajouter un lieu** et, si vous le
-connaissez, le **Nombre de tables**, puis toucher **Ajouter**. Pour corriger
-un lieu, changer son nom ou son nombre de tables sur sa ligne et toucher
-**Enregistrer**. **Archiver**, **Réactiver** et **Supprimer** fonctionnent
-comme pour les types. La colonne **Utilisé par** dit combien de tournois et
-d'éléments du programme se tiennent dans chaque lieu : **Supprimer** n'est
-proposé que pour un lieu que plus rien n'utilise.
+savez pas. Pour ajouter un lieu, dans la carte **Ajouter un lieu**, remplir
+**Nom** et, si vous le connaissez, le **Nombre de tables**, puis toucher
+**Ajouter**. Pour corriger un lieu, toucher **Modifier** sur sa ligne,
+changer son **Nom** ou son **Nombre de tables** et toucher **Enregistrer**.
+**Archiver**, **Réactiver** et **Supprimer…** fonctionnent comme pour les
+types. **Utilisé par** dit combien de tournois et d'éléments du programme se
+tiennent dans chaque lieu : **Supprimer…** n'est proposé que pour un lieu
+que plus rien n'utilise.
 
 Quand un tournoi ou un élément est saisi avec un lieu qui porte le nom d'un
 lieu de la liste (les majuscules et les espaces en trop ne comptent pas), il
@@ -425,8 +426,8 @@ pour une affiche, imprimer depuis un appareil **sans** accès bénévole.
   été archivé depuis l'administration ; les éléments qui l'utilisent déjà
   le conservent, il suffit de le **réactiver** si besoin d'en recréer
   d'autres. Même chose pour un public qui n'apparaît plus dans les cases.
-- **Le bouton Supprimer n'apparaît pas sur un lieu** : la colonne **Utilisé
-  par** indique qu'un tournoi ou un élément s'y tient encore. Changer leur
+- **Supprimer… n'apparaît pas sur un lieu** : **Utilisé par** indique qu'un
+  tournoi ou un élément s'y tient encore (le repli **Modifier** le dit). Changer leur
   lieu, ou **Archiver** le lieu pour le retirer des nouvelles saisies sans
   toucher à ce qui existe.
 - **Un élément tout public n'apparaît pas quand on filtre sur « Familles »**

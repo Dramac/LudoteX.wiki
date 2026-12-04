@@ -62,14 +62,77 @@ De haut en bas :
   écran plus étroit, utiliser les tuiles du tableau de bord, ou le lien
   **← Administration** en haut de chaque page.
 - *Je ne trouve plus un outil* : plusieurs entrées ont changé de nom dans le
-  menu (le titre de la page, lui, reste le même). **Gestion de
-  l'événement** s'appelle **Nom, date, éditions** ; **Types de
-  programme**, **Types de séance** ; **Publics du programme**, **Publics** ;
-  **Lieux du programme**, **Lieux et tables** ; **Données & sauvegarde**,
-  **Catalogue et sauvegardes** ; **Palmarès**, **Gagnants des tournois**.
+  menu. **Gestion de l'événement** s'appelle **Nom, date, éditions** ;
+  **Types de programme**, **Types de séance** ; **Publics du programme**,
+  **Publics** ; **Lieux du programme**, **Lieux et tables** ; **Données &
+  sauvegarde**, **Catalogue et sauvegardes** ; **Palmarès**, **Gagnants des
+  tournois**. Les pages **Types de séance**, **Publics** et **Lieux et
+  tables** portent désormais le même titre que le menu ; les autres gardent
+  leur ancien titre pour l'instant.
   **Rangement** est passé dans **Jeux et boîtes**. Deux entrées sont
   nouvelles : **Programme et tournois** et **Valises**.
 - *Le bloc « À traiter » a disparu* : c'est qu'il n'y a plus rien à faire.
+
+## Les listes réglables
+
+Cinq listes de noms se gèrent de la même façon : **Types de séance**,
+**Publics**, **Lieux et tables** (thème « L'événement »), **Catégories de
+signalement** et la liste des emplacements du local, sur la page
+**Rangement** (thème « Jeux et boîtes »).
+
+Sur téléphone, chaque entrée est une carte : son nom en tête, puis son
+**État** (actif ou archivé), son usage (combien de séances, de signalements
+ou de boîtes s'y rattachent) et son **Ordre**. Sur ordinateur, les mêmes
+informations sont en colonnes.
+
+![Une catégorie de signalement en carte sur téléphone, le repli Modifier ouvert : nom, Renommer, Archiver, puis Supprimer… en rouge](images/guide-admin-liste-reglable.png)
+
+- **Ajouter** : la carte **Ajouter …** est au-dessus de la liste. Remplir
+  **Nom** (et, selon la liste, **Icône** ou **Nombre de tables**), puis
+  toucher **Ajouter**.
+- **Changer l'ordre** : les flèches **▲** et **▼** de la ligne. La première
+  entrée n'a pas de ▲, la dernière pas de ▼.
+- **Renommer, archiver** : toucher **Modifier** sur la ligne. Le repli
+  s'ouvre : corriger le **Nom** (et l'**Icône** ou le **Nombre de tables**)
+  puis toucher **Renommer** (ou **Enregistrer** pour un lieu) ; ou toucher
+  **Archiver** pour retirer l'entrée des formulaires sans rien perdre
+  (**Réactiver** la remet).
+- **Supprimer**, en trois temps :
+  1. toucher **Modifier** sur la ligne, puis **Supprimer…**, en rouge, en
+     bas du repli ;
+  2. sur la page qui s'ouvre, cocher **Je confirme vouloir supprimer « … »** ;
+  3. toucher **Supprimer définitivement**. **Annuler** ramène à la liste.
+
+  **Supprimer…** n'apparaît que pour une entrée que plus rien n'utilise. À
+  sa place, une phrase dit combien d'éléments en dépendent : archiver
+  l'entrée suffit alors à ne plus la proposer.
+
+![Page de confirmation de la suppression d'une catégorie : case à cocher, Supprimer définitivement, Annuler](images/guide-admin-liste-supprimer.png)
+
+```mermaid
+flowchart LR
+  A[Modifier] --> B[Supprimer…]
+  B --> C[Cocher la case]
+  C --> D[Supprimer définitivement]
+  B -.-> E[Annuler : retour à la liste]
+```
+
+### Si ça ne marche pas
+
+- *Je ne vois pas Supprimer…* : l'entrée est encore utilisée (le repli le
+  dit). **Archiver** la retire des formulaires ; ou changer d'abord ce qui
+  s'y rattache.
+- *« Cochez la case pour confirmer la suppression : rien n'a été
+  supprimé. »* : la case n'était pas cochée. La cocher, puis toucher de
+  nouveau **Supprimer définitivement**.
+- *« Suppression refusée : … »* : quelqu'un a utilisé l'entrée entre-temps.
+  Rien n'est supprimé ; **Archiver** reste possible.
+- *« Entrée introuvable : elle a sans doute déjà été supprimée. Rien n'a
+  été modifié. »* : la page était ancienne, ou un autre appareil a déjà
+  supprimé l'entrée. La liste affichée est à jour.
+- *Le nombre de tables est refusé* : le repli de la ligne reste ouvert, avec
+  ce que vous aviez tapé et le message sous le champ. Taper un nombre entier,
+  1 ou plus, ou vider la case, puis **Enregistrer**.
 
 ## L'aide en ligne
 
@@ -1086,7 +1149,8 @@ Depuis « Catégories de signalement » : la liste proposée aux bénévoles au
 moment de signaler. Cinq entrées existent au départ (pièce manquante, règle
 manquante, boîte abîmée, matériel abîmé, autre) et se modifient librement :
 **Ajouter**, **Renommer**, **Archiver** / **Réactiver**, réordonner avec
-les flèches, **Supprimer**.
+les flèches ▲ ▼, **Supprimer…** — les gestes de toutes les
+[listes réglables](#les-listes-réglables).
 
 - **Renommer** corrige aussi l'affichage de tous les signalements déjà
   enregistrés : corriger une faute de frappe ne coupe pas l'historique en
@@ -1094,8 +1158,8 @@ les flèches, **Supprimer**.
 - **Archiver** est la voie normale pour retirer une entrée : elle cesse
   d'être proposée au comptoir, mais les signalements qui la portent la
   gardent.
-- **Supprimer** est refusé tant qu'un signalement s'y rattache — le message
-  le dit alors explicitement.
+- **Supprimer…** n'apparaît pas tant qu'un signalement s'y rattache : le
+  repli **Modifier** le dit, et propose d'archiver.
 - Garder cette liste **courte**. Elle se lit au comptoir, en pleine journée,
   entre deux visiteurs : un bénévole qui doit parcourir quinze entrées
   signalera moins. La consigne est rappelée sur l'écran, à l'endroit où l'on
