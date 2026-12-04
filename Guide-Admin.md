@@ -1746,8 +1746,8 @@ flowchart LR
 
 ## L'écran de salle
 
-Depuis « Écran de salle », gérer les **annonces** du moment et les
-**panneaux** affichés sur le [tableau de bord `/live`](Module-Ecran-Salle), dont les
+Depuis « Écran de salle », gérer les **annonces** du moment (en haut de la
+page) et, repliés sous **Réglages de l'écran**, les **panneaux** affichés sur le [tableau de bord `/live`](Module-Ecran-Salle), dont les
 **gagnants des tournois du jour** : leur nom y est projeté, et annoncé 15 minutes. Le titre, lui,
 ne se règle pas ici : c'est le nom de l'événement (la page le rappelle et
 renvoie vers « Gestion de l'événement »).
@@ -1772,12 +1772,28 @@ cochée. Leurs annonces s'ajoutent aux vôtres, chacun peut effacer celles des
 autres, et décocher ne retire aucune annonce déjà affichée. Voir
 [Module Écran de salle](Module-Ecran-Salle).
 
+Sous **Réglages de l'écran**, chaque réglage replié dit où il en est
+(« 6 sur 6 » panneaux, « oui » ou « non » pour les bénévoles, « éteinte » ou
+« 15 à 90 min » pour l'alerte) : toucher sa ligne pour l'ouvrir.
+
 La même page porte l'**alerte avant un tournoi** : un rappel affiché tout seul
 en salle peu avant chaque tournoi, pour demander qu'on rapporte les boîtes du
 jeu au stand de prêt. Il s'écrit une fois pour toutes avant l'événement et ne
 demande plus rien le jour J. Attention, il **prend la place des annonces**
 pendant qu'il est affiché — la page le dit, avec l'heure de reprise. Voir
 [Module Écran de salle](Module-Ecran-Salle).
+
+### Si ça ne marche pas
+
+- **Les panneaux, la case des bénévoles ou l'alerte ont disparu de la page.**
+  Ils sont repliés sous **Réglages de l'écran** : toucher la ligne du réglage.
+- **Le réglage Panneaux affichés reste ouvert.** Une case est cochée alors
+  que son module ne peut rien afficher (souvent la tombola, désactivée au
+  départ), ou aucune case n'est cochée : la phrase dans le réglage dit quoi
+  faire.
+- **Effacer une annonce ne demande pas de confirmation.** C'est voulu : le
+  geste doit être immédiat, et le message qui suit rappelle quelle annonce
+  vient de partir. Pour la remettre, la retaper.
 
 ## Fonctionnalités (visibilité des modules)
 

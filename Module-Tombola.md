@@ -189,7 +189,8 @@ reste de numéros dans un tirage, plus ils sont grands.
   s'il y en a, prennent toute la colonne.
 
 Le bureau peut retirer ce panneau de l'écran, sans toucher au reste de la
-tombola : case **Panneau Tombola** dans **Écran de salle** (voir
+tombola : case **Panneau Tombola** dans **Écran de salle**, réglage
+**Panneaux affichés** (voir
 [Module Écran de salle](Module-Ecran-Salle)).
 
 ### Sur la page de la tombola
@@ -294,7 +295,7 @@ années séparées. Voir [Avant, pendant, après](Avant-pendant-apres).
   ajouté.
 - **Le panneau Tombola n'apparaît pas sur l'écran de salle** : il n'y a
   aucun numéro en attente, ou la case **Panneau Tombola** est décochée dans
-  **Écran de salle**, ou le module est **Désactivé**. L'écran se met à jour
+  **Écran de salle** (réglage **Panneaux affichés**), ou le module est **Désactivé**. L'écran se met à jour
   tout seul en moins de 10 secondes.
 - **Les numéros ne sont pas sur la page d'accueil** : le module est réglé
   sur **Accessible, lien masqué** ou **Bénévoles uniquement**. Dans ces

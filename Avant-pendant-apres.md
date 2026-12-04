@@ -98,7 +98,8 @@ flowchart TD
    choix dans le menu **Période**, et de les comparer d'une année sur
    l'autre — sans retaper d'heures.
 8. **Écrire le rappel « rapportez les jeux »** (`/admin` → **Écran de
-   salle**, bloc *Alerte avant un tournoi*) : une fois pour toutes, avec le
+   salle**, sous **Réglages de l'écran**, réglage **Alerte avant un
+   tournoi**) : une fois pour toutes, avec le
    texte proposé si vous n'avez pas d'idée. Il s'affichera ensuite tout seul
    en salle avant chaque tournoi, sans rien à faire le jour J — voir
    [Module Écran de salle](Module-Ecran-Salle).

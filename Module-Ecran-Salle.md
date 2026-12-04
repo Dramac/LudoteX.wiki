@@ -129,10 +129,31 @@ contente de rappeler le titre en vigueur, avec un lien pour aller le changer
 au bon endroit. Le nom de l'événement se règle une fois et sert partout — en
 salle, mais aussi sur la page d'accueil, le programme et les tournois.
 
+## La page « Écran de salle » de l'administration
+
+Tout se règle depuis `/admin` → **Écran de salle**. La page commence par ce
+qui sert le jour même : **Ajouter une annonce**, puis la liste **Affichées
+en salle**, avec un bouton **Effacer** par annonce. Dessous, la carte
+**Réglages de l'écran** range trois réglages qu'on touche rarement le jour
+même, chacun replié sur une ligne qui dit déjà où il en est :
+
+| Réglage | Ce que dit la ligne repliée |
+|---|---|
+| **Panneaux affichés** | le nombre de cases cochées, par exemple « 6 sur 6 » |
+| **Annonce par les bénévoles** | « oui » ou « non » |
+| **Alerte avant un tournoi** | « éteinte », ou ses deux bornes, par exemple « 15 à 90 min » |
+
+Toucher la ligne pour ouvrir le réglage, la toucher de nouveau pour le
+refermer. Après **Enregistrer**, le réglage que vous venez d'envoyer
+reste ouvert, avec le message en haut de la page. Un réglage qui demande
+votre attention s'ouvre de lui-même : une saisie de l'alerte refusée, ou un
+panneau coché qu'un module empêche d'afficher.
+
 ## Choisir les panneaux affichés
 
-Toujours depuis `/admin` → « Écran de salle », six cases décident de ce
-que montre l'écran projeté :
+Sur la page « Écran de salle », sous **Réglages de l'écran**, toucher
+**Panneaux affichés** pour ouvrir le réglage. Six cases décident de ce que
+montre l'écran projeté :
 
 - **Barre de chiffres (jeux sortis, disponibles)** ;
 - **Tournois du jour (dans le panneau Aujourd'hui)** et **Animations du jour (dans le
@@ -156,7 +177,10 @@ Deux points à connaître :
   « Fonctionnalités » (voir [Fonctionnalités](Fonctionnalites)).
 - Si un module est désactivé dans « Fonctionnalités », ce qu'il montre ne
   s'affiche pas en salle **même si la case est cochée**. Pour les gagnants, il suffit que le
-  module Tournois soit réservé aux bénévoles. L'écran de réglage vous le signale.
+  module Tournois soit réservé aux bénévoles. L'écran de réglage vous le signale, et le
+  réglage **Panneaux affichés** reste alors ouvert pour que l'avertissement se voie. C'est
+  le cas dès l'installation tant que la tombola reste **Désactivée** : décocher **Panneau
+  Tombola** si vous ne vous en servez pas.
 
 Vous pouvez décocher les six cases : l'écran se réduit alors au titre, à
 l'horloge et aux annonces. C'est possible, et parfois voulu (un écran
@@ -165,8 +189,8 @@ soit un oubli.
 
 ## Afficher des annonces
 
-Depuis le même écran d'administration (« Écran de salle »), le bloc
-**Ajouter une annonce** permet d'afficher un **message ponctuel** en bandeau
+En haut de la page « Écran de salle », le bloc **Ajouter une annonce**
+permet d'afficher un **message ponctuel** en bandeau
 sur `/live` — par exemple « Tombola à 15 h, stand accueil. » — jusqu'à 200
 caractères.
 
@@ -256,9 +280,10 @@ l'information urgente (« Tournoi déplacé en salle B ») et un téléphone en
 main. Le bureau peut leur permettre d'afficher eux-mêmes des annonces :
 
 1. Ouvrir `/admin` → **Écran de salle**.
-2. Dans le bloc **Annonce par les bénévoles**, cocher **Les bénévoles peuvent
-   afficher une annonce**.
-3. Appuyer sur **Enregistrer ce réglage**.
+2. Sous **Réglages de l'écran**, toucher **Annonce par les bénévoles** (la
+   ligne dit « non ») pour ouvrir le réglage.
+3. Cocher **Les bénévoles peuvent afficher une annonce**.
+4. Appuyer sur **Enregistrer ce réglage**. La ligne dit désormais « oui ».
 
 Les bénévoles trouvent alors **Annonce en salle** dans leur menu (sur
 téléphone, sous **Plus**), juste après **Écran de salle**. La case est **décochée** tant que le bureau ne l'a pas
@@ -308,8 +333,10 @@ jour J, ni à penser à l'enlever. Il s'efface à l'heure de début du tournoi.
 
 ### Le régler
 
-Tout se passe sur le même écran d'administration, « Écran de salle », dans le
-bloc **Alerte avant un tournoi**, avec trois champs.
+Sur la page « Écran de salle », sous **Réglages de l'écran**, toucher
+**Alerte avant un tournoi** pour ouvrir le réglage : trois champs, puis
+**Enregistrer l'alerte**. Replié, il dit « éteinte » ou ses deux bornes
+(« 15 à 90 min »).
 
 **Message de l'alerte.** Le texte affiché en salle, 200 caractères maximum.
 Quatre mots entre accolades y sont remplacés automatiquement au moment de
@@ -330,8 +357,8 @@ place.
 Tout autre mot entre accolades est **refusé à l'enregistrement** : il resterait
 affiché tel quel en salle, entre accolades, sans que personne ne comprenne
 pourquoi. En cas de faute de frappe, l'écran vous dit lequel pose problème,
-rappelle les quatre mots acceptés, et **conserve votre texte** — il n'y a qu'à
-corriger et enregistrer à nouveau.
+rappelle les quatre mots acceptés, et **conserve votre texte** dans le réglage,
+resté ouvert — il n'y a qu'à corriger et enregistrer à nouveau.
 
 **Afficher au plus tôt / au plus tard.** Le rappel s'affiche *deux fois la
 durée du tournoi* avant son début : une heure avant un tournoi de 30 minutes,
@@ -423,8 +450,16 @@ dans la barre du navigateur.
   de l'image. L'écran garde une marge pour cela ; si le problème persiste,
   chercher un réglage d'image du téléviseur nommé « Ajusté à l'écran »,
   « Just scan » ou « 1:1 ».
+- **Je ne trouve pas les cases des panneaux, la case des bénévoles ou le
+  message de l'alerte.** Ils sont repliés sous **Réglages de l'écran**, en bas
+  de la page « Écran de salle » : toucher la ligne du réglage pour l'ouvrir.
+- **Le réglage Panneaux affichés est toujours ouvert.** Un avertissement est
+  en vigueur : une case est cochée alors que son module est désactivé (souvent
+  la tombola, désactivée tant que vous ne l'avez pas ouverte), les gagnants
+  sont masqués, ou aucune case n'est cochée. Lire la phrase dans le réglage :
+  décocher la case, ou changer le module dans « Fonctionnalités ».
 - **Un panneau attendu n'apparaît pas.** Soit il est décoché dans `/admin` →
-  « Écran de salle », soit son module est désactivé dans « Fonctionnalités »
+  « Écran de salle », réglage **Panneaux affichés**, soit son module est désactivé dans « Fonctionnalités »
   (le module l'emporte toujours), soit il n'a rien à afficher.
 - **Mon annonce a disparu de l'écran.** Trois causes possibles. Soit un
   rappel de tournoi occupe le bandeau : l'écran de salle n'affiche qu'une
