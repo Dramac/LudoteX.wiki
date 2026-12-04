@@ -375,10 +375,10 @@ la page le dit en toutes lettres :
 > l'historique.
 
 - Une personne **connectée à l'administration** voit dessous le lien
-  **Faire la clôture dans l'administration**, qui mène à la section « Fin
-  d'événement » du tableau de bord. La clôture se fait là, avec le bouton
-  **Clôturer tous les prêts en cours** : la page des statistiques n'a aucun
-  bouton d'action.
+  **Faire la clôture dans l'administration**, qui mène au cadre **Actions
+  définitives** du tableau de bord. La clôture se fait là, avec le bouton
+  **Clôturer tous les prêts…** puis sa page de confirmation : la page des
+  statistiques n'a aucun bouton d'action.
 - Un bénévole voit à la place : « Pour la faire, demandez au bureau. »
 
 Une fois la clôture faite, la page affiche « Aucun prêt de la période n'est
@@ -461,7 +461,7 @@ tombola, le détail des prêts et les deux exports :
 
 - **chaque édition** de l'événement, la plus récente en premier, par
   exemple « Festival du jeu 2026 — 14 et 15 novembre ». Les éditions se
-  créent dans l'administration, écran **Gestion de l'événement** (voir
+  créent dans l'administration, écran **Nom, date, éditions** (voir
   [Guide administrateur](Guide-Admin)) ;
 - **Toute la période** : tous les prêts depuis le début ;
 - **Autre période…** : deux dates et heures au choix, en heure locale —
@@ -590,11 +590,11 @@ souvient plus de l'orthographe exacte.
 - **« Aucun prêt sur la période » alors que la journée a été chargée** :
   regarder la ligne « Période » en haut de la page. Si c'est une édition,
   ses **jours** sont sans doute faux (une année ou un mois de travers) : les
-  corriger dans **Gestion de l'événement**, ou choisir **Toute la période**
+  corriger dans **Nom, date, éditions** (administration), ou choisir **Toute la période**
   dans le menu. Si c'est **Autre période…**, vérifier **Début** et **Fin**
   (heure locale, France), ou utiliser le lien **Réinitialiser**.
 - **Une édition manque dans le menu Période** : elle n'a pas été créée, ou
-  elle a été supprimée. La créer dans **Gestion de l'événement** ; les prêts
+  elle a été supprimée. La créer dans **Nom, date, éditions** (administration) ; les prêts
   de ces jours-là n'ont pas disparu, ils réapparaissent aussitôt.
 - **« Cette édition n'existe pas ou a été supprimée »** : un ancien lien ou
   un favori désignait une édition qui n'existe plus. La page montre toute la
@@ -642,7 +642,7 @@ souvient plus de l'orthographe exacte.
 - **Le bilan dit « Bilan — toutes périodes » au lieu du nom de l'édition** :
   le menu **Période** n'était pas sur l'édition. La choisir, appuyer sur
   **Afficher**, puis télécharger de nouveau. Si l'édition n'existe pas
-  encore, la créer dans **Gestion de l'événement**.
+  encore, la créer dans **Nom, date, éditions** (administration).
 - **Pas de volet Tombola, ni de case Tombola dans PDF à la carte** : aucun
   tirage n'a eu lieu dans la période choisie, le module Tombola n'est pas
   visible pour vous (voir [Fonctionnalités](Fonctionnalites)), ou vous
@@ -659,7 +659,7 @@ souvient plus de l'orthographe exacte.
   page est juste. Prévenir la personne qui s'occupe du serveur.
 - **« La période est terminée, mais … prêts sont encore ouverts »** : la
   clôture de fin d'événement n'a pas été faite. La faire depuis le tableau
-  de bord, section « Fin d'événement », puis télécharger le bilan (voir [Ce que veut dire « prêts encore ouverts »](#ce-que-veut-dire-prêts-encore-ouverts)).
+  de bord, cadre **Actions définitives**, puis télécharger le bilan (voir [Ce que veut dire « prêts encore ouverts »](#ce-que-veut-dire-prêts-encore-ouverts)).
 - **La liste détaillée des prêts a disparu** : elle est repliée dans le
   volet **Détail des prêts**, en bas de la section Organisation. Un appui
   sur le titre l'ouvre.

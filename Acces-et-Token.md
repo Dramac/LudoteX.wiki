@@ -118,10 +118,11 @@ Il y a une nuance importante à connaître :
 
 ### Être prévenu avant la date
 
-**Trois jours avant** la date de fin de validité, un message « Attention »
-apparaît en tête du tableau de bord de l'administration, dans la
-supervision et sur « Accès bénévole ». Il reste affiché jusqu'à ce que la
-date soit repoussée.
+**Trois jours avant** la date de fin de validité, une ligne **Accès
+bénévole** apparaît dans le bloc **À traiter**, en tête du tableau de bord
+de l'administration, avec le bouton **Prolonger** ; un message « Attention »
+le dit aussi dans la supervision et sur « Accès bénévole ». Il reste affiché
+jusqu'à ce que la date soit repoussée.
 
 ### Prolonger sans changer le lien
 
@@ -180,7 +181,7 @@ bénévole, puis s'est connecté en administration, apparaît avec **les deux
 badges** dans la colonne « Rôle » : `Bénévole` et `Administration`. C'est le
 même appareil, avec ses deux accès actifs en même temps — il compte alors
 dans le total des « appareils bénévoles actifs » ci-dessus, en plus d'être
-connecté au tableau de bord.
+connecté à l'administration.
 
 ### La colonne « Dernière activité »
 

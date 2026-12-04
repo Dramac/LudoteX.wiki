@@ -119,7 +119,7 @@ visiteurs ordinaires avec un lien qui ne les concerne pas.
 ## Le titre affiché
 
 Le texte affiché en haut de l'écran de salle est le **nom de l'événement**,
-saisi dans `/admin` → **Gestion de l'événement** (voir
+saisi dans `/admin` → **Nom, date, éditions** (voir
 [Guide administrateur](Guide-Admin)) — par exemple « Festival du Jeu 2026 ».
 Tant qu'aucun nom n'est renseigné, c'est le **nom de l'association** qui
 s'affiche.

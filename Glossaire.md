@@ -84,7 +84,7 @@ Voir aussi : [Module Statistiques](Module-Statistiques).
 ### Événement (son nom)
 
 Le **nom de l'édition en cours** — « Festival du Jeu 2026 » —, saisi une fois
-par le bureau depuis **Gestion de l'événement**. Il est rappelé aux visiteurs
+par le bureau depuis **Nom, date, éditions**, dans l'administration. Il est rappelé aux visiteurs
 sur la page d'accueil, le programme et les tournois, et il **titre l'écran de
 salle**.
 
@@ -144,7 +144,7 @@ stand) — le champ **Lieu** de la fiche —, ou **où se tient un rendez-vous**
 événement (un bar, une médiathèque, une école). Le sens est le même ; les deux
 ne se croisent sur aucun écran.
 
-En administration, la liste **Lieux du programme** nomme les zones de la
+En administration, la liste **Lieux et tables** nomme les zones de la
 salle où se tiennent tournois et activités du programme, chacune avec son
 **Nombre de tables** : combien de jeux peuvent s'y jouer en même temps.
 

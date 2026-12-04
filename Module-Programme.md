@@ -9,7 +9,7 @@ une animation.
 
 > La saisie d'un élément est **bénévole** (même lien d'activation que pour
 > les tournois) ; la liste des **types** (animation, atelier…) se règle en
-> administration, dans le groupe « Événement ».
+> administration, dans le thème « L'événement ».
 
 ## Cycle de vie d'un élément
 
@@ -185,7 +185,7 @@ sont pas repris.
 
 Le bureau peut préparer tout le week-end (tournois compris) dans un tableur,
 puis l'importer d'un coup. C'est réservé à l'administration : `/admin` →
-**Importer le programme**, groupe « Événement ». Les retouches se font ensuite
+**Importer le programme**, thème « L'événement ». Les retouches se font ensuite
 à la main, par les bénévoles, comme d'habitude.
 
 ```mermaid
@@ -282,8 +282,8 @@ vert de la fiche le dit aussi (**Lieu trop plein**).
 ## Les types, les publics et les lieux (administration)
 
 La liste des types (Animation, Atelier, Initiation, Temps fort, Intervention
-partenaire, par défaut) se gère depuis `/admin` → **Types de programme**,
-groupe « Événement ». Elle fonctionne comme la liste des emplacements de
+partenaire, par défaut) se gère depuis `/admin` → **Types de séance** (la
+page s'intitule « Types de programme »), thème « L'événement ». Elle fonctionne comme la liste des emplacements de
 rangement : **renommer** se répercute automatiquement sur les éléments
 concernés, **archiver** retire un type des nouveaux formulaires sans toucher
 aux éléments déjà saisis, et la **suppression définitive** n'est proposée
@@ -291,15 +291,15 @@ que si plus aucun élément n'y est rattaché.
 
 La liste des publics (Enfants moins de 8 ans, Enfants 8 ans et plus, Ados,
 Adultes, Familles, Joueurs confirmés, par défaut) se gère de la même façon,
-depuis `/admin` → **Publics du programme**, avec les mêmes boutons
+depuis `/admin` → **Publics** (page « Publics du programme »), avec les mêmes boutons
 **Renommer**, **Archiver**, **Réactiver** et **Supprimer**. Les publics que
 vous aviez écrits à la main avant cette liste ont été repris
 automatiquement : « tout public » est devenu « tous les publics cochés »,
 les autres écritures sont devenues des publics de la liste, à renommer ou
 archiver si besoin.
 
-La liste des lieux se gère depuis `/admin` → **Lieux du programme**, juste
-après les publics. Un lieu est une zone de la salle (une scène, une salle
+La liste des lieux se gère depuis `/admin` → **Lieux et tables** (page
+« Lieux du programme »), juste après les publics. Un lieu est une zone de la salle (une scène, une salle
 annexe, un coin enfants…). La liste est vide au départ : vous y saisissez
 les lieux de votre salle. Pour chacun, le champ **Nombre de tables** dit
 combien de jeux peuvent s'y jouer en même temps ; laissez-le vide si vous ne
@@ -400,10 +400,10 @@ pour une affiche, imprimer depuis un appareil **sans** accès bénévole.
 - **Une séance n'est pas sous le bon jour** : avant 6 heures du matin, elle est
   rangée sous la veille.
 - **La grille par lieu est vide ou dit « Aucune date d'événement »** : régler la
-  **date de l'événement** (`/admin` → « Gestion de l'événement »).
+  **date de l'événement** (`/admin` → **Nom, date, éditions**).
 - **Une séance est sous « Autre lieu »** : son lieu n'est pas dans la liste.
   Corriger le **Lieu** sur sa fiche, ou **Ajouter comme lieu** (`/admin` →
-  **Lieux du programme**).
+  **Lieux et tables**).
 - **La grille imprimée est coupée ou en hauteur** : dans la fenêtre d'impression,
   choisir **Paysage** et le papier **A4** (certains navigateurs ignorent le format
   demandé par la page).

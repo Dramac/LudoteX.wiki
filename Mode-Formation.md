@@ -23,8 +23,9 @@ actions comptent pour de bon.
 Le site de formation vit à une adresse différente du site principal
 (en général un sous-domaine dédié). Deux façons de la trouver :
 
-- depuis le tableau de bord admin **du vrai site**, un lien **🎓 Site de
-  formation** apparaît s'il a été configuré pour cette édition ;
+- depuis l'administration **du vrai site**, un lien **🎓 Site de
+  formation** apparaît dans le thème « Réglages » s'il a été configuré pour
+  cette édition ;
 - sinon, demander l'adresse à la personne qui gère l'application — c'est
   elle qui l'a mise en place.
 
@@ -82,11 +83,26 @@ connaisse les **mêmes boîtes** que le vrai site.
 ## Réinitialiser les données de formation
 
 Depuis le tableau de bord admin **du site de formation** (jamais visible
-sur le vrai site), le bouton **Réinitialiser les données de formation**
-vide et repeuple les trois bases d'un coup, avec confirmation avant de
-lancer. Pratique pour repartir d'un état propre entre deux sessions
-d'entraînement, ou avant de faire essayer l'application à un nouveau
-bénévole.
+sur le vrai site), le cadre rouge **Actions définitives** porte
+**Réinitialiser les données de formation…**. Il vide et repeuple les trois
+bases d'un coup. Pratique pour repartir d'un état propre entre deux
+sessions d'entraînement, ou avant de faire essayer l'application à un
+nouveau bénévole.
+
+1. Appuyer sur **Réinitialiser les données de formation…**.
+2. Sur la page de confirmation, cocher **Je confirme vouloir réinitialiser
+   les données de formation.**
+3. Appuyer sur **Réinitialiser les données de formation**.
+
+**Annuler** ramène au tableau de bord sans rien changer.
+
+### Si ça ne marche pas
+
+- *La page revient avec « Cochez la case pour confirmer »* : la case
+  n'était pas cochée. Rien n'a été réinitialisé ; cocher la case et
+  recommencer.
+- *Le cadre Actions définitives ne propose pas la réinitialisation* : vous
+  êtes sur le vrai site. Elle n'existe que sur le site de formation.
 
 ## Voir aussi
 

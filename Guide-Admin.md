@@ -9,16 +9,71 @@ préparent et pilotent l'événement.
 Ouvrir `/admin` et entrer le mot de passe administrateur. Ce mot de passe
 est différent du jeton bénévole (voir
 [Accès et jeton](Acces-et-Token) pour la différence entre les deux). Une
-fois connecté, le tableau de bord regroupe tous les outils d'administration
-ainsi que, dans la carte **Aller aux modules**, les mêmes entrées que le menu
-bénévole, rangées par thème (**Au comptoir**, **L'événement**, **L'équipe**,
-**Infos**).
+fois connecté, vous arrivez sur le **tableau de bord** de l'administration.
 
-![Tableau de bord de l'administration : les liens vers chaque réglage, rangés par thème](images/guide-admin-tableau-de-bord.png)
+## Se repérer dans l'administration
+
+Les outils de l'administration sont rangés en six thèmes : **Jeux et
+boîtes**, **L'événement**, **Hors événement**, **Accès et sécurité**,
+**Données** et **Réglages**.
+
+- **Sur ordinateur** (écran large), un **bandeau à gauche** les présente sur
+  toutes les pages de l'administration : **Tableau de bord** en tête, puis
+  les six thèmes, et **Se déconnecter** en dernier. La page où vous êtes y
+  est surlignée.
+- **Sur téléphone ou tablette**, le tableau de bord présente les mêmes
+  outils en **grandes tuiles**, par thème. Le menu des bénévoles reste dans
+  la barre du bas.
+- En haut de chaque page de l'administration, le lien **← Administration**
+  ramène au tableau de bord ; à côté, le nom du thème rappelle où vous êtes.
+
+Certaines pages sont faites pour un grand écran : **Étiquettes**,
+**Importer le programme**, **Bilan des rendez-vous** et **Catalogue et
+sauvegardes**. Leur tuile porte la marque 💻 et, sur téléphone, un bandeau
+le rappelle en haut de la page : **Écran fortement conseillé sur
+ordinateur**. Rien n'y est bloqué : vous pouvez continuer au téléphone.
+
+![Tableau de bord de l'administration sur ordinateur : le bandeau latéral rangé par thème, l'état du serveur et les actions définitives](images/guide-admin-tableau-de-bord.png)
+
+### Le tableau de bord
+
+De haut en bas :
+
+1. **À traiter** : n'apparaît que s'il y a quelque chose à faire, une ligne
+   par sujet avec son bouton — l'accès bénévole expiré ou sur le point de
+   l'être (**Prolonger**), des signalements ouverts dans le carnet de
+   maintenance (**Voir**), et, juste après la clôture de fin d'événement,
+   des QR éphémères encore nommés (**Libérer**).
+2. Les **tuiles** par thème (téléphone et tablette seulement).
+3. **État du serveur** : une ligne par point surveillé (sauvegarde, disque,
+   bases, accès bénévole, annonces affichées en salle s'il y en a, version),
+   chacune avec « Ok » ou « Attention ». Le détail est sur **Toute la
+   supervision**.
+4. **Actions définitives**, dans un cadre rouge : **Clôturer tous les
+   prêts…** (voir « Clôture de fin d'événement ») et, sur le site de
+   formation seulement, **Réinitialiser les données de formation…**. Chacune
+   ouvre d'abord une page de confirmation.
+5. **Se déconnecter**.
+
+### Si ça ne marche pas
+
+- *Je ne vois pas le bandeau à gauche* : il n'apparaît que sur un écran
+  large (ordinateur, tablette tenue en largeur de grande taille). Sur un
+  écran plus étroit, utiliser les tuiles du tableau de bord, ou le lien
+  **← Administration** en haut de chaque page.
+- *Je ne trouve plus un outil* : plusieurs entrées ont changé de nom dans le
+  menu (le titre de la page, lui, reste le même). **Gestion de
+  l'événement** s'appelle **Nom, date, éditions** ; **Types de
+  programme**, **Types de séance** ; **Publics du programme**, **Publics** ;
+  **Lieux du programme**, **Lieux et tables** ; **Données & sauvegarde**,
+  **Catalogue et sauvegardes** ; **Palmarès**, **Gagnants des tournois**.
+  **Rangement** est passé dans **Jeux et boîtes**. Deux entrées sont
+  nouvelles : **Programme et tournois** et **Valises**.
+- *Le bloc « À traiter » a disparu* : c'est qu'il n'y a plus rien à faire.
 
 ## L'aide en ligne
 
-L'entrée **❓ Aide** du tableau de bord (groupe « Configuration ») ouvre un
+L'entrée **❓ Aide** de l'administration (thème « Réglages ») ouvre un
 mode d'emploi intégré à l'application, à `/admin/aide`. Il reprend
 l'essentiel de ce guide, organisé autrement : par **moment de l'événement**
 plutôt que par écran — *Avant*, *Pendant*, *Après*, et *En cas de problème*.
@@ -35,7 +90,7 @@ de l'événement.
 
 ## Importer / exporter le catalogue
 
-Depuis « Données & sauvegarde » :
+Depuis **Catalogue et sauvegardes** (thème « Données ») :
 
 ![Écran Données et sauvegarde : import, export et sauvegarde](images/guide-admin-donnees-sauvegarde.png)
 
@@ -215,7 +270,7 @@ seconde. Même règle quand on corrige la fiche d'un jeu.
 Une coquille dans un nom, un âge faux, un nombre de joueurs manquant : la
 fiche se corrige directement, sans passer par le fichier du catalogue.
 
-1. Depuis le tableau de bord, **Rechercher un jeu**, puis ouvrir le jeu.
+1. Depuis l'administration, **Rechercher un jeu**, puis ouvrir le jeu.
 2. Dans l'encadré **Modifier la fiche**, corriger ce qui doit l'être. Pour
    **retirer** une information fausse, vider sa case.
 3. Presser **Enregistrer la fiche**. Le message « Fiche enregistrée. »
@@ -811,7 +866,8 @@ d'événement »).
 
 1. Ouvrir l'écran « Étiquettes », bloc **QR éphémères**, et presser
    **Libérer les QR éphémères** (le lien n'apparaît que si au moins un QR est
-   nommé). Après la clôture, le tableau de bord propose le même lien.
+   nommé). Après la clôture, le bloc **À traiter** du tableau de bord propose
+   le même geste (bouton **Libérer**).
 2. L'écran **Libérer les QR éphémères** liste chaque QR nommé : son code, le
    nom du jeu, et le code que la boîte prendra — par exemple « X01 Azul
    deviendra X01-2026 ». Une boîte encore dehors porte « sortie : ne sera
@@ -958,8 +1014,8 @@ manquante, règle disparue, boîte abîmée. C'est l'écran à ouvrir **après**
 l'événement, au calme, pour décider ce qu'on répare, ce qu'on rachète et ce
 qu'on retire.
 
-Depuis « Carnet de maintenance ». Le lien du tableau de bord porte entre
-parenthèses le nombre de signalements en attente, quand il y en a.
+Depuis « Carnet de maintenance ». Quand des signalements attendent, le bloc
+**À traiter** du tableau de bord en donne le nombre, avec le bouton **Voir**.
 
 Chaque ligne indique le **jeu**, la **boîte** concernée, la **catégorie**, le
 **détail** écrit par le bénévole, la **date**, et les **emplacements de
@@ -1049,8 +1105,8 @@ les flèches, **Supprimer**.
 
 Les jeux que des visiteurs ont demandés au comptoir, notés par les bénévoles
 (voir [Guide bénévole](Guide-Benevole), « Noter un jeu demandé ») : de quoi
-choisir les prochains achats. Depuis **Jeux demandés**, dans le groupe « Jeux
-& étiquettes » du tableau de bord.
+choisir les prochains achats. Depuis **Jeux demandés**, dans le thème « Jeux
+et boîtes » de l'administration.
 
 Une ligne par jeu : son nom, le **nombre de demandes**, la première et la
 dernière, et s'il est **au catalogue** (le lien mène à sa fiche). Les plus
@@ -1105,7 +1161,8 @@ Le gagnant d'un tournoi est un pseudo ou un nom d'équipe, **public** : il est s
 du tournoi et sur le palmarès (`/palmares`). Les bénévoles l'enregistrent (voir
 [Module Tournois](Module-Tournois#enregistrer-le-gagnant)) ; le bureau efface.
 
-**Palmarès** (groupe **Événement** du tableau de bord) dit **combien** de gagnants sont
+**Gagnants des tournois** (thème **Données** de l'administration ; la page s'intitule
+« Palmarès ») dit **combien** de gagnants sont
 enregistrés, jamais leurs noms :
 
 - **Édition en cours** : les tournois à partir de trente jours avant la date de
@@ -1149,7 +1206,7 @@ voir [Module Programme](Module-Programme#importer-le-programme-depuis-un-tableur
 public ne les voit jamais ; ce sont souvent des prénoms : effacez-les quand l'édition est
 finie.
 
-**Responsables et consignes** (groupe **Événement** du tableau de bord) dit **combien** de
+**Responsables et consignes** (thème **Données** de l'administration) dit **combien** de
 séances en portent, jamais leurs textes :
 
 - **Édition en cours** : les séances à partir de trente jours avant la date de
@@ -1198,8 +1255,8 @@ Depuis « Accès bénévole » (`/admin/jeton`) :
   nouvelle date de fin, ou en laissant la durée par défaut d'une semaine.
   C'est le geste pour **retirer** l'accès, pas pour repousser une date.
 
-Trois jours avant la date de fin de validité, un message « Attention » le
-rappelle en tête du tableau de bord.
+Trois jours avant la date de fin de validité, le bloc **À traiter** du
+tableau de bord le rappelle, avec le bouton **Prolonger**.
 
 Voir [Accès et jeton](Acces-et-Token) pour tout comprendre de ce
 mécanisme avant de le manipuler.
@@ -1516,7 +1573,8 @@ affichée sur les fiches publiques » confirme l'enregistrement.
 
 ## Le nom, la date et les inscriptions de l'événement
 
-Depuis **Gestion de l'événement** (`/admin/evenement`), trois réglages à
+Depuis **Nom, date, éditions** (thème « L'événement » ; la page s'intitule
+« Gestion de l'événement »), trois réglages à
 poser une fois, en début de préparation.
 
 Le **nom de l'événement** — « Festival du Jeu 2026 », « Week-end ludique de
@@ -1668,8 +1726,8 @@ Depuis « Supervision » (`/admin/supervision`), une page **entièrement en
 lecture seule** : aucune action possible, uniquement des informations à
 regarder. Pensée pour vérifier en quelques secondes, notamment le jour de
 l'événement, que tout est en ordre. Recharger la page affiche les
-informations les plus récentes. La même supervision s'affiche à droite du
-tableau de bord sur un écran d'ordinateur.
+informations les plus récentes. Le tableau de bord en donne un résumé, dans
+**État du serveur**, sur téléphone comme sur ordinateur.
 
 Chaque vérification commence par **Ok :** (en vert) ou par **Attention :**
 (en orange). Un « Attention » n'apparaît que lorsque quelque chose ne va
@@ -1727,7 +1785,7 @@ sauvegarde automatique fonctionne : le bloc ne tient donc compte que d'elle.
 Le **dernier filet de sécurité**, s'il y en a un, est indiqué en dessous,
 sans couleur : il sert à revenir en arrière, pas à prouver que la
 sauvegarde de nuit tourne. Toutes ces archives se téléchargent depuis
-« Données & sauvegarde », section « Archives du serveur » (voir plus haut).
+« Catalogue et sauvegardes », section « Archives du serveur » (voir plus haut).
 
 **Télécharger une sauvegarde à la main ne compte pas pour ce bloc.** Le
 lien « Télécharger la sauvegarde complète (.zip) » envoie le fichier
@@ -1765,14 +1823,13 @@ pseudo, aucun code personnel, aucun détail libre de signalement).
 
 ## Clôture de fin d'événement
 
-Une fois l'événement terminé, le bouton **« Clôturer tous les prêts en
-cours »** (section « Fin d'événement » du tableau de bord) referme d'un
+Une fois l'événement terminé, la clôture referme d'un
 coup tous les prêts et sorties encore ouverts, libère tous les numéros
 de pochette et **efface les annonces de l'écran de salle**. Elle **termine
 aussi la tombola** : les numéros encore en attente passent en « non
 réclamés », et le message de clôture dit combien (rien n'est dit s'il n'y en
 a aucun). La tombola se termine même si son module est désactivé ; la
-fenêtre de confirmation ne la mentionne que s'il est activé. **L'historique
+page de confirmation ne la mentionne que s'il est activé. **L'historique
 n'est jamais supprimé** : les statistiques restent consultables, y compris
 rétrospectivement par période. Les panneaux choisis pour l'écran de salle
 restent tels quels.
@@ -1785,14 +1842,33 @@ La clôture **ne libère pas** les QR éphémères. S'il en reste de nommés, le
 message de clôture le dit, avec le lien **Libérer les QR éphémères** (voir
 « Libérer les QR éphémères en fin d'événement »).
 
+Pour clôturer :
+
+1. Sur le tableau de bord, dans le cadre rouge **Actions définitives**,
+   appuyer sur **Clôturer tous les prêts…**.
+2. Une page de confirmation récapitule ce qui va se passer. Cocher **Je
+   confirme vouloir clôturer tous les prêts et sorties en cours.**
+3. Appuyer sur **Clôturer tous les prêts en cours**. Le tableau de bord
+   revient avec le message de clôture.
+
+**Annuler** ramène au tableau de bord sans rien changer.
+
 > Conseil : une fois la clôture faite, télécharger le bilan de l'édition
 > (page des statistiques, section **Bilan et exports** : voir
 > [Module Statistiques](Module-Statistiques#bilan-et-exports)). Après la
 > clôture, il est complet : plus aucun prêt ouvert, et la tombola terminée.
 
+### Si ça ne marche pas
+
+- *La page revient avec « Cochez la case pour confirmer la clôture »* : la
+  case n'était pas cochée. Rien n'a été clôturé ; cocher la case puis
+  appuyer de nouveau sur le bouton.
+- *Un jeu est encore sorti juste après la clôture* : il a été prêté après
+  elle. Enregistrer son retour au comptoir, ou refaire la clôture.
+
 ## Nos rendez-vous (hors événement)
 
-Le groupe **Hors événement** du tableau de bord mène à **Nos rendez-vous** :
+Le thème **Hors événement** de l'administration mène à **Nos rendez-vous** :
 les lieux, les rendez-vous réguliers (« chaque mardi », « le 1er jeudi du
 mois »), et les rendez-vous des trois prochains mois, créés tout seuls, à
 **Gérer** un par un — déplacer, **Annuler le rendez-vous**, **Rétablir le
@@ -1804,7 +1880,7 @@ Pendant un rendez-vous, son compteur est en tête de **Nos rendez-vous**,
 sous **En ce moment** : **+ 1 présent**, **+ 1 première venue** et leurs
 « − 1 ». Après coup, **Saisir le total** sur la fiche du rendez-vous. Des
 totaux, jamais des noms. Le **Bilan de fréquentation** (aussi **Bilan des
-rendez-vous** dans le groupe **Hors événement**) les rassemble par période,
+rendez-vous** dans le thème **Hors événement**) les rassemble par période,
 par mois, par lieu, par rendez-vous régulier et par type, avec
 **Télécharger le bilan (PDF)** et **Tout en Excel**.
 
@@ -1838,7 +1914,8 @@ La gestion quotidienne de ces deux modules (créer un tournoi, lancer un
 préremplissage de planning, etc.) est décrite dans leurs pages dédiées :
 [Module Tournois](Module-Tournois) et
 [Module Planning bénévole](Module-Planning). Les deux sont accessibles
-directement depuis le tableau de bord admin.
+directement depuis l'administration : **Programme et tournois** et
+**Planning bénévole**, thème « L'événement ».
 
 ## Voir aussi
 

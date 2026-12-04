@@ -54,7 +54,8 @@ flowchart TD
 ## Avant l'événement (semaines qui précèdent)
 
 1. **Mettre à jour le catalogue** : importer le fichier CSV des jeux depuis
-   `/admin/donnees` (« Données & sauvegarde »). L'import n'accepte que le
+   **Catalogue et sauvegardes** (thème « Données » de l'administration).
+   L'import n'accepte que le
    CSV : un classeur Excel s'enregistre d'abord au format CSV. ⚠️ Pour un
    jeu déjà connu, une colonne **laissée vide dans le fichier vide aussi la
    fiche** (sauf les colonnes de rangement, de lettres de classement et de
@@ -138,8 +139,8 @@ flowchart TD
    reprennent d'elles-mêmes ensuite.
 4. **Prêter, rendre, scanner** — le geste du jour, voir
    [Guide bénévole](Guide-Benevole).
-5. **Vérifier la supervision en passant** (`/admin/supervision`, aussi
-   affichée à droite du tableau de bord sur ordinateur) : les trois bases
+5. **Vérifier la supervision en passant** (`/admin/supervision`, résumée
+   dans **État du serveur** sur le tableau de bord) : les trois bases
    sont-elles là, reste-t-il de la place sur le disque, à quand remonte la
    dernière sauvegarde, l'accès bénévole est-il encore valable.
 6. **Ouvrir `/sante` de temps en temps depuis un téléphone** (l'adresse du
@@ -153,8 +154,10 @@ flowchart TD
 
 ## Après l'événement (les jours suivants)
 
-1. **Clôturer tous les prêts en cours** (tableau de bord, section
-   « Fin d'événement ») : tous les jeux encore sortis redeviennent
+1. **Clôturer tous les prêts en cours** (tableau de bord, cadre rouge
+   **Actions définitives**, bouton **Clôturer tous les prêts…**, puis la
+   page de confirmation : cocher la case et confirmer) : tous les jeux
+   encore sortis redeviennent
    disponibles, les numéros de pochette sont libérés et **effacés** des
    prêts terminés, et les annonces de l'écran de salle sont effacées
    (l'historique et les statistiques restent intacts). Si vous avez une
@@ -173,7 +176,8 @@ flowchart TD
    [Module Statistiques](Module-Statistiques#ce-que-veut-dire-prêts-encore-ouverts)).
 2. **Libérer les QR éphémères**, si des jeux de passage ont reçu un QR
    éphémère et sont repartis (écran « Étiquettes », bloc **QR éphémères** ;
-   après la clôture, le tableau de bord le propose aussi) : chaque jeu de
+   après la clôture, le bloc **À traiter** du tableau de bord le propose
+   aussi) : chaque jeu de
    passage quitte le catalogue en gardant ses prêts, et la feuille de QR
    resservira l'an prochain. Les chiffres de l'édition ne changent pas : le
    bilan peut se télécharger avant ou après. Voir

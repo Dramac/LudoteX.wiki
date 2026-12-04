@@ -7,11 +7,12 @@ importé. Un administrateur peut créer sa fiche à la volée depuis `/admin` �
 « Créer un jeu » (voir [Guide administrateur](Guide-Admin)), ce qui
 génère aussitôt un identifiant et permet d'imprimer son étiquette. Si
 plusieurs jeux manquent d'un coup, il est plus rapide de préparer un
-fichier CSV et de l'importer en une fois depuis « Données & sauvegarde ».
+fichier CSV et de l'importer en une fois depuis **Catalogue et sauvegardes**
+(thème « Données » de l'administration).
 
 ## Une fiche de jeu contient une erreur
 
-Un administrateur la corrige directement : tableau de bord → **Rechercher un
+Un administrateur la corrige directement : administration → **Rechercher un
 jeu** → ouvrir le jeu → **Modifier la fiche** → **Enregistrer la fiche**. Les
 QR codes déjà collés restent valables, même si le nom change. Si la
 correction touche à ce qui est imprimé, la fiche propose de réimprimer les
@@ -88,14 +89,14 @@ aucune, ou quand la dernière a plus de 14 heures : un passage a été manqué.
 
 Deux choses ne comptent **pas** : un filet de sécurité (posé avant une mise
 à jour ou avant une restauration), qui sert à revenir en arrière, et un
-zip téléchargé depuis « Données & sauvegarde », qui part directement dans
+zip téléchargé depuis « Catalogue et sauvegardes », qui part directement dans
 le navigateur sans être déposé sur le serveur. Si ce bloc reste en
 « Attention », c'est la sauvegarde automatique qu'il faut
 faire vérifier (voir [Déploiement](Deploiement)).
 
 ## Comment récupérer la sauvegarde faite avant une restauration ?
 
-Depuis « Données & sauvegarde », section « Archives du serveur » :
+Depuis **Catalogue et sauvegardes**, section « Archives du serveur » :
 **Télécharger** la ligne **Filet avant restauration** la plus récente, puis
 la restaurer depuis la même page. Ce filet est effacé du serveur au bout de
 30 jours. Voir [Guide administrateur](Guide-Admin), « Récupérer une archive
@@ -158,7 +159,8 @@ qui mène à l'explication qui vous concerne — prêter et rendre un jeu,
 s'inscrire à un tournoi, déclarer ses disponibilités, ranger les boîtes.
 
 Les administrateurs disposent en plus de `/admin/aide`, accessible par
-l'entrée **❓ Aide** du tableau de bord : avant, pendant, après l'événement,
+l'entrée **❓ Aide** de l'administration (thème « Réglages ») : avant,
+pendant, après l'événement,
 et les rattrapages en cas de problème.
 
 ## Voir aussi

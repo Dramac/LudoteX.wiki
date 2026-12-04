@@ -160,8 +160,8 @@ Une sauvegarde automatique, deux fois par jour (script
 regroupant les trois bases** (prêt, tournois, planning), déposée dans
 `data/sauvegardes/`, à côté de la base de prêt (sur une installation par
 défaut : `/var/lib/ludotex/sauvegardes/`). Cette archive est **au même
-format que l'export manuel** proposé dans l'espace admin (« Données &
-sauvegarde ») : elle se télécharge depuis ce même écran (section « Archives
+format que l'export manuel** proposé dans l'espace admin (« Catalogue et
+sauvegardes ») : elle se télécharge depuis ce même écran (section « Archives
 du serveur ») et s'y restaure (« Sauvegarde complète — restaurer »), sans
 manipulation supplémentaire. Elle
 contient les **trois bases**, et rien d'autre : le logo déposé depuis
@@ -264,9 +264,9 @@ sudo cat /opt/ludotex/.env
 
 > C'est ce dossier des sauvegardes que consulte le bloc « Sauvegarde » de la
 > page [Supervision](Guide-Admin) (`/admin/supervision`), et que liste la
-> section « Archives du serveur » de « Données & sauvegarde », d'où chaque
-> archive se télécharge. **Un zip téléchargé à la main** depuis « Données &
-> sauvegarde » est exactement au même format et tout aussi valable pour une
+> section « Archives du serveur » de « Catalogue et sauvegardes », d'où chaque
+> archive se télécharge. **Un zip téléchargé à la main** depuis « Catalogue et
+> sauvegardes » est exactement au même format et tout aussi valable pour une
 > restauration, mais il part directement dans le navigateur de la personne
 > qui clique au lieu d'être déposé dans ce dossier — la supervision ne le
 > voit donc pas. Voir [Guide administrateur](Guide-Admin) pour le détail.

@@ -241,8 +241,8 @@ stateDiagram-v2
 
 ## À la fin de l'événement
 
-La **clôture de fin d'événement** (bouton **Clôturer tous les prêts en
-cours** du tableau de bord) **termine aussi la tombola** : les numéros
+La **clôture de fin d'événement** (bouton **Clôturer tous les prêts…** du
+tableau de bord, puis sa page de confirmation) **termine aussi la tombola** : les numéros
 encore en attente passent en « non réclamés », et le message de clôture dit
 combien. La tombola se termine même si le module a été désactivé entre-temps.
 

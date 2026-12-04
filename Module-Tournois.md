@@ -379,7 +379,7 @@ On peut aussi préparer à toute heure depuis l'écran de gestion du tournoi :
 
 Par défaut, un visiteur s'inscrit lui-même en ligne depuis la page d'un
 tournoi. Le bureau peut réserver cette action aux bénévoles, depuis
-**Gestion de l'événement** (voir [Guide administrateur](Guide-Admin)) — utile
+**Nom, date, éditions**, dans l'administration (voir [Guide administrateur](Guide-Admin)) — utile
 quand on préfère tout enregistrer au comptoir, en vérifiant qui est là.
 
 Dans ce cas, la page d'un tournoi **reste publique et complète** : horaire,

@@ -54,8 +54,8 @@ bureau, eux, restent toujours ouverts à l'administration.
 
 ## Préparer les rendez-vous (bureau)
 
-Tout se fait depuis l'administration, tableau de bord, groupe
-**Hors événement**, lien **Nos rendez-vous**. Seule l'administration peut
+Tout se fait depuis l'administration, thème **Hors événement**, lien
+**Nos rendez-vous**. Seule l'administration peut
 écrire ici.
 
 ### 1. Les lieux
@@ -394,7 +394,7 @@ autre.
 ## Le bilan de fréquentation (bureau)
 
 Sur **Nos rendez-vous**, lien **Bilan de fréquentation** (aussi dans le
-tableau de bord, groupe **Hors événement** : **Bilan des rendez-vous**). Il
+l'administration, thème **Hors événement** : **Bilan des rendez-vous**). Il
 est séparé des **Statistiques**, qui restent celles de l'événement.
 
 1. Choisir la **Période** : un raccourci (**12 derniers mois**, **Année**
