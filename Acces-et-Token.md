@@ -104,7 +104,8 @@ durée par défaut est d'une semaine** — largement suffisant pour couvrir un
 week-end d'événement, sans laisser l'accès ouvert indéfiniment après coup.
 
 Une date **déjà passée** ou **illisible** est refusée à la réinitialisation,
-avec un message : l'ancien lien reste alors valable, rien n'a changé. Seul un
+avec un message sur la page de confirmation, la date saisie gardée : l'ancien
+lien reste alors valable, rien n'a changé. Seul un
 champ **laissé vide** donne la semaine par défaut.
 
 Il y a une nuance importante à connaître :
@@ -150,13 +151,46 @@ modifié.
 flowchart TD
     Q{"Que voulez-vous faire ?"}
     Q -->|"Repousser la date,<br/>garder les mêmes bénévoles"| P["Prolonger sans changer le lien<br/>même lien, personne n'a rien à refaire"]
-    Q -->|"Retirer l'accès<br/>(lien qui a fuité, nouvelle année)"| R["Réinitialiser le jeton<br/>nouveau lien à rediffuser à tous"]
+    Q -->|"Retirer l'accès<br/>(lien qui a fuité, nouvelle année)"| R["Réinitialiser le jeton…<br/>nouveau lien à rediffuser à tous"]
 ```
+
+### Réinitialiser le jeton
+
+Ce geste coupe tous les téléphones : il est rangé tout en bas de « Accès
+bénévole », dans l'encadré rouge **Actions définitives**, et demande une
+confirmation sur une page à lui.
+
+1. En bas de « Accès bénévole », toucher **Réinitialiser le jeton…**.
+2. Sur la page qui s'ouvre, choisir si besoin une date dans **Valable
+   jusqu'au (facultatif)** (vide : une semaine), puis cocher **Je confirme
+   vouloir réinitialiser le jeton et déconnecter tous les téléphones**.
+3. Toucher le bouton rouge **Réinitialiser le jeton**. Vous revenez sur
+   « Accès bénévole », avec le nouveau lien à rediffuser.
+
+![Page de confirmation de la réinitialisation du jeton : ce qui va se passer, date facultative, case à cocher, bouton rouge, Annuler](images/acces-et-token-reinitialiser.png)
+
+**Annuler** ramène à « Accès bénévole » sans rien changer. L'encadré
+**Quand faut-il réinitialiser ?**, juste au-dessus du bouton, rappelle les
+cas où il ne faut pas le faire.
+
+```mermaid
+flowchart LR
+    A["Réinitialiser le jeton…<br/>(Actions définitives)"] --> B["Page de confirmation<br/>date facultative, case à cocher"]
+    B --> C["Réinitialiser le jeton<br/>(bouton rouge)"]
+    C --> D["Nouveau lien à rediffuser"]
+    B --> E["Annuler : rien ne change"]
+```
+
+**Premier jeton.** Quand aucun jeton n'existe encore, la page « Accès
+bénévole » affiche en tête **Créer le jeton…** ; la page de confirmation
+s'appelle alors **Créer le jeton**, avec un bouton vert, puisque personne
+n'est encore connecté.
 
 ## Rotation annuelle
 
 Chaque année, avant un nouvel événement, il faut **régénérer le jeton**
-depuis `/admin` → « Accès bénévole ». Cela crée un nouveau jeton aléatoire
+depuis `/admin` → « Accès bénévole », par **Réinitialiser le jeton…** (voir
+plus haut). Cela crée un nouveau jeton aléatoire
 et **invalide immédiatement tous les anciens accès activés** — y compris
 ceux des téléphones qui avaient gardé le jeton de l'année précédente. C'est
 le mécanisme de sécurité principal : un ancien bénévole qui ne participe
@@ -165,8 +199,8 @@ un.
 
 ## La liste des appareils
 
-Sur la même page `/admin` → « Accès bénévole », sous le lien d'activation,
-figure la liste des **appareils** qui s'en sont servis. Chacun y est
+Sur la même page `/admin` → « Accès bénévole », sous le lien d'activation
+et la prolongation, figure la liste des **appareils** qui s'en sont servis. Chacun y est
 désigné par six caractères tirés au hasard, du genre `3F1A9C`.
 
 En haut de la liste, un compteur : **« 12 appareils bénévoles actifs »**.
@@ -213,7 +247,9 @@ personne.
 
 Le champ **Libellé** permet d'écrire à côté d'un identifiant ce qu'il
 désigne, pour s'y retrouver d'un coup d'œil : « comptoir 2 », « accueil »,
-« table tournois ».
+« table tournois ». Taper le libellé, puis toucher **Enregistrer** sur la
+même ligne. Sur téléphone, chaque appareil est une carte, le champ et son
+bouton en bas.
 
 > ⚠️ Ce libellé désigne un **poste**, jamais une **personne**. Écrire
 > « téléphone de Marie » ferait entrer un nom dans une base qui n'en
@@ -315,12 +351,17 @@ un verrou.
   lien mal copié). Lui renvoyer le lien affiché sur « Accès bénévole ».
 - **« Prolonger sans changer le lien » refuse la date** : la date choisie
   est déjà passée, ou le champ est vide. Choisir une date à venir.
-- **« Réinitialiser le jeton » refuse la date** (« déjà passée » ou
+- **La page de confirmation refuse la date** (« déjà passée » ou
   « illisible ») : le jeton n'a pas changé, l'ancien lien marche toujours.
-  Choisir une date à venir dans le calendrier, ou vider le champ pour une
-  semaine.
+  La date saisie est restée dans le champ : choisir une date à venir dans le
+  calendrier, ou vider le champ pour une semaine, recocher la case et
+  toucher de nouveau **Réinitialiser le jeton**.
+- **« Cochez la case pour confirmer la réinitialisation : le jeton n'a pas
+  changé. »** : la case de confirmation n'était pas cochée. La cocher, puis
+  toucher de nouveau le bouton.
 - **« Aucun jeton n'est actif : il n'y a rien à prolonger »** : il n'existe
-  pas encore de lien. Utiliser **Réinitialiser le jeton** pour en créer un.
+  pas encore de lien. Utiliser **Créer le jeton…**, en tête de « Accès
+  bénévole ».
 
 ## Voir aussi
 

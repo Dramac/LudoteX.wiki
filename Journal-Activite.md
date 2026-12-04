@@ -98,7 +98,13 @@ Un panneau « Filtrer » permet de croiser plusieurs critères à la fois :
 module, type de visiteur, action, appareil, une période (« depuis »/« jusqu'à »),
 et une recherche de mot dans l'objet (par exemple le nom d'un jeu). Chaque
 filtre posé apparaît sous forme de pastille, qu'on retire d'un tap sans
-perdre les autres.
+perdre les autres. **Retirer les filtres**, dans le panneau, ou **Tout effacer**, à côté
+des pastilles, les enlève tous d'un coup : rien n'est effacé du journal.
+
+Sur téléphone, le tableau est plus large que l'écran : il défile de gauche à
+droite **dans son cadre**, l'heure restant visible à gauche. Au clavier,
+atteindre le cadre avec la touche Tab, puis le faire défiler avec les
+flèches.
 
 L'écran ne montre que les **dernières lignes** du fichier — pas tout
 l'historique depuis le début. Pour retrouver quelque chose de plus ancien, un

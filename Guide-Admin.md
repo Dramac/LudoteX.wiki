@@ -1314,10 +1314,17 @@ Depuis « Accès bénévole » (`/admin/jeton`) :
 - **prolonger** la date de fin de validité sans changer le lien, avec
   **Prolonger sans changer le lien** : rien à rediffuser, les téléphones
   déjà activés continuent, même si la date était déjà dépassée ;
+- voir les **appareils** qui ont ouvert le lien, une carte par appareil
+  sur téléphone, et leur donner un **Libellé** (un poste, jamais une
+  personne) ;
 - **réinitialiser** le jeton (génère un nouveau lien et invalide
-  immédiatement tous les accès précédemment activés) en choisissant une
-  nouvelle date de fin, ou en laissant la durée par défaut d'une semaine.
-  C'est le geste pour **retirer** l'accès, pas pour repousser une date.
+  immédiatement tous les accès précédemment activés), tout en bas, dans
+  l'encadré rouge **Actions définitives** : **Réinitialiser le jeton…** ouvre
+  une page de confirmation où choisir une nouvelle date de fin (ou laisser
+  la durée par défaut d'une semaine), cocher la case, puis toucher le bouton
+  rouge **Réinitialiser le jeton**. C'est le geste pour **retirer** l'accès,
+  pas pour repousser une date. Sans jeton, **Créer le jeton…** apparaît en
+  tête de page et passe par la même confirmation.
 
 Trois jours avant la date de fin de validité, le bloc **À traiter** du
 tableau de bord le rappelle, avec le bouton **Prolonger**.
@@ -1327,8 +1334,10 @@ mécanisme avant de le manipuler.
 
 ## Le mot de passe administrateur
 
-Depuis « Mot de passe », il est possible de le changer à tout moment (en
-confirmant l'ancien). Le nouveau doit compter **au moins 8 caractères**.
+Depuis « Mot de passe », il est possible de le changer à tout moment :
+remplir **Mot de passe actuel**, **Nouveau mot de passe** et **Confirmer le
+nouveau mot de passe**, puis toucher **Changer le mot de passe**. Le nouveau
+doit compter **au moins 8 caractères**.
 
 ### Si ça ne marche pas
 
@@ -1774,7 +1783,8 @@ pendant qu'il est affiché — la page le dit, avec l'heure de reprise. Voir
 
 Depuis « Fonctionnalités », régler pour chaque module (Tournois,
 Programme, Statistiques, Planning, Écran de salle, À propos, Carnet de
-maintenance, Tombola, Nos rendez-vous) l'un des quatre états de visibilité.
+maintenance, Tombola, Nos rendez-vous) l'un des quatre états de visibilité,
+puis toucher **Enregistrer**.
 **Nos rendez-vous** part lui aussi **Désactivé** (voir
 [Module Rendez-vous](Module-Rendez-vous)). La **Tombola**
 part **Désactivée** : la régler sur **Visible par tous** pour afficher les
@@ -1801,7 +1811,8 @@ personne référente technique ; les prêts, eux, continuent de fonctionner.
 La page regroupe :
 
 - **Bases de données** — pour chacune des trois bases (prêt, tournois,
-  planning) : son état, sa taille et la date de sa dernière modification.
+  planning) : son état, sa taille et la date de sa dernière modification
+  (une carte par base sur téléphone).
   L'état vaut **Ok** quand la base est présente et saine ; sinon
   **Introuvable**, **Vide** (le fichier existe mais ne contient rien),
   **Corrompue** (le fichier est abîmé) ou **Illisible pour l'instant** (la
@@ -1871,7 +1882,8 @@ sauvegardes restaurées, modules activés ou désactivés, annonces de l'écran
 de salle, tirages et remises de la tombola, clôture de fin d'événement.
 Filtrable par module, type de
 visiteur, action, appareil ou période, avec un bouton pour télécharger le
-fichier complet.
+fichier complet. Sur téléphone, le tableau défile de gauche à droite dans
+son cadre, l'heure restant visible à gauche.
 
 Les prêts, les tournois, le programme, le planning et les signalements du
 carnet de maintenance y figurent également, avec le nom du jeu ou du tournoi

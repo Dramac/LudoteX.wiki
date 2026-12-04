@@ -71,17 +71,21 @@ la nouvelle édition.
 
 ## Comment régler l'état d'un module
 
-![Écran Fonctionnalités : un module par ligne, quatre états au choix](images/fonctionnalites-quatre-etats.png)
+![Écran Fonctionnalités : un module par ligne, ses quatre états en cases à libellé, l'état choisi encadré](images/fonctionnalites-quatre-etats.png)
 
 1. Se connecter à `/admin` avec le mot de passe administrateur.
 2. Ouvrir « Fonctionnalités ».
 3. Pour chaque module (Tournois, Programme, Statistiques, Planning bénévoles,
    Écran de salle, À propos, Carnet de maintenance, Tombola, Nos rendez-vous),
-   cocher l'un des quatre
-   états.
-4. Enregistrer.
+   toucher l'un des quatre états : toute la case est cliquable, l'état
+   choisi est encadré. Sur ordinateur, un module par ligne, ses états
+   alignés en colonnes ; sur téléphone, une carte par module, ses états
+   l'un sous l'autre.
+4. Toucher **Enregistrer**, en bas de la page.
 
-Le changement est immédiat pour tous les visiteurs.
+Le changement est immédiat pour tous les visiteurs. Le message
+« Réglages enregistrés. » le confirme ; « Aucun réglage n'a changé : rien
+n'a été modifié. » veut dire qu'aucun état n'avait été changé.
 
 ## Modules concernés par ce réglage
 
@@ -141,14 +145,15 @@ d'administration toujours disponible depuis `/admin`.
 
 ## Si ça ne marche pas
 
-- **Le bouton Enregistrer est grisé** : il ne se dégrise qu'une fois qu'un
-  réglage a été modifié. Changer un état, et il redevient utilisable.
+- **« Aucun réglage n'a changé : rien n'a été modifié. »** : aucun état
+  n'était différent de celui déjà enregistré. Toucher la case voulue sur la
+  ligne du module, puis **Enregistrer**.
 - **Un visiteur ne voit plus une rubrique** : relire son état dans la liste.
   « Bénévoles uniquement » la cache aux visiteurs, « Accessible, lien
   masqué » retire seulement son lien des menus, « Désactivé » la coupe
   entièrement. Repasser sur « Visible par tous », **Enregistrer** : rien
   n'a été perdu entre-temps.
-- **« Visible par tous » n'est pas proposé pour le carnet de maintenance** :
+- **« Visible par tous : impossible » pour le carnet de maintenance** :
   c'est voulu, ce carnet reste réservé aux bénévoles (son réglage normal est
   « Bénévoles uniquement »).
 - **Après une mise à jour, les statistiques sont toujours « Visible par

@@ -103,8 +103,10 @@ flowchart TD
    en salle avant chaque tournoi, sans rien à faire le jour J — voir
    [Module Écran de salle](Module-Ecran-Salle).
 9. **Générer le jeton bénévole et le diffuser** : depuis `/admin/jeton`,
-   vérifier que sa date de fin de validité couvre bien tout l'événement —
-   voir [Accès et jeton](Acces-et-Token).
+   **Réinitialiser le jeton…** en bas de page (ou **Créer le jeton…** en
+   tête, s'il n'y en a pas encore), confirmer, puis vérifier que sa date de
+   fin de validité couvre bien tout l'événement — voir
+   [Accès et jeton](Acces-et-Token).
 10. **Imprimer les feuilles de secours** : une par poste de prêt, rangée avec
     les pochettes, pour continuer sur papier si le wifi ou le site lâche — et
     décider qui les rattrapera. Voir [Si le site ne répond plus](Si-le-site-ne-repond-plus).
