@@ -334,7 +334,8 @@ Une coquille dans un nom, un âge faux, un nombre de joueurs manquant : la
 fiche se corrige directement, sans passer par le fichier du catalogue.
 
 1. Depuis l'administration, **Rechercher un jeu**, puis ouvrir le jeu.
-2. Dans l'encadré **Modifier la fiche**, corriger ce qui doit l'être. Pour
+2. Dans l'encadré **Modifier la fiche** (lien **Fiche** du sommaire, en
+   haut de page), corriger ce qui doit l'être. Pour
    **retirer** une information fausse, vider sa case.
 3. Presser **Enregistrer la fiche**. Le message « Fiche enregistrée. »
    confirme ; « Rien n'a changé » veut dire que la fiche était déjà ainsi.
@@ -350,6 +351,14 @@ flowchart LR
 
 Ce qu'il faut savoir :
 
+- **La fiche d'un jeu se lit de haut en bas** : son nom et sa référence,
+  puis un sommaire **Sur cette page** dont chaque lien descend à un encadré.
+  Viennent ensuite **Relier à BoardGameGeek** (seulement pour un jeu qui n'y
+  est pas encore relié), **Boîtes** (avec **➕ Ajouter un exemplaire**, puis
+  une carte par boîte : étiquette, rangement, **Retirer…**), **Modifier la
+  fiche**, **Prêts et rendez-vous**, **Lettres de classement** quand le jeu
+  en porte, et tout en bas **Actions définitives**. Le sommaire ne montre
+  que les encadrés présents sur la fiche ouverte.
 - **Le nom peut changer, les étiquettes restent bonnes.** Le QR code de
   chaque boîte et les statistiques restent rattachés au jeu, quel que soit son
   nouveau nom. Donner à un jeu le nom d'un jeu qui existe déjà ne les réunit
@@ -393,8 +402,11 @@ Ce qu'il faut savoir :
   sait pas ce qui a déjà été imprimé.
 - **Lettres de classement.** Quand un jeu en porte, la fiche les affiche dans
   l'encadré **Lettres de classement**, avec leur sens. On ne peut pas les
-  taper ; on peut seulement les retirer, les trois ensemble, avec le bouton
-  **Effacer les trois lettres**.
+  taper ; on peut seulement les retirer, les trois ensemble : tout en bas,
+  sous **Actions définitives**, toucher **Effacer les trois lettres…**. Une
+  page de confirmation montre les lettres et rappelle qu'elles ne
+  reviendront qu'avec une prochaine classification ; cocher la case, puis
+  toucher **Effacer les trois lettres**, ou **Annuler**.
 - **Corriger à l'écran, puis réimporter un ancien fichier** défait la
   correction : voir « Importer / exporter le catalogue » plus haut.
 
@@ -426,6 +438,12 @@ Ce qu'il faut savoir :
 - **La correction a disparu** : un fichier de catalogue plus ancien a été
   importé depuis. Le message de cet import l'a signalé ; refaire la
   correction, puis exporter le catalogue pour repartir d'un fichier à jour.
+- **« Cochez la case pour confirmer : aucune lettre n'a été effacée. »** :
+  la case de la page de confirmation n'était pas cochée. Rien n'a changé ;
+  cocher la case, puis toucher de nouveau **Effacer les trois lettres**.
+- **« Ce jeu n'a aucune lettre de classement »** : il n'y a rien à effacer
+  (les lettres l'ont peut-être déjà été depuis un autre onglet). Toucher
+  **Revenir à la fiche du jeu**.
 
 ## Rattacher les boîtes d'un jeu à un autre jeu
 
@@ -437,15 +455,16 @@ boîtes d'un jeu dans l'autre.
 
 1. Ouvrir la fiche du jeu **à faire disparaître** (le plus souvent celui au
    nom fautif).
-2. Tout en bas, dans **Rattacher ces boîtes à un autre jeu**, taper une
+2. Tout en bas, sous **Actions définitives**, dans **Rattacher ces boîtes à
+   un autre jeu** (lien **Actions définitives** du sommaire), taper une
    partie du nom du bon jeu dans **Nom de l'autre jeu**, puis presser
    **Chercher le jeu**.
 3. Presser **Choisir « … »** sous le bon jeu. Le jeu ouvert n'est jamais
    proposé.
 4. Un écran de confirmation dit ce qui va se passer : les boîtes qui
    changent de jeu, ce qui sera repris, ce qui sera perdu. Rien n'a encore
-   bougé. Presser **Rattacher les … boîtes à « … »**, ou **Annuler et revenir
-   à la fiche « … »**.
+   bougé. Presser le bouton rouge **Rattacher les … boîtes à « … »**, ou
+   **Annuler et revenir à la fiche « … »**.
 5. La fiche du jeu qui a reçu les boîtes s'ouvre, avec un message qui dit
    combien de boîtes l'ont rejointe et ce qui a été repris.
 
@@ -515,7 +534,9 @@ d'une édition déjà passée ne change pas.
 1. Ouvrir la fiche du jeu. Plus vite : scanner la boîte, puis, connecté en
    administrateur, toucher **Gérer cette boîte** en bas de sa page de prêt.
    La fiche s'ouvre sur cette boîte.
-2. Sous la boîte, toucher **Retirer**.
+2. Dans la carte de la boîte, sous son rangement, toucher **Retirer…**. Ce
+   lien reste avec sa boîte, et non sous **Actions définitives** : le
+   retrait se défait.
 3. Un écran dit ce que fait le retrait et ce qu'il ne fait pas. Rien n'a
    encore bougé. Choisir, si on le veut, un motif : **Perdue**, **Abîmée**,
    **Donnée ou vendue** ou **Autre**.
@@ -528,7 +549,7 @@ d'une édition déjà passée ne change pas.
 ```mermaid
 flowchart LR
     A[Scanner la boîte] --> B[Gérer cette boîte]
-    B --> C[Retirer]
+    B --> C[Retirer…]
     C --> D[Confirmation,<br/>motif au choix]
     D --> E[Retirer cette boîte]
     E --> F[Fiche du jeu :<br/>« retirée le … »]
@@ -1010,8 +1031,9 @@ d'Or), la deuxième pour la façon de jouer, la troisième pour le matériel. El
 seront remplies par la classification automatique, qui n'est pas encore en
 service : **aujourd'hui, aucune étiquette ne porte de lettres**, et c'est
 normal. Elles ne s'impriment que lorsque les trois sont connues — jamais une
-ou deux seules. Des lettres fausses se retirent depuis la fiche du jeu,
-bouton **Effacer les trois lettres**.
+ou deux seules. Des lettres fausses se retirent depuis la fiche du jeu :
+**Effacer les trois lettres…**, sous **Actions définitives**, puis la
+confirmation.
 
 Le code de classement s'imprime à sa taille habituelle ; quand il est trop
 long pour sa case, il s'imprime un peu plus petit, jamais coupé.
