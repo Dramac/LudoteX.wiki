@@ -317,9 +317,18 @@ jour-là, même si vous rangez autrement ensuite. La valise s'ajoute aussi aux
 il n'y a souvent ni wifi ni réseau. Une case par jeu, à cocher au retour à
 la main.
 
-Une erreur au départ ? **Corriger** change la date et les rendez-vous. Pour
-reprendre le contenu, **Annuler la sortie** (cocher la case de confirmation)
-tant qu'aucun jeu n'a été contrôlé, puis la refaire partir.
+Une erreur au départ ? **Corriger** change la date et les rendez-vous, puis
+**Enregistrer**. Pour reprendre le contenu, la sortie s'annule tant
+qu'aucun jeu n'a été contrôlé, puis la valise repart :
+
+1. Tout en bas de la fiche de la sortie, dans le cadre rouge **Actions
+   définitives**, cocher **Je confirme l'annulation de cette sortie**.
+2. Appuyer sur le bouton rouge **Annuler la sortie**. La sortie disparaît
+   avec sa liste ; la valise peut repartir.
+
+La fiche d'une sortie se lit de haut en bas : ce qu'il reste à faire
+(**Manquants**), le **Contenu au départ**, **Corriger**, **Rouvrir le
+contrôle** pour un retour terminé, puis les **Actions définitives**.
 
 ### Contrôler le retour
 
@@ -340,8 +349,8 @@ Bon à savoir :
 - sans caméra : taper le code de la boîte puis **Noter revenu**, ou cocher
   les jeux dans **Sans caméra : cocher les jeux revenus** puis
   **Enregistrer** ;
-- un retour terminé par erreur : **Rouvrir le contrôle**, tant qu'aucun
-  manquant n'a été signalé.
+- un retour terminé par erreur : sur la fiche de la sortie, **Rouvrir le
+  contrôle**, tant qu'aucun manquant n'a été signalé.
 
 ### Les manquants
 
@@ -414,11 +423,13 @@ d'un téléphone, il garde tous vos rendez-vous publics à jour). L'image du
 programme se télécharge au-dessus et s'insère dans la lettre comme une
 autre.
 
-## Le bilan de fréquentation (bureau)
+## Le bilan des rendez-vous (bureau)
 
-Sur **Nos rendez-vous**, lien **Bilan de fréquentation** (aussi dans le
-l'administration, thème **Hors événement** : **Bilan des rendez-vous**). Il
-est séparé des **Statistiques**, qui restent celles de l'événement.
+Sur **Nos rendez-vous**, lien **Bilan des rendez-vous** (aussi dans
+l'administration, thème **Hors événement**). Il est séparé des
+**Statistiques**, qui restent celles de l'événement. C'est une page faite
+pour un ordinateur : sur un téléphone, elle reste lisible, et ses tableaux
+et son graphique se font défiler de côté avec le doigt.
 
 1. Choisir la **Période** : un raccourci (**12 derniers mois**, **Année**
    en cours ou précédente, **Saison** de septembre à août), ou deux dates
@@ -555,6 +566,9 @@ sur la page ni dans l'agenda.
 - **Un manquant retrouvé après coup** : sur la fiche de la sortie, bloc
   **Manquants**, **Retrouvé**. S'il a déjà été signalé, refermez aussi son
   entrée du carnet (**Marquer traité**).
+- **« Cochez la case pour confirmer l'annulation de la sortie. »** : la
+  case de **Actions définitives** n'était pas cochée ; rien n'a été
+  annulé. Cochez-la, puis **Annuler la sortie** de nouveau.
 - **« Le contrôle du retour est commencé : la sortie ne s'annule plus. »** :
   un jeu a déjà été noté revenu. Terminez le retour ; corrigez la date ou
   les rendez-vous dans **Corriger**.

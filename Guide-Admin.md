@@ -2057,8 +2057,8 @@ ramène sur la page que vous aviez ouverte.
 Pendant un rendez-vous, son compteur est en tête de **Nos rendez-vous**,
 sous **En ce moment** : **+ 1 présent**, **+ 1 première venue** et leurs
 « − 1 ». Après coup, **Saisir le total** sur la fiche du rendez-vous. Des
-totaux, jamais des noms. Le **Bilan de fréquentation** (aussi **Bilan des
-rendez-vous** dans le thème **Hors événement**) les rassemble par période,
+totaux, jamais des noms. Le **Bilan des rendez-vous** (lien sur **Nos
+rendez-vous** et dans le thème **Hors événement**) les rassemble par période,
 par mois, par lieu, par rendez-vous régulier et par type, avec
 **Télécharger le bilan (PDF)** et **Tout en Excel**.
 
@@ -2073,7 +2073,10 @@ Une valise part pour une intervention : **Valises**, **Faire partir une
 valise** (son contenu est figé), **Imprimer la liste** à glisser dedans ; au
 retour, **Contrôler le retour** scanne chaque boîte, puis **Terminer le
 retour** note les manquants, à marquer **Retrouvé** ou à **Signaler** au
-carnet de maintenance. Ces jeux ne sont jamais « sortis » au comptoir.
+carnet de maintenance. Une sortie faite par erreur s'annule tout en bas de
+sa fiche, dans **Actions définitives** (case à cocher, bouton rouge
+**Annuler la sortie**), tant qu'aucun jeu n'a été contrôlé. Ces jeux ne
+sont jamais « sortis » au comptoir.
 
 Pour annoncer un rendez-vous, la section **Publier** de sa fiche prépare une
 image à vos couleurs et à votre logo, le texte de la publication et son texte
