@@ -2045,7 +2045,12 @@ Le thème **Hors événement** de l'administration mène à **Nos rendez-vous** 
 les lieux, les rendez-vous réguliers (« chaque mardi », « le 1er jeudi du
 mois »), et les rendez-vous des trois prochains mois, créés tout seuls, à
 **Gérer** un par un — déplacer, **Annuler le rendez-vous**, **Rétablir le
-rendez-vous**, ou **Ajouter un rendez-vous** ponctuel. Seule
+rendez-vous**, ou **Ajouter un rendez-vous** ponctuel. Sur la fiche d'un
+rendez-vous, la fréquentation et les jeux viennent en premier, et
+**Supprimer le rendez-vous** en dernier, dans **Actions définitives**.
+Archiver un rendez-vous régulier passe par **Autres actions**, puis une page
+de confirmation qui dit combien de rendez-vous à venir seront retirés (voir
+[Module Rendez-vous](Module-Rendez-vous)). Seule
 l'administration y écrit. Si la connexion a expiré, le mot de passe vous
 ramène sur la page que vous aviez ouverte.
 

@@ -35,6 +35,7 @@ flowchart LR
     V --> D["Déplacer<br/>(date, heures, lieu)"]
     V --> A["Annuler<br/>(reste affiché, barré)"]
     A --> T["Rétablir"]
+    R -->|"Autres actions › Archiver…<br/>(page de confirmation)"| X["Rendez-vous à venir retirés<br/>(sauf les retouchés)"]
     P["Ajouter un rendez-vous<br/>(ponctuel)"] --> V
 ```
 
@@ -67,10 +68,14 @@ Tout se fait depuis l'administration, thème **Hors événement**, lien
    (voir [Module Rangement](Module-Rangement)), ou **Aucun**.
 3. Appuyer sur **Ajouter le lieu**.
 
-Le nom et l'adresse sont **publiés** sur la page des rendez-vous. Pour
-corriger un lieu, modifier ses champs puis **Enregistrer**. **Archiver**
-retire le lieu des menus : les rendez-vous qui le portent le gardent.
-**Réactiver** le remet. Les flèches ▲ ▼ changent l'ordre de la liste.
+Le nom et l'adresse sont **publiés** sur la page des rendez-vous. Chaque
+lieu a sa carte, dans la liste **Lieux** :
+
+- les flèches ▲ ▼ changent l'ordre de la liste ;
+- **Modifier** ouvre ses champs : les corriger, puis **Enregistrer** ;
+- dans ce même **Modifier**, en dernier, **Archiver** retire le lieu des
+  menus, tout de suite : les rendez-vous qui le portent le gardent.
+  **Réactiver**, au même endroit, le remet.
 
 ### 2. Les rendez-vous réguliers
 
@@ -93,13 +98,31 @@ fil des jours, sans rien faire.
 
 **Modifier** un rendez-vous régulier (règle, horaire, lieu, type, annonce)
 recrée ses rendez-vous à venir, **sauf ceux que vous avez déjà retouchés**.
-Les rendez-vous passés et celui du jour ne bougent pas. **Archiver** retire
-ses rendez-vous à venir (sauf les retouchés) et n'en crée plus ;
-**Réactiver** les recrée.
+Les rendez-vous passés et celui du jour ne bougent pas.
+
+Pour **archiver** un rendez-vous régulier (il ne crée plus de rendez-vous) :
+
+1. Dans la liste **Rendez-vous réguliers**, sur sa ligne, ouvrir **Autres
+   actions**, puis appuyer sur **Archiver…**.
+2. La page qui s'ouvre dit combien de rendez-vous à venir seront retirés,
+   lesquels restent (ceux que vous avez retouchés, celui du jour, les passés)
+   et si certains portent un emplacement ajouté ou une valise prévue.
+3. Cocher **Je confirme vouloir archiver « … »**, puis appuyer sur le bouton
+   rouge **Archiver le rendez-vous régulier**. **Annuler** ramène à la liste
+   sans rien changer.
+
+Un rendez-vous régulier archivé garde sur sa ligne le bouton **Réactiver** :
+il recrée ses rendez-vous des trois prochains mois, mais **pas** les
+emplacements ajoutés ni les valises prévues de ceux qui avaient été
+retirés. Pour un seul soir, annulez plutôt ce rendez-vous (ci-dessous).
 
 ### 3. Retoucher un rendez-vous
 
-Dans la liste **Prochains rendez-vous**, appuyer sur **Gérer**.
+Dans la liste **Prochains rendez-vous**, appuyer sur **Gérer**. La fiche du
+rendez-vous commence par un sommaire ; dans l'ordre : **Fréquentation**, les
+jeux, les emplacements, **Valises**, **Publier**, **Déplacer ou modifier**,
+**Annuler** (ou **Rétablir**), et en dernier, dans le cadre rouge **Actions
+définitives**, la suppression.
 
 - **Déplacer ou modifier** : changer la **Date**, les heures, le **Lieu**,
   le **Type** ou **Annoncer publiquement**, puis **Enregistrer**. Un
@@ -113,10 +136,10 @@ Dans la liste **Prochains rendez-vous**, appuyer sur **Gérer**.
   mention **Annulé** et son motif, jusqu'à sa date : le public venu pour
   rien est le pire cas.
 - **Rétablir le rendez-vous** : annule l'annulation.
-- **Supprimer le rendez-vous** : cocher la case de confirmation, puis
-  appuyer sur le bouton. Définitif, et proposé seulement pour un rendez-vous
-  ajouté à la main, ou un rendez-vous à venir. Pour prévenir le public,
-  annulez plutôt.
+- **Supprimer le rendez-vous**, tout en bas dans **Actions définitives** :
+  cocher la case de confirmation, puis appuyer sur le bouton rouge.
+  Définitif, et proposé seulement pour un rendez-vous ajouté à la main, ou
+  un rendez-vous à venir. Pour prévenir le public, annulez plutôt.
 
 ### 4. Ajouter un rendez-vous ponctuel
 
@@ -465,6 +488,18 @@ sur la page ni dans l'agenda.
 - **On me redemande le mot de passe en pleine soirée** : la connexion à
   l'administration dure 8 heures et se perd quand le serveur redémarre.
   Après le mot de passe, vous revenez sur la page que vous aviez ouverte.
+- **« Cochez la case pour confirmer l'archivage : rien n'a été archivé. »** :
+  la case de la page d'archivage n'était pas cochée. La cocher, puis
+  appuyer de nouveau sur **Archiver le rendez-vous régulier**.
+- **« Cochez la case pour confirmer la suppression. »** : sur la fiche, la
+  case de **Supprimer le rendez-vous** n'était pas cochée ; rien n'a été
+  supprimé. La cocher, puis appuyer de nouveau sur le bouton.
+- **Je ne trouve plus Archiver sur un lieu ou un rendez-vous régulier** :
+  pour un lieu, il est dans **Modifier** ; pour un rendez-vous régulier,
+  dans **Autres actions**.
+- **Un rendez-vous régulier archivé par erreur** : appuyer sur **Réactiver**
+  sur sa ligne. Ses rendez-vous à venir reviennent ; les emplacements ajoutés
+  et les valises prévues de ces soirs sont à refaire.
 - **Un rendez-vous supprimé par erreur** : il n'y a pas de corbeille. Le
   recréer avec **Ajouter un rendez-vous**. S'il était compté, son total part
   avec lui (la confirmation le dit) : le ressaisir dans **Saisir le total**.
