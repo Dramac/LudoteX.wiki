@@ -231,7 +231,7 @@ flowchart TD
      catalogue ;
    - dans l'administration, **Jeux demandés** : les jeux que les visiteurs
      ont réclamés au comptoir. Fusionner les graphies d'un même jeu,
-     **Télécharger la liste (Excel)**, puis **Tout purger** une fois la liste
+     **Télécharger la liste (Excel)**, puis **Tout purger…** une fois la liste
      exploitée. Voir [Guide Admin](Guide-Admin#jeux-demandés).
    Voir [Module Statistiques](Module-Statistiques#pour-les-achats).
 8. **Compléter les catégories manquantes** (`/stats`, section **Ce qui

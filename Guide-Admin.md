@@ -1145,8 +1145,11 @@ valises »). Si le jeu revient, marquez-le **Retrouvé** sur la sortie et
   « local » : n'afficher que le contexte courant montrerait précisément
   l'emplacement qui ne sert plus. Un emplacement non renseigné n'affiche
   rien du tout.
-- **« Marquer traité »** referme la ligne. La boîte cesse aussitôt d'afficher
-  son bandeau d'alerte au comptoir. Presser deux fois ne change rien.
+- **« Marquer traité »** referme la ligne, sans page de confirmation. La
+  boîte cesse aussitôt d'afficher son bandeau d'alerte au comptoir. Presser
+  deux fois ne change rien. C'est sans retour : la ligne reste lisible avec
+  le filtre « déjà traités », mais ne se rouvre pas ; en cas d'erreur, faites
+  un nouveau signalement depuis la fiche de la boîte.
   Les bénévoles peuvent refermer eux-mêmes un signalement, depuis la fiche de
   la boîte concernée comme depuis leur propre carnet — ne vous étonnez donc
   pas de voir cette liste diminuer d'elle-même pendant l'événement, sans être
@@ -1154,7 +1157,8 @@ valises »). Si le jeu revient, marquez-le **Retrouvé** sur la sortie et
 - Le panneau **« Filtrer »** croise l'état (à traiter, déjà traités, tous) et
   la catégorie. Chaque filtre posé apparaît en pastille, qu'on retire d'un
   tap.
-- Deux boutons d'**export** — Excel et PDF — emportent la liste **telle
+- En bas de page, sous **Exporter**, deux boutons — **Exporter en Excel** et
+  **Liste imprimable (PDF)** — emportent la liste **telle
   qu'elle est filtrée à l'écran**, pour l'emmener au local ou la présenter au
   bureau. Ces exports ne sortent que d'ici, jamais de la page publique des
   statistiques.
@@ -1182,6 +1186,19 @@ retire seulement la liste d'ensemble.
 
 Voir [Fonctionnalités](Fonctionnalites) et le
 [guide bénévole](Guide-Benevole).
+
+### Si ça ne marche pas
+
+- **Un signalement a été marqué traité par erreur** : il ne se rouvre pas.
+  Scanner la boîte et faire un nouveau signalement depuis sa fiche.
+- **La liste a diminué sans que vous y touchiez** : un bénévole a marqué des
+  signalements traités depuis son carnet ou depuis la fiche d'une boîte.
+  Choisir « déjà traités » dans **Filtrer** pour les revoir.
+- **« Aucun signalement ne correspond à ces filtres. »** : retirer les
+  pastilles de filtre, ou toucher **Tout effacer**.
+- **L'export ne contient pas tout** : il emporte la liste filtrée à l'écran.
+  Retirer les filtres avant **Exporter en Excel** ou **Liste imprimable
+  (PDF)**.
 
 ### Catégories de signalement
 
@@ -1232,15 +1249,17 @@ flowchart LR
   Aucune demande n'est perdue : elles rejoignent la ligne choisie, sous son
   nom. C'est aussi ainsi qu'on corrige une faute de frappe.
 - **Supprimer** une ligne : une demande qui n'a rien à faire là (un essai, un
-  texte qui n'est pas un nom de jeu). Cocher **Je confirme la suppression.**
-  puis **Supprimer**. C'est définitif.
+  texte qui n'est pas un nom de jeu). Toucher **Autres actions** sur sa
+  ligne, puis **Supprimer…**, en rouge. Une page demande de cocher **Je
+  confirme la suppression.** puis de toucher **Supprimer**. C'est définitif.
 - **Télécharger la liste (Excel)** : les jeux, leur nombre de demandes, les
   dates, et s'ils sont au catalogue — la période choisie seulement. Le
   téléchargement est inscrit au journal d'activité.
-- **Tout purger** (sous la liste, section « Après l'événement ») : efface
-  toutes les demandes. Cocher **Je confirme vouloir tout effacer.** puis
-  **Tout purger**. C'est définitif : téléchargez la liste avant si vous en
-  avez encore besoin.
+- **Tout purger…** (en bas de page, dans le cadre rouge **Actions
+  définitives**) : efface toutes les demandes. Une page demande de cocher
+  **Je confirme vouloir tout effacer.** puis de toucher **Tout purger**.
+  C'est définitif : téléchargez la liste avant si vous en avez encore
+  besoin.
 
 La clôture de fin d'événement **ne touche pas** aux demandes : elles restent
 jusqu'à ce que vous les purgiez. Les sauvegardes les contiennent, comme le
@@ -1255,9 +1274,11 @@ planning (voir [RGPD](Rgpd), « Les jeux demandés »).
   fusionner.
 - **« Cochez la case pour confirmer. »** : la case de la page de
   confirmation n'était pas cochée. Rien n'a été modifié.
-- **Un jeu demandé contient un nom de personne** : le supprimer (bouton
-  **Supprimer** de sa ligne), ou le fusionner dans le bon nom de jeu — le nom
-  tapé disparaît alors aussi.
+- **Je ne vois pas Supprimer…** : il est replié sous **Autres actions**, sur
+  la ligne du jeu.
+- **Un jeu demandé contient un nom de personne** : le supprimer (**Autres
+  actions**, puis **Supprimer…** sur sa ligne), ou le fusionner dans le bon
+  nom de jeu — le nom tapé disparaît alors aussi.
 
 ## Le palmarès
 

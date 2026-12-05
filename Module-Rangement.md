@@ -110,6 +110,13 @@ en tête rappelle le **contexte actif**. Par défaut, seuls les jeux pas
 encore rangés apparaissent ; un interrupteur permet d'afficher aussi ceux
 déjà rangés.
 
+Pour choisir des jeux, cochez-les un par un : sur un ordinateur, la case ou
+le nom du jeu ; sur un téléphone, chaque jeu est une carte, et toucher la
+carte entière coche sa case (elle se colore). **Tout cocher (page)** et
+**Tout décocher** agissent sur la page affichée ; le compteur dit combien de
+jeux sont cochés. Les pages suivantes s'ouvrent par **Suivant →**, et
+**← Retour au rangement**, en bas, ramène à la page **Rangement**.
+
 Après avoir saisi un emplacement, deux boutons permettent de l'appliquer :
 **« Appliquer à X jeux »** (tout le résultat filtré, même sur plusieurs
 pages) ou **« Appliquer aux jeux cochés »** (seulement la sélection de la
@@ -186,6 +193,12 @@ catalogue et peuvent être remplies dans le fichier avant réimport :
 - **« Suppression refusée : des boîtes y sont rangées, ou un lieu, un
   rendez-vous ou une sortie de valise le porte encore. Archivez-le
   plutôt. »** : toucher **Modifier** sur sa ligne, puis **Archiver**.
+- **Tout cocher (page) ne fait rien** : le navigateur n'exécute pas les
+  scripts de la page. Cocher les jeux un par un, ou utiliser **Appliquer à
+  X jeux**, qui vise tout le résultat filtré sans rien cocher.
+- **Les jeux cochés ont disparu après Suivant →** : une case cochée ne vaut
+  que pour sa page. Appliquer l'emplacement page par page, ou filtrer pour
+  que les jeux voulus tiennent sur une page.
 - **Un emplacement ne s'affiche pas au retour d'un prêt** : c'est normal si
   aucune valeur n'a encore été saisie pour cette boîte — direction la page
   **Ranger les jeux** ou la fiche admin pour la compléter.
