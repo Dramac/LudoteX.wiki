@@ -6,10 +6,21 @@ préparent et pilotent l'événement.
 
 ## Se connecter
 
-Ouvrir `/admin` et entrer le mot de passe administrateur. Ce mot de passe
-est différent du jeton bénévole (voir
+Ouvrir `/admin`, entrer le **Mot de passe administrateur**, puis toucher
+**Se connecter**. Ce mot de passe est différent du jeton bénévole (voir
 [Accès et jeton](Acces-et-Token) pour la différence entre les deux). Une
-fois connecté, vous arrivez sur le **tableau de bord** de l'administration.
+fois connecté, vous arrivez sur le **tableau de bord** de l'administration
+(ou sur la page que vous aviez demandée avant de vous connecter).
+
+### Si ça ne marche pas
+
+- **« Mot de passe incorrect. »** : retaper le mot de passe administrateur
+  (pas le jeton bénévole) ; attention aux majuscules.
+- **« Trop de tentatives depuis cette connexion. »** : attendre le délai
+  indiqué sans réessayer ; chaque essai d'ici là le repousse.
+- **« L'administration n'est pas encore ouverte »** ou **« Aucun mot de passe
+  administrateur n'est défini. »** : la personne qui s'occupe du serveur doit
+  d'abord définir le mot de passe ; rechargez ensuite la page.
 
 ## Se repérer dans l'administration
 
@@ -66,8 +77,7 @@ De haut en bas :
   **Types de programme**, **Types de séance** ; **Publics du programme**,
   **Publics** ; **Lieux du programme**, **Lieux et tables** ; **Données &
   sauvegarde**, **Catalogue et sauvegardes** ; **Palmarès**, **Gagnants des
-  tournois**. Les pages portent désormais le même titre que le menu, sauf
-  **Gagnants des tournois**, qui s'intitule encore « Palmarès ».
+  tournois**. Les pages portent désormais le même titre que le menu.
   **Rangement** est passé dans **Jeux et boîtes**. Deux entrées sont
   nouvelles : **Programme et tournois** et **Valises**.
 - *Le bloc « À traiter » a disparu* : c'est qu'il n'y a plus rien à faire.
@@ -1301,14 +1311,14 @@ planning (voir [RGPD](Rgpd), « Les jeux demandés »).
   actions**, puis **Supprimer…** sur sa ligne), ou le fusionner dans le bon
   nom de jeu — le nom tapé disparaît alors aussi.
 
-## Le palmarès
+## Gagnants des tournois
 
 Le gagnant d'un tournoi est un pseudo ou un nom d'équipe, **public** : il est sur la page
 du tournoi et sur le palmarès (`/palmares`). Les bénévoles l'enregistrent (voir
 [Module Tournois](Module-Tournois#enregistrer-le-gagnant)) ; le bureau efface.
 
-**Gagnants des tournois** (thème **Données** de l'administration ; la page s'intitule
-« Palmarès ») dit **combien** de gagnants sont
+**Gagnants des tournois** (thème **Données** de l'administration) dit **combien** de
+gagnants sont
 enregistrés, jamais leurs noms :
 
 - **Édition en cours** : les tournois à partir de trente jours avant la date de
@@ -1320,9 +1330,11 @@ Régler la date de la prochaine édition fait sortir du palmarès les gagnants d
 précédente. Sans date d'événement, le palmarès ne montre que les trente derniers jours,
 les tournois à venir et ceux sans date.
 
-Pour effacer : **Purger les éditions passées**, **Purger l'édition en cours** ou **Tout
-purger**. La page suivante dit combien. Cocher **Je confirme vouloir effacer ces
-gagnants.**, puis **Purger**. C'est définitif. **Les inscriptions et les scores restent** :
+Pour effacer, en bas de page, dans le cadre rouge **Actions définitives** : **Purger les
+éditions passées (…)…**, **Purger l'édition en cours (…)…** ou **Tout purger (…)…** ; le
+nombre entre parenthèses est celui des gagnants concernés. La page suivante redit combien.
+Cocher **Je confirme vouloir effacer ces gagnants.**, puis **Purger** (bouton rouge) ;
+**Annuler** ramène à la page sans rien effacer. C'est définitif. **Les inscriptions et les scores restent** :
 pour retirer aussi un pseudo inscrit, retirer l'inscription ou supprimer le tournoi.
 
 La clôture de fin d'événement **n'efface aucun gagnant** ; son message rappelle combien il
@@ -1334,9 +1346,11 @@ en reste. Ce que gardent les sauvegardes est dit dans [RGPD](Rgpd).
   effacé.
 - **« Il n'y avait aucun gagnant à effacer. »** : ils l'étaient déjà (bouton pressé deux
   fois, ou une autre personne).
-- **Les boutons de purge sont absents** : il n'y a aucun gagnant de cette sorte.
-- **Le module Tournois est désactivé** : la page **Palmarès** de l'administration reste
-  ouverte, la purge aussi.
+- **Le cadre Actions définitives est absent** : aucun gagnant n'est enregistré (la page
+  dit « Aucun gagnant enregistré. »). **Un lien de purge manque** : il n'y a aucun
+  gagnant de cette sorte.
+- **Le module Tournois est désactivé** : la page **Gagnants des tournois** de
+  l'administration reste ouverte, la purge aussi.
 - **Un nom purgé apparaît encore dans un moteur de recherche** : la page demande à ne pas
   être indexée, mais une copie déjà faite ailleurs ne dépend pas de LudoteX.
 - **Des gagnants purgés sont revenus** : une sauvegarde d'avant la purge a été restaurée.
@@ -1359,9 +1373,11 @@ séances en portent, jamais leurs textes :
   l'événement, et celles sans date ;
 - **Éditions passées** : les plus anciennes.
 
-Pour effacer : **Purger les éditions passées**, **Purger l'édition en cours** ou **Tout
-purger**. La page suivante dit combien de séances. Cocher **Je confirme vouloir effacer
-ces responsables et consignes.**, puis **Purger**. C'est définitif. Seuls ces deux textes
+Pour effacer, en bas de page, dans le cadre rouge **Actions définitives** : **Purger les
+éditions passées (…)…**, **Purger l'édition en cours (…)…** ou **Tout purger (…)…** ; le
+nombre entre parenthèses est celui des séances concernées. La page suivante redit combien.
+Cocher **Je confirme vouloir effacer ces responsables et consignes.**, puis **Purger**
+(bouton rouge) ; **Annuler** ramène à la page sans rien effacer. C'est définitif. Seuls ces deux textes
 sont effacés : les séances, leurs inscrits et leurs gagnants restent.
 
 **Ce que la purge n'atteint pas** : une **trame téléchargée** (elle contient ces textes :
@@ -1377,7 +1393,9 @@ en portent encore.
   effacé.
 - **« Il n'y avait rien à effacer. »** : c'était déjà fait (bouton pressé deux fois, ou
   une autre personne).
-- **Les boutons de purge sont absents** : aucune séance de cette sorte n'en porte.
+- **Le cadre Actions définitives est absent** : aucune séance n'en porte (la page dit
+  « Aucun responsable ni aucune consigne enregistrés. »). **Un lien de purge manque** :
+  aucune séance de cette sorte n'en porte.
 - **Le module Tournois ou Programme est désactivé** : la page reste ouverte, la purge
   aussi.
 - **Des responsables purgés sont revenus** : une sauvegarde d'avant la purge a été

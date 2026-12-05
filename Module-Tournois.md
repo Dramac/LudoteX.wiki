@@ -141,7 +141,7 @@ flowchart TD
 
 Le gagnant d'un tournoi **annulé** ou redevenu **brouillon** n'est plus montré au public.
 Le bureau efface tous les gagnants d'un coup depuis l'administration (voir
-[Guide administrateur](Guide-Admin#le-palmarès)).
+[Guide administrateur](Guide-Admin#gagnants-des-tournois)).
 
 ### Inscrire les joueurs au comptoir
 
