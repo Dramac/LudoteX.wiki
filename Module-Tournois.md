@@ -205,10 +205,18 @@ noms reportés restent masqués. **Retirer de l'annonce** le rend au brouillon, 
 **Fermer les inscriptions (rester annoncé)** referme les inscriptions en ligne ;
 dans les deux cas, les inscrits sont gardés.
 
-Un bénévole peut aussi **ouvrir en un clic** tous les tournois, en brouillon ou
-annoncés, programmés le jour même, la séance de 0 h 30 comptant pour la veille (bouton « Ouvrir tous les tournois du jour » sur la liste des
-tournois) — pratique le matin de l'événement plutôt que de les ouvrir un par
-un.
+Un bénévole peut aussi **ouvrir d'un coup** tous les tournois, en brouillon ou
+annoncés, programmés le jour même, la séance de 0 h 30 comptant pour la veille —
+pratique le matin de l'événement plutôt que de les ouvrir un par un :
+
+1. Sur la liste des tournois, toucher **Ouvrir tous les tournois du jour**.
+2. Une page liste les tournois concernés, avec leur heure ; un brouillon y est
+   marqué « deviendra public ». Relire la liste.
+3. Toucher **Ouvrir N tournois**. Seuls les tournois de la liste s'ouvrent : un
+   tournoi créé entre-temps reste comme il était. **Annuler** ramène à la liste
+   sans rien changer.
+
+Chaque tournoi se referme ensuite depuis son écran de gestion.
 
 Un tournoi peut être **dupliqué** pour reprogrammer le même jeu à un autre
 horaire (nouvelle session repartant en brouillon, sans les inscrits ni les
@@ -503,8 +511,12 @@ exemple « 2-1 ») apparaît sur la page de suivi public.
   de scores pour le high score, les rondes pour la ronde suisse **et le
   round robin** (elles partagent le même écran), l'arbre pour l'élimination
   directe.
-- **Supprimer un tournoi** : protégé par une **double confirmation**, pour
-  éviter une suppression accidentelle.
+- **Supprimer un tournoi** : en bas de l'écran de gestion, dans la zone
+  **Actions définitives**, le lien rouge **Supprimer ce tournoi…** ouvre une page
+  de confirmation. Cocher **Je confirme vouloir supprimer ce tournoi.**, puis
+  toucher **Supprimer définitivement** : le tournoi, ses inscriptions et ses
+  résultats sont effacés, sans retour. Pour le retirer du public sans rien
+  perdre, **Annuler le tournoi** (plus haut, avec les gestes d'état) suffit.
 
 ## Écrans publics
 
@@ -564,6 +576,14 @@ vit que dans le module tournois lui-même.
 
 ## Si ça ne marche pas
 
+- **« Ouvrir tous les tournois du jour » dit qu'il n'y a rien à ouvrir** : aucun
+  tournoi du jour n'est en brouillon ou annoncé (déjà ouverts, lancés, annulés,
+  sans date, ou programmés un autre jour ; avant 6 heures, c'est la veille).
+- **« Ouvrir N tournois » en ouvre moins que prévu** : entre-temps, un autre
+  bénévole en a ouvert, annulé ou déplacé ; les autres sont ouverts. Le message
+  vert dit combien.
+- **Supprimer définitivement ne fait rien** : cocher d'abord la case
+  **Je confirme vouloir supprimer ce tournoi.**
 - **Le scanner ne propose pas de sortir les boîtes** : la proposition ne vient
   que dans les deux heures avant le début, pour un tournoi annoncé ou aux
   inscriptions ouvertes, qui a un nombre de **Boîtes** et un jeu lié. Vérifier

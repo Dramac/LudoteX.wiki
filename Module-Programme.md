@@ -30,7 +30,7 @@ stateDiagram-v2
     Annule --> Publie: Publier
 ```
 
-Un élément annulé n'est pas perdu : sur sa ligne,
+Un élément annulé n'est pas perdu : sur sa ligne, sous **Autres actions**,
 **Repasser en brouillon** ou **Publier** le remet en jeu à tout moment.
 Un tournoi s'annule et se rétablit aussi, sur son écran de gestion (voir
 [Module Tournois](Module-Tournois)).
@@ -39,11 +39,42 @@ Un tournoi s'annule et se rétablit aussi, sur son écran de gestion (voir
 
 Appuyer sur **Programme** dans la barre en bas de l'écran (sur ordinateur,
 dans le menu en haut de la page), puis sur **Gérer le programme** (visible
-une fois l'accès bénévole activé). La liste de gestion regroupe
-tous les éléments, brouillons compris, avec leurs actions directement sur
-chaque ligne : **Modifier**, changer d'état, **Dupliquer**, **Supprimer**, et
-**Page publique** pour vérifier ce que voit le public (un brouillon y affiche
-volontairement une page « introuvable »).
+une fois l'accès bénévole activé). La liste de gestion, titrée **Programme et
+tournois**, regroupe tous les éléments, brouillons compris ; son lien **Gérer les
+tournois** mène à la liste des tournois. Sur téléphone, chaque élément est une
+carte ; sur ordinateur, une ligne de tableau. Une seule action est visible,
+**Modifier** ; les autres sont rangées sous **Autres actions**, dans cet ordre :
+
+- **Page publique**, pour vérifier ce que voit le public (absente pour un
+  brouillon, que le public ne voit pas) ;
+- **Publier** ou **Repasser en brouillon**, selon l'état ;
+- **Dupliquer** ;
+- **Annuler** (voir plus bas) ;
+- **Supprimer…**, en rouge, en dernier.
+
+### Annuler ou supprimer un élément
+
+```mermaid
+flowchart TD
+    L["Ligne de l'élément"] --> A["Autres actions"]
+    A -->|"Annuler"| N["Annulé tout de suite<br/>(barré en salle, bandeau sur sa page)"]
+    N -->|"Autres actions › Publier<br/>ou Repasser en brouillon"| L
+    A -->|"Supprimer…"| C["Page de confirmation"]
+    C -->|"Cocher la case<br/>puis Supprimer définitivement"| X["Élément effacé<br/>(sans retour)"]
+    C -->|"Annuler"| L
+```
+
+1. Pour un élément qui n'aura pas lieu, toucher **Autres actions**, puis
+   **Annuler**. C'est immédiat : sa page publique l'annonce et l'écran de salle
+   le montre barré. Un message vert rappelle comment le rétablir : **Autres
+   actions**, puis **Publier** ou **Repasser en brouillon**.
+2. Pour l'effacer pour de bon (une erreur de saisie, un doublon), toucher
+   **Autres actions**, puis **Supprimer…**. Une page de confirmation s'ouvre :
+   cocher **Je confirme vouloir supprimer cet élément.**, puis toucher
+   **Supprimer définitivement**. Sans la case, rien n'est effacé.
+
+Annuler vaut mieux que supprimer pour un élément déjà annoncé : le visiteur
+qui l'avait repéré apprend qu'il n'a pas lieu.
 
 Pour créer un élément, toucher **+ Nouvel élément** : la fiche s'ouvre,
 titrée **Nouvel élément du programme**. C'est la même fiche que celle d'un
@@ -388,6 +419,15 @@ pour une affiche, imprimer depuis un appareil **sans** accès bénévole.
 
 ## Si ça ne marche pas
 
+- **Je ne vois pas Publier, Annuler ou Supprimer… sur une ligne** : ils sont
+  rangés sous **Autres actions**. **Annuler** n'est proposé que pour un élément
+  publié ; **Publier**, que pour un brouillon ou un annulé.
+- **Pas de Page publique sous Autres actions** : l'élément est un brouillon ; le
+  public ne le voit pas encore. Le **Publier** d'abord.
+- **J'ai annulé un élément par erreur** : **Autres actions**, puis **Publier**
+  (ou **Repasser en brouillon**). Rien n'a été perdu.
+- **Supprimer définitivement ne fait rien** : cocher d'abord la case
+  **Je confirme vouloir supprimer cet élément.**
 - **La fiche ne s'enregistre pas** : un message orange dit « Rien n'est
   enregistré », et un autre, sous le champ en cause (le curseur y est déjà),
   dit quoi faire ; ce que vous aviez tapé est resté. La liste des messages
