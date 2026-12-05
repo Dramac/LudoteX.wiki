@@ -347,10 +347,12 @@ Ce qu'il faut savoir :
   visibles de quiconque ouvre la page du planning** — tout le monde, sauf si
   le module est réglé sur « bénévoles » dans **Visibilité des
   fonctionnalités**.
-- **L'effacement est un geste du bureau**, pas un automatisme : le bouton
-  **Purger cet événement**, sur l'écran de gestion de l'édition, efface
-  l'édition et tout ce qui s'y rattache. Tant qu'il n'est pas pressé, les
-  données restent.
+- **L'effacement est un geste du bureau**, pas un automatisme : le lien
+  **🗑️ Purger cet événement…**, en bas de l'écran de gestion de l'édition,
+  mène à une page qui dit combien de réponses et d'affectations partent ;
+  après avoir coché la case, **Purger définitivement** efface l'édition et
+  tout ce qui s'y rattache. Tant que ce n'est pas confirmé, les données
+  restent.
 - **Il n'existe pas de bouton pour retirer un seul bénévole** : si quelqu'un
   demande à être effacé avant la fin, seule la purge de l'édition entière le
   fait.

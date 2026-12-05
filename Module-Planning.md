@@ -44,7 +44,8 @@ l'administrateur de les combler à la main.
 ## Le déroulé, étape par étape (côté bureau)
 
 1. **Ouvrir le questionnaire** : un administrateur crée l'édition de
-   l'événement dans `/planning/admin`, définit la trame (les postes à
+   l'événement depuis **Planning bénévole** (thème « L'événement » de
+   l'administration), définit la trame (les postes à
    pourvoir — accueil, ludothèque, bar… — et les créneaux horaires de
    chaque jour), et obtient un lien de collecte unique à partager. Pour
    gagner du temps d'une édition à l'autre, le formulaire de création propose
@@ -58,10 +59,15 @@ l'administrateur de les combler à la main.
    l'ancienne édition ne sont jamais repris.
 2. **Partager le lien** aux bénévoles (par le canal de communication
    habituel de l'association).
-3. **Fermer le questionnaire** quand le bureau juge que suffisamment de
+3. **🔒 Fermer le questionnaire** quand le bureau juge que suffisamment de
    réponses sont arrivées — un bouton dédié, pas de date limite automatique.
-4. **Générer le planning** — un autre bouton dédié, qui déclenche le
-   préremplissage automatique.
+   Le geste est immédiat et se défait : **↩ Rouvrir la collecte** rouvre le
+   questionnaire, le message qui s'affiche le rappelle.
+4. **⚙️ Générer le planning** — un autre bouton dédié, qui déclenche le
+   préremplissage automatique. La première fois, il agit tout de suite.
+   Quand des affectations non verrouillées existent déjà, une case au-dessus
+   du bouton dit combien seront recalculées : la cocher, puis toucher le
+   bouton. Pour garder une affectation, la verrouiller d'abord.
 5. **Ajuster** la grille obtenue à la main, puis **publier**.
 
 Il n'y a **pas de date limite automatique** : le bureau garde la main sur le
@@ -106,18 +112,37 @@ main, au moment de la retouche.
 
 ![Grille du planning bénévole, avec des cases en manque](images/module-planning-grille-trous.png)
 
-Une fois le brouillon généré, l'écran de gestion permet de cliquer sur
-chaque case (créneau × poste) pour : remplacer la personne affectée, en
-ajouter une, en retirer une, ou **verrouiller** la case (le prochain
+L'écran de gestion se parcourt par le sommaire placé sous son titre
+(**1. Trame**, **2. Besoins**, **3. Générer**, **4. Grille**, **Réponses**,
+**Actions définitives**). Sur un téléphone, chaque grille d'une journée
+**défile de côté** dans son cadre ; la page, elle, reste à la largeur de
+l'écran.
+
+Une fois le brouillon généré, l'écran de gestion permet de toucher
+chaque case (créneau × poste) pour : **Remplacer** la personne affectée, en
+**Ajouter** une, en **Retirer** une, ou la **verrouiller** (le prochain
 préremplissage ne la touchera plus). Les propositions de remplacement sont
 classées par niveau de préférence déclaré pour ce poste, pour repérer d'un
 coup d'œil les meilleurs choix.
 
-Un code couleur indique l'état de chaque case : grisée (aucun besoin),
-trou (manque du monde), partiellement remplie, complète, ou en surcharge.
+Chaque case affiche combien de personnes elle a sur combien il en faut
+(par exemple **1/2**), et une couleur dit son état : grisée (aucun besoin),
+rouge (personne), orange (incomplète), verte (complète), bleue (trop de
+monde). Un lecteur d'écran annonce l'état en mots.
 
 L'horaire d'un créneau peut aussi être modifié directement depuis la
-grille.
+grille, en touchant l'horaire. **Retirer** une personne d'une case ne la
+supprime pas du planning : elle reste dans les réponses et peut être
+remise par **Ajouter**.
+
+### Supprimer un poste ou un créneau
+
+Dans **1. Trame**, chaque poste et chaque créneau a son lien rouge
+**Supprimer…** ; un créneau se supprime aussi depuis sa page (toucher son
+horaire dans la grille), dans le cadre rouge **Actions définitives**, en bas.
+Une page dit combien de cases, d'affectations et de souhaits partent avec
+lui. Cocher la case, puis toucher **Supprimer définitivement** ;
+**Annuler** ramène à la gestion. C'est définitif.
 
 ## Publication et « Mon planning »
 
@@ -139,8 +164,25 @@ Depuis l'écran d'administration, le planning peut être exporté :
 Une fois l'événement passé, les données du planning (noms, disponibilités,
 affectations) peuvent être **purgées** depuis l'espace administrateur — geste
 recommandé pour respecter la finalité limitée de ces données personnelles.
-C'est un geste du bureau, pas un automatisme : tant que **Purger cet
-événement** n'est pas pressé, les données restent. La purge ne touche pas
+C'est un geste du bureau, pas un automatisme : tant que la purge n'est pas
+confirmée, les données restent.
+
+1. En bas de l'écran de gestion de l'édition, dans le cadre rouge **Actions
+   définitives**, toucher **🗑️ Purger cet événement…**.
+2. Une page dit **combien** de réponses, de souhaits et d'affectations
+   seront effacés (jamais un nom). Cocher **Je confirme vouloir purger
+   cette édition.**
+3. Toucher le bouton rouge **Purger définitivement**. **Annuler** ramène à
+   la gestion sans rien effacer.
+
+```mermaid
+flowchart LR
+    A["🗑️ Purger cet événement…"] --> B["Page de confirmation<br/>(des nombres)"]
+    B --> C["Cocher la case"]
+    C --> D["Purger définitivement"]
+    B --> E["Annuler : rien n'est effacé"]
+```
+ La purge ne touche pas
 les sauvegardes déjà faites : celles du serveur disparaissent d'elles-mêmes
 en une trentaine de jours, une sauvegarde téléchargée reste à supprimer
 vous-même (voir [RGPD](Rgpd)).
@@ -166,6 +208,19 @@ renvoyer : rien n'est à retaper.
 questionnaire pendant que la page était ouverte. Les réponses déjà envoyées
 sont conservées ; celle-ci ne peut plus l'être. Le bouton **↩ Rouvrir la
 collecte**, sur l'écran d'administration de l'édition, permet de la rouvrir.
+
+**« Cochez la case pour confirmer »** (purge, suppression d'un poste ou
+d'un créneau, génération du planning). Rien n'a été effacé ni recalculé :
+cocher la case affichée juste au-dessus du message, puis toucher de nouveau
+le bouton.
+
+**« Planning introuvable » ou « … introuvable : il a sans doute déjà été
+supprimé ».** La page avait été ouverte avant une purge ou une suppression
+faite ailleurs (un autre onglet, un autre membre du bureau). Rien n'a été
+modifié : la liste ou la gestion affichée est à jour.
+
+**La grille est coupée sur le téléphone.** Elle défile de côté : faire
+glisser la grille, pas la page.
 
 **Un bénévole a perdu son code personnel.** Il n'existe aucun moyen de le lui
 renvoyer. Qu'il remplisse simplement le formulaire à nouveau : une nouvelle
