@@ -244,7 +244,7 @@ Depuis **Catalogue et sauvegardes** (thème « Données ») :
 > La sauvegarde contient les **données**, pas les images : après une
 > restauration, **le logo est à redéposer** depuis « Identité ». Voir
 > « L'identité de l'association » plus bas. Les images des boîtes, elles, se
-> recopient depuis BoardGameGeek : écran **Jeux**, **Récupérer les données
+> recopient depuis BoardGameGeek : écran **Rechercher un jeu**, **Récupérer les données
 > BGG manquantes**.
 
 ### Récupérer une archive du serveur
@@ -327,6 +327,15 @@ Pour une catégorie qui n'est pas dans la liste, la taper dans le champ
 Ambiance »). Une catégorie déjà connue est reconnue même tapée sans ses
 majuscules ni ses accents : « bluff » rejoint « Bluff », sans en créer une
 seconde. Même règle quand on corrige la fiche d'un jeu.
+
+Presser **Créer le jeu** : la fiche du nouveau jeu s'ouvre, avec sa première
+boîte et son étiquette à imprimer.
+
+### Si ça ne marche pas
+
+- **« Le nom est obligatoire. »** Le jeu n'est pas créé ; ce que vous avez
+  tapé reste dans les cases. Taper le nom dans **Nom du jeu**, puis presser
+  à nouveau **Créer le jeu**.
 
 ## Corriger la fiche d'un jeu
 
@@ -671,11 +680,11 @@ Ce qu'il faut savoir :
 - **L'image de la boîte est une copie gardée par le site.** Le site la copie
   depuis BoardGameGeek quand vous pressez **Interroger BoardGameGeek** ou
   **C'est ce jeu**, et quand vous pressez **Récupérer les données BGG
-  manquantes** sur l'écran **Jeux**. Ouvrir la fiche ne contacte donc pas
+  manquantes** sur l'écran **Rechercher un jeu**. Ouvrir la fiche ne contacte donc pas
   BoardGameGeek. Elle n'apparaît que dans l'administration, jamais sur les
   pages publiques. Tant qu'elle n'est pas copiée, la fiche le dit en une
   phrase, sous la date des données.
-- **Récupérer les jeux déjà reliés d'un coup** : sur l'écran **Jeux**
+- **Récupérer les jeux déjà reliés d'un coup** : sur l'écran **Rechercher un jeu**
   (« Rechercher un jeu »), l'encadré **Données BoardGameGeek** dit combien de
   fiches n'ont pas encore de données BGG, « ou pas encore l'image de la
   boîte ». Presser **Récupérer les données BGG manquantes** : chaque pression
@@ -701,7 +710,7 @@ Ce qu'il faut savoir :
   administre le serveur.
 - **« BoardGameGeek demande d'attendre »** : BoardGameGeek limite le nombre
   de demandes. Rien n'est perdu : réessayer dans quelques minutes. Sur
-  l'écran **Jeux**, ce qui avait été récupéré avant le message est gardé.
+  l'écran **Rechercher un jeu**, ce qui avait été récupéré avant le message est gardé.
 - **« BoardGameGeek ne répond pas pour le moment »** : le site BoardGameGeek
   est en panne, ou la connexion du serveur est coupée. Réessayer plus tard.
 - **« La réponse de BoardGameGeek est illisible »** : réessayer plus tard ;
@@ -720,7 +729,7 @@ Ce qu'il faut savoir :
 - **L'image de la boîte ne s'affiche pas** sur la fiche d'un jeu relié :
   - *« L'image de la boîte n'est pas encore copiée sur ce site »* : presser
     **Interroger BoardGameGeek** sur la fiche, ou **Récupérer les données
-    BGG manquantes** sur l'écran **Jeux**.
+    BGG manquantes** sur l'écran **Rechercher un jeu**.
   - *Ni image, ni phrase* : BoardGameGeek n'a pas d'image pour ce jeu, ou
     son image n'a pas pu être copiée (voir le message suivant). **Interroger
     BoardGameGeek** réessaie ; **Ouvrir … sur BoardGameGeek** montre la boîte
@@ -888,11 +897,14 @@ Ce qu'il faut savoir :
 - **Réimprimer après une correction** : quand une correction de la fiche
   change l'étiquette, la fiche propose **Réimprimer les étiquettes de ce
   jeu** (voir « Corriger la fiche d'un jeu »).
-- **Imprimer des étiquettes en lot** : depuis « Étiquettes », cocher les
-  jeux voulus (avec un menu **Catégorie**, qui garde les jeux portant cette
-  catégorie parmi d'autres, et un bouton tout/aucun),
-  régler la mise en page (marges, nombre de lignes et de colonnes), puis
-  générer un PDF prêt à imprimer sur planche A4.
+- **Imprimer des étiquettes en lot** : depuis « Étiquettes », choisir au
+  besoin une **Catégorie** et presser **Filtrer** (la liste garde les jeux
+  qui portent cette catégorie parmi d'autres), cocher les jeux voulus, un
+  par un ou par **Tout cocher**, régler la mise en page (marges, nombre de
+  lignes et de colonnes), puis presser **Générer le PDF**, prêt à imprimer
+  sur planche A4. L'écran est fait pour un ordinateur, qui imprime ; sur un
+  téléphone il reste lisible et tout y marche, mais on choisit mal une
+  planche sur un petit écran.
 
 > Rappel important : l'adresse encodée dans chaque QR code dépend du nom de
 > domaine choisi (réglage `BASE_URL`). N'imprimer les étiquettes
@@ -1040,6 +1052,12 @@ long pour sa case, il s'imprime un peu plus petit, jamais coupé.
 
 ### Si ça ne marche pas
 
+- **Tout cocher ne fait rien.** Le navigateur n'exécute pas les scripts de
+  la page (réglage, très vieux navigateur) : cocher les jeux case par case,
+  la génération du PDF marche de même. Le compte « étiquette(s)
+  sélectionnée(s) » sous la mise en page n'affiche alors qu'un tiret.
+- **La liste ne change pas après le choix d'une catégorie.** Presser
+  **Filtrer**, à côté du menu. **Toutes** remet la liste entière.
 - **Le code n'apparaît pas sur les étiquettes.** Vérifier que la case
   **Imprimer le code de la boîte sur l'étiquette** est cochée, puis
   réimprimer : les étiquettes déjà sorties de l'imprimante ne changent pas
@@ -1658,7 +1676,7 @@ affichée sur les fiches publiques » confirme l'enregistrement.
   - l'image n'est pas encore copiée sur le site : sa fiche d'administration
     le dit (« L'image de la boîte n'est pas encore copiée sur ce site »).
     Presser **Récupérer les données BGG manquantes** depuis l'écran
-    **Jeux** ;
+    **Rechercher un jeu** ;
   - BoardGameGeek n'a pas d'image pour ce jeu, ou elle n'a pas pu être
     copiée : voir « L'image de la boîte ne s'affiche pas » plus haut.
 - **Une image montre des personnes** : c'est rare, une image de
