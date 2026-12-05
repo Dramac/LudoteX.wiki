@@ -98,7 +98,9 @@ faire vérifier (voir [Déploiement](Deploiement)).
 
 Depuis **Catalogue et sauvegardes**, section « Archives du serveur » :
 **Télécharger** la ligne **Filet avant restauration** la plus récente, puis
-la restaurer depuis la même page. Ce filet est effacé du serveur au bout de
+la restaurer depuis la même page, dans **Actions définitives** :
+choisir le fichier, cocher la case **Je remplace toutes les données par
+cette sauvegarde**, puis **Restaurer**. Ce filet est effacé du serveur au bout de
 30 jours. Voir [Guide administrateur](Guide-Admin), « Récupérer une archive
 du serveur ».
 

@@ -66,9 +66,8 @@ De haut en bas :
   **Types de programme**, **Types de séance** ; **Publics du programme**,
   **Publics** ; **Lieux du programme**, **Lieux et tables** ; **Données &
   sauvegarde**, **Catalogue et sauvegardes** ; **Palmarès**, **Gagnants des
-  tournois**. Les pages **Types de séance**, **Publics** et **Lieux et
-  tables** portent désormais le même titre que le menu ; les autres gardent
-  leur ancien titre pour l'instant.
+  tournois**. Les pages portent désormais le même titre que le menu, sauf
+  **Gagnants des tournois**, qui s'intitule encore « Palmarès ».
   **Rangement** est passé dans **Jeux et boîtes**. Deux entrées sont
   nouvelles : **Programme et tournois** et **Valises**.
 - *Le bloc « À traiter » a disparu* : c'est qu'il n'y a plus rien à faire.
@@ -140,6 +139,9 @@ L'entrée **❓ Aide** de l'administration (thème « Réglages ») ouvre un
 mode d'emploi intégré à l'application, à `/admin/aide`. Il reprend
 l'essentiel de ce guide, organisé autrement : par **moment de l'événement**
 plutôt que par écran — *Avant*, *Pendant*, *Après*, et *En cas de problème*.
+Le **sommaire** sous le titre mène directement à chacune des quatre parties ;
+toutes restent dépliées, ce qui permet de chercher un mot dans la page avec
+la recherche du navigateur.
 
 C'est la page à ouvrir quand on hésite devant un bouton, en particulier
 avant une action irréversible. Les écrans les plus délicats (données et
@@ -153,13 +155,21 @@ de l'événement.
 
 ## Importer / exporter le catalogue
 
-Depuis **Catalogue et sauvegardes** (thème « Données ») :
+Depuis **Catalogue et sauvegardes** (thème « Données »). La page commence
+par les exports et les archives du serveur, gestes sans risque ; viennent
+ensuite l'import du catalogue, puis, en dernier, dans le cadre rouge
+**Actions définitives**, la restauration d'une sauvegarde complète (sur
+téléphone, tout en bas de la page ; sur ordinateur, en bas de la seconde
+colonne).
 
-![Écran Données et sauvegarde : import, export et sauvegarde](images/guide-admin-donnees-sauvegarde.png)
+![Écran Catalogue et sauvegardes : exports, archives du serveur, import du catalogue et restauration dans les actions définitives](images/guide-admin-donnees-sauvegarde.png)
 
 - **Catalogue — importer (CSV)** : choisir un fichier CSV (le même format
-  que celui utilisé pour la mise en place initiale), puis presser
-  **Importer**, pour créer ou mettre à jour des fiches de jeux en une fois.
+  que celui utilisé pour la mise en place initiale), cocher la case **Je mets
+  à jour le catalogue avec ce fichier**, puis presser **Importer**, pour
+  créer ou mettre à jour des fiches de jeux en une fois. La phrase sous la
+  case rappelle ce qui va se passer : aucun jeu n'est supprimé, mais les
+  fiches présentes dans le fichier sont remplacées par lui.
   Seul le CSV est accepté : un classeur Excel s'enregistre d'abord au format
   CSV, et le fichier obtenu s'importe tel quel, accents compris. Dans ce cas
   le message de fin d'import précise que le fichier « a été lu comme un CSV
@@ -238,8 +248,15 @@ Depuis **Catalogue et sauvegardes** (thème « Données ») :
   un document confidentiel (voir [RGPD](Rgpd)). Chaque téléchargement, de
   cette sauvegarde comme d'une archive du serveur, est inscrit au
   [journal d'activité](Journal-Activite).
-- **Archives du serveur** : en bas de la page, la liste des archives que le
-  serveur dépose lui-même, voir ci-dessous.
+- **Archives du serveur** : la liste des archives que le serveur dépose
+  lui-même, voir ci-dessous.
+- **Sauvegarde complète — restaurer** (dans **Actions définitives**, en
+  dernier) : remplace **toutes** les données (prêts, tournois, programme,
+  planning) par le contenu d'une sauvegarde. Deux temps, sur la même page :
+  choisir le fichier `.zip`, puis cocher la case **Je remplace toutes les
+  données par cette sauvegarde**, et enfin cliquer sur le bouton rouge
+  **Restaurer**. L'état actuel est d'abord mis de côté sur le serveur
+  (**Filet avant restauration**, dans « Archives du serveur »).
 
 > La sauvegarde contient les **données**, pas les images : après une
 > restauration, **le logo est à redéposer** depuis « Identité ». Voir
@@ -264,8 +281,8 @@ Pour revenir à l'une d'elles :
 
 1. Cliquer sur **Télécharger** sur sa ligne : le fichier arrive dans le
    navigateur.
-2. Dans « Sauvegarde complète — restaurer », choisir ce fichier, puis
-   cliquer sur **Restaurer**.
+2. Dans **Actions définitives**, « Sauvegarde complète — restaurer » : choisir ce fichier, cocher la case **Je remplace toutes les
+   données par cette sauvegarde**, puis cliquer sur **Restaurer**.
 
 La liste ne permet ni de supprimer ni de modifier une archive : le serveur
 garde les 60 sauvegardes de routine les plus récentes (un mois) et efface
@@ -288,6 +305,10 @@ les filets au bout de 30 jours.
 - **« le dossier des sauvegardes n'a pas pu être lu »** : un problème de
   réglage sur le serveur. Prévenir la personne référente technique ; la
   sauvegarde complète du haut de la page reste disponible.
+- **« Cochez la case … pour restaurer : rien n'a été remplacé »** (ou
+  « … pour importer : rien n'a été importé ») : la case de confirmation
+  n'était pas cochée. Rien n'a changé. Le navigateur ne garde pas le fichier
+  choisi : le choisir de nouveau, cocher la case, puis recommencer.
 - **La restauration refuse le fichier** : vérifier qu'il s'agit bien du
   fichier `.zip` téléchargé, sans l'avoir ouvert ni modifié. Voir aussi
   l'aide en ligne, « J'ai restauré la mauvaise sauvegarde ».
@@ -1424,7 +1445,7 @@ adresse de contact, l'adresse du code source de l'application, votre logo, la
 couleur du site et, si vous le souhaitez, le lien BoardGameGeek et l'image de
 la boîte sur les fiches publiques.
 
-![Écran Identité de l'association, rempli avec un nom d'association fictif](images/guide-admin-identite.png)
+![Écran Identité, rempli avec un nom d'association fictif](images/guide-admin-identite.png)
 
 ### Le nom de l'association
 
@@ -1707,8 +1728,7 @@ affichée sur les fiches publiques » confirme l'enregistrement.
 
 ## Le nom, la date et les inscriptions de l'événement
 
-Depuis **Nom, date, éditions** (thème « L'événement » ; la page s'intitule
-« Gestion de l'événement »), trois réglages à
+Depuis **Nom, date, éditions** (thème « L'événement »), trois réglages à
 poser une fois, en début de préparation.
 
 Le **nom de l'événement** — « Festival du Jeu 2026 », « Week-end ludique de
@@ -1782,7 +1802,7 @@ qui servent l'accueil, le programme et l'écran de salle.
 
 ```mermaid
 flowchart LR
-    A[Gestion de l'événement] --> B[Section Éditions]
+    A[Nom, date, éditions] --> B[Section Éditions]
     B --> C[Nom, premier jour, dernier jour]
     C --> D[Enregistrer l'édition]
     D --> E[Statistiques : menu Période]
@@ -1811,7 +1831,7 @@ Depuis « Écran de salle », gérer les **annonces** du moment (en haut de la
 page) et, repliés sous **Réglages de l'écran**, les **panneaux** affichés sur le [tableau de bord `/live`](Module-Ecran-Salle), dont les
 **gagnants des tournois du jour** : leur nom y est projeté, et annoncé 15 minutes. Le titre, lui,
 ne se règle pas ici : c'est le nom de l'événement (la page le rappelle et
-renvoie vers « Gestion de l'événement »).
+renvoie vers « Nom, date, éditions »).
 
 **Ajouter une annonce** l'ajoute à celles qui passent déjà : plusieurs
 annonces **défilent** l'une après l'autre dans le même bandeau, environ
