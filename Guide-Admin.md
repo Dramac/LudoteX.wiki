@@ -78,8 +78,8 @@ De haut en bas :
   **Publics** ; **Lieux du programme**, **Lieux et tables** ; **Données &
   sauvegarde**, **Catalogue et sauvegardes** ; **Palmarès**, **Gagnants des
   tournois**. Les pages portent désormais le même titre que le menu.
-  **Rangement** est passé dans **Jeux et boîtes**. Deux entrées sont
-  nouvelles : **Programme et tournois** et **Valises**.
+  **Rangement** est passé dans **Jeux et boîtes**. Trois entrées sont
+  nouvelles : **Programme et tournois**, **Tombola** et **Valises**.
 - *Le bloc « À traiter » a disparu* : c'est qu'il n'y a plus rien à faire.
 
 ## Les listes réglables
@@ -2114,7 +2114,12 @@ préremplissage de planning, etc.) est décrite dans leurs pages dédiées :
 [Module Tournois](Module-Tournois) et
 [Module Planning bénévole](Module-Planning). Les deux sont accessibles
 directement depuis l'administration : **Programme et tournois** et
-**Planning bénévole**, thème « L'événement ».
+**Planning bénévole**, thème « L'événement ». La saisie des tirages de la
+tombola s'y trouve aussi, sous **Tombola** (voir [Module Tombola](Module-Tombola)).
+
+Si l'une de ces trois pages affiche « Module indisponible », son module est
+désactivé : la page le dit et propose le lien **Fonctionnalités**, où le
+réactiver.
 
 ## Voir aussi
 

@@ -25,7 +25,8 @@ association sans tombola ne voit rien changer.
 3. **Enregistrer**.
 
 L'entrée **Tombola** apparaît alors dans le menu des bénévoles (elle mène à la
-saisie des tirages) ; en **Visible par tous**, le public la trouve aussi dans
+saisie des tirages) ; dans l'administration, elle figure toujours dans le
+thème « L'événement », même module désactivé ; en **Visible par tous**, le public la trouve aussi dans
 son menu, groupe **L'événement** (elle mène à la page publique). Ce que le
 public voit dépend de l'état choisi :
 
@@ -43,7 +44,9 @@ c'est un écran projeté, pas un lien de menu. Voir
 ## La page Tombola
 
 Elle s'ouvre par l'entrée **Tombola** du menu, sur un téléphone activé comme
-bénévole (voir [Guide bénévole](Guide-Benevole)). Le lien **Voir la page
+bénévole (voir [Guide bénévole](Guide-Benevole)), ou par l'entrée **Tombola**
+de l'administration (thème « L'événement ») : un administrateur connecté y
+retrouve en plus le lien **← Administration** en haut de page. Le lien **Voir la page
 publique**, sous le titre, montre ce que voient les visiteurs. De haut en
 bas :
 
@@ -257,7 +260,8 @@ années séparées. Voir [Avant, pendant, après](Avant-pendant-apres).
   « Activer le module »), ou votre téléphone n'est pas activé comme bénévole
   (voir [Guide bénévole](Guide-Benevole)).
 - **La page affiche « Module indisponible »** : le bureau a désactivé la
-  tombola.
+  tombola. Connecté à l'administration, la page propose le lien
+  **Fonctionnalités** pour la réactiver (voir « Activer le module »).
 - **Pas de bloc « Tombola » sur la page Annonce en salle** : le module
   Tombola est désactivé. Le bloc revient dès que le bureau le réactive (voir
   « Activer le module »).
