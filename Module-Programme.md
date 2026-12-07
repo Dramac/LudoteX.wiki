@@ -392,16 +392,19 @@ N'ajoutez que ceux qui désignent bien une zone de la salle.
 ### La grille par lieu
 
 Une partie par jour, une ligne par lieu, les heures de gauche à droite. Toucher
-une séance ouvre sa page. Sur téléphone, faire glisser la grille de côté : la
-colonne des lieux reste en place. Les boutons du haut mènent à chaque jour.
+une séance ouvre sa page. Sur téléphone, le nom de chaque lieu est écrit
+au-dessus de ses séances ; faire glisser la grille de côté pour voir les
+autres heures, le nom reste en place. Sur ordinateur, les lieux sont dans la
+colonne de gauche. Les boutons du haut mènent à chaque jour.
 
 - Un **tournoi** est plein, une **autre activité** est claire, entourée de
   tirets. C'est aussi écrit sur chaque séance.
 - Là où une séance est courte, les heures sont dessinées plus larges pour qu'elle
   reste lisible : se fier aux heures écrites.
-- Une séance sans lieu est sous **Lieu à préciser** ; un lieu tapé à la main, hors
-  de la liste, sous **Autre lieu**. Une séance de plus de douze heures continue
-  sur le jour suivant (« Suite »).
+- Une séance sans lieu est sous **Lieu à préciser**. Un lieu tapé à la main,
+  hors de la liste des lieux (« Scène », par exemple), a sa propre ligne à son
+  nom ; les bénévoles y lisent « hors de la liste des lieux ». Une séance de
+  plus de douze heures continue sur le jour suivant (« Suite »).
 - Tous les jours de l'édition en cours qui ont une séance y sont (un montage la
   veille, par exemple), pas seulement les deux jours de l'événement.
 
@@ -442,9 +445,10 @@ pour une affiche, imprimer depuis un appareil **sans** accès bénévole.
   rangée sous la veille.
 - **La grille par lieu est vide ou dit « Aucune date d'événement »** : régler la
   **date de l'événement** (`/admin` → **Nom, date, éditions**).
-- **Une séance est sous « Autre lieu »** : son lieu n'est pas dans la liste.
+- **Un lieu porte « hors de la liste des lieux »** : il a été tapé à la main.
   Corriger le **Lieu** sur sa fiche, ou **Ajouter comme lieu** (`/admin` →
-  **Lieux et tables**).
+  **Lieux et tables**) : ses séances le rejoignent, avec le décompte des
+  tables si vous en indiquez.
 - **La grille imprimée est coupée ou en hauteur** : dans la fenêtre d'impression,
   choisir **Paysage** et le papier **A4** (certains navigateurs ignorent le format
   demandé par la page).

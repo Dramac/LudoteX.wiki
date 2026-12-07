@@ -160,8 +160,11 @@ La liste des pages de l'application. Sur téléphone, c'est une **barre en bas
 de l'écran** : trois cases pour les gestes fréquents (bénévole : **Scanner**,
 **Catalogue**, **Programme** ; public : **Catalogue**, **Programme**,
 **Grille par lieu**) et **Plus**, qui ouvre les autres entrées rangées par
-thème. Sur ordinateur, toutes les entrées sont en haut de la page, rangées de
-même. Une entrée n'apparaît que si son module est visible pour vous (voir
+thème. Sur ordinateur, le menu est en haut de la page : plus d'entrées
+directement visibles (bénévole : **Scanner**, **Catalogue**, **Jeux sortis**,
+**Carnet**, **Tournois**, **Annonce en salle** ; public : **Catalogue**,
+**Programme**, **Tournois**, **Tombola**), et **Plus**, qui ouvre les autres
+rangées par thème. Une entrée n'apparaît que si son module est visible pour vous (voir
 [Fonctionnalités](Fonctionnalites)). **À propos** n'est pas au menu : il est au
 pied de chaque page.
 

@@ -58,9 +58,12 @@ La page où vous êtes est marquée d'un trait et d'un fond teinté. Pendant que
 vous tapez dans un champ (code d'une boîte, recherche), la barre s'efface
 pour laisser la place au clavier ; elle revient dès que vous touchez ailleurs.
 
-Sur ordinateur ou tablette, il n'y a pas de barre : toutes les entrées sont
-en haut de la page, rangées par thème. **À propos** est au pied de chaque
-page.
+Sur ordinateur, il n'y a pas de barre : le menu est en haut de la page. Les
+entrées du comptoir y sont directement — **Scanner**, **Catalogue**, **Jeux
+sortis**, **Carnet**, **Tournois**, **Annonce en salle** (et **Administration**
+pour le bureau connecté) — puis **Plus** ouvre les autres en dessous, rangées
+par thème comme sur téléphone. Un clic ailleurs ou la touche **Échap** le
+referme. **À propos** est au pied de chaque page.
 
 ```mermaid
 flowchart LR
@@ -73,9 +76,10 @@ flowchart LR
 
 ### Si ça ne marche pas
 
-- **Pas de barre en bas de l'écran** : la fenêtre est large (ordinateur,
-  tablette en paysage) — le menu est alors en haut de la page. Ou un champ
-  de saisie est actif : toucher en dehors du champ.
+- **Pas de barre en bas de l'écran** : la fenêtre est large (ordinateur) —
+  le menu est alors en haut de la page. Ou un champ de saisie est actif :
+  toucher en dehors du champ.
+- **Sur ordinateur, une entrée n'est pas en haut** : cliquer sur **Plus**.
 - **Pas de case Scanner** : votre téléphone n'est pas activé (voir le §1).
 - **Une entrée manque dans Plus** : le bureau a masqué ou désactivé ce
   module (voir [Fonctionnalités](Fonctionnalites)).
