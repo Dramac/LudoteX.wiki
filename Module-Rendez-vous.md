@@ -31,7 +31,7 @@ retouche ensuite à la main, sans toucher aux autres.
 
 ```mermaid
 flowchart LR
-    R["Rendez-vous régulier<br/>« chaque mardi, 20 h – 23 h »"] -->|"crée tout seul,<br/>3 mois à l'avance"| V["Rendez-vous<br/>mardi 1er, mardi 8, mardi 15…"]
+    R["Rendez-vous régulier<br/>« chaque mardi, 20h – 23h »"] -->|"crée tout seul,<br/>3 mois à l'avance"| V["Rendez-vous<br/>mardi 1er, mardi 8, mardi 15…"]
     V --> D["Déplacer<br/>(date, heures, lieu)"]
     V --> A["Annuler<br/>(reste affiché, barré)"]
     A --> T["Rétablir"]
@@ -109,7 +109,7 @@ lieu a sa carte, dans la liste **Lieux** :
    existe).
 2. Remplir **Nom (publié)**, choisir le **Lieu**, le **Type**, l'**Heure de
    début** et l'**Heure de fin**. Une heure de fin plus tôt que le début veut
-   dire le lendemain : une soirée de 21 h à 1 h reste la soirée du jour où
+   dire le lendemain : une soirée de 21h à 1h reste la soirée du jour où
    elle commence. Les heures se choisissent dans une liste, **au quart
    d'heure** (20:00, 20:15, 20:30…), qui s'ouvre sur l'heure déjà
    choisie.
@@ -314,7 +314,7 @@ Connecté à l'administration, scannez une boîte avec le **Scanner** de
 LudoteX. Pendant un rendez-vous en cours (d'une heure avant le début à trois
 heures après la fin), l'écran du jeu propose **Joué ce soir** à la place des
 boutons de prêt — **Joué aujourd'hui** pour un rendez-vous qui commence
-avant 17 h.
+avant 17h.
 
 1. Appuyer sur **Joué ce soir**.
 2. Vous revenez au scanner, prêt pour la boîte suivante, avec la phrase

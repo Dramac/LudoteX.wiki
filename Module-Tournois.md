@@ -206,7 +206,7 @@ noms reportés restent masqués. **Retirer de l'annonce** le rend au brouillon, 
 dans les deux cas, les inscrits sont gardés.
 
 Un bénévole peut aussi **ouvrir d'un coup** tous les tournois, en brouillon ou
-annoncés, programmés le jour même, la séance de 0 h 30 comptant pour la veille —
+annoncés, programmés le jour même, la séance de 0h30 comptant pour la veille —
 pratique le matin de l'événement plutôt que de les ouvrir un par un :
 
 1. Sur la liste des tournois, toucher **Ouvrir tous les tournois du jour**.
@@ -348,7 +348,7 @@ Le jeu lié s'affiche aussi sur la page publique du tournoi, et mène au catalog
 ### Préparer la sortie
 
 Dans les **deux heures** qui précèdent le début, le **scanner** montre en haut
-**Boîtes à sortir bientôt** : « Azul, 14 h 30, Mezzanine : 4 boîtes à sortir —
+**Boîtes à sortir bientôt** : « Azul, 14h30, Mezzanine : 4 boîtes à sortir —
 3 disponibles », et où elles sont rangées si le rangement le sait. Le public ne
 le voit jamais, ni l'écran de salle.
 
@@ -531,7 +531,7 @@ exemple « 2-1 ») apparaît sur la page de suivi public.
 - **Palmarès** (`/palmares`, entrée **Palmarès** du menu, groupe **L'événement**, et lien
   **Voir le palmarès** sur la liste des tournois et sur la page d'un tournoi qui a un
   gagnant) : les gagnants de l'édition en cours, par jour et par
-  heure (une heure avant 6 h compte avec la veille). Il suit la visibilité du module
+  heure (une heure avant 6h compte avec la veille). Il suit la visibilité du module
   Tournois. Ni l'accueil, ni le programme, ni la grille par lieu, ni
   les agendas ne montrent de gagnant.
 - **[Écran de salle](Module-Ecran-Salle)** : les gagnants enregistrés dans la journée, et une

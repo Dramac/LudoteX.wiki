@@ -32,7 +32,7 @@ de la même façon. Voir [Fonctionnalités](Fonctionnalites).
 - **jeux différents prêtés** : combien de jeux du catalogue sont sortis au
   moins une fois, sur le nombre de jeux du catalogue (« 241 / 674 ») ;
 - **jeux dehors au pic** : le plus grand nombre de jeux dehors en même
-  temps, avec son heure (« sam. 21 h ») — voir
+  temps, avec son heure (« sam. 21h ») — voir
   [le comptoir heure par heure](#le-comptoir-heure-par-heure) ;
 - **durée moyenne** d'un prêt : calculée uniquement sur les prêts rendus
   au comptoir. Les retours non scannés et les jeux rendus à la clôture de
@@ -129,7 +129,7 @@ Elle montre deux graphiques, puis un tableau :
   dehors à la fin de l'heure**.
 
 En passant la souris sur une barre ou sur un point, une bulle donne le
-chiffre exact (« sam. 19 h : 55 retours »). Sur téléphone, les graphiques
+chiffre exact (« sam. 19h : 55 retours »). Sur téléphone, les graphiques
 sont plus larges que l'écran : les faire glisser du doigt vers la gauche.
 Au clavier, la touche Tab sélectionne un graphique, puis les flèches le
 font défiler.
@@ -164,8 +164,8 @@ dire beaucoup de pièces d'identité en pochette et peu de jeux sur les
 Chaque journée va de sa première à sa dernière heure de prêts ou de
 retours. Une heure creuse au milieu de la journée est montrée, à zéro ; la
 nuit ne l'est pas. Une soirée qui finit après minuit reste sur sa journée
-(une journée commence à 6 h). Le jour du passage à l'heure d'hiver, les deux
-« 2 h » sont distinctes (« 2 h » et « 2 h bis »).
+(une journée commence à 6h). Le jour du passage à l'heure d'hiver, les deux
+« 2h » sont distinctes (« 2h » et « 2h bis »).
 
 Si plusieurs heures font jeu égal au pic, c'est **la première** qui est
 retenue.
@@ -196,7 +196,7 @@ jeu qui en a plusieurs.
 
 Dans les deux tableaux : le temps total pendant lequel aucune boîte n'était
 disponible, et la plus longue de ces périodes, avec son heure de début et
-de fin (« 2 h 31 sam. 15:54 → 18:25 »). Le jeu dehors le plus longtemps est
+de fin (« 2h31 sam. 15:54 → 18:25 »). Le jeu dehors le plus longtemps est
 en tête. La page montre les **20 premiers** de chaque tableau ; l'export
 Excel les donne tous, feuille **Tous sortis**.
 
@@ -472,7 +472,7 @@ le volet du même nom s'ouvre : saisir **Début** et **Fin**, puis
 **Appliquer**. Ce volet peut aussi s'ouvrir directement, en touchant
 **Autre période…** sous le menu.
 
-Une édition compte ses jours **en entier** : un prêt de 23 h 30 le dernier
+Une édition compte ses jours **en entier** : un prêt de 23h30 le dernier
 soir est dedans. En arrivant sur la page sans rien choisir, vous voyez la
 **dernière édition commencée** ; s'il n'y en a aucune, toute la période.
 La période affichée est rappelée en haut de la page, ligne « Période ».

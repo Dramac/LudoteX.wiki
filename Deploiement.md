@@ -608,7 +608,7 @@ touche un composant utilisé par l'application, **le serveur redémarre
 lui-même les services concernés** : l'application et le site de formation,
 et aussi nginx, qui est arrêté puis relancé. Constaté en production : plus de
 quarante démarrages de l'application depuis juillet, dont tous ne sont pas des
-mises à jour faites à la main — le 12 septembre à 6 h 58, par exemple, c'est
+mises à jour faites à la main — le 12 septembre à 6h58, par exemple, c'est
 le système qui a tout redémarré, sans que personne y ait touché.
 
 Hors événement, c'est le bon réglage : un VPS que personne n'administre au

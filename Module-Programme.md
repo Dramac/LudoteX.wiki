@@ -376,7 +376,7 @@ suit. Le programme de l'édition reste affiché dessous. Les bénévoles gardent
   **type** et par **public**, avec des puces pour retirer un filtre en un tap.
   Chaque case est un lien vers la page de l'élément ou du tournoi. Une séance
   qui commence **après minuit et avant 6 heures** est rangée sous la veille :
-  celle de 0 h 30 dans la nuit de samedi à dimanche se lit sous samedi.
+  celle de 0h30 dans la nuit de samedi à dimanche se lit sous samedi.
   - En tête, **En ce moment** montre ce qui a lieu, et **Ensuite** ce qui
     commence dans les deux heures, quels que soient les filtres. Rien ne
     s'affiche quand il ne se passe rien. Recharger la page pour mettre à jour.

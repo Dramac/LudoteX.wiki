@@ -248,7 +248,7 @@ demander.
 
 - dans une bande verte, **15 minutes** après son enregistrement, à son tour parmi les
   annonces ;
-- dans le panneau **Derniers gagnants**, **jusqu'à 6 h le lendemain matin**. Seuls ceux
+- dans le panneau **Derniers gagnants**, **jusqu'à 6h le lendemain matin**. Seuls ceux
   enregistrés dans la journée y sont, jamais ceux d'une édition passée ;
 - **jamais** si le module Tournois est réservé aux bénévoles ou désactivé, si le bureau a
   décoché **Gagnants des tournois du jour**, ou si le tournoi est annulé ou en brouillon ;

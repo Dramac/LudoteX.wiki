@@ -374,7 +374,7 @@ l'écran de la salle, si le bureau l'a permis.
 1. Appuyer sur **Plus**, en bas de l'écran, puis sur **Annonce en salle**.
 2. Taper le texte dans **Texte de l'annonce** (200 caractères au plus).
 3. Choisir la **Durée d'affichage** : **15 min**, **30 min** (choisi
-   d'office), **1 h** ou **2 h**. Passé ce délai, l'annonce disparaît d'elle-même.
+   d'office), **1h** ou **2h**. Passé ce délai, l'annonce disparaît d'elle-même.
 4. Appuyer sur **Ajouter une annonce**. Le message « Annonce ajoutée,
    affichée en salle jusqu'à 15:30. » le confirme.
 

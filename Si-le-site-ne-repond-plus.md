@@ -31,8 +31,8 @@ grave, le rattrapage ci-dessous couvre les deux cas. Passer à la feuille.
 
   | Heure | Code de la boîte | Prêt ou retour | Pochette n° | Rattrapé |
   |---|---|---|---|---|
-  | 14 h 05 | 042 | prêt | 7 | ☐ |
-  | 14 h 07 | 118 | retour | 3 | ☐ |
+  | 14h05 | 042 | prêt | 7 | ☐ |
+  | 14h07 | 118 | retour | 3 | ☐ |
 
 - Décider **qui fera le rattrapage** quand le site reviendra : une seule
   personne par feuille.

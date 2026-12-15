@@ -83,7 +83,7 @@ image n'a ni cadre vide ni message.
 **Les boîtes de ce jeu (bénévoles).** Sur un téléphone où l'accès bénévole
 est activé, la fiche liste, sous le bouton **📷 Prêter / rendre ce jeu**,
 chaque boîte du jeu avec son code et son état : « disponible », « sortie
-depuis 1 h 15 (à 14:03) », « en tournoi depuis… » ou « en démo depuis… ». La boîte dont on
+depuis 1h15 (à 14:03) », « en tournoi depuis… » ou « en démo depuis… ». La boîte dont on
 vient d'ouvrir la fiche est marquée « (cette boîte) ». Pratique pour
 retrouver un exemplaire qui n'est pas revenu depuis longtemps. Le numéro
 de pochette n'y figure jamais : la fiche est la page que l'on montre au

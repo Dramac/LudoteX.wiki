@@ -41,7 +41,7 @@ l'ordre des heures.
 - Une séance **annulée** reste affichée, barrée et marquée « annulé », dans les deux heures
   qui précèdent son début : des visiteurs l'attendent.
 - Une séance d'après minuit appartient à la soirée : à une heure du matin, l'écran montre
-  encore la veille, jusqu'à 6 h.
+  encore la veille, jusqu'à 6h.
 - Quand tout ne tient pas, la liste se coupe en **pages** qui se suivent toutes les dix
   secondes ; « page 1/2 » dit où l'on en est, et ce qui a lieu reste en tête de chaque page.
 
@@ -78,7 +78,7 @@ Quand un bénévole enregistre le gagnant d'un tournoi (voir
 [Module Tournois](Module-Tournois#enregistrer-le-gagnant)), il n'a **rien de plus à faire**
 pour l'écran de salle :
 
-- le nom rejoint le panneau **Derniers gagnants** jusqu'à 6 h le lendemain matin ;
+- le nom rejoint le panneau **Derniers gagnants** jusqu'à 6h le lendemain matin ;
 - pendant **15 minutes**, une **bande verte** l'annonce (« 🏆 Azul : victoire pour Les
   Wagonnets. Bravo ! »). Elle passe à son tour, après les annonces, 8 secondes à chaque
   fois. Plusieurs gagnants passent l'un après l'autre. Le rappel de tournoi passe devant.
@@ -191,7 +191,7 @@ soit un oubli.
 
 En haut de la page « Écran de salle », le bloc **Ajouter une annonce**
 permet d'afficher un **message ponctuel** en bandeau
-sur `/live` — par exemple « Tombola à 15 h, stand accueil. » — jusqu'à 200
+sur `/live` — par exemple « Tombola à 15h, stand accueil. » — jusqu'à 200
 caractères.
 
 1. Ouvrir `/admin` → **Écran de salle**.
@@ -238,8 +238,8 @@ sous le champ.
 
 Chaque annonce a sa propre **durée d'affichage en minutes**, obligatoire : le
 champ est prérempli avec **30 minutes**, et une annonce reste affichée
-**12 heures au plus**. Des boutons **15 min**, **30 min**, **1 h**, **4 h**
-et **12 h** remplissent ce champ en un tap. Passé ce délai, l'annonce quitte
+**12 heures au plus**. Des boutons **15 min**, **30 min**, **1h**, **4h**
+et **12h** remplissent ce champ en un tap. Passé ce délai, l'annonce quitte
 le bandeau toute seule, sans rien à faire ; les autres continuent de
 défiler.
 
@@ -293,7 +293,7 @@ Ce que les bénévoles peuvent faire, et seulement cela : ajouter une annonce
 et effacer une annonce. Les panneaux et le rappel de tournoi restent réglés
 par le bureau. Ils ont les mêmes limites que vous — 200 caractères, la même
 consigne sous le champ — et choisissent la durée parmi **15 min**,
-**30 min**, **1 h** et **2 h**.
+**30 min**, **1h** et **2h**.
 
 **Les annonces des bénévoles s'ajoutent aux vôtres** et défilent avec elles.
 **Chacun peut effacer celles des autres** : un bénévole peut retirer une
@@ -416,7 +416,7 @@ dans la barre du navigateur.
   programme de la journée.
 - **Un gagnant ne s'affiche pas.** La case **Gagnants des tournois du jour** est décochée, le
   module Tournois n'est pas ouvert au public, le tournoi est annulé ou en brouillon, il
-  appartient à une édition passée, ou le gagnant a été enregistré un autre jour (avant 6 h
+  appartient à une édition passée, ou le gagnant a été enregistré un autre jour (avant 6h
   compte avec la veille). L'écran de réglage dit les deux premiers cas.
 - **La bande verte ne passe pas.** Elle dure 15 minutes après l'enregistrement, passe à son
   tour parmi les annonces, et laisse la place au rappel de tournoi. Corriger un nom ne la
@@ -490,7 +490,7 @@ dans la barre du navigateur.
   liste montre ce qui passe réellement.
 - **Mon annonce ne reste pas affichée toute la journée.** Une annonce dure
   12 heures au plus, et 30 minutes si la durée n'est pas changée. Choisir
-  **4 h** ou **12 h** avant d'appuyer sur **Ajouter une annonce**.
+  **4h** ou **12h** avant d'appuyer sur **Ajouter une annonce**.
 - **J'ai décoché la case, mais l'annonce d'un bénévole est toujours là.**
   C'est voulu : décocher empêche d'en ajouter une nouvelle, sans retirer
   celles qui passent. Appuyer sur **Effacer** sous l'annonce.
