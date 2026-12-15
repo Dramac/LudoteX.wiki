@@ -357,6 +357,16 @@ N'ajoutez que ceux qui désignent bien une zone de la salle.
 
 ## Consulter le programme
 
+Pour le public, les entrées **Programme** et **Grille par lieu** du menu
+n'apparaissent que s'il reste une animation publiée ou un tournoi annoncé à
+venir dans les jours de l'édition. Quand plus rien n'est à venir, la page
+reste ouverte et l'annonce en tête : **Cette édition est terminée.** une fois
+l'édition passée, **Plus rien n'est à venir au programme de cette
+édition.** si la dernière séance est finie, ou **Le programme de cette
+édition n'est pas encore publié.** avant l'édition. Si des rendez-vous sont
+annoncés, le lien **Voir nos rendez-vous** suit. Le programme de l'édition
+reste affiché dessous. Les bénévoles gardent **Programme** dans leur menu.
+
 ![Programme du week-end sur téléphone, avec ses filtres](images/module-programme-grille-publique.png)
 
 - **Page `/programme`** : le calendrier du week-end, animations publiées **et
@@ -369,7 +379,8 @@ N'ajoutez que ceux qui désignent bien une zone de la salle.
     commence dans les deux heures, quels que soient les filtres. Rien ne
     s'affiche quand il ne se passe rien. Recharger la page pour mettre à jour.
 - **Grille par lieu** (`/grille`) : entrée **Grille par lieu** du menu — pour
-  le public, troisième case de la barre en bas de l'écran — et lien **Voir la
+  le public, troisième case de la barre en bas de l'écran quand une édition
+  approche — et lien **Voir la
   grille par lieu** sur la page Programme, la page Tournois et l'accueil.
   Voir ci-dessous.
 - **Page d'accueil** : les prochaines animations et tournois qui commencent
@@ -422,6 +433,11 @@ pour une affiche, imprimer depuis un appareil **sans** accès bénévole.
 
 ## Si ça ne marche pas
 
+- **Programme a disparu du menu du public** : aucune animation publiée ni
+  aucun tournoi annoncé n'est à venir dans les jours de l'édition, ou la date
+  de l'événement n'est pas réglée (**Nom, date, éditions** dans l'administration).
+  Publier les séances de la nouvelle édition et régler sa date : l'entrée
+  revient d'elle-même. Les bénévoles, eux, la voient toujours.
 - **Je ne vois pas Publier, Annuler ou Supprimer… sur une ligne** : ils sont
   rangés sous **Autres actions**. **Annuler** n'est proposé que pour un élément
   publié ; **Publier**, que pour un brouillon ou un annulé.

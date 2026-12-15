@@ -49,7 +49,11 @@ préparer avant de l'ouvrir au public.
 2. Sur la ligne **Nos rendez-vous**, cocher **Visible par tous**.
 3. **Enregistrer**.
 
-Le lien **Nos rendez-vous** apparaît alors dans les menus. Voir
+Le lien **Nos rendez-vous** apparaît alors dans le menu, dès qu'au moins un
+rendez-vous annoncé publiquement est à venir. Entre deux éditions, il prend
+place dans la barre en bas de l'écran du public ; quand une édition
+approche, l'événement garde la barre et **Nos rendez-vous** est dans
+**Plus**. Sur ordinateur, il est dans le menu du haut. Voir
 [Fonctionnalités](Fonctionnalites) pour les quatre états. Les écrans du
 bureau, eux, restent toujours ouverts à l'administration.
 
@@ -534,6 +538,10 @@ ni sur la page ni dans l'agenda.
 
 - **« Module indisponible » sur la page publique** : le module est
   désactivé. L'activer dans **Fonctionnalités** (voir plus haut).
+- **Nos rendez-vous n'apparaît pas dans le menu du public** : le module
+  n'est pas **Visible par tous**, ou aucun rendez-vous annoncé publiquement
+  n'est à venir (tous passés, annulés ou non annoncés). Ajouter un
+  rendez-vous, ou cocher **Annoncer publiquement** sur sa fiche.
 - **Le bouton « Créer un rendez-vous régulier » n'apparaît pas** : aucun
   lieu n'est encore créé, ou tous sont archivés. Ouvrir **Lieux** et en
   ajouter un.
