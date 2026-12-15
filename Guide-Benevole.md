@@ -47,10 +47,11 @@ cherchez.
 Sur téléphone, le menu est une **barre en bas de l'écran**, toujours visible :
 
 - **Scanner**, **Catalogue** et **Programme**, les gestes les plus
-  fréquents, en un appui ;
+  fréquents, en un appui (**Programme** ouvre la grille par lieu, d'où
+  **Programme en liste** mène à la liste) ;
 - **Plus** ouvre toutes les autres entrées, rangées par thème : **Au
-  comptoir** (Jeux sortis, Carnet), **L'événement** (Grille par lieu,
-  Tournois, Palmarès, Écran de salle, Annonce en salle, Tombola),
+  comptoir** (Jeux sortis, Carnet), **L'événement** (Tournois, Palmarès,
+  Écran de salle, Annonce en salle, Tombola),
   **L'équipe** (Planning, Statistiques) et **Infos** (Nos rendez-vous,
   Aide). Le même bouton, devenu **Fermer**, les replie.
 

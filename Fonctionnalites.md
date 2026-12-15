@@ -111,31 +111,44 @@ module en **Accessible, lien masqué** n'y apparaît aux visiteurs que si l'autr
 n'est pas **Visible par tous**. La page **Programme** montre les tournois
 seulement s'ils sont visibles de ce visiteur.
 
-L'entrée **Grille par lieu** du menu suit la même règle, vue du menu : elle
-apparaît si **Programme** ou **Tournois** apparaît. Quand un module de la barre
-du bas disparaît (par exemple **Programme** désactivé), sa case s'en va et les
-autres s'élargissent ; rien ne la remplace, sauf **Nos rendez-vous** pour le
-public (voir ci-dessous).
+L'entrée **Programme** du menu mène à cette grille, et suit la même règle :
+elle apparaît si le module **Programme** ou le module **Tournois** est visible
+(avec **Programme** désactivé et **Tournois** visible, elle ouvre une grille
+des seuls tournois). En tête de la grille, le lien **Programme en liste** mène
+à la page **Programme du week-end**, si le module **Programme** est visible.
+Quand un module de la barre du bas disparaît, sa case s'en va et les autres
+s'élargissent ; rien ne la remplace.
 
 ### Ce que le menu du public montre entre deux éditions
 
 Pour le public, le menu ne dépend pas seulement de l'état des modules, mais
 aussi de ce qui est prévu :
 
-- **Programme** et **Grille par lieu** n'apparaissent que s'il reste au
-  programme de l'édition une animation publiée ou un tournoi annoncé qui
-  n'est pas encore fini. Une fois la dernière séance passée, ou sans date
-  d'événement réglée, les deux entrées quittent le menu du public. Les pages
-  restent ouvertes à qui en a l'adresse.
-- **Nos rendez-vous** n'apparaît que si le module est **Visible par tous**
-  et qu'au moins un rendez-vous annoncé publiquement est à venir. Il prend
-  alors place dans la barre du bas, après les cases restantes, dès qu'une
-  case est libre ; sur ordinateur, il est dans le menu du haut, en dernier.
-  Quand une édition approche **et** qu'un rendez-vous est annoncé,
-  l'événement garde ses cases : **Nos rendez-vous** est dans **Plus**.
+- **Programme** n'apparaît que s'il reste au programme de l'édition une
+  animation publiée ou un tournoi annoncé qui n'est pas encore fini. Une fois
+  la dernière séance passée, ou sans date d'événement réglée, l'entrée quitte
+  le menu du public. Les pages restent ouvertes à qui en a l'adresse.
+- **Rendez-vous** est dans la barre du bas dès que le module **Nos
+  rendez-vous** est **Visible par tous**, qu'un rendez-vous soit annoncé ou
+  non ; sur ordinateur, il est dans le menu du haut sous son nom complet,
+  **Nos rendez-vous**, en dernier avant **Plus**.
+
+Barre du bas du public, les autres modules visibles par tous :
+
+| Séance à venir | Module Nos rendez-vous visible par tous | Barre du bas |
+| --- | --- | --- |
+| oui | oui | **Catalogue**, **Programme**, **Rendez-vous**, **Plus** |
+| oui | non | **Catalogue**, **Programme**, **Plus** |
+| non | oui | **Catalogue**, **Rendez-vous**, **Plus** |
+| non | non | **Catalogue**, **Plus** |
+
+Quand **Plus** ne contiendrait qu'une seule entrée (par exemple **Aide**, si
+le bureau n'a gardé que les rendez-vous), cette entrée prend directement sa
+place, en bas de l'écran comme dans le menu du haut.
 
 Le menu des bénévoles ne change pas : **Programme** reste dans leur barre
-toute l'année, pour préparer l'édition suivante.
+toute l'année, pour préparer l'édition suivante ; il ouvre lui aussi la
+grille par lieu.
 
 Le [palmarès](Module-Tournois) (`/palmares`) suit l'état du module **Tournois** seul. Les
 gagnants projetés sur l'[écran de salle](Module-Ecran-Salle) aussi : en **Bénévoles

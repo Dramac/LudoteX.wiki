@@ -157,10 +157,10 @@ flowchart TD
 
 ## Après l'événement (les jours suivants)
 
-Une fois la dernière séance passée, **Programme** et **Grille par lieu**
-quittent d'eux-mêmes le menu du public, et la page du programme annonce
-**Cette édition est terminée.** Si des rendez-vous sont annoncés, **Nos
-rendez-vous** prend leur place dans la barre en bas de l'écran (voir
+Une fois la dernière séance passée, **Programme** quitte de lui-même le menu
+du public, et la grille par lieu comme la page du programme annoncent
+**Cette édition est terminée.** Si le module **Nos rendez-vous** est visible
+par tous, **Rendez-vous** reste dans la barre en bas de l'écran (voir
 [Fonctionnalités](Fonctionnalites)). Rien à faire.
 
 1. **Clôturer tous les prêts en cours** (tableau de bord, cadre rouge

@@ -158,16 +158,17 @@ Voir aussi : [Module Tournois](Module-Tournois), [Module Rendez-vous](Module-Ren
 
 La liste des pages de l'application. Sur téléphone, c'est une **barre en bas
 de l'écran** : trois cases pour les gestes fréquents (bénévole : **Scanner**,
-**Catalogue**, **Programme** ; public : **Catalogue**, **Programme**,
-**Grille par lieu** quand une édition approche, **Catalogue** et **Nos
-rendez-vous** entre deux éditions) et **Plus**, qui ouvre les autres entrées
-rangées par thème. Sur ordinateur, le menu est en haut de la page : plus d'entrées
+**Catalogue**, **Programme** ; public : **Catalogue**, **Programme** quand
+une édition approche, **Rendez-vous** si l'association en propose) et
+**Plus**, qui ouvre les autres entrées rangées par thème (une seule entrée
+prend directement la place de **Plus**). **Programme** ouvre la grille par
+lieu. Sur ordinateur, le menu est en haut de la page : plus d'entrées
 directement visibles (bénévole : **Scanner**, **Catalogue**, **Jeux sortis**,
 **Carnet**, **Tournois**, **Annonce en salle** ; public : **Catalogue**,
 **Programme**, **Tournois**, **Tombola**, **Nos rendez-vous**), et **Plus**,
 qui ouvre les autres rangées par thème. Une entrée n'apparaît que si son
-module est visible pour vous ; pour le public, **Programme** et **Nos
-rendez-vous** ne s'affichent en plus que s'il y a quelque chose à venir (voir
+module est visible pour vous ; pour le public, **Programme** ne s'affiche en
+plus que s'il reste une séance à venir (voir
 [Fonctionnalités](Fonctionnalites)). **À propos** n'est pas au menu : il est au
 pied de chaque page.
 
