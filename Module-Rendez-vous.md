@@ -58,13 +58,35 @@ bureau, eux, restent toujours ouverts à l'administration.
 
 ## Préparer les rendez-vous (bureau)
 
-Tout se fait depuis l'administration, thème **Hors événement**, lien
-**Nos rendez-vous**. Seule l'administration peut
-écrire ici.
+Tout se fait depuis l'administration, thème **Hors événement**, qui a deux
+entrées :
+
+- **Calendrier des rendez-vous** : pour **consulter** les rendez-vous et en
+  retoucher un (**Gérer**), et pour compter pendant une soirée (le compteur
+  est tout en haut) ;
+- **Créer des rendez-vous** : pour créer un **rendez-vous régulier** (le
+  bouton est tout en haut), **ajouter un rendez-vous** ponctuel, et gérer
+  les **lieux**.
+
+Sur un téléphone, ces entrées sont sur le tableau de bord de
+l'administration ; chaque page mène aussi à l'autre (lien **Créer des
+rendez-vous** en bas du calendrier, lien **Calendrier des rendez-vous** en
+haut de la page de création). Seule l'administration peut écrire ici.
+
+```mermaid
+flowchart LR
+    A["Administration<br/>thème Hors événement"] --> C["Calendrier des rendez-vous<br/>En ce moment, filtres,<br/>un repli par lieu"]
+    A --> K["Créer des rendez-vous<br/>réguliers, ponctuel, lieux"]
+    C -->|Gérer| F["Fiche d'un rendez-vous<br/>déplacer, annuler, supprimer"]
+    K --> R["Créer un rendez-vous régulier"]
+    K --> P["Ajouter un rendez-vous"]
+    K --> L["Gérer les lieux"]
+```
 
 ### 1. Les lieux
 
-1. Sur **Nos rendez-vous**, ouvrir **Lieux**.
+1. Sur **Créer des rendez-vous**, tout en bas, appuyer sur **Gérer les
+   lieux**.
 2. Dans **Ajouter un lieu**, remplir **Nom du lieu**, éventuellement
    **Adresse (publiée, facultative)**, et choisir dans **Jeux rangés sur
    place (emplacement)** l'emplacement où sont rangés les jeux de ce lieu
@@ -82,12 +104,15 @@ lieu a sa carte, dans la liste **Lieux** :
 
 ### 2. Les rendez-vous réguliers
 
-1. Sur **Nos rendez-vous**, appuyer sur **Créer un rendez-vous régulier**
-   (le bouton apparaît dès qu'un lieu existe).
+1. Sur **Créer des rendez-vous**, appuyer sur **Créer un rendez-vous
+   régulier**, tout en haut de la page (le bouton apparaît dès qu'un lieu
+   existe).
 2. Remplir **Nom (publié)**, choisir le **Lieu**, le **Type**, l'**Heure de
    début** et l'**Heure de fin**. Une heure de fin plus tôt que le début veut
    dire le lendemain : une soirée de 21 h à 1 h reste la soirée du jour où
-   elle commence.
+   elle commence. Les heures se choisissent dans une liste, **au quart
+   d'heure** (20:00, 20:15, 20:30…), qui s'ouvre sur l'heure déjà
+   choisie.
 3. Dans **Quand**, choisir **Chaque semaine** ou **Un jour du mois**, puis
    le **Jour de la semaine** et, pour un jour du mois, **Lequel dans le
    mois** : 1er, 2e, 3e, 4e ou dernier. (Le « 5e jeudi » n'existe pas tous
@@ -97,7 +122,9 @@ lieu a sa carte, dans la liste **Lieux** :
 5. Appuyer sur **Créer le rendez-vous régulier**.
 
 Les rendez-vous des **trois prochains mois** sont créés aussitôt, puis au
-fil des jours, sans rien faire.
+fil des jours, sans rien faire. Vous revenez sur **Créer des rendez-vous**,
+où une phrase le confirme ; les rendez-vous créés sont dans le
+**Calendrier des rendez-vous**.
 
 **Modifier** un rendez-vous régulier (règle, horaire, lieu, type, annonce)
 recrée ses rendez-vous à venir, **sauf ceux que vous avez déjà retouchés**.
@@ -105,8 +132,8 @@ Les rendez-vous passés et celui du jour ne bougent pas.
 
 Pour **archiver** un rendez-vous régulier (il ne crée plus de rendez-vous) :
 
-1. Dans la liste **Rendez-vous réguliers**, sur sa ligne, ouvrir **Autres
-   actions**, puis appuyer sur **Archiver…**.
+1. Sur **Créer des rendez-vous**, dans la liste **Rendez-vous réguliers**,
+   sur sa ligne, ouvrir **Autres actions**, puis appuyer sur **Archiver…**.
 2. La page qui s'ouvre dit combien de rendez-vous à venir seront retirés,
    lesquels restent (ceux que vous avez retouchés, celui du jour, les passés)
    et si certains portent un emplacement ajouté ou une valise prévue.
@@ -119,16 +146,46 @@ il recrée ses rendez-vous des trois prochains mois, mais **pas** les
 emplacements ajoutés ni les valises prévues de ceux qui avaient été
 retirés. Pour un seul soir, annulez plutôt ce rendez-vous (ci-dessous).
 
-### 3. Retoucher un rendez-vous
+### 3. Retrouver un rendez-vous : le calendrier
 
-Dans la liste **Prochains rendez-vous**, appuyer sur **Gérer**. La fiche du
+Le **Calendrier des rendez-vous** montre, sous **En ce moment** (le
+rendez-vous en cours et son compteur, voir plus bas), **un bloc par lieu**,
+replié : son nom, le nombre de rendez-vous et la date du prochain. Appuyer
+sur le nom d'un lieu l'ouvre : ses rendez-vous, mois par mois, chacun avec sa
+date, ses heures et ses mentions (**Annulé**, **Non annoncé**, **Déplacé**,
+**Ponctuel**). Quand il n'y a qu'un lieu, ou que vous avez choisi un lieu ou
+lancé une recherche, les blocs sont déjà ouverts. Un lieu archivé qui a
+encore des rendez-vous garde son bloc, marqué **Lieu archivé**.
+
+Pour trouver vite :
+
+- **Période :** **À venir** (au départ : tous les rendez-vous à venir) ou
+  **Passés** (du plus récent au plus ancien ; chacun dit combien de
+  présents il a eus, ou **Pas encore compté**) ;
+- **Lieu :** et **Type :** : un tap sur une valeur ne garde qu'elle (ces
+  lignes n'apparaissent que s'il y a au moins deux lieux, ou deux types, à
+  choisir) ;
+- **Rechercher un rendez-vous** : taper un bout du nom du rendez-vous ou du
+  lieu, puis **Chercher**. Ni les majuscules ni les accents ne comptent
+  (« enigme » trouve « Soirée Énigmes »).
+
+Les filtres posés s'affichent sous **Filtres actifs :** ; la croix d'un
+filtre le retire, **Tout effacer** les retire tous.
+
+### 4. Retoucher un rendez-vous
+
+Dans le **Calendrier des rendez-vous**, ouvrir le lieu, puis appuyer sur
+**Gérer** sous le rendez-vous. La fiche du
 rendez-vous commence par un sommaire ; dans l'ordre : **Fréquentation**, les
 jeux, les emplacements, **Valises**, **Publier**, **Déplacer ou modifier**,
 **Annuler** (ou **Rétablir**), et en dernier, dans le cadre rouge **Actions
 définitives**, la suppression.
 
-- **Déplacer ou modifier** : changer la **Date**, les heures, le **Lieu**,
-  le **Type** ou **Annoncer publiquement**, puis **Enregistrer**. Un
+- **Déplacer ou modifier** : changer la **Date**, les heures (au quart
+  d'heure), le **Lieu**, le **Type** ou **Annoncer publiquement**, puis
+  **Enregistrer**. Une heure enregistrée avant le passage au quart d'heure
+  (20:10, par exemple) reste proposée et choisie : elle est gardée telle
+  quelle si vous ne la changez pas. Un
   rendez-vous déplacé ne revient jamais à sa date d'origine : si votre
   rendez-vous du 1er jeudi glisse au 2e jeudi ce mois-ci, rien ne
   réapparaît au 1er jeudi. La page publique dit « Déplacé : il était prévu
@@ -142,23 +199,24 @@ définitives**, la suppression.
 - **Supprimer le rendez-vous**, tout en bas dans **Actions définitives** :
   cocher la case de confirmation, puis appuyer sur le bouton rouge.
   Définitif, et proposé seulement pour un rendez-vous ajouté à la main, ou
-  un rendez-vous à venir. Pour prévenir le public, annulez plutôt.
+  un rendez-vous à venir. Pour prévenir le public, annulez plutôt. Vous
+  revenez au **Calendrier des rendez-vous**.
 
-### 4. Ajouter un rendez-vous ponctuel
+### 5. Ajouter un rendez-vous ponctuel
 
 Une intervention dans une école, un événement d'une autre structure, une
 soirée en plus :
 
-1. Sur **Nos rendez-vous**, appuyer sur **Ajouter un rendez-vous**.
-2. Remplir la **Date**, les heures, le **Lieu**, le **Type**, et si besoin
-   un **Intitulé (publié, facultatif)**.
+1. Sur **Créer des rendez-vous**, section **Ajouter un rendez-vous**,
+   appuyer sur **Ajouter un rendez-vous**.
+2. Remplir la **Date**, les heures (au quart d'heure), le **Lieu**, le
+   **Type**, et si besoin un **Intitulé (publié, facultatif)**.
 3. Cocher **Annoncer publiquement** seulement s'il doit paraître sur la page
    publique (une intervention en classe, en général, non).
-4. Appuyer sur **Ajouter le rendez-vous**.
+4. Appuyer sur **Ajouter le rendez-vous** : sa fiche s'ouvre.
 
-Les rendez-vous d'avant aujourd'hui restent consultables : **Rendez-vous
-passés**. Chacun y dit combien de présents il a eus, ou **Pas encore
-compté**.
+Les rendez-vous d'avant aujourd'hui restent consultables : dans le
+**Calendrier des rendez-vous**, **Période :** **Passés**.
 
 ## Compter qui vient (bureau)
 
@@ -172,8 +230,9 @@ Un rendez-vous jamais compté reste **Pas encore compté** : ce n'est pas
 
 ### Pendant le rendez-vous : le compteur
 
-1. Ouvrir **Nos rendez-vous** sur le téléphone. Le rendez-vous en cours est
-   tout en haut, sous **En ce moment**, avec son compteur.
+1. Ouvrir le **Calendrier des rendez-vous** sur le téléphone. Le
+   rendez-vous en cours est tout en haut, sous **En ce moment**, avec son
+   compteur, avant les filtres et les lieux.
 2. À chaque arrivée, appuyer sur **+ 1 présent** ; pour quelqu'un qui vient
    pour la première fois, sur **+ 1 première venue** (il compte aussi comme
    présent).
@@ -297,7 +356,8 @@ jeux. Une valise, c'est un **emplacement de rangement** comme un autre
 (« valise 2 ») : ses jeux y sont rangés par le **Rangement**. Ce ne sont
 **pas des prêts** : au comptoir, ces jeux ne sont pas « sortis ».
 
-Sur **Nos rendez-vous**, lien **Valises** : les sorties **En cours**, puis
+En bas du **Calendrier des rendez-vous**, lien **Valises** (aussi dans
+l'administration, thème **Hors événement**) : les sorties **En cours**, puis
 les **Passées**.
 
 ```mermaid
@@ -416,7 +476,7 @@ Selon le rendez-vous, la section change :
 
 ### Le programme du mois
 
-Sur **Nos rendez-vous**, lien **Programme du mois** (aussi en bas de la
+En bas du **Calendrier des rendez-vous**, lien **Programme du mois** (aussi en bas de la
 section **Publier** d'une fiche). Choisir le mois (le mois en cours ou le
 suivant) : la page reprend les mêmes trois gestes pour tous les rendez-vous
 annoncés publiquement du mois, à partir d'aujourd'hui. Les rendez-vous
@@ -437,7 +497,7 @@ autre.
 
 ## Le bilan des rendez-vous (bureau)
 
-Sur **Nos rendez-vous**, lien **Bilan des rendez-vous** (aussi dans
+En bas du **Calendrier des rendez-vous**, lien **Bilan des rendez-vous** (aussi dans
 l'administration, thème **Hors événement**). Il est séparé des
 **Statistiques**, qui restent celles de l'événement. C'est une page faite
 pour un ordinateur : sur un téléphone, elle reste lisible, et ses tableaux
@@ -542,9 +602,26 @@ ni sur la page ni dans l'agenda.
 - **Un rendez-vous manque sur la page publique** : il n'est pas annoncé
   publiquement, ou il est passé. Cocher **Annoncer publiquement** sur sa
   fiche.
+- **Je ne trouve plus où créer un rendez-vous régulier** : il est sur la
+  page **Créer des rendez-vous** (thème **Hors événement**), tout en haut.
+  Le calendrier ne sert plus qu'à consulter.
 - **Le bouton « Créer un rendez-vous régulier » n'apparaît pas** : aucun
-  lieu n'est encore créé, ou tous sont archivés. Ouvrir **Lieux** et en
-  ajouter un.
+  lieu n'est encore créé, ou tous sont archivés. Sur **Créer des
+  rendez-vous**, appuyer sur **Gérer les lieux** et en ajouter un.
+- **Je ne trouve plus les rendez-vous passés** : dans le **Calendrier des
+  rendez-vous**, choisir **Période :** **Passés**. Un ancien favori vers la
+  page des rendez-vous passés mène au même endroit.
+- **Le calendrier ne montre pas le rendez-vous que je cherche** : ouvrir le
+  bloc de son lieu (appuyer sur le nom du lieu) ; vérifier la **Période**
+  (**À venir** ou **Passés**) et les **Filtres actifs**. **Tout effacer**
+  remet tout.
+- **« Aucun rendez-vous à venir ne correspond à ces filtres »** (ou
+  « passé ») dans le calendrier : la phrase dit quels filtres sont posés ;
+  appuyer sur **Retirer le filtre …** sous la phrase, ou sur **Tout
+  effacer**.
+- **L'heure voulue n'est pas dans la liste** : les heures vont de quart
+  d'heure en quart d'heure ; choisir la plus proche. Une heure déjà
+  enregistrée hors quart d'heure reste proposée pour ce rendez-vous.
 - **« Rien n'a été enregistré : corrigez les champs signalés. »** : une date
   ou une heure illisible, ou un lieu archivé entre-temps. La phrase sous le
   champ dit quoi corriger ; ce que vous aviez tapé est resté dans le
@@ -553,8 +630,9 @@ ni sur la page ni dans l'agenda.
   coché **Annoncer publiquement**, et qu'il n'est pas passé.
 - **Pas de « Voir les jeux » ni de liste sous un rendez-vous** : son lieu
   n'est relié à aucun emplacement, ou l'emplacement ne contient aucun jeu
-  (ou le rendez-vous est annulé). Ouvrir **Lieux**, **Modifier** le lieu et
-  choisir son emplacement dans **Jeux rangés sur place (emplacement)** ; puis
+  (ou le rendez-vous est annulé). Dans **Créer des rendez-vous**, ouvrir
+  **Gérer les lieux**, **Modifier** le lieu et choisir son emplacement dans
+  **Jeux rangés sur place (emplacement)** ; puis
   ranger les jeux à cet emplacement (voir [Module Rangement](Module-Rangement)).
 - **La liste des jeux est là, mais pas « Voir les jeux »** : le module est
   réglé sur **Accessible, lien masqué** dans **Fonctionnalités**. La page
@@ -571,7 +649,8 @@ ni sur la page ni dans l'agenda.
   rien à choisir.
 - **La ligne « Jeux rangés à : » n'apparaît pas au catalogue** : le module
   est désactivé, ou aucun lieu non archivé n'est relié à un emplacement.
-  Ouvrir **Lieux**, **Modifier** le lieu et choisir son emplacement dans
+  Dans **Créer des rendez-vous**, ouvrir **Gérer les lieux**, **Modifier** le
+  lieu et choisir son emplacement dans
   **Jeux rangés sur place (emplacement)**.
 - **On me redemande le mot de passe en pleine soirée** : la connexion à
   l'administration dure 8 heures et se perd quand le serveur redémarre.

@@ -2059,11 +2059,20 @@ Pour clôturer :
 
 ## Nos rendez-vous (hors événement)
 
-Le thème **Hors événement** de l'administration mène à **Nos rendez-vous** :
-les lieux, les rendez-vous réguliers (« chaque mardi », « le 1er jeudi du
-mois »), et les rendez-vous des trois prochains mois, créés tout seuls, à
-**Gérer** un par un — déplacer, **Annuler le rendez-vous**, **Rétablir le
-rendez-vous**, ou **Ajouter un rendez-vous** ponctuel. Sur la fiche d'un
+Le thème **Hors événement** de l'administration a deux entrées pour les
+rendez-vous :
+
+- **Calendrier des rendez-vous**, pour consulter : le rendez-vous en cours
+  et son compteur en tête, puis un bloc replié par lieu, avec les filtres
+  **Période :** (**À venir**, **Passés**), **Lieu :**, **Type :** et
+  **Rechercher un rendez-vous**. Chaque rendez-vous se **Gère** un par un —
+  déplacer, **Annuler le rendez-vous**, **Rétablir le rendez-vous** ;
+- **Créer des rendez-vous**, pour créer : **Créer un rendez-vous régulier**
+  en tête (« chaque mardi », « le 1er jeudi du mois » : ses rendez-vous des
+  trois prochains mois sont créés tout seuls) et la liste des réguliers,
+  puis **Ajouter un rendez-vous** ponctuel, puis **Gérer les lieux**.
+
+Les heures se choisissent au quart d'heure. Sur la fiche d'un
 rendez-vous, la fréquentation et les jeux viennent en premier, et
 **Supprimer le rendez-vous** en dernier, dans **Actions définitives**.
 Archiver un rendez-vous régulier passe par **Autres actions**, puis une page
@@ -2072,11 +2081,11 @@ de confirmation qui dit combien de rendez-vous à venir seront retirés (voir
 l'administration y écrit. Si la connexion a expiré, le mot de passe vous
 ramène sur la page que vous aviez ouverte.
 
-Pendant un rendez-vous, son compteur est en tête de **Nos rendez-vous**,
-sous **En ce moment** : **+ 1 présent**, **+ 1 première venue** et leurs
-« − 1 ». Après coup, **Saisir le total** sur la fiche du rendez-vous. Des
-totaux, jamais des noms. Le **Bilan des rendez-vous** (lien sur **Nos
-rendez-vous** et dans le thème **Hors événement**) les rassemble par période,
+Pendant un rendez-vous, son compteur est en tête du **Calendrier des
+rendez-vous**, sous **En ce moment** : **+ 1 présent**, **+ 1 première
+venue** et leurs « − 1 ». Après coup, **Saisir le total** sur la fiche du
+rendez-vous. Des totaux, jamais des noms. Le **Bilan des rendez-vous** (lien
+en bas du calendrier et dans le thème **Hors événement**) les rassemble par période,
 par mois, par lieu, par rendez-vous régulier et par type, avec
 **Télécharger le bilan (PDF)** et **Tout en Excel**.
 
