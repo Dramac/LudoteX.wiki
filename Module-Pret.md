@@ -43,6 +43,18 @@ panneau : toucher sa pastille la retire, sans toucher aux autres. Une case
 **« Afficher uniquement les jeux disponibles »**
 permet de ne voir que ce qu'on peut emprunter tout de suite — pratique le
 jour de l'événement, quand une bonne partie des jeux est déjà sortie.
+
+**Pour voir les jeux d'un lieu de rendez-vous** (la soirée où vous allez, par
+exemple) : sous le titre du catalogue, la ligne **Jeux rangés à :** propose
+un lien par lieu. Toucher le nom du lieu : la liste ne garde que les jeux
+rangés à ce lieu, et la disponibilité affichée (« 1 / 1 dispo ») ne compte
+que les boîtes de ce lieu. Le lieu choisi est marqué d'une coche ✓ et
+apparaît en pastille sous le panneau ; toucher sa pastille le retire, sans
+toucher aux autres filtres. Le même choix existe dans le panneau, liste
+**Lieu**. Quand le bureau a créé plus de huit lieux, la ligne devient une
+liste : choisir le lieu, puis **Afficher**. Cette ligne n'apparaît que si
+le bureau utilise les rendez-vous (voir [Module Rendez-vous](Module-Rendez-vous)).
+
 L'application n'enregistre aucune de ces recherches ; le serveur web, lui,
 les garde une quinzaine de jours dans son journal technique (voir
 [RGPD](Rgpd)). Le catalogue est consultable
@@ -536,6 +548,18 @@ les catégories**, juste dessous : les autres filtres (nom, âge, joueurs,
 disponibles) sont gardés. Ou retirer une seule catégorie en touchant sa
 pastille. Si d'autres filtres sont posés, le message est « Aucun jeu ne
 correspond à ces critères. », avec le même lien.
+
+**Au catalogue : la ligne « Jeux rangés à : » n'apparaît pas.**
+Elle n'existe que si le module **Nos rendez-vous** est activé pour vous
+(voir [Fonctionnalités](Fonctionnalites)) et qu'au moins un lieu, non
+archivé, est relié à un emplacement de rangement (écran **Lieux** des
+rendez-vous). Un lien vers un lieu archivé ou sans emplacement ouvre le
+catalogue entier, sans filtre.
+
+**Au catalogue : « Aucun jeu n'est rangé à ce lieu pour l'instant. »**
+Aucune boîte n'a encore pour emplacement celui de ce lieu. Ranger les jeux
+à cet emplacement (voir [Module Rangement](Module-Rangement)), ou toucher la
+pastille du lieu pour revoir tout le catalogue.
 
 **« Cet exemplaire était déjà sorti (pochette n°… ). Rien n'a été
 modifié. »**

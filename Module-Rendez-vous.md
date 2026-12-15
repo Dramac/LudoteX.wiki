@@ -236,6 +236,12 @@ Sur la fiche d'un rendez-vous (**Gérer**), bloc **Jeux disponibles** :
 - **Ajouter un emplacement** : choisir dans le menu, puis **Ajouter** ;
 - **Retirer** enlève un emplacement ajouté (les jeux déjà notés restent).
 
+Le public voit aussi les jeux d'un lieu : au catalogue, la ligne **Jeux
+rangés à :** propose chaque lieu non archivé relié à un emplacement, et ne
+montre que les jeux rangés à l'emplacement **du lieu** (pas les
+emplacements ajoutés à un rendez-vous). Le nom de l'emplacement n'y est
+jamais écrit. Voir [Module Prêt](Module-Pret).
+
 ### Pendant le rendez-vous : « Joué ce soir »
 
 Connecté à l'administration, scannez une boîte avec le **Scanner** de
@@ -496,6 +502,10 @@ sur la page ni dans l'agenda.
   formulaire.
 - **Un rendez-vous n'apparaît pas sur la page publique** : vérifier qu'il est
   coché **Annoncer publiquement**, et qu'il n'est pas passé.
+- **La ligne « Jeux rangés à : » n'apparaît pas au catalogue** : le module
+  est désactivé, ou aucun lieu non archivé n'est relié à un emplacement.
+  Ouvrir **Lieux**, **Modifier** le lieu et choisir son emplacement dans
+  **Jeux rangés sur place (emplacement)**.
 - **On me redemande le mot de passe en pleine soirée** : la connexion à
   l'administration dure 8 heures et se perd quand le serveur redémarre.
   Après le mot de passe, vous revenez sur la page que vous aviez ouverte.
