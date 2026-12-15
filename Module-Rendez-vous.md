@@ -240,7 +240,10 @@ Le public voit aussi les jeux d'un lieu : au catalogue, la ligne **Jeux
 rangés à :** propose chaque lieu non archivé relié à un emplacement, et ne
 montre que les jeux rangés à l'emplacement **du lieu** (pas les
 emplacements ajoutés à un rendez-vous). Le nom de l'emplacement n'y est
-jamais écrit. Voir [Module Prêt](Module-Pret).
+jamais écrit. Voir [Module Prêt](Module-Pret). Sur la page **Nos
+rendez-vous**, chaque rendez-vous mène à ces jeux par **Voir les jeux**, et
+montre la liste de ses jeux, valises comprises, s'il en a 20 au plus (voir
+[Ce que voit le public](#ce-que-voit-le-public)).
 
 ### Pendant le rendez-vous : « Joué ce soir »
 
@@ -477,17 +480,55 @@ rendez-vous où il a été joué.
 ## Ce que voit le public
 
 La page **Nos rendez-vous** (`/rendez-vous`) montre les rendez-vous à venir
-**annoncés publiquement**, mois par mois : le type, le nom, la date et les
-heures, le lieu et son adresse. Un rendez-vous non annoncé n'y paraît pas.
+**annoncés publiquement**, mois par mois, comme la vue « planning » d'un
+agenda. Chaque rendez-vous est une carte : à gauche, la date d'un coup d'œil
+(« jeu. 17 déc. ») ; à droite, le nom, le type, la date et les heures en
+toutes lettres, le lieu et son adresse. Sur un ordinateur, les cartes d'un
+mois se rangent côte à côte, sur deux ou trois colonnes ; sur un téléphone,
+l'une sous l'autre. Un rendez-vous non annoncé n'y paraît pas ; un
+rendez-vous annulé reste affiché, barré, avec la mention **Annulé** et son
+motif ; un rendez-vous déplacé dit la date où il était prévu.
 
 - **S'abonner à l'agenda** : ajoute tous les rendez-vous à l'agenda du
   téléphone ou de l'ordinateur, qui se met à jour tout seul. Un rendez-vous
   déplacé change de date ; un rendez-vous annulé y est retiré ou marqué
-  annulé, selon l'agenda.
+  annulé, selon l'agenda. L'abonnement prend toujours **tous** les
+  rendez-vous, quel que soit le filtre choisi sur la page.
 - **Ajouter à mon agenda**, sous chaque rendez-vous : ajoute celui-là seul.
 
-Le public ne voit **aucun chiffre de fréquentation**, ni les jeux joués, ni
-sur la page ni dans l'agenda.
+### Choisir un lieu ou un type
+
+En haut de la page, la ligne **Lieu :** propose chaque lieu qui a au moins
+un rendez-vous à venir : appuyer sur un lieu pour ne garder que ses
+rendez-vous. La ligne **Type :** fait de même avec **Soirée**,
+**Intervention** et **Événement extérieur**. Une ligne n'apparaît que si elle
+offre au moins deux choix : avec un seul lieu, il n'y a rien à choisir.
+
+Le choix en cours est coché et rappelé sous **Filtres actifs :** ; appuyer
+sur la croix d'un filtre le retire, **Tout effacer** les retire tous.
+L'adresse de la page filtrée peut se partager telle quelle.
+
+### Les jeux d'un rendez-vous
+
+Sous un rendez-vous qui a des jeux (voir [Les jeux d'un rendez-vous
+(bureau)](#les-jeux-dun-rendez-vous-bureau)) :
+
+- **Voir les jeux** ouvre le catalogue sur les jeux rangés à ce lieu (la
+  ligne **Jeux rangés à :** du catalogue, déjà choisie), avec leur
+  disponibilité ;
+- s'il y a **20 jeux au plus**, leur liste est aussi là, repliée : appuyer
+  sur **Les 14 jeux sur place** (par exemple) pour la déplier. Un même jeu
+  en deux boîtes ne compte qu'une fois ; chaque nom mène à la fiche du jeu.
+  Au-delà de 20 jeux, le lien seul.
+
+Une **valise ajoutée** à un rendez-vous compte avec les jeux du lieu dans la
+liste repliée. Le catalogue, lui, ne montre que les jeux rangés au lieu :
+le lien le dit alors, par exemple « Voir les jeux (plus 3 jeux apportés pour
+ce rendez-vous) ». Un rendez-vous annulé ne montre aucun jeu.
+
+Le public ne voit jamais le **nom d'un emplacement** (« Armoire du bar »,
+« valise 2 »), ni **aucun chiffre de fréquentation**, ni les jeux joués,
+ni sur la page ni dans l'agenda.
 
 ## Si ça ne marche pas
 
@@ -502,6 +543,24 @@ sur la page ni dans l'agenda.
   formulaire.
 - **Un rendez-vous n'apparaît pas sur la page publique** : vérifier qu'il est
   coché **Annoncer publiquement**, et qu'il n'est pas passé.
+- **Pas de « Voir les jeux » ni de liste sous un rendez-vous** : son lieu
+  n'est relié à aucun emplacement, ou l'emplacement ne contient aucun jeu
+  (ou le rendez-vous est annulé). Ouvrir **Lieux**, **Modifier** le lieu et
+  choisir son emplacement dans **Jeux rangés sur place (emplacement)** ; puis
+  ranger les jeux à cet emplacement (voir [Module Rangement](Module-Rangement)).
+- **La liste des jeux est là, mais pas « Voir les jeux »** : le module est
+  réglé sur **Accessible, lien masqué** dans **Fonctionnalités**. La page
+  reste ouverte à qui connaît son adresse, mais le catalogue ne propose le
+  choix d'un lieu qu'aux bénévoles : le lien est donc masqué aux visiteurs,
+  qui gardent la liste repliée (ou le nombre de jeux, au-delà de 20). Pour
+  le montrer à tous, choisir **Visible par tous**. Même chose quand le lieu
+  est archivé : la liste reste, le lien disparaît.
+- **« Aucun rendez-vous à venir ne correspond à ces filtres. »** : le lieu
+  et le type choisis n'ont aucun rendez-vous en commun. Appuyer sur
+  **Retirer le filtre …** sous la phrase, ou sur **Tout effacer**.
+- **Les lignes « Lieu : » ou « Type : » n'apparaissent pas** : il n'y a
+  qu'un seul lieu (ou un seul type) parmi les rendez-vous à venir ; il n'y a
+  rien à choisir.
 - **La ligne « Jeux rangés à : » n'apparaît pas au catalogue** : le module
   est désactivé, ou aucun lieu non archivé n'est relié à un emplacement.
   Ouvrir **Lieux**, **Modifier** le lieu et choisir son emplacement dans
