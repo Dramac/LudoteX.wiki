@@ -46,7 +46,7 @@ l'ordre des heures.
   secondes ; « page 1/2 » dit où l'on en est, et ce qui a lieu reste en tête de chaque page.
 
 **Tombola** — les numéros gagnants dont le lot n'a pas encore été remis, un tirage à la
-fois, en très grand (« tirage de 15:02 »), avec un repère « 2/3 » quand il y a plusieurs
+fois, en très grand (« tirage de 15h02 »), avec un repère « 2/3 » quand il y a plusieurs
 tirages : ils défilent toutes les douze secondes. Un nouveau tirage passe devant tout de
 suite, marqué **Nouveau** pendant 5 minutes. Moins il reste de numéros, plus ils sont
 grands. Voir [Module Tombola](Module-Tombola).
@@ -199,7 +199,7 @@ caractères.
 3. Choisir la **Durée d'affichage (minutes)**.
 4. Appuyer sur **Ajouter une annonce**.
 
-Le message « Annonce ajoutée, affichée en salle jusqu'à 15:30. » confirme
+Le message « Annonce ajoutée, affichée en salle jusqu'à 15h30. » confirme
 l'ajout, et l'annonce apparaît dans la liste **Affichées en salle**, juste
 en dessous.
 
@@ -394,7 +394,7 @@ Vos annonces ne sont pas perdues et il n'y a rien à refaire : elles
 reprennent leur défilement d'elles-mêmes dès que le rappel s'efface, là où il
 s'était arrêté, sauf celles dont la durée s'est écoulée entre-temps. L'écran
 d'administration vous le dit : « L'alerte de tournoi occupe le bandeau
-jusqu'à 14:30 : les 3 annonces reprendront ensuite, toutes seules. ».
+jusqu'à 14h30 : les 3 annonces reprendront ensuite, toutes seules. ».
 
 ## Usage pratique le jour J
 

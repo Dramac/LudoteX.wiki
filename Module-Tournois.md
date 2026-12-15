@@ -262,8 +262,8 @@ flowchart TD
      **Responsable(s)** (qui s'en occupe) et **Consigne interne** (« rallonge dans la
      réserve »). Voir [Responsables et consigne interne](#responsables-et-consigne-interne).
 4. Toucher **Créer le tournoi**. La fiche se rouvre avec un message vert qui
-   donne le début et la fin réels (« Du samedi 28 novembre à 22:00 au
-   dimanche 29 novembre à 01:30 »), un lien **Gérer le tournoi** et un lien
+   donne le début et la fin réels (« Du samedi 28 novembre à 22h au
+   dimanche 29 novembre à 1h30 »), un lien **Gérer le tournoi** et un lien
    **Dupliquer**.
 
 Le tournoi est créé en **brouillon** : il n'apparaît au public qu'une fois

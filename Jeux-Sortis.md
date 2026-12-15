@@ -35,7 +35,7 @@ Un bloc vide affiche « Aucun. ».
 Dans chaque bloc, **les plus anciennes sorties sont en tête** : la boîte
 dehors depuis le plus longtemps est en haut de la liste. Une sortie qui date
 d'un jour précédent affiche sa date en plus de l'heure (« sortie le 15/11 à
-13:32 »).
+13h32 »).
 
 ```mermaid
 flowchart TD

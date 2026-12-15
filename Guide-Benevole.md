@@ -376,7 +376,7 @@ l'écran de la salle, si le bureau l'a permis.
 3. Choisir la **Durée d'affichage** : **15 min**, **30 min** (choisi
    d'office), **1h** ou **2h**. Passé ce délai, l'annonce disparaît d'elle-même.
 4. Appuyer sur **Ajouter une annonce**. Le message « Annonce ajoutée,
-   affichée en salle jusqu'à 15:30. » le confirme.
+   affichée en salle jusqu'à 15h30. » le confirme.
 
 Votre annonce **s'ajoute** à celles qui passent déjà : elle ne les remplace
 pas. Quand il y en a plusieurs, elles **défilent** à l'écran l'une après

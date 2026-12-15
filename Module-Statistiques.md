@@ -196,7 +196,7 @@ jeu qui en a plusieurs.
 
 Dans les deux tableaux : le temps total pendant lequel aucune boîte n'était
 disponible, et la plus longue de ces périodes, avec son heure de début et
-de fin (« 2h31 sam. 15:54 → 18:25 »). Le jeu dehors le plus longtemps est
+de fin (« 2h31 sam. 15h54 → 18h25 »). Le jeu dehors le plus longtemps est
 en tête. La page montre les **20 premiers** de chaque tableau ; l'export
 Excel les donne tous, feuille **Tous sortis**.
 

@@ -111,7 +111,7 @@ lieu a sa carte, dans la liste **Lieux** :
    début** et l'**Heure de fin**. Une heure de fin plus tôt que le début veut
    dire le lendemain : une soirée de 21h à 1h reste la soirée du jour où
    elle commence. Les heures se choisissent dans une liste, **au quart
-   d'heure** (20:00, 20:15, 20:30…), qui s'ouvre sur l'heure déjà
+   d'heure** (20h, 20h15, 20h30…), qui s'ouvre sur l'heure déjà
    choisie.
 3. Dans **Quand**, choisir **Chaque semaine** ou **Un jour du mois**, puis
    le **Jour de la semaine** et, pour un jour du mois, **Lequel dans le
@@ -185,7 +185,7 @@ définitives**, la suppression.
 - **Déplacer ou modifier** : changer la **Date**, les heures (au quart
   d'heure), le **Lieu**, le **Type** ou **Annoncer publiquement**, puis
   **Enregistrer**. Une heure enregistrée avant le passage au quart d'heure
-  (20:10, par exemple) reste proposée et choisie : elle est gardée telle
+  (20h10, par exemple) reste proposée et choisie : elle est gardée telle
   quelle si vous ne la changez pas. Un
   rendez-vous déplacé ne revient jamais à sa date d'origine : si votre
   rendez-vous du 1er jeudi glisse au 2e jeudi ce mois-ci, rien ne

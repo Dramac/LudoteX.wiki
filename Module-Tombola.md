@@ -55,7 +55,7 @@ bas :
 1. **Remettre un lot** : le champ **Numéro présenté** et le bouton
    **Lot remis**, le geste qu'on répète toute la journée ;
 2. **Numéros en attente** : les numéros tirés dont le lot n'a pas encore été
-   remis, groupés par tirage (« Tirage de 15:02 »), le plus récent en haut ;
+   remis, groupés par tirage (« Tirage de 15h02 »), le plus récent en haut ;
 3. **Saisir un tirage** : les numéros tirés à la main ;
 4. **Tirage par l'application** : le secours, si le tirage à la main est
    impossible.
@@ -181,7 +181,7 @@ tirage, dans **Saisir un tirage**.
 
 Tant qu'il reste des numéros à retirer, un panneau **Tombola** occupe le
 milieu de l'écran, au-dessus des derniers gagnants. Il montre **un tirage à la fois**
-(« tirage de 15:02 ») avec ses numéros en très grand, et passe au suivant
+(« tirage de 15h02 ») avec ses numéros en très grand, et passe au suivant
 toutes les douze secondes ; un repère « 2/3 » dit combien il y en a. Moins il
 reste de numéros dans un tirage, plus ils sont grands.
 
@@ -204,7 +204,7 @@ Une page à elle, lisible sur téléphone : tous les tirages en attente, le plus
 récent en haut, avec la phrase « Votre numéro est affiché ? Présentez votre
 ticket aux bénévoles pour retirer votre lot. ». La page ne se recharge pas
 seule : le lien **Actualiser** et l'heure de mise à jour (« Mis à jour à
-15:12 ») le permettent. Sans numéro en attente, elle dit « Aucun numéro en
+15h12 ») le permettent. Sans numéro en attente, elle dit « Aucun numéro en
 attente pour le moment. ».
 
 ### Sur la page d'accueil
@@ -273,7 +273,7 @@ années séparées. Voir [Avant, pendant, après](Avant-pendant-apres).
 - **« Le numéro 45 n'a pas été tiré. »** : vérifier le billet du visiteur.
   Si le numéro a bien été tiré, il n'a pas été saisi : le saisir dans
   **Saisir un tirage**, puis remettre le lot.
-- **« Le lot du numéro 45 a déjà été remis à 15:12. »** : quelqu'un l'a déjà
+- **« Le lot du numéro 45 a déjà été remis à 15h12. »** : quelqu'un l'a déjà
   remis, ou vous avez appuyé deux fois. Rien n'a changé. Si la remise date
   de moins d'une minute et était une erreur, **Annuler** est proposé.
 - **« Le numéro 45 a été retiré : erreur de saisie. »** : ce numéro avait
