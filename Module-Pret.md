@@ -46,11 +46,12 @@ jour de l'événement, quand une bonne partie des jeux est déjà sortie.
 
 **Pour voir les jeux d'un lieu de rendez-vous** (la soirée où vous allez, par
 exemple) : sous le titre du catalogue, la ligne **Jeux rangés à :** propose
-un lien par lieu. Toucher le nom du lieu : la liste ne garde que les jeux
-rangés à ce lieu, et la disponibilité affichée (« 1 / 1 dispo ») ne compte
-que les boîtes de ce lieu. Le lieu choisi est marqué d'une coche ✓ et
-apparaît en pastille sous le panneau ; toucher sa pastille le retire, sans
-toucher aux autres filtres. Le même choix existe dans le panneau, liste
+**Tous** puis une pastille par lieu. Toucher le nom du lieu : la liste ne
+garde que les jeux rangés à ce lieu, et la disponibilité affichée (« 1 / 1
+dispo ») ne compte que les boîtes de ce lieu. Le lieu choisi devient une
+pastille pleine, cochée ✓, et il est rappelé sous **Filtres actifs :** ;
+toucher **Tous**, ou la croix de ce rappel, retire le lieu sans toucher aux
+autres filtres. Le même choix existe dans le panneau, liste
 **Lieu**. Quand le bureau a créé plus de huit lieux, la ligne devient une
 liste : choisir le lieu, puis **Afficher**. Cette ligne n'apparaît que si
 le bureau utilise les rendez-vous (voir [Module Rendez-vous](Module-Rendez-vous)).

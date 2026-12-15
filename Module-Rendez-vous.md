@@ -162,15 +162,16 @@ Pour trouver vite :
 - **Période :** **À venir** (au départ : tous les rendez-vous à venir) ou
   **Passés** (du plus récent au plus ancien ; chacun dit combien de
   présents il a eus, ou **Pas encore compté**) ;
-- **Lieu :** et **Type :** : un tap sur une valeur ne garde qu'elle (ces
-  lignes n'apparaissent que s'il y a au moins deux lieux, ou deux types, à
-  choisir) ;
+- **Lieu :** et **Type :** : un tap sur une valeur ne garde qu'elle ;
+  **Tous**, en tête de la ligne, la retire (ces lignes n'apparaissent que
+  s'il y a au moins deux lieux, ou deux types, à choisir) ;
 - **Rechercher un rendez-vous** : taper un bout du nom du rendez-vous ou du
   lieu, puis **Chercher**. Ni les majuscules ni les accents ne comptent
   (« enigme » trouve « Soirée Énigmes »).
 
-Les filtres posés s'affichent sous **Filtres actifs :** ; la croix d'un
-filtre le retire, **Tout effacer** les retire tous.
+Chaque valeur est une pastille ; celle qui est choisie est pleine et
+cochée ✓. Une recherche lancée s'affiche sous **Filtres actifs :** ; sa
+croix la retire, **Tout effacer** remet tous les filtres à zéro.
 
 ### 4. Retoucher un rendez-vous
 
@@ -545,14 +546,18 @@ rendez-vous où il a été joué.
 La page **Nos rendez-vous** (`/rendez-vous`) montre les rendez-vous à venir
 **annoncés publiquement**, mois par mois, comme la vue « planning » d'un
 agenda. Chaque rendez-vous est une carte : à gauche, la date d'un coup d'œil
-(« jeu. 17 déc. ») ; à droite, le nom, le type, la date et les heures en
-toutes lettres, le lieu et son adresse. Sur un ordinateur, les cartes d'un
+(« jeu. 17 déc. ») ; à droite, le nom, le type et les heures, le nom du lieu
+et, en dessous, son adresse en petit, précédée d'une épingle 📍. Appuyer sur
+l'adresse ouvre la carte (Google Maps, ou l'application de carte du
+téléphone) sur ce lieu ; un lieu sans adresse n'a pas de lien. Sur un ordinateur, les cartes d'un
 mois se rangent côte à côte, sur deux ou trois colonnes ; sur un téléphone,
 l'une sous l'autre. Un rendez-vous non annoncé n'y paraît pas ; un
 rendez-vous annulé reste affiché, barré, avec la mention **Annulé** et son
 motif ; un rendez-vous déplacé dit la date où il était prévu.
 
-- **S'abonner à l'agenda** : ajoute tous les rendez-vous à l'agenda du
+- **S'abonner à l'agenda**, dans la carte **Recevoir nos rendez-vous dans
+  votre agenda** en bas de la page (le lien **S'abonner à l'agenda** sous le
+  titre y mène) : ajoute tous les rendez-vous à l'agenda du
   téléphone ou de l'ordinateur, qui se met à jour tout seul. Un rendez-vous
   déplacé change de date ; un rendez-vous annulé y est retiré ou marqué
   annulé, selon l'agenda. L'abonnement prend toujours **tous** les
@@ -561,15 +566,15 @@ motif ; un rendez-vous déplacé dit la date où il était prévu.
 
 ### Choisir un lieu ou un type
 
-En haut de la page, la ligne **Lieu :** propose chaque lieu qui a au moins
-un rendez-vous à venir : appuyer sur un lieu pour ne garder que ses
-rendez-vous. La ligne **Type :** fait de même avec **Soirée**,
-**Intervention** et **Événement extérieur**. Une ligne n'apparaît que si elle
-offre au moins deux choix : avec un seul lieu, il n'y a rien à choisir.
+En haut de la page, la ligne **Lieu :** propose, en pastilles, **Tous** puis
+chaque lieu qui a au moins un rendez-vous à venir : appuyer sur un lieu pour
+ne garder que ses rendez-vous, sur **Tous** pour les revoir tous. La ligne
+**Type :** fait de même avec **Soirée**, **Intervention** et **Événement
+extérieur**. Une ligne n'apparaît que si elle offre au moins deux choix :
+avec un seul lieu, il n'y a rien à choisir.
 
-Le choix en cours est coché et rappelé sous **Filtres actifs :** ; appuyer
-sur la croix d'un filtre le retire, **Tout effacer** les retire tous.
-L'adresse de la page filtrée peut se partager telle quelle.
+Le choix en cours est la pastille pleine, cochée ✓ ; au départ, c'est
+**Tous**. L'adresse de la page filtrée peut se partager telle quelle.
 
 ### Les jeux d'un rendez-vous
 
@@ -613,12 +618,13 @@ ni sur la page ni dans l'agenda.
   page des rendez-vous passés mène au même endroit.
 - **Le calendrier ne montre pas le rendez-vous que je cherche** : ouvrir le
   bloc de son lieu (appuyer sur le nom du lieu) ; vérifier la **Période**
-  (**À venir** ou **Passés**) et les **Filtres actifs**. **Tout effacer**
-  remet tout.
+  (**À venir** ou **Passés**), les pastilles cochées des lignes **Lieu :**
+  et **Type :** (appuyer sur **Tous** pour retirer un choix) et la
+  recherche.
 - **« Aucun rendez-vous à venir ne correspond à ces filtres »** (ou
   « passé ») dans le calendrier : la phrase dit quels filtres sont posés ;
-  appuyer sur **Retirer le filtre …** sous la phrase, ou sur **Tout
-  effacer**.
+  appuyer sur **Retirer le filtre …** sous la phrase, ou sur **Tous** dans
+  la ligne du filtre.
 - **L'heure voulue n'est pas dans la liste** : les heures vont de quart
   d'heure en quart d'heure ; choisir la plus proche. Une heure déjà
   enregistrée hors quart d'heure reste proposée pour ce rendez-vous.
@@ -643,7 +649,15 @@ ni sur la page ni dans l'agenda.
   est archivé : la liste reste, le lien disparaît.
 - **« Aucun rendez-vous à venir ne correspond à ces filtres. »** : le lieu
   et le type choisis n'ont aucun rendez-vous en commun. Appuyer sur
-  **Retirer le filtre …** sous la phrase, ou sur **Tout effacer**.
+  **Retirer le filtre …** sous la phrase, ou sur **Tous** dans la ligne
+  **Lieu :** ou **Type :**.
+- **Je ne trouve pas le bouton « S'abonner à l'agenda »** : il est en bas de
+  la page **Nos rendez-vous**, après la liste ; le lien **S'abonner à
+  l'agenda** sous le titre y mène.
+- **L'adresse ouvre le mauvais endroit sur la carte** : la carte cherche
+  « nom du lieu, adresse » telle que le bureau l'a écrite. Corriger
+  l'adresse dans **Gérer les lieux** (**Modifier** le lieu) : numéro, rue,
+  code postal et ville suffisent. Sans adresse, le lieu n'a pas de lien.
 - **Les lignes « Lieu : » ou « Type : » n'apparaissent pas** : il n'y a
   qu'un seul lieu (ou un seul type) parmi les rendez-vous à venir ; il n'y a
   rien à choisir.

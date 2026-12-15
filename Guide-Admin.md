@@ -2064,8 +2064,8 @@ rendez-vous :
 
 - **Calendrier des rendez-vous**, pour consulter : le rendez-vous en cours
   et son compteur en tête, puis un bloc replié par lieu, avec les filtres
-  **Période :** (**À venir**, **Passés**), **Lieu :**, **Type :** et
-  **Rechercher un rendez-vous**. Chaque rendez-vous se **Gère** un par un —
+  **Période :** (**À venir**, **Passés**), **Lieu :** et **Type :** (en
+  pastilles, **Tous** en tête) et **Rechercher un rendez-vous**. Chaque rendez-vous se **Gère** un par un —
   déplacer, **Annuler le rendez-vous**, **Rétablir le rendez-vous** ;
 - **Créer des rendez-vous**, pour créer : **Créer un rendez-vous régulier**
   en tête (« chaque mardi », « le 1er jeudi du mois » : ses rendez-vous des
