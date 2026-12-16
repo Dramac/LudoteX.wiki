@@ -28,9 +28,14 @@ continuer jusqu'à l'écran de prêt.
 Accessible à tout le monde, sans rien activer, sur `/catalogue`. On y trouve
 la liste de tous les jeux, avec pour chacun :
 
-- son nom, sa catégorie, le nombre de joueurs, la durée, l'âge conseillé ;
+- son nom et sa catégorie ;
 - sa **disponibilité** : combien d'exemplaires sont disponibles sur le
-  total (ex. « 2/3 disponibles »).
+  total (ex. « 2 / 3 dispo »), ou « tout sorti ».
+
+Le nombre de joueurs, la durée et l'âge conseillé figurent sur la fiche du
+jeu, qui s'ouvre en touchant son nom. Sur un téléphone, les jeux s'affichent
+l'un sous l'autre ; sur un ordinateur, sur plusieurs colonnes, à lire ligne
+par ligne.
 
 Un panneau de recherche permet de filtrer par nom, catégorie, âge ou nombre
 de joueurs. Les catégories se cochent dans le bloc **Catégories**, autant
