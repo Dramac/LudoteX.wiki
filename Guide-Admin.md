@@ -6,16 +6,30 @@ préparent et pilotent l'événement.
 
 ## Se connecter
 
-Ouvrir `/admin`, entrer le **Mot de passe administrateur**, puis toucher
+Ouvrir `/admin`, entrer le **Mot de passe**, puis toucher
 **Se connecter**. Ce mot de passe est différent du jeton bénévole (voir
 [Accès et jeton](Acces-et-Token) pour la différence entre les deux). Une
 fois connecté, vous arrivez sur le **tableau de bord** de l'administration
 (ou sur la page que vous aviez demandée avant de vous connecter).
 
+C'est le même écran pour le **mot de passe du bureau**, s'il a été défini
+(voir « Le mot de passe du bureau » plus bas) : c'est le mot de passe tapé
+qui décide. Avec celui du bureau, vous revenez sur l'écran de connexion,
+qui affiche « Vous êtes connecté avec le mot de passe du bureau. » et un
+lien **Se déconnecter**. Le téléphone reste alors connecté d'un jour sur
+l'autre et ouvre les écrans bénévole (prêt, scanner…) sans le lien
+d'activation ; pour entrer dans l'administration, il faut toujours le mot
+de passe administrateur.
+
 ### Si ça ne marche pas
 
 - **« Mot de passe incorrect. »** : retaper le mot de passe administrateur
-  (pas le jeton bénévole) ; attention aux majuscules.
+  ou celui du bureau (pas le jeton bénévole) ; attention aux majuscules.
+  Avec le mot de passe du bureau, il a peut-être été **changé ou retiré**
+  par l'administrateur : lui demander le nouveau.
+- **Un téléphone du bureau a été déconnecté sans rien faire** : le mot de
+  passe du bureau a été changé ou retiré, ce qui déconnecte tous les
+  appareils du bureau. Se reconnecter avec le nouveau mot de passe.
 - **« Trop de tentatives depuis cette connexion. »** : attendre le délai
   indiqué sans réessayer ; chaque essai d'ici là le repousse.
 - **« L'administration n'est pas encore ouverte »** ou **« Aucun mot de passe
@@ -1450,10 +1464,46 @@ doit compter **au moins 8 caractères**.
 - **« Trop de tentatives »** à la connexion : attendre le délai affiché,
   **sans réessayer entre-temps** (chaque essai le repousse). Ce blocage ne
   touche que la connexion à l'administration, jamais les bénévoles.
+- **« Ce mot de passe est celui du bureau »** : le mot de passe
+  administrateur doit être différent de celui du bureau. Rien n'a été
+  modifié.
 - **Mot de passe oublié** : aucune récupération depuis l'application. La
   personne qui s'occupe du serveur le remplace (voir
   [Déploiement](Deploiement), « Mot de passe administrateur oublié »), sans
   redémarrer le site.
+
+## Le mot de passe du bureau
+
+Sur la même page « Mot de passe », sous celui de l'administrateur, la
+section **Mot de passe du bureau** permet de donner au bureau son propre
+mot de passe, pour se connecter sur le même écran que l'administrateur.
+Une phrase dit où l'on en est : « Aucun mot de passe du bureau : la
+connexion bureau est fermée. » ou « Un mot de passe du bureau est
+défini. » Le mot de passe lui-même n'est jamais affiché.
+
+- **Le définir ou le changer** : remplir **Nouveau mot de passe du bureau**
+  et **Confirmer**, puis toucher **Enregistrer le mot de passe du bureau**.
+  L'ancien n'est pas demandé. Il doit compter **au moins 8 caractères** et
+  être **différent du mot de passe administrateur**.
+- **Le retirer** : toucher **Retirer le mot de passe du bureau…**, cocher la
+  case de la page de confirmation, puis toucher **Retirer le mot de passe du
+  bureau**. La connexion bureau est alors fermée.
+
+Enregistrer un nouveau mot de passe du bureau, ou le retirer,
+**déconnecte tous les appareils du bureau** : c'est le moyen de couper
+l'accès d'un téléphone perdu ou d'une personne qui quitte le bureau. Les
+autres se reconnectent avec le nouveau mot de passe.
+
+### Si ça ne marche pas
+
+- **« Le mot de passe du bureau est trop court »** : 8 caractères au moins.
+  Rien n'a été modifié.
+- **« Ce mot de passe est celui de l'administrateur »** : les deux mots de
+  passe doivent être différents. Rien n'a été modifié.
+- **« La confirmation ne correspond pas au nouveau mot de passe du
+  bureau. »** : les deux saisies diffèrent. Rien n'a été modifié.
+- **« Cochez la case pour confirmer »** sur la page de retrait : la case
+  n'était pas cochée ; le mot de passe du bureau n'a pas été retiré.
 
 ## L'identité de l'association
 

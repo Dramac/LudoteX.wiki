@@ -456,7 +456,8 @@ programme et le planning — **ce qui a été fait**, jamais **qui l'a fait
 nominativement** ni **quel secret y était attaché**. Il ne contient jamais :
 le numéro de pochette, un pseudo de tournoi, le nom d'un gagnant, un nom d'équipe, un nom de
 bénévole du planning, le responsable ou la consigne interne d'une séance, le texte d'un signalement ou d'une annonce, un code
-personnel, le jeton bénévole, le mot de passe administrateur, ni aucune
+personnel, le jeton bénévole, le mot de passe administrateur ou celui du
+bureau, ni aucune
 adresse internet. Seul l'identifiant d'appareil distingue deux appareils,
 sans les nommer.
 

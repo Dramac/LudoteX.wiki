@@ -25,7 +25,8 @@ Deux moments où ce journal est utile :
 Chaque ligne porte :
 
 - l'**heure** de l'action ;
-- **qui** l'a faite — un visiteur, un bénévole, ou un administrateur ;
+- **qui** l'a faite — un visiteur, un bénévole, le bureau (connecté avec le
+  mot de passe du bureau), ou un administrateur ;
 - l'**appareil**, s'il est connu (le même identifiant à six caractères que
   celui décrit dans [Accès et jeton](Acces-et-Token)) ;
 - le **module** concerné (administration, catalogue, rangement, écran de
@@ -52,6 +53,7 @@ jeu ni les échecs) :
 | Connexions à l'administration, **réussies et ratées** | « connexion réussie », « connexion échouée » |
 | Accès bénévole | « jeton réinitialisé », avec sa nouvelle date de validité |
 | Mot de passe administrateur changé | réussite comme échec (ancien mot de passe faux, nouveau trop court, confirmation différente) |
+| Mot de passe du bureau | « mot de passe du bureau changé », réussite comme échec (trop court, identique à celui de l'administrateur, confirmation différente), et « mot de passe du bureau retiré » — jamais le mot de passe lui-même |
 | Catalogue | « import CSV » avec le nom du fichier, « jeu créé », « exemplaire ajouté » ; « données BGG récupérées » pour un jeu (son nom), ou pour un lot depuis l'écran **Rechercher un jeu** (les **nombres** de fiches récupérées, d'images de boîte copiées et de restantes) — en cas d'échec, la raison (« BoardGameGeek demande d'attendre »…), jamais la clé d'accès ; « recherche sur BoardGameGeek » avec le nom de **votre** jeu, **jamais le nom tapé** dans **Chercher un autre nom** ; « jeu relié » (**C'est ce jeu**), « marqué pas sur BGG » et « marque retirée » ; « boîtes rattachées », avec le nom du jeu qui les reçoit, leur nombre et la référence du jeu supprimé, **jamais le nom tapé** dans **Nom de l'autre jeu** ; « boîte retirée » et « boîte remise en service », avec le code de la boîte et le motif choisi dans la liste (perdue, abîmée, donnée ou vendue, autre) ; « QR éphémère nommé » et « nom corrigé », avec le code (`X03`) et le nom du jeu, **jamais un nom refusé** ; « QR éphémère libéré », avec l'ancien et le nouveau code (« X03 → X03-2026 ») et le nom du jeu |
 | Sauvegarde | « sauvegarde restaurée », y compris quand l'archive est refusée ; « sauvegarde téléchargée », avec sa nature (**Sauvegarde complète**, **Sauvegarde de routine**, filet…) et, pour une archive du serveur, son nom — jamais son contenu |
 | Fin d'événement | « clôture des prêts », avec le nombre de prêts refermés |

@@ -217,6 +217,10 @@ même appareil, avec ses deux accès actifs en même temps — il compte alors
 dans le total des « appareils bénévoles actifs » ci-dessus, en plus d'être
 connecté à l'administration.
 
+Un appareil connecté avec le **mot de passe du bureau** (voir le
+[guide administrateur](Guide-Admin), « Le mot de passe du bureau ») porte
+de même le badge `Bureau`, seul ou à côté des autres.
+
 ### La colonne « Dernière activité »
 
 Chaque ligne indique quand cet appareil a servi pour la dernière fois. Cette
@@ -266,7 +270,7 @@ plus rien enregistrer, avec la raison :
 |---|---|
 | **Validité dépassée** | La date de fin de validité du jeton est passée pour cet appareil |
 | **Jeton renouvelé depuis** | Le jeton a été réinitialisé : cet appareil a été activé avec l'ancien |
-| **Session fermée** | Poste d'administration dont la session est terminée (déconnexion, ou redémarrage de l'application) |
+| **Session fermée** | Poste d'administration dont la session est terminée (déconnexion, ou redémarrage de l'application), ou poste du bureau déconnecté (déconnexion, ou mot de passe du bureau changé ou retiré) |
 
 Ce qui le fait redevenir actif dépend de la mention :
 
@@ -276,7 +280,8 @@ Ce qui le fait redevenir actif dépend de la mention :
   n'est pas repoussée.
 - **Jeton renouvelé depuis** : la personne ouvre le lien d'activation
   **actuel**, celui affiché sur « Accès bénévole ».
-- **Session fermée** : se reconnecter à l'administration.
+- **Session fermée** : se reconnecter à l'administration (avec le mot de
+  passe administrateur, ou celui du bureau pour un poste du bureau).
 
 ### Pourquoi on ne peut pas couper un seul appareil
 
