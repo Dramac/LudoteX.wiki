@@ -66,6 +66,12 @@ pour le bureau connecté) — puis **Plus** ouvre les autres en dessous, rangée
 par thème comme sur téléphone. Un clic ailleurs ou la touche **Échap** le
 referme. **À propos** est au pied de chaque page.
 
+Sur ordinateur toujours, le **Catalogue**, **Jeux sortis**, le **Carnet** et
+**Jeux demandés** ont en plus un bandeau à gauche, **Jeux et boîtes**, pour
+passer de l'un à l'autre : **Catalogue**, puis **Au comptoir** (**Jeux
+sortis**, **Carnet**, **Noter un jeu demandé**). Le carnet n'y figure que
+s'il figure aussi dans le menu.
+
 ```mermaid
 flowchart LR
     B["Barre du bas"] --> S["Scanner"]
@@ -81,6 +87,9 @@ flowchart LR
   le menu est alors en haut de la page. Ou un champ de saisie est actif :
   toucher en dehors du champ.
 - **Sur ordinateur, une entrée n'est pas en haut** : cliquer sur **Plus**.
+- **Pas de bandeau à gauche du catalogue** : la fenêtre est trop étroite
+  (élargissez-la), ou votre appareil n'est pas activé (voir le §1). Sans
+  activation, le catalogue est celui des visiteurs, sans bandeau.
 - **Pas de case Scanner** : votre téléphone n'est pas activé (voir le §1).
 - **Une entrée manque dans Plus** : l'administrateur a masqué ou désactivé ce
   module (voir [Fonctionnalités](Fonctionnalites)).

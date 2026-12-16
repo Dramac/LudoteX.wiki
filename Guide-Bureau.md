@@ -26,6 +26,12 @@ Pour revenir à votre tableau de bord depuis n'importe quelle page, toucher
 l'entrée **Administration** du menu. Pour quitter, toucher **Se
 déconnecter**, en bas du tableau de bord.
 
+Sur ordinateur, le catalogue et les outils des jeux (**Rechercher un jeu**,
+**Étiquettes**, **Rangement**…) ont leur propre bandeau à gauche, **Jeux et
+boîtes** : les pages du comptoir, vos outils, et **Administration** en
+dernier pour revenir au tableau de bord. Voir [Se repérer dans
+l'administration](Guide-Admin#se-repérer-dans-ladministration).
+
 ## Votre tableau de bord
 
 En tête, le bloc **À traiter** rappelle ce qui demande un geste : un accès

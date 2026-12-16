@@ -37,6 +37,12 @@ jeu, qui s'ouvre en touchant son nom. Sur un téléphone, les jeux s'affichent
 l'un sous l'autre ; sur un ordinateur, sur plusieurs colonnes, à lire ligne
 par ligne.
 
+Pour un bénévole activé (et pour le bureau), sur ordinateur, le catalogue
+porte en plus un bandeau à gauche, **Jeux et boîtes** : **Catalogue**,
+**Jeux sortis**, **Carnet** et **Noter un jeu demandé** ; le bureau y
+trouve aussi ses outils (**Rechercher un jeu**, **Étiquettes**,
+**Rangement**…). Un visiteur voit le catalogue sans bandeau.
+
 Un panneau de recherche permet de filtrer par nom, catégorie, âge ou nombre
 de joueurs. Les catégories se cochent dans le bloc **Catégories**, autant
 qu'on veut : la liste ne garde alors que les jeux qui portent **toutes** les
@@ -561,6 +567,11 @@ Elle n'existe que si le module **Nos rendez-vous** est activé pour vous
 archivé, est relié à un emplacement de rangement (écran **Lieux** des
 rendez-vous). Un lien vers un lieu archivé ou sans emplacement ouvre le
 catalogue entier, sans filtre.
+
+**Au catalogue, sur ordinateur : pas de bandeau à gauche.**
+Il n'apparaît qu'à un appareil activé (bénévole) ou au bureau connecté, et
+sur un écran large. Activer l'appareil par le lien d'activation, ou
+élargir la fenêtre.
 
 **Au catalogue : « Aucun jeu n'est rangé à ce lieu pour l'instant. »**
 Aucune boîte n'a encore pour emplacement celui de ce lieu. Ranger les jeux

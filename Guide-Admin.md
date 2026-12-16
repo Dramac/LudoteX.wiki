@@ -65,6 +65,15 @@ boîtes**, **L'événement**, **Hors événement**, **Accès et sécurité**,
   la barre du bas.
 - En haut de chaque page de l'administration, le lien **← Administration**
   ramène au tableau de bord ; à côté, le nom du thème rappelle où vous êtes.
+- **Les outils du thème « Jeux et boîtes »** (**Rechercher un jeu**,
+  **Créer un jeu**, **Étiquettes**, **Rangement**, **Carnet de
+  maintenance**, **Catégories de signalement**, **Jeux demandés**) restent
+  à leur place dans le bandeau et dans les tuiles. Mais sur ordinateur, une
+  fois l'un d'eux ouvert, le bandeau de gauche devient celui de **Jeux et
+  boîtes** : **Catalogue** en tête, **Au comptoir** (**Jeux sortis**,
+  **Carnet**, **Noter un jeu demandé**), puis **Outils du bureau** (les sept
+  outils) et, en dernier, **Administration**, qui ramène au tableau de
+  bord. Le lien **← Administration** en haut de la page y ramène aussi.
 
 Certaines pages sont faites pour un grand écran : **Étiquettes**,
 **Importer le programme**, **Bilan des rendez-vous** et **Catalogue et
@@ -100,6 +109,10 @@ De haut en bas :
   large (ordinateur, tablette tenue en largeur de grande taille). Sur un
   écran plus étroit, utiliser les tuiles du tableau de bord, ou le lien
   **← Administration** en haut de chaque page.
+- *Le bandeau de gauche ne montre plus les six thèmes* : vous êtes sur un
+  outil de **Jeux et boîtes** (ou sur le catalogue), qui a son propre
+  bandeau. Cliquer sur **Administration**, en bas de ce bandeau, ou sur
+  **← Administration** en haut de la page.
 - *Je ne trouve plus un outil* : plusieurs entrées ont changé de nom dans le
   menu. **Gestion de l'événement** s'appelle **Nom, date, éditions** ;
   **Types de programme**, **Types de séance** ; **Publics du programme**,
