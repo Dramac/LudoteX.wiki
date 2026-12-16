@@ -60,8 +60,9 @@ bureau, eux, restent toujours ouverts à l'administration.
 
 ## Préparer les rendez-vous (bureau)
 
-Tout se fait depuis l'administration, thème **Hors événement**, qui a deux
-entrées :
+Tout se fait depuis l'administration, thème **Hors événement**. Deux de ses
+entrées servent aux rendez-vous eux-mêmes (les autres, **Valises**,
+**Programme du mois** et **Bilan des rendez-vous**, sont décrites plus bas) :
 
 - **Calendrier des rendez-vous** : pour **consulter** les rendez-vous et en
   retoucher un (**Gérer**), et pour compter pendant une soirée (le compteur
@@ -479,8 +480,9 @@ Selon le rendez-vous, la section change :
 
 ### Le programme du mois
 
-En bas du **Calendrier des rendez-vous**, lien **Programme du mois** (aussi en bas de la
-section **Publier** d'une fiche). Choisir le mois (le mois en cours ou le
+Dans l'administration, thème **Hors événement**, entrée **Programme du
+mois** (aussi en bas du **Calendrier des rendez-vous** et de la section
+**Publier** d'une fiche). Choisir le mois (le mois en cours ou le
 suivant) : la page reprend les mêmes trois gestes pour tous les rendez-vous
 annoncés publiquement du mois, à partir d'aujourd'hui. Les rendez-vous
 annulés ou non annoncés n'y sont pas, et la page dit combien.

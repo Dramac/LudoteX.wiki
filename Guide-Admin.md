@@ -1535,7 +1535,8 @@ montre que ces pages, rangées dans les mêmes thèmes :
   **Importer le programme**, **Types de séance**, **Publics**, **Lieux et
   tables**, **Écran de salle**, **Tombola**, **Planning bénévole**.
 - **Hors événement** : **Calendrier des rendez-vous**, **Créer des
-  rendez-vous**, **Valises**, **Bilan des rendez-vous**.
+  rendez-vous**, **Valises**, **Programme du mois**, **Bilan des
+  rendez-vous**.
 - **Accès et sécurité** : **Accès bénévole**, réduit au lien d'activation,
   à ses boutons de partage, à sa date de fin et à **Prolonger sans changer
   le lien** (voir [Accès et jeton](Acces-et-Token)).
