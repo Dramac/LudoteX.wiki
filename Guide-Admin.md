@@ -74,6 +74,14 @@ boîtes**, **L'événement**, **Hors événement**, **Accès et sécurité**,
   **Carnet**, **Noter un jeu demandé**), puis **Outils du bureau** (les sept
   outils) et, en dernier, **Administration**, qui ramène au tableau de
   bord. Le lien **← Administration** en haut de la page y ramène aussi.
+- **Cinq outils du thème « L'événement »** (**Programme et tournois**,
+  **Importer le programme**, **Types de séance**, **Publics**, **Lieux et
+  tables**) restent eux aussi à leur place dans le bandeau et dans les
+  tuiles. Sur ordinateur, une fois l'un d'eux ouvert, le bandeau de gauche
+  devient celui de **Tournois et programme** : **Tournois** en tête,
+  **Préparer**, **Pendant l'événement**, **Aide**, puis **Outils du bureau**
+  et **Administration** en dernier. Le lien **← Administration ·
+  L'événement** reste en haut de la page.
 
 Certaines pages sont faites pour un grand écran : **Étiquettes**,
 **Importer le programme**, **Bilan des rendez-vous** et **Catalogue et
@@ -110,8 +118,9 @@ De haut en bas :
   écran plus étroit, utiliser les tuiles du tableau de bord, ou le lien
   **← Administration** en haut de chaque page.
 - *Le bandeau de gauche ne montre plus les six thèmes* : vous êtes sur un
-  outil de **Jeux et boîtes** (ou sur le catalogue), qui a son propre
-  bandeau. Cliquer sur **Administration**, en bas de ce bandeau, ou sur
+  outil de **Jeux et boîtes** (ou sur le catalogue), ou de **Tournois et
+  programme** (ou sur la liste des tournois), qui ont leur propre bandeau.
+  Cliquer sur **Administration**, en bas de ce bandeau, ou sur
   **← Administration** en haut de la page.
 - *Je ne trouve plus un outil* : plusieurs entrées ont changé de nom dans le
   menu. **Gestion de l'événement** s'appelle **Nom, date, éditions** ;

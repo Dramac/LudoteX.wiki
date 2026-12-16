@@ -497,6 +497,16 @@ exemple « 2-1 ») apparaît sur la page de suivi public.
 
 ## Écrans bénévole
 
+- **Liste des tournois** (`/tournois`, entrée **Tournois** du menu) : pour un
+  bénévole, les tournois **en brouillon** ont leur propre partie,
+  **Brouillons**, avec leur nombre, juste après **À venir** ; le public ne
+  la voit jamais. Sur ordinateur, la liste, la page d'un tournoi et ses
+  écrans de gestion ont un bandeau à gauche, **Tournois et programme**, pour
+  passer d'un geste à l'autre : **Nouveau tournoi**, **Programme et
+  tournois**, **Publier le programme**, **Ouvrir les tournois du jour**,
+  **Grille par lieu**, **Palmarès**, et les deux aides. Le bureau y trouve
+  en plus ses outils du programme (**Importer le programme**, **Types de
+  séance**, **Publics**, **Lieux et tables**).
 - **Créer, modifier, dupliquer un tournoi** : la fiche courte, décrite
   plus haut (**Modifier les infos**, **Dupliquer à un autre horaire**).
 - **Sortir les boîtes** : les jeux liés et la préparation de la sortie des
@@ -576,6 +586,12 @@ vit que dans le module tournois lui-même.
 
 ## Si ça ne marche pas
 
+- **Un tournoi en brouillon n'est plus dans « À venir »** : il est dans la
+  partie **Brouillons**, plus bas sur la liste des tournois. Le public ne le
+  voit pas tant qu'il n'est pas annoncé ou ouvert.
+- **Connecté avec le mot de passe du bureau, je ne vois pas les
+  brouillons** : la liste ne les montre qu'à un appareil activé par le lien
+  bénévole. Ouvrir le lien d'activation sur cet appareil.
 - **« Ouvrir tous les tournois du jour » dit qu'il n'y a rien à ouvrir** : aucun
   tournoi du jour n'est en brouillon ou annoncé (déjà ouverts, lancés, annulés,
   sans date, ou programmés un autre jour ; avant 6 heures, c'est la veille).

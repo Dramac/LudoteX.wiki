@@ -42,7 +42,9 @@ dans le menu en haut de la page), puis sur **Gérer le programme** (visible
 une fois l'accès bénévole activé). La liste de gestion, titrée **Programme et
 tournois**, regroupe tous les éléments, brouillons compris ; son lien **Gérer les
 tournois** mène à la liste des tournois. Sur téléphone, chaque élément est une
-carte ; sur ordinateur, une ligne de tableau. Une seule action est visible,
+carte ; sur ordinateur, une ligne de tableau, et la page a un bandeau à
+gauche, **Tournois et programme** (voir [Module Tournois](Module-Tournois#écrans-bénévole)).
+Une seule action est visible,
 **Modifier** ; les autres sont rangées sous **Autres actions**, dans cet ordre :
 
 - **Page publique**, pour vérifier ce que voit le public (absente pour un
@@ -216,8 +218,10 @@ sont pas repris.
 
 Le bureau peut préparer tout le week-end (tournois compris) dans un tableur,
 puis l'importer d'un coup. C'est réservé à l'administration : `/admin` →
-**Importer le programme**, thème « L'événement ». Les retouches se font ensuite
-à la main, par les bénévoles, comme d'habitude.
+**Importer le programme**, thème « L'événement » (sur ordinateur, l'écran a
+le bandeau **Tournois et programme**, où l'entrée est aussi, dans **Outils
+du bureau**). Les retouches se font ensuite à la main, par les bénévoles,
+comme d'habitude.
 
 ```mermaid
 flowchart TD

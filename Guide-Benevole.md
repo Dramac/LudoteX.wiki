@@ -72,6 +72,15 @@ passer de l'un à l'autre : **Catalogue**, puis **Au comptoir** (**Jeux
 sortis**, **Carnet**, **Noter un jeu demandé**). Le carnet n'y figure que
 s'il figure aussi dans le menu.
 
+De même, la liste des **Tournois**, la gestion d'un tournoi et la liste
+**Programme et tournois** ont un bandeau à gauche, **Tournois et
+programme** : **Tournois**, puis **Préparer** (**Nouveau tournoi**,
+**Programme et tournois**, **Publier le programme**), **Pendant
+l'événement** (**Ouvrir les tournois du jour**, **Grille par lieu**,
+**Palmarès**) et **Aide** (**Aide des tournois**, **Aide du programme**).
+Une entrée des tournois n'y figure que si les tournois figurent dans le
+menu.
+
 ```mermaid
 flowchart LR
     B["Barre du bas"] --> S["Scanner"]
@@ -87,9 +96,9 @@ flowchart LR
   le menu est alors en haut de la page. Ou un champ de saisie est actif :
   toucher en dehors du champ.
 - **Sur ordinateur, une entrée n'est pas en haut** : cliquer sur **Plus**.
-- **Pas de bandeau à gauche du catalogue** : la fenêtre est trop étroite
-  (élargissez-la), ou votre appareil n'est pas activé (voir le §1). Sans
-  activation, le catalogue est celui des visiteurs, sans bandeau.
+- **Pas de bandeau à gauche du catalogue ou des tournois** : la fenêtre est
+  trop étroite (élargissez-la), ou votre appareil n'est pas activé (voir le
+  §1). Sans activation, ces pages sont celles des visiteurs, sans bandeau.
 - **Pas de case Scanner** : votre téléphone n'est pas activé (voir le §1).
 - **Une entrée manque dans Plus** : l'administrateur a masqué ou désactivé ce
   module (voir [Fonctionnalités](Fonctionnalites)).

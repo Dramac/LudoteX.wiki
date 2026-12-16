@@ -29,7 +29,10 @@ déconnecter**, en bas du tableau de bord.
 Sur ordinateur, le catalogue et les outils des jeux (**Rechercher un jeu**,
 **Étiquettes**, **Rangement**…) ont leur propre bandeau à gauche, **Jeux et
 boîtes** : les pages du comptoir, vos outils, et **Administration** en
-dernier pour revenir au tableau de bord. Voir [Se repérer dans
+dernier pour revenir au tableau de bord. De même, la liste des tournois,
+**Programme et tournois** et les réglages du programme (**Importer le
+programme**, **Types de séance**, **Publics**, **Lieux et tables**) ont le
+bandeau **Tournois et programme**. Voir [Se repérer dans
 l'administration](Guide-Admin#se-repérer-dans-ladministration).
 
 ## Votre tableau de bord
