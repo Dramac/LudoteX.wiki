@@ -498,7 +498,7 @@ exemple « 2-1 ») apparaît sur la page de suivi public.
 ## Écrans bénévole
 
 - **Liste des tournois** (`/tournois`, entrée **Tournois** du menu) : pour un
-  bénévole, les tournois **en brouillon** ont leur propre partie,
+  bénévole, le bureau ou l'administrateur, les tournois **en brouillon** ont leur propre partie,
   **Brouillons**, avec leur nombre, juste après **À venir** ; le public ne
   la voit jamais. Sur ordinateur, la liste, la page d'un tournoi et ses
   écrans de gestion ont un bandeau à gauche, **Tournois et programme**, pour
@@ -589,9 +589,6 @@ vit que dans le module tournois lui-même.
 - **Un tournoi en brouillon n'est plus dans « À venir »** : il est dans la
   partie **Brouillons**, plus bas sur la liste des tournois. Le public ne le
   voit pas tant qu'il n'est pas annoncé ou ouvert.
-- **Connecté avec le mot de passe du bureau, je ne vois pas les
-  brouillons** : la liste ne les montre qu'à un appareil activé par le lien
-  bénévole. Ouvrir le lien d'activation sur cet appareil.
 - **« Ouvrir tous les tournois du jour » dit qu'il n'y a rien à ouvrir** : aucun
   tournoi du jour n'est en brouillon ou annoncé (déjà ouverts, lancés, annulés,
   sans date, ou programmés un autre jour ; avant 6 heures, c'est la veille).
