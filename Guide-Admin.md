@@ -14,7 +14,8 @@ Pour savoir lequel vous avez : connecté avec le mot de passe du bureau, le
 tableau de bord affiche en tête « Connecté avec le mot de passe du bureau. ».
 Les sections d'un geste que le bureau n'a pas commencent par
 *Réservé à l'administrateur.* La liste de ce que le bureau ouvre est dans « Ce que le
-bureau peut ouvrir », plus bas.
+bureau peut ouvrir », plus bas. Membre du bureau, commencez par le
+[Guide bureau](Guide-Bureau), plus court, qui vous renvoie ici au bon endroit.
 
 ## Se connecter
 

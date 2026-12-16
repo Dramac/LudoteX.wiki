@@ -57,6 +57,7 @@ Cherchez ce que vous voulez faire, pas le nom du module qui le fait :
 | continuer quand le wifi ou le site lâche | [Si le site ne répond plus](Si-le-site-ne-repond-plus) |
 | comprendre un mot du produit | [Glossaire](Glossaire) |
 | activer l'accès des bénévoles ou changer le lien | [Accès et jeton](Acces-et-Token) |
+| gérer la ludothèque et l'événement avec le mot de passe du bureau | [Guide bureau](Guide-Bureau) |
 | importer le catalogue ou imprimer des étiquettes | [Guide administrateur](Guide-Admin) |
 | comprendre ce qui s'est passé (qui a fait quoi, quand) | [Journal d'activité](Journal-Activite) |
 | organiser un tournoi et suivre les scores | [Module Tournois](Module-Tournois) |
@@ -79,8 +80,11 @@ Cherchez ce que vous voulez faire, pas le nom du module qui le fait :
 ### Prise en main
 - [Guide bénévole](Guide-Benevole) — le mode d'emploi du jour J : activer
   son accès, scanner un jeu, gérer un prêt ou un retour.
+- [Guide bureau](Guide-Bureau) — pour le bureau : se connecter avec son
+  mot de passe, ce qu'il peut faire, ce qui reste à l'administrateur.
 - [Guide administrateur](Guide-Admin) — tableau de bord, import du
-  catalogue, étiquettes, jeton, nom et date de l'événement, clôture.
+  catalogue, étiquettes, jeton, nom et date de l'événement, clôture ; le
+  mode d'emploi de chaque écran, pour le bureau comme pour l'administrateur.
 - [Avant, pendant, après](Avant-pendant-apres) — dans quel ordre préparer,
   animer et clore une édition, côté bureau.
 - [FAQ](FAQ) — les questions les plus fréquentes.
