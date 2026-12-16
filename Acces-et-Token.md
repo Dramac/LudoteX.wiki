@@ -4,7 +4,7 @@ Cette page explique **qui peut voir quoi**, et **qui peut agir**, dans
 l'application. C'est une lecture utile pour comprendre le système avant de
 distribuer un accès ou de le renouveler.
 
-Le schéma ci-dessous résume les trois niveaux et ce que chacun débloque.
+Le schéma ci-dessous résume les quatre niveaux et ce que chacun débloque.
 
 ```mermaid
 flowchart LR
@@ -13,13 +13,18 @@ flowchart LR
     B["🙋 Bénévole<br/>a ouvert le lien d'activation"] --> VP
     B --> BP["Scanner<br/>Prêter / Rendre<br/>Statistiques<br/>Mode rangement<br/>Gérer les tournois<br/>N° de pochette visibles"]
 
-    A["🔑 Administrateur<br/>mot de passe"] --> VP
+    R["🗂️ Bureau<br/>mot de passe du bureau"] --> VP
+    R --> BP
+    R --> RP["Fiches de jeux, étiquettes QR<br/>Événement, programme<br/>Planning : ajustement<br/>Rendez-vous<br/>Jeton : prolonger"]
+
+    A["🔑 Administrateur<br/>mot de passe administrateur"] --> VP
     A --> BP
-    A --> AP["Catalogue : import / export<br/>Étiquettes QR<br/>Jeton bénévole<br/>Planning : validation<br/>Sauvegarde<br/>Réglages"]
+    A --> RP
+    A --> AP["Catalogue : import / export<br/>Sauvegarde<br/>Jeton : réinitialiser<br/>Réglages<br/>Purges"]
 ```
 
-Les deux accès sont **indépendants** : un administrateur connecté peut tout
-faire sans avoir activé le lien bénévole ; un bénévole n'obtient jamais
+Les accès sont **indépendants** : le bureau ou un administrateur connecté
+peut tout faire sans avoir activé le lien bénévole ; un bénévole n'obtient jamais
 l'administration en activant son lien.
 
 ## Pourquoi pas de comptes individuels ?
@@ -37,14 +42,14 @@ besoin. Le choix retenu est donc un **secret partagé** entre tous les
 bénévoles d'une même édition, distribué une fois par an et changé l'année
 suivante.
 
-## Les trois niveaux d'accès
+## Les quatre niveaux d'accès
 
 ### 1. Visiteur (public)
 Personne n'a besoin de rien activer pour : consulter le catalogue des
 jeux, voir la fiche d'un exemplaire, voir la liste des tournois et s'y
 inscrire, ou regarder l'écran de salle. C'est de la pure consultation, sans
 aucune action possible qui modifierait quoi que ce soit. Les statistiques
-sont réservées aux bénévoles, sauf si le bureau les a rendues visibles par
+sont réservées aux bénévoles, sauf si l'administrateur les a rendues visibles par
 tous (voir [Module Statistiques](Module-Statistiques)).
 
 ### 2. Bénévole (jeton)
@@ -54,21 +59,23 @@ des retours, consulter les statistiques, gérer les tournois et le planning
 bénévole. C'est ce niveau
 d'accès qui est protégé par le **jeton**.
 
-### 3. Administrateur (mot de passe)
-Un cran au-dessus : la personne connectée sur `/admin` avec le **mot de
-passe administrateur** peut, en plus de tout ce que fait un bénévole,
-gérer le catalogue (créer des fiches, imprimer des étiquettes, importer/
-exporter les données), régler le jeton bénévole lui-même, choisir la date
-de l'événement, activer ou désactiver des modules entiers, et clôturer
-l'événement. Une personne connectée en administrateur a **automatiquement**
-accès aux écrans bénévole (prêt, scanner…) sans avoir besoin d'activer le
-jeton en plus.
+### 3. Bureau (mot de passe du bureau)
+Un cran au-dessus du bénévole : la personne connectée sur `/admin` avec le
+**mot de passe du bureau**, s'il a été défini, tient la gestion courante —
+fiches de jeux et étiquettes, nom et date de l'événement, programme,
+planning, rendez-vous — et peut **prolonger** l'accès bénévole. Son
+téléphone reste connecté d'un jour sur l'autre. La liste exacte est dans le
+[guide administrateur](Guide-Admin), « Ce que le bureau peut ouvrir ».
 
-Entre les deux, le **mot de passe du bureau**, s'il a été défini, ouvre une
-partie de l'administration : la gestion courante, sans les pages réservées
-à l'administrateur (liste dans le [guide administrateur](Guide-Admin),
-« Ce que le bureau peut ouvrir »). Lui aussi ouvre les écrans bénévole sans
-le jeton.
+### 4. Administrateur (mot de passe administrateur)
+En plus de tout ce que fait le bureau, la personne connectée avec le **mot
+de passe administrateur** importe le catalogue et gère les sauvegardes,
+réinitialise le jeton bénévole, règle l'identité et active ou désactive des
+modules entiers, clôture l'événement et efface définitivement (toutes les
+purges). C'est aussi elle qui pose le mot de passe du bureau.
+
+Le bureau comme l'administrateur ont **automatiquement** accès aux écrans
+bénévole (prêt, scanner…) sans avoir besoin d'activer le jeton en plus.
 
 ## La différence entre le jeton et le mot de passe
 
@@ -359,7 +366,7 @@ un verrou.
   seuls ; les autres ouvrent le même lien qu'avant. Ne pas réinitialiser :
   il faudrait rediffuser un nouveau lien à toute l'équipe.
 - **Tout fonctionne sur le téléphone du bureau, mais pas sur ceux des
-  bénévoles** : un administrateur connecté passe toujours, même quand
+  bénévoles** : le bureau ou l'administrateur connecté passe toujours, même quand
   l'accès bénévole a expiré. Regarder la date sur « Accès bénévole » ou dans
   la supervision, pas le comportement de son propre téléphone.
 - **Un seul téléphone ne peut plus scanner, les autres oui** : ce téléphone

@@ -2,7 +2,9 @@
 
 Cette page s'adresse au **bureau** : elle répond à la question « dans quel
 ordre je fais les choses », pas « comment je fais chaque chose » (chaque
-étape renvoie vers la page qui détaille le geste). Une version plus détaillée
+étape renvoie vers la page qui détaille le geste). Les étapes qui demandent
+le mot de passe administrateur portent la mention (*réservé à
+l'administrateur*). Une version plus détaillée
 des mêmes étapes, avec les libellés exacts des boutons, existe aussi
 **directement dans l'application** sur `/admin/aide`.
 
@@ -53,7 +55,7 @@ flowchart TD
 
 ## Avant l'événement (semaines qui précèdent)
 
-1. **Mettre à jour le catalogue** : importer le fichier CSV des jeux depuis
+1. **Mettre à jour le catalogue** (*réservé à l'administrateur*) : importer le fichier CSV des jeux depuis
    **Catalogue et sauvegardes** (thème « Données » de l'administration).
    L'import n'accepte que le
    CSV : un classeur Excel s'enregistre d'abord au format CSV. ⚠️ Pour un
@@ -103,7 +105,8 @@ flowchart TD
    texte proposé si vous n'avez pas d'idée. Il s'affichera ensuite tout seul
    en salle avant chaque tournoi, sans rien à faire le jour J — voir
    [Module Écran de salle](Module-Ecran-Salle).
-9. **Générer le jeton bénévole et le diffuser** : depuis `/admin/jeton`,
+9. **Générer le jeton bénévole et le diffuser** (*réservé à
+   l'administrateur*) : depuis `/admin/jeton`,
    **Réinitialiser le jeton…** en bas de page (ou **Créer le jeton…** en
    tête, s'il n'y en a pas encore), confirmer, puis vérifier que sa date de
    fin de validité couvre bien tout l'événement — voir
@@ -142,7 +145,8 @@ flowchart TD
    reprennent d'elles-mêmes ensuite.
 4. **Prêter, rendre, scanner** — le geste du jour, voir
    [Guide bénévole](Guide-Benevole).
-5. **Vérifier la supervision en passant** (`/admin/supervision`, résumée
+5. **Vérifier la supervision en passant** (*réservé à l'administrateur* ;
+   `/admin/supervision`, résumée
    dans **État du serveur** sur le tableau de bord) : les trois bases
    sont-elles là, reste-t-il de la place sur le disque, à quand remonte la
    dernière sauvegarde, l'accès bénévole est-il encore valable.
@@ -163,7 +167,8 @@ du public, et la grille par lieu comme la page du programme annoncent
 par tous, **Rendez-vous** reste dans la barre en bas de l'écran (voir
 [Fonctionnalités](Fonctionnalites)). Rien à faire.
 
-1. **Clôturer tous les prêts en cours** (tableau de bord, cadre rouge
+1. **Clôturer tous les prêts en cours** (*réservé à l'administrateur* ;
+   tableau de bord, cadre rouge
    **Actions définitives**, bouton **Clôturer tous les prêts…**, puis la
    page de confirmation : cocher la case et confirmer) : tous les jeux
    encore sortis redeviennent
@@ -203,10 +208,12 @@ par tous, **Rendez-vous** reste dans la barre en bas de l'écran (voir
    n'est pas trop tard : la créer maintenant dans **Gestion de
    l'événement**, ses prêts y apparaissent aussitôt. Voir
    [Module Statistiques](Module-Statistiques#bilan-et-exports).
-4. **Télécharger une sauvegarde complète** (`/admin/donnees`) et la mettre à
+4. **Télécharger une sauvegarde complète** (*réservé à l'administrateur* ;
+   `/admin/donnees`) et la mettre à
    l'abri ailleurs que sur le serveur (ordinateur du bureau, disque externe,
    stockage en ligne).
-5. **Purger les données du planning** (RGPD), depuis l'écran de gestion de
+5. **Purger les données du planning** (RGPD ; *réservé à
+   l'administrateur*), depuis l'écran de gestion de
    l'édition concernée : supprime définitivement bénévoles, souhaits et
    affectations de cette édition. Sans effet sur le catalogue, les prêts ou
    les tournois. À faire une fois qu'on a tiré du planning tout ce dont on a
@@ -237,8 +244,8 @@ par tous, **Rendez-vous** reste dans la barre en bas de l'écran (voir
      catalogue ;
    - dans l'administration, **Jeux demandés** : les jeux que les visiteurs
      ont réclamés au comptoir. Fusionner les graphies d'un même jeu,
-     **Télécharger la liste (Excel)**, puis **Tout purger…** une fois la liste
-     exploitée. Voir [Guide Admin](Guide-Admin#jeux-demandés).
+     **Télécharger la liste (Excel)**, puis **Tout purger…** (*réservé à
+     l'administrateur*) une fois la liste exploitée. Voir [Guide Admin](Guide-Admin#jeux-demandés).
    Voir [Module Statistiques](Module-Statistiques#pour-les-achats).
 8. **Compléter les catégories manquantes** (`/stats`, section **Ce qui
    plaît**) : la phrase sous **Par catégorie** dit combien de prêts portent

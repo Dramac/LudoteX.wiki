@@ -16,8 +16,10 @@ n'existe aucun champ pour le faire. Voir [RGPD](Rgpd).
 
 ## Activer le module
 
-La tombola est **désactivée** tant que le bureau ne l'a pas activée : une
-association sans tombola ne voit rien changer.
+*Réservé à l'administrateur.*
+
+La tombola est **désactivée** tant que l'administrateur ne l'a pas activée :
+une association sans tombola ne voit rien changer.
 
 1. Se connecter à l'administration, ouvrir **Fonctionnalités**.
 2. Sur la ligne **Tombola**, cocher **Visible par tous** — ou
@@ -259,11 +261,11 @@ années séparées. Voir [Avant, pendant, après](Avant-pendant-apres).
 - **Pas d'entrée « Tombola » dans le menu** : le module est désactivé (voir
   « Activer le module »), ou votre téléphone n'est pas activé comme bénévole
   (voir [Guide bénévole](Guide-Benevole)).
-- **La page affiche « Module indisponible »** : le bureau a désactivé la
-  tombola. Connecté à l'administration, la page propose le lien
+- **La page affiche « Module indisponible »** : l'administrateur a
+  désactivé la tombola. Connecté en administrateur, la page propose le lien
   **Fonctionnalités** pour la réactiver (voir « Activer le module »).
 - **Pas de bloc « Tombola » sur la page Annonce en salle** : le module
-  Tombola est désactivé. Le bloc revient dès que le bureau le réactive (voir
+  Tombola est désactivé. Le bloc revient dès que l'administrateur le réactive (voir
   « Activer le module »).
 - **Un numéro tapé dans le bloc « Tombola » est « écarté »** : le message
   dit pourquoi (pas un numéro entre 1 et 9999, tapé deux fois, déjà sorti).

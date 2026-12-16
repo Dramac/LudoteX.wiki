@@ -82,7 +82,7 @@ flowchart LR
   toucher en dehors du champ.
 - **Sur ordinateur, une entrée n'est pas en haut** : cliquer sur **Plus**.
 - **Pas de case Scanner** : votre téléphone n'est pas activé (voir le §1).
-- **Une entrée manque dans Plus** : le bureau a masqué ou désactivé ce
+- **Une entrée manque dans Plus** : l'administrateur a masqué ou désactivé ce
   module (voir [Fonctionnalités](Fonctionnalites)).
 
 ## 1. Activer son accès (une seule fois par édition)
@@ -353,9 +353,9 @@ libre, en faire un fichier qui circule est une décision du bureau.
 ### Si ça ne marche pas
 
 - **Pas d'entrée « Carnet » sous Plus** : soit votre téléphone n'est pas
-  activé (voir le §1), soit le bureau a masqué ou désactivé le module. Le
-  demander au bureau.
-- **« Module indisponible »** : le bureau a désactivé le carnet pour cette
+  activé (voir le §1), soit l'administrateur a masqué ou désactivé le module.
+  Le demander au bureau.
+- **« Module indisponible »** : l'administrateur a désactivé le carnet pour cette
   édition. Les signalements continuent d'être enregistrés et le bandeau
   s'affiche toujours sur la fiche des boîtes concernées.
 - **Un signalement que vous venez de traiter réapparaît** : quelqu'un a
@@ -416,8 +416,8 @@ n'y remet aucun lot : pour cela, et pour corriger un numéro, appuyer sur
   bureau a refermé l'annonce depuis que vous avez ouvert la page. Rien n'a
   été affiché ni effacé. Passer par le bureau. Le bloc **Tombola**, s'il
   est là, reste utilisable : il ne dépend pas de ce réglage.
-- **Pas de bloc « Tombola » sous les annonces** : le bureau n'a pas activé la
-  tombola.
+- **Pas de bloc « Tombola » sous les annonces** : l'administrateur n'a pas
+  activé la tombola.
 - **Un numéro de tombola est « écarté »** : le message, sous le titre
   **Tombola**, dit pourquoi. Les autres numéros sont affichés quand même ; si
   aucun n'est valable, la saisie reste dans les cases pour la corriger.

@@ -41,9 +41,11 @@ flowchart LR
 
 ## Activer le module
 
-Le module est **désactivé** tant que le bureau ne l'a pas activé : une
+*Réservé à l'administrateur.*
+
+Le module est **désactivé** tant que l'administrateur ne l'a pas activé : une
 association sans rendez-vous ne voit rien changer. Le bureau peut tout
-préparer avant de l'ouvrir au public.
+préparer avant que l'administrateur l'ouvre au public.
 
 1. Se connecter à l'administration, ouvrir **Fonctionnalités**.
 2. Sur la ligne **Nos rendez-vous**, cocher **Visible par tous**.

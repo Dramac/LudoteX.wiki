@@ -74,7 +74,7 @@ Ambiance »), qui ouvre le catalogue filtré sur cette catégorie. Quand le jeu
 est tout sorti, la phrase devient **Voir les jeux disponibles** et les liens
 ne montrent que ce qu'on peut emprunter tout de suite.
 
-Si le bureau l'a choisi, la fiche montre aussi **l'image de la boîte**, avec
+Si l'administrateur l'a choisi, la fiche montre aussi **l'image de la boîte**, avec
 la mention « Image : BoardGameGeek » en dessous, juste avant les
 caractéristiques. Pour un bénévole, elle vient **après** le bouton
 **📷 Prêter / rendre ce jeu**, qui reste à sa place habituelle. Un jeu sans
@@ -426,7 +426,7 @@ encore enregistré. Demandez à un bénévole. ».
 **Une faute de frappe dans le nom ?** Tant que la boîte n'a jamais été
 prêtée, l'écran de prêt propose **Corriger le nom**, en bas, à côté de
 **Signaler un problème** : retaper le nom, puis presser **Corriger le nom**.
-Une fois la boîte prêtée, seul le bureau, connecté en administrateur, voit
+Une fois la boîte prêtée, seul le bureau, connecté à l'administration, voit
 encore **Corriger le nom** : signalez-lui l'erreur avec **Signaler un
 problème**.
 

@@ -8,6 +8,15 @@ Les mots sont classés par ordre alphabétique.
 
 ---
 
+### Administrateur
+
+La personne connectée avec le **mot de passe administrateur**. Elle a tout
+ce qu'a le bureau, plus ce qui engage l'application entière : la sécurité
+(mots de passe, lien d'activation), les sauvegardes, les réglages, la
+clôture de fin d'événement et tous les effacements définitifs.
+
+Voir aussi : [Accès et jeton](Acces-et-Token), [Guide administrateur](Guide-Admin).
+
 ### Base de données
 
 L'endroit où l'application range tout ce qu'elle mémorise : le catalogue des
@@ -18,6 +27,15 @@ séparées : une pour les prêts, une pour les tournois, une pour le planning.
 *Dans le guide, on dit plutôt* : « les données de l'application ».
 
 Voir aussi : [RGPD](Rgpd), [Guide administrateur](Guide-Admin).
+
+### Bureau
+
+Les membres de l'association qui préparent et pilotent l'événement. Dans
+l'application, c'est aussi un niveau d'accès : avec le **mot de passe du
+bureau**, on tient la gestion courante (jeux, événement, programme,
+planning, rendez-vous) sans les gestes réservés à l'administrateur.
+
+Voir aussi : [Accès et jeton](Acces-et-Token), [Guide administrateur](Guide-Admin).
 
 ### Carnet de maintenance
 
@@ -49,8 +67,8 @@ Voir aussi : [Guide bénévole](Guide-Benevole), [Module Prêt](Module-Pret).
 Une petite information que votre téléphone retient tout seul après avoir ouvert
 le lien d'activation, pour ne pas vous redemander l'accès à chaque jeu scanné.
 Chez les bénévoles, ce souvenir dure **plus d'un an** et se renouvelle à
-chaque fois que le téléphone sert : un appareil utilisé ne l'oublie pas. Le
-bureau peut de toute façon fermer l'accès à tout moment (voir
+chaque fois que le téléphone sert : un appareil utilisé ne l'oublie pas.
+L'administrateur peut de toute façon fermer l'accès à tout moment (voir
 [Accès et jeton](Acces-et-Token)).
 
 *À dire simplement* : « le téléphone s'en souvient ».
@@ -195,7 +213,7 @@ Voir aussi : [Mode formation](Mode-Formation).
 
 La page publique (`/palmares`) des **gagnants** de tournoi de l'édition en cours : un
 pseudo ou un nom d'équipe par tournoi, enregistré par un bénévole, effacé par un bénévole
-ou purgé par le bureau.
+ou purgé par l'administrateur.
 
 Voir aussi : [Module Tournois](Module-Tournois), [RGPD](Rgpd).
 

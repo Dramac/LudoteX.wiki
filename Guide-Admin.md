@@ -1,8 +1,20 @@
 # Guide administrateur
 
 Ce guide couvre tout ce qui se fait depuis l'espace d'administration
-(`/admin`), protégé par mot de passe. Il s'adresse aux membres du bureau qui
-préparent et pilotent l'événement.
+(`/admin`), protégé par mot de passe. Il s'adresse aux deux niveaux qui y
+entrent :
+
+- **le bureau**, avec le mot de passe du bureau : la gestion courante de
+  l'événement et des jeux, durablement, depuis son téléphone ;
+- **l'administrateur**, avec le mot de passe administrateur : tout ce que
+  fait le bureau, plus la sécurité, les sauvegardes, les réglages de
+  l'application et les effacements définitifs.
+
+Pour savoir lequel vous avez : connecté avec le mot de passe du bureau, le
+tableau de bord affiche en tête « Connecté avec le mot de passe du bureau. ».
+Les sections d'un geste que le bureau n'a pas commencent par
+*Réservé à l'administrateur.* La liste de ce que le bureau ouvre est dans « Ce que le
+bureau peut ouvrir », plus bas.
 
 ## Se connecter
 
@@ -183,6 +195,8 @@ disponible sans quitter l'application, y compris depuis une tablette le jour
 de l'événement.
 
 ## Importer / exporter le catalogue
+
+*Réservé à l'administrateur.*
 
 Depuis **Catalogue et sauvegardes** (thème « Données »). La page commence
 par les exports et les archives du serveur, gestes sans risque ; viennent
@@ -1335,7 +1349,7 @@ planning (voir [RGPD](Rgpd), « Les jeux demandés »).
 
 Le gagnant d'un tournoi est un pseudo ou un nom d'équipe, **public** : il est sur la page
 du tournoi et sur le palmarès (`/palmares`). Les bénévoles l'enregistrent (voir
-[Module Tournois](Module-Tournois#enregistrer-le-gagnant)) ; le bureau efface.
+[Module Tournois](Module-Tournois#enregistrer-le-gagnant)) ; l'administrateur purge.
 
 **Gagnants des tournois** (thème **Données** de l'administration) dit **combien** de
 gagnants sont
@@ -1440,8 +1454,8 @@ Depuis « Accès bénévole » (`/admin/jeton`) :
   déjà activés continuent, même si la date était déjà dépassée ;
 - voir les **appareils** qui ont ouvert le lien, une carte par appareil
   sur téléphone, et leur donner un **Libellé** (un poste, jamais une
-  personne) ;
-- **réinitialiser** le jeton (génère un nouveau lien et invalide
+  personne) — réservé à l'administrateur ;
+- **réinitialiser** le jeton (réservé à l'administrateur ; génère un nouveau lien et invalide
   immédiatement tous les accès précédemment activés), tout en bas, dans
   l'encadré rouge **Actions définitives** : **Réinitialiser le jeton…** ouvre
   une page de confirmation où choisir une nouvelle date de fin (ou laisser
@@ -1457,6 +1471,8 @@ Voir [Accès et jeton](Acces-et-Token) pour tout comprendre de ce
 mécanisme avant de le manipuler.
 
 ## Le mot de passe administrateur
+
+*Réservé à l'administrateur.*
 
 Depuis « Mot de passe », il est possible de le changer à tout moment :
 remplir **Mot de passe actuel**, **Nouveau mot de passe** et **Confirmer le
@@ -1483,6 +1499,8 @@ doit compter **au moins 8 caractères**.
   redémarrer le site.
 
 ## Le mot de passe du bureau
+
+*Réservé à l'administrateur.*
 
 Sur la même page « Mot de passe », sous celui de l'administrateur, la
 section **Mot de passe du bureau** permet de donner au bureau son propre
@@ -1559,6 +1577,8 @@ bénévoles ramène le bureau à son tableau de bord.
   son mot de passe après **Se déconnecter**.
 
 ## L'identité de l'association
+
+*Réservé à l'administrateur.*
 
 Depuis **Identité** (`/admin/identite`), huit réglages à poser **une fois**,
 à l'installation : le nom de votre association, le texte qui la présente, votre
@@ -2001,6 +2021,8 @@ pendant qu'il est affiché — la page le dit, avec l'heure de reprise. Voir
 
 ## Fonctionnalités (visibilité des modules)
 
+*Réservé à l'administrateur.*
+
 Depuis « Fonctionnalités », régler pour chaque module (Tournois,
 Programme, Statistiques, Planning, Écran de salle, À propos, Carnet de
 maintenance, Tombola, Nos rendez-vous) l'un des quatre états de visibilité,
@@ -2015,6 +2037,8 @@ uniquement** : cocher **Visible par tous** pour les montrer au public (voir
 page [Fonctionnalités](Fonctionnalites).
 
 ## Supervision : vérifier que tout va bien
+
+*Réservé à l'administrateur.*
 
 Depuis « Supervision » (`/admin/supervision`), une page **entièrement en
 lecture seule** : aucune action possible, uniquement des informations à
@@ -2095,6 +2119,8 @@ base de données ».
 
 ## Le journal d'activité
 
+*Réservé à l'administrateur.*
+
 Depuis « Journal d'activité » (`/admin/journal`), un historique en lecture
 seule de qui a fait quoi et quand : connexions à l'administration (réussies
 **et** ratées), réinitialisations de l'accès bénévole, imports de catalogue,
@@ -2119,6 +2145,8 @@ pseudo, aucun code personnel, aucun détail libre de signalement).
 
 ## Clôture de fin d'événement
 
+*Réservé à l'administrateur.*
+
 Une fois l'événement terminé, la clôture referme d'un
 coup tous les prêts et sorties encore ouverts, libère tous les numéros
 de pochette et **efface les annonces de l'écran de salle**. Elle **termine
@@ -2131,7 +2159,7 @@ rétrospectivement par période. Les panneaux choisis pour l'écran de salle
 restent tels quels.
 
 Elle garde les **jeux demandés** : le bureau s'en sert après l'événement,
-puis les purge (voir « Jeux demandés »). Elle garde aussi les **gagnants** des tournois :
+puis l'administrateur les purge (voir « Jeux demandés »). Elle garde aussi les **gagnants** des tournois :
 s'il y en a, son message dit combien (voir « Le palmarès »).
 
 La clôture **ne libère pas** les QR éphémères. S'il en reste de nommés, le
@@ -2232,8 +2260,8 @@ directement depuis l'administration : **Programme et tournois** et
 tombola s'y trouve aussi, sous **Tombola** (voir [Module Tombola](Module-Tombola)).
 
 Si l'une de ces trois pages affiche « Module indisponible », son module est
-désactivé : la page le dit et propose le lien **Fonctionnalités**, où le
-réactiver.
+désactivé : la page le dit et, à l'administrateur, propose le lien
+**Fonctionnalités**, où le réactiver.
 
 ## Voir aussi
 

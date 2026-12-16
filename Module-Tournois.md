@@ -135,12 +135,12 @@ flowchart TD
   redevenu un brouillon.
 - **Se désinscrire efface le gagnant choisi dans la liste**, comme être retiré par un
   bénévole. Un nom **écrit** à la main n'est lié à aucune inscription : seul un bénévole
-  ou le bureau l'efface.
+  ou l'administrateur l'efface.
 - **Corriger un score ensuite ne change pas le gagnant** : la page de gestion le signale
   s'ils ne disent plus la même chose.
 
 Le gagnant d'un tournoi **annulé** ou redevenu **brouillon** n'est plus montré au public.
-Le bureau efface tous les gagnants d'un coup depuis l'administration (voir
+L'administrateur efface tous les gagnants d'un coup depuis l'administration (voir
 [Guide administrateur](Guide-Admin#gagnants-des-tournois)).
 
 ### Inscrire les joueurs au comptoir
@@ -657,8 +657,8 @@ vit que dans le module tournois lui-même.
 - **« Cette inscription n'existe plus »** : un autre bénévole l'a retirée, ou la personne
   s'est désinscrite.
 - **Le clavier du téléphone ne s'ouvre pas tout seul** : toucher le champ.
-- **Le gagnant a disparu** : la personne s'est désinscrite, a été retirée, ou le bureau a
-  purgé les gagnants.
+- **Le gagnant a disparu** : la personne s'est désinscrite, a été retirée, ou l'administrateur
+  a purgé les gagnants.
 - **Un tournoi manque au palmarès** : il n'a pas de gagnant, il est annulé ou en brouillon,
   ou sa date est d'une édition passée.
 - **Le vrai nom de quelqu'un est affiché comme gagnant** : toucher **Effacer le gagnant**.
@@ -716,7 +716,7 @@ vit que dans le module tournois lui-même.
   caractères au plus »** : raccourcir. Rien n'est enregistré, la saisie est gardée.
 - **Les responsables ont disparu d'une copie** : c'est voulu, une copie ne les reprend
   pas. Les remplir sur la fiche de la copie.
-- **Les responsables ont disparu d'une séance** : le bureau a purgé (page
+- **Les responsables ont disparu d'une séance** : l'administrateur a purgé (page
   **Responsables et consignes** de l'administration), ou un import les a vidés (case
   vide dans la trame).
 

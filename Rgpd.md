@@ -34,23 +34,17 @@ nom dans un champ de texte libre. D'où la liste qui suit.
 
 ## Les portes d'entrée : où l'on peut taper un nom
 
-> **Qui efface : l'administrateur seul.** Si le bureau a son propre mot de
-> passe (voir le [guide administrateur](Guide-Admin), « Le mot de passe du
-> bureau »), il **consulte et corrige** le planning bénévole, les gagnants,
-> les responsables et consignes et les jeux demandés, mais **ne purge
-> rien** : toutes les purges, le journal d'activité et les libellés
-> d'appareils restent à la personne connectée avec le mot de passe
-> administrateur.
-
 Voici, champ par champ, les endroits où une personne tape un texte de son
 choix qui peut désigner quelqu'un. Cette liste est **la seule référence** :
-les autres pages du guide y renvoient.
+les autres pages du guide y renvoient. Le bureau y consulte et corrige ;
+**effacer pour de bon est réservé à l'administrateur** (toutes les purges),
+comme le journal d'activité et les libellés d'appareils.
 
 | Champ | Qui écrit | Qui lit | Combien de temps | Ce qui l'efface |
 |---|---|---|---|---|
 | **Détail d'un signalement** (carnet de maintenance) | les bénévoles ayant activé leur accès | les bénévoles ayant activé leur accès, le bureau ; exports réservés au bureau | **sans limite** | rien, aujourd'hui : un signalement ne se supprime pas |
 | **Libellé d'un appareil** (Accès et jeton) | l'administrateur | l'administrateur | tant que l'appareil figure au registre | l'administrateur, en vidant le champ ; la clôture de fin d'événement, pour un appareil inactif depuis plus d'un an |
-| **Nom d'un jeu éphémère** (QR éphémère nommé au comptoir) | les bénévoles ayant activé leur accès | **tout le monde** (catalogue, fiche du jeu) ; le journal d'activité, pour l'administrateur | tant que le jeu existe : **la libération du QR en fin d'événement ne l'efface pas** | **Corriger le nom**, sur l'écran de prêt de la boîte : par un bénévole tant que la boîte n'a jamais été prêtée, ensuite par le bureau connecté en administrateur ; après la libération du QR, le bureau, sur la fiche du jeu en administration |
+| **Nom d'un jeu éphémère** (QR éphémère nommé au comptoir) | les bénévoles ayant activé leur accès | **tout le monde** (catalogue, fiche du jeu) ; le journal d'activité, pour l'administrateur | tant que le jeu existe : **la libération du QR en fin d'événement ne l'efface pas** | **Corriger le nom**, sur l'écran de prêt de la boîte : par un bénévole tant que la boîte n'a jamais été prêtée, ensuite par le bureau, connecté à l'administration ; après la libération du QR, le bureau, sur la fiche du jeu en administration |
 | **Nom d'un jeu demandé** (jeux demandés au comptoir) | les bénévoles ayant activé leur accès | les bénévoles ayant activé leur accès, le bureau ; export réservé au bureau ; **jamais public**, jamais au journal d'activité | jusqu'à la purge par l'administrateur ; la clôture de fin d'événement ne les efface pas | **Tout purger** (administrateur), **Supprimer** (bureau), **Fusionner** pour le nom tapé ; la réinitialisation du site de formation ; les sauvegardes antérieures, à leur rotation |
 | **Annonces de l'écran de salle** | le bureau et, si le bureau l'a permis, les bénévoles ayant activé leur accès | **tout le monde** (écran de salle) | chacune 30 minutes par défaut, **12 heures au plus** | la fin de sa durée, son bouton **Effacer**, la clôture, la réinitialisation du site de formation |
 | **Pseudo ou nom d'équipe, et pseudos des membres** (tournois) | le public ou un bénévole, à l'inscription | **tout le monde** pour le pseudo ou le nom d'équipe, dès que les inscriptions sont ouvertes, puis une fois le tournoi lancé, jamais tant qu'il est en brouillon, annoncé ou annulé ; les bénévoles pour les membres | jusqu'à la suppression du tournoi | la personne, avec son code de désinscription (celle qu'un bénévole a inscrite n'en reçoit pas : elle s'adresse à lui) ; un bénévole (**Corriger**, **Retirer**, **Effacer les membres**) ; la suppression du tournoi |
@@ -66,7 +60,7 @@ gardent une copie** le temps de leur propre durée de vie.
 
 D'autres champs acceptent du texte libre, mais pour une autre raison :
 
-- **Les textes que le bureau publie** : présentation et adresse de contact
+- **Les textes publiés depuis l'administration** : présentation et adresse de contact
   de l'association, nom de l'événement, fiches des jeux (auteur, éditeur,
   descriptif — et la copie des données BoardGameGeek, qui ne garde que le
   nom du jeu, ses nombres et ses auteurs, imprimés sur la boîte), programme (intitulé, description, lieu ; le public visé se choisit dans une liste),
@@ -100,7 +94,7 @@ D'autres champs acceptent du texte libre, mais pour une autre raison :
 ### L'image d'une boîte
 
 La fiche d'un jeu relié à BoardGameGeek montre, dans l'administration, la
-petite image de sa boîte ; et sur la fiche publique aussi, si le bureau a
+petite image de sa boîte ; et sur la fiche publique aussi, si l'administrateur a
 coché **Afficher l'image de la boîte sur les fiches publiques** (décochée au
 départ). C'est le **serveur du site** qui la copie chez BoardGameGeek, quand
 le bureau récupère les données, et qui la garde : en ouvrant une fiche, le
@@ -118,7 +112,7 @@ Aucun visiteur des pages publiques ni aucun bénévole n'est concerné par
 cette exception : aucune image venue d'un autre site n'est chargée sur les
 pages publiques. Une image de BoardGameGeek montre presque toujours une
 boîte ; il arrive, rarement, qu'elle montre des joueurs autour d'une table.
-Si cela gêne, le bureau décoche la case : plus aucune image n'est montrée au
+Si cela gêne, l'administrateur décoche la case : plus aucune image n'est montrée au
 public, et elles restent visibles dans l'administration seulement.
 
 ## Le carnet de maintenance : décrire la boîte
@@ -357,7 +351,7 @@ Ce qu'il faut savoir :
   fonctionnalités**.
 - **Le bureau consulte et ajuste le planning ; l'effacement est un geste
   de l'administrateur**, pas un automatisme : le lien
-  **🗑️ Purger cet événement…**, que seul l'administrateur voit,, en bas de l'écran de gestion de l'édition,
+  **🗑️ Purger cet événement…**, que seul l'administrateur voit, en bas de l'écran de gestion de l'édition,
   mène à une page qui dit combien de réponses et d'affectations partent ;
   après avoir coché la case, **Purger définitivement** efface l'édition et
   tout ce qui s'y rattache. Tant que ce n'est pas confirmé, les données

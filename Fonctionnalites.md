@@ -27,13 +27,13 @@ monde. C'est le réglage par défaut.
 > **Bénévoles uniquement**.
 
 > **La tombola part désactivée.** Une association sans tombola ne doit rien
-> voir changer : tant que le bureau ne l'a pas activée, son réglage est
+> voir changer : tant que l'administrateur ne l'a pas activée, son réglage est
 > **Désactivé**. Pour l'utiliser, choisir **Visible par tous** — voir
 > [Module Tombola](Module-Tombola) et le tableau plus bas.
 
 > **Nos rendez-vous part désactivé**, comme la tombola : une association
 > sans rendez-vous hors événement ne voit rien changer. Le bureau prépare ses
-> lieux et ses rendez-vous, puis choisit **Visible par tous** — voir
+> lieux et ses rendez-vous, puis l'administrateur choisit **Visible par tous** — voir
 > [Module Rendez-vous](Module-Rendez-vous). Ce réglage ne concerne que la
 > page publique : les écrans du bureau restent ouverts à l'administration.
 
@@ -143,7 +143,7 @@ Barre du bas du public, les autres modules visibles par tous :
 | non | non | **Catalogue**, **Plus** |
 
 Quand **Plus** ne contiendrait qu'une seule entrée (par exemple **Aide**, si
-le bureau n'a gardé que les rendez-vous), cette entrée prend directement sa
+l'administrateur n'a gardé que les rendez-vous), cette entrée prend directement sa
 place, en bas de l'écran comme dans le menu du haut.
 
 Le menu des bénévoles ne change pas : **Programme** reste dans leur barre

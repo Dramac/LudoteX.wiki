@@ -35,9 +35,11 @@ un système de **tournois** (inscription en ligne, suivi des scores), un
   un tournoi, sans rien avoir à installer.
 - **Les bénévoles** activent un accès une fois par an (un simple lien) pour
   scanner les jeux et enregistrer les prêts/retours.
-- **Le bureau / les administrateurs** gèrent le catalogue, le jeton d'accès,
-  les tournois, le planning et les réglages de l'application depuis un
-  espace protégé par mot de passe.
+- **Le bureau** gère le catalogue, les tournois, le programme, le planning
+  et les rendez-vous depuis un espace protégé par son mot de passe.
+- **L'administrateur** a en plus le jeton d'accès, les sauvegardes, les
+  réglages de l'application et les effacements définitifs, avec son propre
+  mot de passe.
 - **La personne qui reprend le code** (développeuse, développeur, ou IA)
   trouvera dans [Contribuer](Contribuer) et [Déploiement](Deploiement)
   de quoi s'installer et poursuivre le travail.

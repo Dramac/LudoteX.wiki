@@ -2,7 +2,7 @@
 
 La page `/stats` rassemble tous les chiffres tirés de l'historique des
 prêts, consultable à tout moment (pas seulement après l'événement). Elle
-est **réservée aux bénévoles** tant que le bureau ne l'a pas ouverte à
+est **réservée aux bénévoles** tant que l'administrateur ne l'a pas ouverte à
 tous : voir [Qui voit cette page](#qui-voit-cette-page).
 
 ## Qui voit cette page
@@ -12,8 +12,8 @@ personnes **connectées à l'administration** voient la page, ses exports et
 l'entrée **Statistiques** du menu. Un visiteur qui tape
 l'adresse arrive sur une page « Accès réservé aux bénévoles ».
 
-Les statistiques ne contiennent aucune donnée personnelle. Le bureau peut
-donc choisir de les montrer à tout le monde :
+Les statistiques ne contiennent aucune donnée personnelle. L'administrateur
+peut donc choisir de les montrer à tout le monde :
 
 1. Ouvrir l'administration, puis **Fonctionnalités**.
 2. Sur la ligne **Statistiques**, cocher **Visible par tous**.
@@ -342,8 +342,8 @@ et **Durée du prêt** (le temps réel entre le prêt et le retour). La ligne
 
 Cette section sert à relire le travail au comptoir et l'état des boîtes,
 pour préparer la prochaine édition. Elle n'est **montrée qu'aux
-bénévoles** (accès activé, ou administration connectée), **même quand le
-bureau a ouvert la page à tous** : elle parle du travail des bénévoles et
+bénévoles** (accès activé, ou administration connectée), **même quand
+l'administrateur a ouvert la page à tous** : elle parle du travail des bénévoles et
 des boîtes abîmées. Un visiteur ne la voit pas, ni son lien dans le
 sommaire.
 
@@ -556,7 +556,7 @@ cochée, vous recevez le bilan complet.
 
 ### Qui voit quoi
 
-Quand le bureau a ouvert la page à tous, un visiteur peut télécharger le
+Quand l'administrateur a ouvert la page à tous, un visiteur peut télécharger le
 bilan et l'Excel, mais **sans rien de ce qui est réservé aux bénévoles** :
 ni la section Organisation (erreurs de prêt, retours non scannés, prêts
 encore ouverts, signalements du carnet, tournois et programme), ni les
@@ -705,8 +705,8 @@ souvient plus de l'orthographe exacte.
   s'arrête à 50 jeux ; ceux qui ne sont jamais sortis sont dans la feuille
   **Jamais sortis** de l'export Excel.
 - **L'entrée Statistiques n'est pas dans le menu** : pour un visiteur,
-  c'est le réglage par défaut (« Bénévoles uniquement »). Le bureau peut
-  aussi l'avoir réglée en « Accessible, lien masqué » ou « Désactivé » —
+  c'est le réglage par défaut (« Bénévoles uniquement »). L'administrateur
+  peut aussi l'avoir réglée en « Accessible, lien masqué » ou « Désactivé » —
   voir [Fonctionnalités](Fonctionnalites).
 
 ## Voir aussi
