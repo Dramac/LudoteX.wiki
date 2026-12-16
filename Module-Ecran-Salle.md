@@ -286,7 +286,10 @@ main. Le bureau peut leur permettre d'afficher eux-mêmes des annonces :
 4. Appuyer sur **Enregistrer ce réglage**. La ligne dit désormais « oui ».
 
 Les bénévoles trouvent alors **Annonce en salle** dans leur menu (sur
-téléphone, sous **Plus**), juste après **Écran de salle**. La case est **décochée** tant que le bureau ne l'a pas
+téléphone, sous **Plus**), juste après **Écran de salle**. Sur un ordinateur
+tenu au comptoir, le même formulaire apparaît aussi à droite du scanner (voir
+le [Guide bénévole](Guide-Benevole), §2 et §9) ; vous l'y trouvez aussi,
+connecté comme bureau, quand la case est cochée. La case est **décochée** tant que le bureau ne l'a pas
 cochée : sans ce geste, rien ne change pour eux.
 
 Ce que les bénévoles peuvent faire, et seulement cela : ajouter une annonce

@@ -162,6 +162,19 @@ existe**, et rien d'autre ne le signalerait. Y jeter un œil avant de presser
 **Prêter**, et, si ce n'est pas le bon jeu, presser **Ressaisir le code de la
 boîte**. Rien n'est enregistré tant qu'aucune action n'a été pressée.
 
+**Au comptoir, sur un ordinateur.** Le scanner fonctionne aussi avec la
+webcam d'un ordinateur : présenter l'étiquette de la boîte devant la caméra.
+Dans une fenêtre assez large, l'écran se range en trois parties : la caméra
+et la **Saisie manuelle** au centre, les **Derniers mouvements** à gauche et
+l'**Annonce en salle** à droite (si le bureau l'a ouverte aux bénévoles, voir
+le §9). **Derniers mouvements** montre les dix derniers prêts et retours, de
+tous les téléphones et ordinateurs, le plus récent en haut : l'heure, ce qui
+s'est passé (« Prêté », « Rendu », « Sorti pour un tournoi »…) et le nom du
+jeu. Cliquer sur une ligne ouvre l'écran de prêt/retour de cette boîte, par
+exemple pour rattraper un retour oublié. Aucun numéro de pochette n'y
+figure : l'écran se voit de la file d'attente. La liste est celle du moment
+où la page s'est affichée ; elle se met à jour à chaque retour au scanner.
+
 Si la caméra ne fonctionne pas sur un téléphone particulier : utiliser
 l'appareil photo natif du téléphone pour scanner le même QR code, puis
 ouvrir le lien obtenu. Celui-ci mène à la **fiche publique** du jeu ; y
@@ -390,11 +403,23 @@ Une information urgente pour tout le public — « Tournoi déplacé en salle B 
 l'écran de la salle, si le bureau l'a permis.
 
 1. Appuyer sur **Plus**, en bas de l'écran, puis sur **Annonce en salle**.
+   Sur l'ordinateur du comptoir, le formulaire est aussi à droite du
+   scanner : y taper directement l'annonce.
 2. Taper le texte dans **Texte de l'annonce** (200 caractères au plus).
 3. Choisir la **Durée d'affichage** : **15 min**, **30 min** (choisi
    d'office), **1h** ou **2h**. Passé ce délai, l'annonce disparaît d'elle-même.
 4. Appuyer sur **Ajouter une annonce**. Le message « Annonce ajoutée,
    affichée en salle jusqu'à 15h30. » le confirme.
+
+Depuis le scanner, l'écran revient au scanner, le message de confirmation
+sous le titre **Annonce en salle**. Pour voir ou effacer les annonces qui
+passent, cliquer sur **Voir ou effacer les annonces affichées en salle**.
+
+**Pendant que vous tapez une annonce sur le scanner**, la caméra ne prend
+pas la main : si une boîte passe devant elle, sa fiche ne s'ouvre pas, pour
+ne pas perdre le texte. La ligne au-dessus de la caméra l'indique. Envoyer
+l'annonce (ou vider le champ et cliquer ailleurs), puis présenter la boîte
+de nouveau.
 
 Votre annonce **s'ajoute** à celles qui passent déjà : elle ne les remplace
 pas. Quand il y en a plusieurs, elles **défilent** à l'écran l'une après
@@ -443,14 +468,23 @@ n'y remet aucun lot : pour cela, et pour corriger un numéro, appuyer sur
   tournoi, un rappel de rapporter les jeux prend la place des annonces. Les
   annonces ne sont pas perdues : elles reprennent d'elles-mêmes à l'heure
   indiquée.
+- **Sur l'ordinateur du comptoir, pas de partie « Annonce en salle » à
+  droite du scanner** : le bureau n'a pas ouvert l'annonce aux bénévoles, ou
+  l'écran de salle est désactivé. Les **Derniers mouvements** et la
+  **Saisie manuelle** restent là.
+- **Le scanner ne réagit plus à une boîte, et la ligne au-dessus de la
+  caméra parle d'une annonce en cours de saisie** : du texte reste dans le
+  champ **Texte de l'annonce**, ou le curseur y est encore. Envoyer
+  l'annonce, ou vider le champ et cliquer ailleurs.
 - **« Rien à afficher : le texte est vide. »** : le champ était vide. Taper
   le texte, puis appuyer de nouveau sur **Ajouter une annonce**.
 - **« Cette annonce n'était plus affichée. »** : quelqu'un d'autre l'a
   effacée juste avant vous, ou sa durée venait de s'écouler. Rien n'a changé.
 - **« L'écran affiche déjà 50 annonces : effacez-en une avant d'en
   ajouter. »** : c'est une sécurité, qui n'arrive pas en temps normal. Votre
-  texte est resté dans le champ : effacer une annonce qui ne sert plus, puis
-  appuyer de nouveau sur **Ajouter une annonce**.
+  texte est resté dans le champ (même depuis le scanner, l'écran passe alors
+  à la page **Annonce en salle**) : effacer une annonce qui ne sert plus,
+  puis appuyer de nouveau sur **Ajouter une annonce**.
 - **Mon annonce a disparu de la liste** : sa durée est écoulée, ou quelqu'un
   l'a effacée. La reposer si elle est encore utile.
 - **L'annonce doit rester plus de 2 heures** : la reposer à la fin, ou
