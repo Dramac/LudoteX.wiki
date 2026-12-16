@@ -164,8 +164,9 @@ flowchart TD
 Une fois la dernière séance passée, **Programme** quitte de lui-même le menu
 du public, et la grille par lieu comme la page du programme annoncent
 **Cette édition est terminée.** Si le module **Nos rendez-vous** est visible
-par tous, **Rendez-vous** reste dans la barre en bas de l'écran (voir
-[Fonctionnalités](Fonctionnalites)). Rien à faire.
+par tous, **Rendez-vous** reste dans la barre en bas de l'écran, et prend
+aussi chez les bénévoles la case de **Programme**, qui passe dans **Plus**
+(voir [Fonctionnalités](Fonctionnalites)). Rien à faire.
 
 1. **Clôturer tous les prêts en cours** (*réservé à l'administrateur* ;
    tableau de bord, cadre rouge

@@ -48,7 +48,9 @@ Sur téléphone, le menu est une **barre en bas de l'écran**, toujours visible 
 
 - **Scanner**, **Catalogue** et **Programme**, les gestes les plus
   fréquents, en un appui (**Programme** ouvre la grille par lieu, d'où
-  **Programme en liste** mène à la liste) ;
+  **Programme en liste** mène à la liste). Entre deux éditions, une fois la
+  dernière séance passée, **Programme** laisse sa case à **Rendez-vous**
+  (si l'association publie ses rendez-vous) et passe dans **Plus** ;
 - **Plus** ouvre toutes les autres entrées, rangées par thème : **Au
   comptoir** (Jeux sortis, Carnet), **L'événement** (Tournois, Palmarès,
   Écran de salle, Annonce en salle, Tombola),

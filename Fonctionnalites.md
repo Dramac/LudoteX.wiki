@@ -146,9 +146,12 @@ Quand **Plus** ne contiendrait qu'une seule entrée (par exemple **Aide**, si
 l'administrateur n'a gardé que les rendez-vous), cette entrée prend directement sa
 place, en bas de l'écran comme dans le menu du haut.
 
-Le menu des bénévoles ne change pas : **Programme** reste dans leur barre
-toute l'année, pour préparer l'édition suivante ; il ouvre lui aussi la
-grille par lieu.
+Pour les bénévoles, la même règle joue sur leur troisième case : tant
+qu'une séance est à venir, c'est **Programme** ; une fois la dernière séance
+passée (ou sans date d'événement réglée), c'est **Rendez-vous**, si le module
+**Nos rendez-vous** est visible. **Programme** ne quitte pas leur menu pour
+autant : il passe dans **Plus**, thème **L'événement**, pour préparer
+l'édition suivante ; il ouvre lui aussi la grille par lieu.
 
 Le [palmarès](Module-Tournois) (`/palmares`) suit l'état du module **Tournois** seul. Les
 gagnants projetés sur l'[écran de salle](Module-Ecran-Salle) aussi : en **Bénévoles
