@@ -669,6 +669,8 @@ ni sur la page ni dans l'agenda.
 - **On me redemande le mot de passe en pleine soirée** : la connexion à
   l'administration dure 8 heures et se perd quand le serveur redémarre.
   Après le mot de passe, vous revenez sur la page que vous aviez ouverte.
+  Avec le **mot de passe du bureau**, le téléphone reste connecté d'un jour
+  sur l'autre, et toutes les pages des rendez-vous lui sont ouvertes.
 - **« Cochez la case pour confirmer l'archivage : rien n'a été archivé. »** :
   la case de la page d'archivage n'était pas cochée. La cocher, puis
   appuyer de nouveau sur **Archiver le rendez-vous régulier**.

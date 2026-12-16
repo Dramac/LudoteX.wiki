@@ -164,8 +164,10 @@ Depuis l'écran d'administration, le planning peut être exporté :
 Une fois l'événement passé, les données du planning (noms, disponibilités,
 affectations) peuvent être **purgées** depuis l'espace administrateur — geste
 recommandé pour respecter la finalité limitée de ces données personnelles.
-C'est un geste du bureau, pas un automatisme : tant que la purge n'est pas
-confirmée, les données restent.
+C'est un geste de l'administrateur, pas un automatisme : tant que la purge
+n'est pas confirmée, les données restent. Connecté avec le mot de passe du
+bureau, on consulte et on ajuste le planning, mais le cadre **Actions
+définitives** n'apparaît pas.
 
 1. En bas de l'écran de gestion de l'édition, dans le cadre rouge **Actions
    définitives**, toucher **🗑️ Purger cet événement…**.

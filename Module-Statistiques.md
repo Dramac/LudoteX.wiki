@@ -379,7 +379,7 @@ la page le dit en toutes lettres :
   définitives** du tableau de bord. La clôture se fait là, avec le bouton
   **Clôturer tous les prêts…** puis sa page de confirmation : la page des
   statistiques n'a aucun bouton d'action.
-- Un bénévole voit à la place : « Pour la faire, demandez au bureau. »
+- Un bénévole voit à la place : « Pour la faire, demandez à l'administrateur. »
 
 Une fois la clôture faite, la page affiche « Aucun prêt de la période n'est
 encore ouvert. » Voir [Avant, pendant, après](Avant-pendant-apres).

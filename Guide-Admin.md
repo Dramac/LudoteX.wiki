@@ -14,12 +14,13 @@ fois connecté, vous arrivez sur le **tableau de bord** de l'administration
 
 C'est le même écran pour le **mot de passe du bureau**, s'il a été défini
 (voir « Le mot de passe du bureau » plus bas) : c'est le mot de passe tapé
-qui décide. Avec celui du bureau, vous revenez sur l'écran de connexion,
-qui affiche « Vous êtes connecté avec le mot de passe du bureau. » et un
-lien **Se déconnecter**. Le téléphone reste alors connecté d'un jour sur
-l'autre et ouvre les écrans bénévole (prêt, scanner…) sans le lien
-d'activation ; pour entrer dans l'administration, il faut toujours le mot
-de passe administrateur.
+qui décide. Avec celui du bureau, vous arrivez sur le tableau de bord du
+bureau, qui affiche en tête « Connecté avec le mot de passe du bureau. ».
+Le bureau ouvre la gestion courante (jeux et boîtes, événement, planning,
+rendez-vous…), mais pas les pages réservées à l'administrateur : la liste
+est plus bas, dans « Ce que le bureau peut ouvrir ». Le téléphone reste
+connecté d'un jour sur l'autre et ouvre aussi les écrans bénévole (prêt,
+scanner…) sans le lien d'activation.
 
 ### Si ça ne marche pas
 
@@ -95,6 +96,10 @@ De haut en bas :
   **Rangement** est passé dans **Jeux et boîtes**. Trois entrées sont
   nouvelles : **Programme et tournois**, **Tombola** et **Valises**.
 - *Le bloc « À traiter » a disparu* : c'est qu'il n'y a plus rien à faire.
+- *Connecté avec le mot de passe du bureau, je ne vois ni « État du
+  serveur » ni « Actions définitives »* : c'est voulu, ils sont réservés à
+  l'administrateur. Le tableau de bord du bureau garde **À traiter** et les
+  tuiles des pages qu'il peut ouvrir.
 
 ## Les listes réglables
 
@@ -1304,7 +1309,8 @@ flowchart LR
   définitives**) : efface toutes les demandes. Une page demande de cocher
   **Je confirme vouloir tout effacer.** puis de toucher **Tout purger**.
   C'est définitif : téléchargez la liste avant si vous en avez encore
-  besoin.
+  besoin. Réservé à l'administrateur : avec le mot de passe du bureau, ce
+  cadre n'apparaît pas.
 
 La clôture de fin d'événement **ne touche pas** aux demandes : elles restent
 jusqu'à ce que vous les purgiez. Les sauvegardes les contiennent, comme le
@@ -1350,6 +1356,8 @@ nombre entre parenthèses est celui des gagnants concernés. La page suivante re
 Cocher **Je confirme vouloir effacer ces gagnants.**, puis **Purger** (bouton rouge) ;
 **Annuler** ramène à la page sans rien effacer. C'est définitif. **Les inscriptions et les scores restent** :
 pour retirer aussi un pseudo inscrit, retirer l'inscription ou supprimer le tournoi.
+La purge est réservée à l'administrateur : avec le mot de passe du bureau, le cadre
+**Actions définitives** n'apparaît pas.
 
 La clôture de fin d'événement **n'efface aucun gagnant** ; son message rappelle combien il
 en reste. Ce que gardent les sauvegardes est dit dans [RGPD](Rgpd).
@@ -1392,7 +1400,9 @@ Pour effacer, en bas de page, dans le cadre rouge **Actions définitives** : **P
 nombre entre parenthèses est celui des séances concernées. La page suivante redit combien.
 Cocher **Je confirme vouloir effacer ces responsables et consignes.**, puis **Purger**
 (bouton rouge) ; **Annuler** ramène à la page sans rien effacer. C'est définitif. Seuls ces deux textes
-sont effacés : les séances, leurs inscrits et leurs gagnants restent.
+sont effacés : les séances, leurs inscrits et leurs gagnants restent. La purge est
+réservée à l'administrateur : avec le mot de passe du bureau, le cadre
+**Actions définitives** n'apparaît pas.
 
 **Ce que la purge n'atteint pas** : une **trame téléchargée** (elle contient ces textes :
 supprimez-la une fois l'import fait), une sauvegarde téléchargée, et les sauvegardes du
@@ -1494,6 +1504,44 @@ Enregistrer un nouveau mot de passe du bureau, ou le retirer,
 l'accès d'un téléphone perdu ou d'une personne qui quitte le bureau. Les
 autres se reconnectent avec le nouveau mot de passe.
 
+### Ce que le bureau peut ouvrir
+
+Connecté avec le mot de passe du bureau, le menu de l'administration ne
+montre que ces pages, rangées dans les mêmes thèmes :
+
+- **Jeux et boîtes** : **Rechercher un jeu** (et toute la fiche d'un jeu :
+  correction, BoardGameGeek, boîtes, retrait), **Créer un jeu**,
+  **Étiquettes**, **Rangement**, **Carnet de maintenance**, **Catégories de
+  signalement**, **Jeux demandés**.
+- **L'événement** : **Nom, date, éditions**, **Programme et tournois**,
+  **Importer le programme**, **Types de séance**, **Publics**, **Lieux et
+  tables**, **Écran de salle**, **Tombola**, **Planning bénévole**.
+- **Hors événement** : **Calendrier des rendez-vous**, **Créer des
+  rendez-vous**, **Valises**, **Bilan des rendez-vous**.
+- **Accès et sécurité** : **Accès bénévole**, réduit au lien d'activation,
+  à ses boutons de partage, à sa date de fin et à **Prolonger sans changer
+  le lien** (voir [Accès et jeton](Acces-et-Token)).
+- **Données** : **Gagnants des tournois** et **Responsables et consignes**,
+  à consulter.
+- **Réglages** : **Aide** et, s'il existe, **Site de formation**.
+
+Depuis n'importe quelle page, l'entrée **Administration** du menu des
+bénévoles ramène le bureau à son tableau de bord.
+
+### Ce qui reste à l'administrateur
+
+- Les pages **Mot de passe**, **Journal d'activité**, **Supervision**,
+  **Catalogue et sauvegardes**, **Identité** et **Fonctionnalités**, qui
+  n'apparaissent pas dans le menu du bureau.
+- Sur les pages que le bureau ouvre, les gestes définitifs, dont le bouton
+  n'apparaît pas pour lui : **Clôturer tous les prêts…** et
+  **Réinitialiser les données de formation…** (tableau de bord),
+  **Supprimer** une édition (**Nom, date, éditions**), toutes les purges
+  (**Tout purger…** des jeux demandés, **Purger…** des gagnants des
+  tournois et des responsables et consignes, **Purger cet événement…** du
+  planning), **Réinitialiser le jeton…**, la liste des appareils et leurs
+  libellés (**Accès bénévole**).
+
 ### Si ça ne marche pas
 
 - **« Le mot de passe du bureau est trop court »** : 8 caractères au moins.
@@ -1504,6 +1552,11 @@ autres se reconnectent avec le nouveau mot de passe.
   bureau. »** : les deux saisies diffèrent. Rien n'a été modifié.
 - **« Cochez la case pour confirmer »** sur la page de retrait : la case
   n'était pas cochée ; le mot de passe du bureau n'a pas été retiré.
+- **« Cette page est réservée à l'administrateur. »**, en tête du tableau
+  de bord : connecté avec le mot de passe du bureau, vous avez ouvert une
+  page qui ne lui est pas ouverte (un ancien favori, un lien reçu). Rien
+  n'a été modifié. Demander à l'administrateur, ou vous reconnecter avec
+  son mot de passe après **Se déconnecter**.
 
 ## L'identité de l'association
 
@@ -1861,7 +1914,9 @@ chiffres d'une année précise.
   **Je confirme vouloir supprimer cette édition.**, puis **Supprimer
   l'édition**. **Aucun prêt n'est supprimé** : seul le nom de cette période
   disparaît du menu des statistiques, les prêts restent dans « Toute la
-  période ». L'édition peut être recréée à tout moment.
+  période ». L'édition peut être recréée à tout moment. Réservé à
+  l'administrateur : avec le mot de passe du bureau, le lien **Supprimer**
+  n'apparaît pas.
 
 Créer l'édition **avant** l'événement est le plus simple, mais rien n'est
 perdu si on l'oublie : créée après coup, elle retrouve tous les prêts de

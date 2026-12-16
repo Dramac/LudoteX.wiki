@@ -64,6 +64,12 @@ l'événement. Une personne connectée en administrateur a **automatiquement**
 accès aux écrans bénévole (prêt, scanner…) sans avoir besoin d'activer le
 jeton en plus.
 
+Entre les deux, le **mot de passe du bureau**, s'il a été défini, ouvre une
+partie de l'administration : la gestion courante, sans les pages réservées
+à l'administrateur (liste dans le [guide administrateur](Guide-Admin),
+« Ce que le bureau peut ouvrir »). Lui aussi ouvre les écrans bénévole sans
+le jeton.
+
 ## La différence entre le jeton et le mot de passe
 
 Ce sont deux mécanismes différents, à ne pas confondre :
@@ -185,6 +191,15 @@ flowchart LR
 bénévole » affiche en tête **Créer le jeton…** ; la page de confirmation
 s'appelle alors **Créer le jeton**, avec un bouton vert, puisque personne
 n'est encore connecté.
+
+### Ce que voit le bureau
+
+Connecté avec le mot de passe du bureau, « Accès bénévole » ne montre que
+le lien d'activation, ses boutons de partage (**Copier le lien**,
+WhatsApp, e-mail, SMS, Discord), la date de fin de validité et
+**Prolonger sans changer le lien**. La liste des appareils, leurs libellés
+et **Réinitialiser le jeton…** restent à l'administrateur. En cas de fuite
+du lien, prévenir l'administrateur : lui seul peut le réinitialiser.
 
 ## Rotation annuelle
 
@@ -367,6 +382,9 @@ un verrou.
 - **« Aucun jeton n'est actif : il n'y a rien à prolonger »** : il n'existe
   pas encore de lien. Utiliser **Créer le jeton…**, en tête de « Accès
   bénévole ».
+- **« Demandez à l'administrateur de créer le jeton. »** : vous êtes
+  connecté avec le mot de passe du bureau et aucun lien n'existe encore ;
+  seul l'administrateur peut le créer.
 
 ## Voir aussi
 

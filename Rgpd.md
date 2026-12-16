@@ -34,6 +34,14 @@ nom dans un champ de texte libre. D'où la liste qui suit.
 
 ## Les portes d'entrée : où l'on peut taper un nom
 
+> **Qui efface : l'administrateur seul.** Si le bureau a son propre mot de
+> passe (voir le [guide administrateur](Guide-Admin), « Le mot de passe du
+> bureau »), il **consulte et corrige** le planning bénévole, les gagnants,
+> les responsables et consignes et les jeux demandés, mais **ne purge
+> rien** : toutes les purges, le journal d'activité et les libellés
+> d'appareils restent à la personne connectée avec le mot de passe
+> administrateur.
+
 Voici, champ par champ, les endroits où une personne tape un texte de son
 choix qui peut désigner quelqu'un. Cette liste est **la seule référence** :
 les autres pages du guide y renvoient.
@@ -41,15 +49,15 @@ les autres pages du guide y renvoient.
 | Champ | Qui écrit | Qui lit | Combien de temps | Ce qui l'efface |
 |---|---|---|---|---|
 | **Détail d'un signalement** (carnet de maintenance) | les bénévoles ayant activé leur accès | les bénévoles ayant activé leur accès, le bureau ; exports réservés au bureau | **sans limite** | rien, aujourd'hui : un signalement ne se supprime pas |
-| **Libellé d'un appareil** (Accès et jeton) | le bureau | le bureau | tant que l'appareil figure au registre | le bureau, en vidant le champ ; la clôture de fin d'événement, pour un appareil inactif depuis plus d'un an |
-| **Nom d'un jeu éphémère** (QR éphémère nommé au comptoir) | les bénévoles ayant activé leur accès | **tout le monde** (catalogue, fiche du jeu) ; le journal d'activité, pour le bureau | tant que le jeu existe : **la libération du QR en fin d'événement ne l'efface pas** | **Corriger le nom**, sur l'écran de prêt de la boîte : par un bénévole tant que la boîte n'a jamais été prêtée, ensuite par le bureau connecté en administrateur ; après la libération du QR, le bureau, sur la fiche du jeu en administration |
-| **Nom d'un jeu demandé** (jeux demandés au comptoir) | les bénévoles ayant activé leur accès | les bénévoles ayant activé leur accès, le bureau ; export réservé au bureau ; **jamais public**, jamais au journal d'activité | jusqu'à la purge par le bureau ; la clôture de fin d'événement ne les efface pas | **Tout purger** ou **Supprimer** (bureau), **Fusionner** pour le nom tapé ; la réinitialisation du site de formation ; les sauvegardes antérieures, à leur rotation |
+| **Libellé d'un appareil** (Accès et jeton) | l'administrateur | l'administrateur | tant que l'appareil figure au registre | l'administrateur, en vidant le champ ; la clôture de fin d'événement, pour un appareil inactif depuis plus d'un an |
+| **Nom d'un jeu éphémère** (QR éphémère nommé au comptoir) | les bénévoles ayant activé leur accès | **tout le monde** (catalogue, fiche du jeu) ; le journal d'activité, pour l'administrateur | tant que le jeu existe : **la libération du QR en fin d'événement ne l'efface pas** | **Corriger le nom**, sur l'écran de prêt de la boîte : par un bénévole tant que la boîte n'a jamais été prêtée, ensuite par le bureau connecté en administrateur ; après la libération du QR, le bureau, sur la fiche du jeu en administration |
+| **Nom d'un jeu demandé** (jeux demandés au comptoir) | les bénévoles ayant activé leur accès | les bénévoles ayant activé leur accès, le bureau ; export réservé au bureau ; **jamais public**, jamais au journal d'activité | jusqu'à la purge par l'administrateur ; la clôture de fin d'événement ne les efface pas | **Tout purger** (administrateur), **Supprimer** (bureau), **Fusionner** pour le nom tapé ; la réinitialisation du site de formation ; les sauvegardes antérieures, à leur rotation |
 | **Annonces de l'écran de salle** | le bureau et, si le bureau l'a permis, les bénévoles ayant activé leur accès | **tout le monde** (écran de salle) | chacune 30 minutes par défaut, **12 heures au plus** | la fin de sa durée, son bouton **Effacer**, la clôture, la réinitialisation du site de formation |
 | **Pseudo ou nom d'équipe, et pseudos des membres** (tournois) | le public ou un bénévole, à l'inscription | **tout le monde** pour le pseudo ou le nom d'équipe, dès que les inscriptions sont ouvertes, puis une fois le tournoi lancé, jamais tant qu'il est en brouillon, annoncé ou annulé ; les bénévoles pour les membres | jusqu'à la suppression du tournoi | la personne, avec son code de désinscription (celle qu'un bénévole a inscrite n'en reçoit pas : elle s'adresse à lui) ; un bénévole (**Corriger**, **Retirer**, **Effacer les membres**) ; la suppression du tournoi |
-| **Gagnant d'un tournoi** (pseudo ou nom d'équipe) | les bénévoles ayant activé leur accès, même pour une personne qui ne s'est pas inscrite | **tout le monde** : page du tournoi, palmarès et, le jour de son enregistrement, **écran de salle** (projeté en grand), jamais tant qu'il est en brouillon ou annulé ; jamais au journal d'activité | **sans limite**, jusqu'à ce que quelqu'un l'efface ; la clôture de fin d'événement ne l'efface pas | un bénévole (**Effacer le gagnant**, ou corriger), la purge par le bureau (**Palmarès**), la suppression du tournoi, la réinitialisation du site de formation ; **s'il a été choisi dans la liste des inscrits**, aussi sa désinscription ou son retrait ; les sauvegardes antérieures, à leur rotation |
-| **Responsable(s) d'une séance** (tournoi ou élément du programme) | les bénévoles ayant activé leur accès (fiche), le bureau (trame de l'import) | les bénévoles ayant activé leur accès (fiche, gestion du tournoi, gestion du programme), le bureau ; **jamais public**, jamais sur l'écran de salle, la grille ni dans un agenda ; jamais au journal d'activité | jusqu'à ce que quelqu'un l'efface ; la clôture de fin d'événement ne l'efface pas | un bénévole (vider le champ), un import (case vide), la purge par le bureau (**Responsables et consignes**), la suppression de la séance, la réinitialisation du site de formation ; **pas** une trame déjà téléchargée ; les sauvegardes antérieures, à leur rotation |
+| **Gagnant d'un tournoi** (pseudo ou nom d'équipe) | les bénévoles ayant activé leur accès, même pour une personne qui ne s'est pas inscrite | **tout le monde** : page du tournoi, palmarès et, le jour de son enregistrement, **écran de salle** (projeté en grand), jamais tant qu'il est en brouillon ou annulé ; jamais au journal d'activité | **sans limite**, jusqu'à ce que quelqu'un l'efface ; la clôture de fin d'événement ne l'efface pas | un bénévole (**Effacer le gagnant**, ou corriger), la purge par l'administrateur (**Gagnants des tournois**), la suppression du tournoi, la réinitialisation du site de formation ; **s'il a été choisi dans la liste des inscrits**, aussi sa désinscription ou son retrait ; les sauvegardes antérieures, à leur rotation |
+| **Responsable(s) d'une séance** (tournoi ou élément du programme) | les bénévoles ayant activé leur accès (fiche), le bureau (trame de l'import) | les bénévoles ayant activé leur accès (fiche, gestion du tournoi, gestion du programme), le bureau ; **jamais public**, jamais sur l'écran de salle, la grille ni dans un agenda ; jamais au journal d'activité | jusqu'à ce que quelqu'un l'efface ; la clôture de fin d'événement ne l'efface pas | un bénévole (vider le champ), un import (case vide), la purge par l'administrateur (**Responsables et consignes**), la suppression de la séance, la réinitialisation du site de formation ; **pas** une trame déjà téléchargée ; les sauvegardes antérieures, à leur rotation |
 | **Consigne interne d'une séance** | idem | idem | idem | idem |
-| **Nom, contact, note** (questionnaire du planning) | chaque bénévole, pour lui-même | le bureau ; **tout le monde** pour le nom, une fois le planning publié | jusqu'à la purge | la purge de l'édition par le bureau |
+| **Nom, contact, note** (questionnaire du planning) | chaque bénévole, pour lui-même | le bureau ; **tout le monde** pour le nom, une fois le planning publié | jusqu'à la purge | la purge de l'édition par l'administrateur |
 
 Chaque ligne est détaillée plus bas. Pour toutes, **les sauvegardes
 gardent une copie** le temps de leur propre durée de vie.
@@ -269,7 +277,7 @@ Deux façons de l'enregistrer, qui ne s'effacent pas pareil :
 
 Ce qui l'efface pour de bon, jusque dans le fichier de la base : **Effacer le gagnant** ou
 le corriger, la désinscription ou le retrait (gagnant choisi dans la liste), la suppression
-du tournoi, la purge par le bureau, la réinitialisation du site de formation. Si quelqu'un
+du tournoi, la purge par l'administrateur, la réinitialisation du site de formation. Si quelqu'un
 lit la base au même instant, une trace peut rester dans son fichier de travail jusqu'au
 geste suivant du même genre, ou jusqu'à ce que plus rien ne tienne la base ouverte.
 
@@ -308,7 +316,7 @@ ni la grille par lieu (même pour un bénévole : elle se projette et s'imprime)
 de salle, ni un agenda, ni le palmarès, ni les statistiques. Jamais le journal d'activité.
 
 **Ce qui les efface** pour de bon, jusque dans le fichier de la base : un bénévole qui vide
-le champ, un import dont la case est vide, la **purge** par le bureau (page **Responsables
+le champ, un import dont la case est vide, la **purge** par l'administrateur (page **Responsables
 et consignes** de l'administration, par édition), la suppression de la séance, la
 réinitialisation du site de formation. **Dupliquer** une séance ne les recopie pas.
 
@@ -347,8 +355,9 @@ Ce qu'il faut savoir :
   visibles de quiconque ouvre la page du planning** — tout le monde, sauf si
   le module est réglé sur « bénévoles » dans **Visibilité des
   fonctionnalités**.
-- **L'effacement est un geste du bureau**, pas un automatisme : le lien
-  **🗑️ Purger cet événement…**, en bas de l'écran de gestion de l'édition,
+- **Le bureau consulte et ajuste le planning ; l'effacement est un geste
+  de l'administrateur**, pas un automatisme : le lien
+  **🗑️ Purger cet événement…**, que seul l'administrateur voit,, en bas de l'écran de gestion de l'édition,
   mène à une page qui dit combien de réponses et d'affectations partent ;
   après avoir coché la case, **Purger définitivement** efface l'édition et
   tout ce qui s'y rattache. Tant que ce n'est pas confirmé, les données
@@ -435,14 +444,15 @@ protections :
    bouton **Noter ce jeu comme demandé**.
 3. **Jamais au journal d'activité** : il garde qu'une demande a été notée,
    fusionnée ou purgée, et combien, jamais le nom.
-4. **Le bureau relit, fusionne et purge.** **Fusionner** remplace le nom
-   tapé par le nom choisi ; **Supprimer** et **Tout purger** effacent pour de
-   bon, jusque dans le fichier de la base.
+4. **Le bureau relit et fusionne ; l'administrateur purge.** **Fusionner**
+   remplace le nom tapé par le nom choisi ; **Supprimer** (bureau) et
+   **Tout purger** (administrateur seul) effacent pour de bon, jusque dans
+   le fichier de la base.
 5. Le nom ne passe jamais par l'adresse d'une page : il n'entre donc pas
    non plus dans le journal technique du serveur web (la recherche faite au
    catalogue avant, elle, y est, comme toute recherche).
 
-**Combien de temps.** Jusqu'à la purge par le bureau : la clôture de fin
+**Combien de temps.** Jusqu'à la purge par l'administrateur : la clôture de fin
 d'événement ne les efface pas, car c'est après l'événement qu'elles servent.
 Les sauvegardes les contiennent, comme le planning (voir
 [Les sauvegardes](#les-sauvegardes--tout-pendant-un-mois)). La
@@ -496,7 +506,7 @@ qui administre le serveur.
 | Module | Donnée personnelle stockée ? |
 |---|---|
 | [Prêt](Module-Pret) (catalogue, scan, prêt/retour) | **Aucune dans le modèle de données** — un numéro de pochette, effacé au retour ; le nom d'un jeu éphémère est une porte, publique |
-| Jeux demandés | Aucune **si la consigne est suivie** — le nom tapé est une porte, lisible des bénévoles et du bureau, jamais public, jamais au journal, jusqu'à la purge par le bureau |
+| Jeux demandés | Aucune **si la consigne est suivie** — le nom tapé est une porte, lisible des bénévoles et du bureau, jamais public, jamais au journal, jusqu'à la purge par l'administrateur |
 | Carnet de maintenance | Aucune **si la consigne est suivie** — le détail libre est une porte, lisible des bénévoles et du bureau, conservé sans limite |
 | Appareils bénévoles ([Accès et jeton](Acces-et-Token)) | Aucune — six caractères tirés au hasard ; le libellé est une porte ; purgés au bout d'un an |
 | [Écran de salle](Module-Ecran-Salle) | Le nom des gagnants du jour, projeté si le palmarès est public. Rien d'autre **si la consigne est suivie** — les annonces sont une porte, publique, plusieurs à la fois, 12 heures au plus chacune, jamais archivées |

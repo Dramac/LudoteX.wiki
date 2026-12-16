@@ -138,7 +138,7 @@ contexte Local).
 Un réglage à trois niveaux (`/admin` → **Rangement**) décide qui voit
 l'emplacement sur le catalogue et la fiche publique d'un jeu : **tous les
 visiteurs**, **bénévoles uniquement** (réglage par défaut) ou
-**administrateurs uniquement**. Ce réglage ne concerne que ces deux écrans
+**bureau et administrateur**. Ce réglage ne concerne que ces deux écrans
 publics : l'écran de retour bénévole, lui, affiche toujours l'emplacement,
 quel que soit ce réglage.
 
