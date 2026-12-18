@@ -53,7 +53,7 @@ scanner…) sans le lien d'activation.
 ## Se repérer dans l'administration
 
 Les outils de l'administration sont rangés en six thèmes : **Jeux et
-boîtes**, **L'événement**, **Hors événement**, **Accès et sécurité**,
+boîtes**, **Rendez-vous**, **L'événement**, **Accès et sécurité**,
 **Données** et **Réglages**.
 
 - **Sur ordinateur** (écran large), un **bandeau à gauche** les présente sur
@@ -65,15 +65,26 @@ boîtes**, **L'événement**, **Hors événement**, **Accès et sécurité**,
   la barre du bas.
 - En haut de chaque page de l'administration, le lien **← Administration**
   ramène au tableau de bord ; à côté, le nom du thème rappelle où vous êtes.
-- **Les outils du thème « Jeux et boîtes »** (**Rechercher un jeu**,
-  **Créer un jeu**, **Étiquettes**, **Rangement**, **Carnet de
-  maintenance**, **Catégories de signalement**, **Jeux demandés**) restent
-  à leur place dans le bandeau et dans les tuiles. Mais sur ordinateur, une
-  fois l'un d'eux ouvert, le bandeau de gauche devient celui de **Jeux et
-  boîtes** : **Catalogue** en tête, **Au comptoir** (**Jeux sortis**,
-  **Carnet**, **Noter un jeu demandé**), puis **Outils du bureau** (les sept
-  outils) et, en dernier, **Administration**, qui ramène au tableau de
-  bord. Le lien **← Administration** en haut de la page y ramène aussi.
+- **Le thème « Jeux et boîtes »** n'a qu'une entrée, **Catalogue et
+  outils**, qui ouvre le catalogue. Les outils du bureau sur les jeux
+  (**Rechercher un jeu**, **Créer un jeu**, **Étiquettes**, **Rangement**,
+  **Carnet de maintenance**, **Catégories de signalement**, **Jeux
+  demandés**) se trouvent là :
+  - **sur ordinateur**, dans le bandeau de gauche du catalogue, **Jeux et
+    boîtes** : **Catalogue** en tête, **Au comptoir** (**Jeux sortis**,
+    **Carnet**, **Noter un jeu demandé**), puis **Outils du bureau** (les
+    sept outils) et, en dernier, **Administration**, qui ramène au tableau
+    de bord ;
+  - **sur téléphone ou tablette**, en **tuiles tout en bas du catalogue**,
+    sous la liste des jeux : **Outils du bureau**, les mêmes sept outils et
+    **Administration**. Seuls le bureau et l'administrateur les voient.
+
+  Une fois un outil ouvert, le lien **← Administration** en haut de la page
+  ramène au tableau de bord.
+- **Le thème « Rendez-vous »** rassemble ce qui sert toute l'année :
+  **Calendrier des rendez-vous**, **Créer des rendez-vous**, **Valises**,
+  **Communication** (les visuels et le texte du programme d'un mois, voir
+  [Rendez-vous](Module-Rendez-vous)) et **Bilan des rendez-vous**.
 - **Cinq outils du thème « L'événement »** (**Programme et tournois**,
   **Importer le programme**, **Types de séance**, **Publics**, **Lieux et
   tables**) restent eux aussi à leur place dans le bandeau et dans les
@@ -122,6 +133,14 @@ De haut en bas :
   programme** (ou sur la liste des tournois), qui ont leur propre bandeau.
   Cliquer sur **Administration**, en bas de ce bandeau, ou sur
   **← Administration** en haut de la page.
+- *Sur téléphone, je ne trouve plus « Rechercher un jeu » (ni les autres
+  outils des jeux)* : dans le tableau de bord, toucher **Catalogue et
+  outils**, puis descendre tout en bas du catalogue, sous la liste des
+  jeux : les **Outils du bureau** y sont en tuiles. Ils n'apparaissent que
+  connecté avec le mot de passe du bureau ou de l'administrateur.
+- *Je ne trouve plus « Hors événement » ni « Programme du mois »* : le
+  thème s'appelle désormais **Rendez-vous**, juste sous **Jeux et boîtes**,
+  et le programme du mois se prépare depuis son entrée **Communication**.
 - *Je ne trouve plus un outil* : plusieurs entrées ont changé de nom dans le
   menu. **Gestion de l'événement** s'appelle **Nom, date, éditions** ;
   **Types de programme**, **Types de séance** ; **Publics du programme**,
@@ -141,7 +160,8 @@ De haut en bas :
 Cinq listes de noms se gèrent de la même façon : **Types de séance**,
 **Publics**, **Lieux et tables** (thème « L'événement »), **Catégories de
 signalement** et la liste des emplacements du local, sur la page
-**Rangement** (thème « Jeux et boîtes »).
+**Rangement** (un des outils du bureau de **Jeux et boîtes**, atteints
+par **Catalogue et outils**).
 
 Sur téléphone, chaque entrée est une carte : son nom en tête, puis son
 **État** (actif ou archivé), son usage (combien de séances, de signalements
@@ -1550,16 +1570,17 @@ autres se reconnectent avec le nouveau mot de passe.
 Connecté avec le mot de passe du bureau, le menu de l'administration ne
 montre que ces pages, rangées dans les mêmes thèmes :
 
-- **Jeux et boîtes** : **Rechercher un jeu** (et toute la fiche d'un jeu :
-  correction, BoardGameGeek, boîtes, retrait), **Créer un jeu**,
-  **Étiquettes**, **Rangement**, **Carnet de maintenance**, **Catégories de
-  signalement**, **Jeux demandés**.
+- **Jeux et boîtes** : **Catalogue et outils**, qui mène aux outils du
+  bureau sur les jeux (dans le bandeau de gauche du catalogue sur
+  ordinateur, en tuiles en bas du catalogue sur téléphone) : **Rechercher
+  un jeu** (et toute la fiche d'un jeu : correction, BoardGameGeek, boîtes,
+  retrait), **Créer un jeu**, **Étiquettes**, **Rangement**, **Carnet de
+  maintenance**, **Catégories de signalement**, **Jeux demandés**.
+- **Rendez-vous** : **Calendrier des rendez-vous**, **Créer des
+  rendez-vous**, **Valises**, **Communication**, **Bilan des rendez-vous**.
 - **L'événement** : **Nom, date, éditions**, **Programme et tournois**,
   **Importer le programme**, **Types de séance**, **Publics**, **Lieux et
   tables**, **Écran de salle**, **Tombola**, **Planning bénévole**.
-- **Hors événement** : **Calendrier des rendez-vous**, **Créer des
-  rendez-vous**, **Valises**, **Programme du mois**, **Bilan des
-  rendez-vous**.
 - **Accès et sécurité** : **Accès bénévole**, réduit au lien d'activation,
   à ses boutons de partage, à sa date de fin et à **Prolonger sans changer
   le lien** (voir [Accès et jeton](Acces-et-Token)).
@@ -2216,8 +2237,8 @@ Pour clôturer :
 
 ## Nos rendez-vous (hors événement)
 
-Le thème **Hors événement** de l'administration a deux entrées pour les
-rendez-vous :
+Le thème **Rendez-vous** de l'administration (juste sous **Jeux et
+boîtes**) a deux entrées pour créer et suivre les rendez-vous :
 
 - **Calendrier des rendez-vous**, pour consulter : le rendez-vous en cours
   et son compteur en tête, puis un bloc replié par lieu, avec les filtres
@@ -2242,7 +2263,7 @@ Pendant un rendez-vous, son compteur est en tête du **Calendrier des
 rendez-vous**, sous **En ce moment** : **+ 1 présent**, **+ 1 première
 venue** et leurs « − 1 ». Après coup, **Saisir le total** sur la fiche du
 rendez-vous. Des totaux, jamais des noms. Le **Bilan des rendez-vous** (lien
-en bas du calendrier et dans le thème **Hors événement**) les rassemble par période,
+en bas du calendrier et dans le thème **Rendez-vous**) les rassemble par période,
 par mois, par lieu, par rendez-vous régulier et par type, avec
 **Télécharger le bilan (PDF)** et **Tout en Excel**.
 
@@ -2265,8 +2286,9 @@ sont jamais « sortis » au comptoir.
 Pour annoncer un rendez-vous, la section **Publier** de sa fiche prépare une
 image à vos couleurs et à votre logo, le texte de la publication et son texte
 alternatif : **Copier le texte**, **Partager l'image** (ou **Télécharger
-l'image** sur un ordinateur), puis coller le texte dans la publication. Le
-**Programme du mois** fait de même pour tout un mois, avec une section
+l'image** sur un ordinateur), puis coller le texte dans la publication.
+L'entrée **Communication** du thème **Rendez-vous** fait de même pour le
+programme de tout un mois, avec une section
 **Pour la lettre** (le programme, le lien de la page et celui de l'agenda).
 LudoteX ne publie rien et n'envoie aucun e-mail.
 

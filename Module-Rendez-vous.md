@@ -60,9 +60,10 @@ bureau, eux, restent toujours ouverts à l'administration.
 
 ## Préparer les rendez-vous (bureau)
 
-Tout se fait depuis l'administration, thème **Hors événement**. Deux de ses
-entrées servent aux rendez-vous eux-mêmes (les autres, **Valises**,
-**Programme du mois** et **Bilan des rendez-vous**, sont décrites plus bas) :
+Tout se fait depuis l'administration, thème **Rendez-vous** (le deuxième,
+juste sous **Jeux et boîtes**). Deux de ses entrées servent aux rendez-vous
+eux-mêmes (les autres, **Valises**, **Communication** et **Bilan des
+rendez-vous**, sont décrites plus bas) :
 
 - **Calendrier des rendez-vous** : pour **consulter** les rendez-vous et en
   retoucher un (**Gérer**), et pour compter pendant une soirée (le compteur
@@ -78,7 +79,7 @@ haut de la page de création). Seule l'administration peut écrire ici.
 
 ```mermaid
 flowchart LR
-    A["Administration<br/>thème Hors événement"] --> C["Calendrier des rendez-vous<br/>En ce moment, filtres,<br/>un repli par lieu"]
+    A["Administration<br/>thème Rendez-vous"] --> C["Calendrier des rendez-vous<br/>En ce moment, filtres,<br/>un repli par lieu"]
     A --> K["Créer des rendez-vous<br/>réguliers, ponctuel, lieux"]
     C -->|Gérer| F["Fiche d'un rendez-vous<br/>déplacer, annuler, supprimer"]
     K --> R["Créer un rendez-vous régulier"]
@@ -361,7 +362,7 @@ jeux. Une valise, c'est un **emplacement de rangement** comme un autre
 **pas des prêts** : au comptoir, ces jeux ne sont pas « sortis ».
 
 En bas du **Calendrier des rendez-vous**, lien **Valises** (aussi dans
-l'administration, thème **Hors événement**) : les sorties **En cours**, puis
+l'administration, thème **Rendez-vous**) : les sorties **En cours**, puis
 les **Passées**.
 
 ```mermaid
@@ -480,8 +481,8 @@ Selon le rendez-vous, la section change :
 
 ### Le programme du mois
 
-Dans l'administration, thème **Hors événement**, entrée **Programme du
-mois** (aussi en bas du **Calendrier des rendez-vous** et de la section
+Dans l'administration, thème **Rendez-vous**, entrée **Communication**
+(aussi en bas du **Calendrier des rendez-vous** et de la section
 **Publier** d'une fiche). Choisir le mois (le mois en cours ou le
 suivant) : la page reprend les mêmes trois gestes pour tous les rendez-vous
 annoncés publiquement du mois, à partir d'aujourd'hui. Les rendez-vous
@@ -493,7 +494,7 @@ lisible sur un téléphone : publiez-les ensemble.
 
 ### Pour la lettre
 
-En bas du **Programme du mois**, la section **Pour la lettre** donne, à
+En bas de la page **Communication**, la section **Pour la lettre** donne, à
 copier : le programme du mois avec ses liens, le **Lien de la page « Nos
 rendez-vous »** et le **Lien d'abonnement à l'agenda** (ajouté à l'agenda
 d'un téléphone, il garde tous vos rendez-vous publics à jour). L'image du
@@ -503,7 +504,7 @@ autre.
 ## Le bilan des rendez-vous (bureau)
 
 En bas du **Calendrier des rendez-vous**, lien **Bilan des rendez-vous** (aussi dans
-l'administration, thème **Hors événement**). Il est séparé des
+l'administration, thème **Rendez-vous**). Il est séparé des
 **Statistiques**, qui restent celles de l'événement. C'est une page faite
 pour un ordinateur : sur un téléphone, elle reste lisible, et ses tableaux
 et son graphique se font défiler de côté avec le doigt.
@@ -612,8 +613,11 @@ ni sur la page ni dans l'agenda.
   publiquement, ou il est passé. Cocher **Annoncer publiquement** sur sa
   fiche.
 - **Je ne trouve plus où créer un rendez-vous régulier** : il est sur la
-  page **Créer des rendez-vous** (thème **Hors événement**), tout en haut.
+  page **Créer des rendez-vous** (thème **Rendez-vous**), tout en haut.
   Le calendrier ne sert plus qu'à consulter.
+- **Je ne trouve plus « Hors événement » ni « Programme du mois »** : le
+  thème s'appelle **Rendez-vous**, juste sous **Jeux et boîtes**, et le
+  programme du mois se prépare depuis son entrée **Communication**.
 - **Le bouton « Créer un rendez-vous régulier » n'apparaît pas** : aucun
   lieu n'est encore créé, ou tous sont archivés. Sur **Créer des
   rendez-vous**, appuyer sur **Gérer les lieux** et en ajouter un.

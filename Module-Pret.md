@@ -41,7 +41,10 @@ Pour un bénévole activé (et pour le bureau), sur ordinateur, le catalogue
 porte en plus un bandeau à gauche, **Jeux et boîtes** : **Catalogue**,
 **Jeux sortis**, **Carnet** et **Noter un jeu demandé** ; le bureau y
 trouve aussi ses outils (**Rechercher un jeu**, **Étiquettes**,
-**Rangement**…). Un visiteur voit le catalogue sans bandeau.
+**Rangement**…). Sur téléphone, où ce bandeau n'existe pas, le bureau
+trouve ces mêmes **Outils du bureau** en tuiles tout en bas du catalogue,
+sous la liste des jeux. Un visiteur voit le catalogue sans bandeau, et un
+bénévole n'a pas ces tuiles.
 
 Un panneau de recherche permet de filtrer par nom, catégorie, âge ou nombre
 de joueurs. Les catégories se cochent dans le bloc **Catégories**, autant
@@ -553,6 +556,12 @@ erreur bloquante. Elle affiche un message explicite et propose une action
 de rattrapage en un geste (comme « Le re-prêter »).
 
 ## Si ça ne marche pas
+
+**Sur téléphone, les outils du bureau n'apparaissent pas en bas du
+catalogue.** Ils ne s'affichent que connecté avec le mot de passe du bureau
+ou de l'administrateur (un téléphone seulement activé comme bénévole ne les
+a pas). Sur un écran large, ils sont dans le bandeau de gauche, **Jeux et
+boîtes**, et plus en bas de page.
 
 **Au catalogue : « Aucun jeu ne porte toutes ces catégories. »**
 Aucun jeu ne porte à la fois toutes les catégories cochées. Toucher **Retirer
