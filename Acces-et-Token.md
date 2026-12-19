@@ -77,6 +77,12 @@ purges). C'est aussi elle qui pose le mot de passe du bureau.
 Le bureau comme l'administrateur ont **automatiquement** accès aux écrans
 bénévole (prêt, scanner…) sans avoir besoin d'activer le jeton en plus.
 
+### Savoir sous quel niveau on est
+Sur ordinateur, votre niveau d'accès s'affiche en petit, en haut à droite du
+bandeau : **Bénévole**, **Bureau** ou **Administrateur** (le plus élevé quand
+plusieurs sont ouverts sur le même poste). Un visiteur n'a rien d'affiché.
+Sur téléphone et tablette, cette mention n'apparaît pas.
+
 ## La différence entre le jeton et le mot de passe
 
 Ce sont deux mécanismes différents, à ne pas confondre :
