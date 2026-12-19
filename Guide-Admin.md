@@ -2234,6 +2234,10 @@ Pour clôturer :
   appuyer de nouveau sur le bouton.
 - *Un jeu est encore sorti juste après la clôture* : il a été prêté après
   elle. Enregistrer son retour au comptoir, ou refaire la clôture.
+- *Le bouton **Clôturer tous les prêts…** n'apparaît pas, remplacé par
+  « Rien à clôturer : aucun prêt ni sortie en cours. »* : il n'y a rien à
+  faire. Le bouton revient dès qu'un jeu est sorti, qu'une annonce est
+  affichée sur l'écran de salle ou que la tombola a commencé.
 
 ## Nos rendez-vous (hors événement)
 
