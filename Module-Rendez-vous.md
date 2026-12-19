@@ -569,6 +569,19 @@ motif ; un rendez-vous déplacé dit la date où il était prévu.
   rendez-vous, quel que soit le filtre choisi sur la page.
 - **Ajouter à mon agenda**, sous chaque rendez-vous : ajoute celui-là seul.
 
+### Sur la page d'accueil
+
+La page d'accueil montre aussi les **Prochains rendez-vous** : les trois
+premiers de la page **Nos rendez-vous**, annulés compris (barrés, avec la
+mention **Annulé**), sous la même forme, sans la liste de leurs jeux. Le lien
+**Voir tous les rendez-vous** ouvre la page complète. Sur un ordinateur, ils
+sont dans la colonne de droite. Le bloc n'apparaît pas :
+
+- quand le module **Nos rendez-vous** n'est pas visible par ce visiteur (en
+  **Accessible, lien masqué**, le public ne le voit pas, les bénévoles si) ;
+- quand aucun rendez-vous n'est annoncé ;
+- **les jours de l'événement** : l'accueil est alors à l'événement.
+
 ### Choisir un lieu ou un type
 
 En haut de la page, la ligne **Lieu :** propose, en pastilles, **Tous** puis
@@ -609,6 +622,11 @@ ni sur la page ni dans l'agenda.
   désactivé. L'activer dans **Fonctionnalités** (voir plus haut).
 - **Rendez-vous n'apparaît pas dans le menu du public** : le module n'est
   pas **Visible par tous** (**Fonctionnalités**, ligne **Nos rendez-vous**).
+- **Pas de Prochains rendez-vous sur la page d'accueil** : même cause, ou
+  aucun rendez-vous n'est annoncé, ou c'est un jour de l'événement (le bloc
+  revient le lendemain). Si un rendez-vous régulier attendu manque, ouvrir
+  la page **Nos rendez-vous** : elle prépare les rendez-vous des trois
+  prochains mois, que l'accueil se contente de lire ; il y paraît ensuite.
 - **Un rendez-vous manque sur la page publique** : il n'est pas annoncé
   publiquement, ou il est passé. Cocher **Annoncer publiquement** sur sa
   fiche.

@@ -166,7 +166,9 @@ du public, et la grille par lieu comme la page du programme annoncent
 **Cette édition est terminée.** Si le module **Nos rendez-vous** est visible
 par tous, **Rendez-vous** reste dans la barre en bas de l'écran, et prend
 aussi chez les bénévoles la case de **Programme**, qui passe dans **Plus**
-(voir [Fonctionnalités](Fonctionnalites)). Rien à faire.
+(voir [Fonctionnalités](Fonctionnalites)). La page d'accueil perd de même
+la frise **Programme du week-end** et son bouton **Programme**, et montre à
+la place les **Prochains rendez-vous** si le module est visible. Rien à faire.
 
 1. **Clôturer tous les prêts en cours** (*réservé à l'administrateur* ;
    tableau de bord, cadre rouge

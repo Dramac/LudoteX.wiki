@@ -389,7 +389,12 @@ suit. Le programme de l'édition reste affiché dessous. Les bénévoles gardent
   Programme, la page Tournois et l'accueil. Voir ci-dessous.
 - **Page d'accueil** : les prochaines animations et tournois qui commencent
   dans l'heure apparaissent ensemble, sans distinction de nature, et sont
-  cliquables au même titre.
+  cliquables au même titre. La frise **Programme du week-end** et le bouton
+  **Programme** n'y paraissent que s'il reste une séance publique à venir :
+  une fois l'événement passé, ils disparaissent d'eux-mêmes, pour tout le
+  monde, bénévoles compris. Sur un ordinateur, la page se range en deux
+  colonnes : la présentation à gauche, le programme et ce qui commence
+  bientôt à droite.
 - **Écran de salle** : le panneau **Aujourd'hui**, qui montre toute la journée,
   animations et tournois mêlés (lecture seule, rien n'y est cliquable — c'est un
   écran projeté).
@@ -445,6 +450,10 @@ pour une affiche, imprimer depuis un appareil **sans** accès bénévole.
   de l'événement n'est pas réglée (**Nom, date, éditions** dans l'administration).
   Publier les séances de la nouvelle édition et régler sa date : l'entrée
   revient d'elle-même. Les bénévoles, eux, la voient toujours.
+- **Le programme a disparu de la page d'accueil** (frise et bouton
+  **Programme**) : même cause, et cette fois pour tout le monde. Publier les
+  séances de la nouvelle édition et régler sa date : ils reviennent d'eux-mêmes.
+  Le programme reste joignable par le menu des bénévoles.
 - **Je cherche la liste du programme, avec ses filtres** : **Programme** ouvre
   la grille par lieu ; toucher **Programme en liste** en haut de la grille.
 - **Pas de lien Programme en liste sur la grille** : le module **Programme**
