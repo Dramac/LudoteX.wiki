@@ -13,7 +13,8 @@ différents accès).
 
 ## Se connecter
 
-1. Ouvrir `/admin` sur votre téléphone ou votre ordinateur.
+1. Sur votre téléphone ou votre ordinateur, toucher **Connexion du bureau**,
+   tout en bas de n'importe quelle page (ou ouvrir `/admin`).
 2. Entrer le **Mot de passe** du bureau, puis toucher **Se connecter**.
 3. Vous arrivez sur votre tableau de bord, qui affiche en tête « Connecté
    avec le mot de passe du bureau. ».

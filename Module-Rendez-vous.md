@@ -235,9 +235,10 @@ Un rendez-vous jamais compté reste **Pas encore compté** : ce n'est pas
 
 ### Pendant le rendez-vous : le compteur
 
-1. Ouvrir le **Calendrier des rendez-vous** sur le téléphone. Le
-   rendez-vous en cours est tout en haut, sous **En ce moment**, avec son
-   compteur, avant les filtres et les lieux.
+1. Sur le téléphone, toucher **Rendez-vous** dans le menu (ou **Nos
+   rendez-vous**, sous **Plus**). Connecté comme bureau, le rendez-vous en
+   cours est tout en haut, sous **En ce moment**, avec son compteur. Le
+   même compteur est aussi en tête du **Calendrier des rendez-vous**.
 2. À chaque arrivée, appuyer sur **+ 1 présent** ; pour quelqu'un qui vient
    pour la première fois, sur **+ 1 première venue** (il compte aussi comme
    présent).
@@ -251,8 +252,11 @@ suite, sans regarder. À plusieurs, sur plusieurs téléphones, chacun compte :
 rien ne s'écrase.
 
 Un rendez-vous paraît **En ce moment** d'**une heure avant** son début à
-**trois heures après** sa fin. En dehors, son compteur reste sur sa fiche
-(**Gérer**, bloc **Fréquentation**), à partir du jour du rendez-vous.
+**trois heures après** sa fin. En dehors, la page **Nos rendez-vous**
+affiche **Pour le bureau** et un lien **Gérer les rendez-vous**, et son
+compteur reste sur sa fiche (**Gérer**, bloc **Fréquentation**), à partir
+du jour du rendez-vous. Les visiteurs ne voient ni le compteur ni ces
+liens.
 
 ### Après le rendez-vous : saisir le total
 
@@ -630,6 +634,10 @@ ni sur la page ni dans l'agenda.
 - **Un rendez-vous manque sur la page publique** : il n'est pas annoncé
   publiquement, ou il est passé. Cocher **Annoncer publiquement** sur sa
   fiche.
+- **Pas de compteur sur Nos rendez-vous** : vous n'êtes pas connecté
+  comme bureau sur ce téléphone (toucher **Connexion du bureau**, tout en
+  bas de la page), ou aucun rendez-vous n'est en cours (la carte dit alors
+  **Pour le bureau**).
 - **Je ne trouve plus où créer un rendez-vous régulier** : il est sur la
   page **Créer des rendez-vous** (thème **Rendez-vous**), tout en haut.
   Le calendrier ne sert plus qu'à consulter.

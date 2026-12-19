@@ -19,7 +19,8 @@ bureau peut ouvrir », plus bas. Membre du bureau, commencez par le
 
 ## Se connecter
 
-Ouvrir `/admin`, entrer le **Mot de passe**, puis toucher
+Toucher **Connexion du bureau**, tout en bas de n'importe quelle page (ou
+ouvrir `/admin`), entrer le **Mot de passe**, puis toucher
 **Se connecter**. Ce mot de passe est différent du jeton bénévole (voir
 [Accès et jeton](Acces-et-Token) pour la différence entre les deux). Une
 fois connecté, vous arrivez sur le **tableau de bord** de l'administration
